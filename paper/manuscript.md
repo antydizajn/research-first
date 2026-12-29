@@ -38,7 +38,8 @@ rising and judged clarity falling in one hybrid-retrieval comparison.
 That study used synthetic questions, one generator and one
 uncalibrated judge. Grounding a role in a named person's corpus gave
 an inconclusive contrast in the mimeo study. Our priming pilot is
-exploratory, its audit reported FAIL, and its data and code are absent
+exploratory, its audit reported FAIL, its reported values carry an
+unresolved measurement identity, and its data and code are absent
 from this package. In three of our cases, deposit or promotion was
 held after a reported FAIL audit. Those cases are illustrations of a
 sequence only. None counts here as a recorded verdict under the
@@ -182,12 +183,16 @@ usually gave positive or non-significant changes on objective tasks.
 No effect size for that usual change is cited here. Direction without
 magnitude is not a counterexample in this article. One magnitude is
 available, and it concerns detail rather than expert gain. Irrelevant
-persona detail could cost almost 30 percentage points. That warns
-that detail can decide the sign. The title and abstract of PRISM,
+persona detail could cost almost 30 percentage points, with the
+model, task and denominator behind that figure absent from the record
+read here. That warns that detail can decide the sign. The title and abstract of PRISM,
 arXiv:2603.18507v1, report expert personas improving alignment while
-damaging accuracy. The record read here carries no condition labels
-for PRISM. We therefore cite only that reported direction and
-moderator list, with no PRISM number. In neither study does the
+damaging accuracy. The reading record lists the main text of Hu and
+co-authors at 1258 of 1258 HTML lines, with Appendix A to F, and
+carries no condition labels for PRISM. Citation here therefore stays
+at title and abstract level, below the reading scope, and covers only
+that reported direction and the moderator list above, with no PRISM
+number, model, set or condition attribution. In neither study does the
 record read here establish whether the persona prompt was a bare
 label or a label with detail. These studies mark where a conditional
 claim would need testing. They do not falsify it, and they are not
@@ -195,18 +200,21 @@ claimed here as measured counterexamples.
 
 Basil and co-authors tested expert persona labels in
 arXiv:2512.05858v1, with figures read as captions at this citation.
-Six models answered 498 multiple-choice questions. The questions came
-from GPQA Diamond and MMLU-Pro, across nine conditions. One condition
+Six models answered 498 multiple-choice questions, 198 from GPQA
+Diamond and 300 from an MMLU-Pro subset, across nine conditions, at
+25 trials per question and condition, with the question as the
+inference unit. One condition
 was a domain-matched expert persona, with no named person, artefact
 or method behind it. The record read here does not show that prompt
 meeting any empty-label boundary. The study is therefore a
 neighbouring non-detection, not a direct test of an operational
 claim this article has not defined. The authors conclude that the
 label was not a reliable accuracy gain for difficult factual
-questions of the kind tested. Exceptions stay visible. One model
-improved on MMLU-Pro, a low-knowledge persona improved on GPQA, and a
-mismatched role produced refusals in one model, averaging 10.56
-refusals in 25 trials. The null result came without an equivalence
+questions of the kind tested, at p values uncorrected across hundreds
+of comparisons in the record read here. Exceptions stay visible.
+Gemini 2.0 Flash improved on MMLU-Pro, a Young Child persona improved
+on GPQA Diamond, and a mismatched role produced refusals in Gemini
+2.5 Flash, averaging 10.56 refusals in 25 trials. The null result came without an equivalence
 margin or a power analysis. The honest reading is a limited
 non-detection of a reliable gain inside that scope. No numeric bound
 follows on the gain excluded. That reading supports caution about
@@ -214,13 +222,20 @@ that label on such questions. It settles nothing about persona use in
 other tasks.
 
 Xiao and co-authors studied judged quality in arXiv:2605.29420v1,
-using 1140 synthetic questions, 38 roles and six domains. For hybrid
-retrieval, judged expertise depth rose from 3.638 to 3.923 while
-judged clarity fell from 4.896 to 4.550. The aggregate score moved
-from 4.390 to 4.382. Depth here is a judge's perception of expertise,
-measured without a ground-truth key for correctness. One generator
-and one judge produced the numbers. The judge had no human
-calibration, and answer length remains a possible confound. Cited at
+using 1140 synthetic questions, 38 roles, six domains, four conditions
+and six metrics. In the hybrid retrieval contrast, judged expertise
+depth is reported from 3.638 to 3.923 while judged clarity is reported
+from 4.896 to 4.550, and the aggregate score from 4.390 to 4.382, at
+p_adj 1.0 with no equivalence test. The package record names hybrid
+retrieval for that contrast and does not name the comparator condition
+behind the first value of each pair, so no condition is assigned to
+those first values here. Depth here is a judge's perception of
+expertise, measured without a ground-truth key for correctness. One
+generator, GPT-4o mini, and one judge, Claude Haiku 4.5, produced the
+numbers. The judge had no human calibration, answer length remains a
+possible confound, the question-type denominator in the record falls
+short by 6, and the aggregate is not reproducible from the metrics in
+the record read here. Cited at
 that scope, the study shows a trade between judged surface qualities.
 Judged depth rose. Judged clarity fell. Competence went unmeasured.
 
@@ -239,11 +254,25 @@ unclassified metadata page, the GitHub profile and the exposing
 article. The university page and the counterexample course stand
 outside the table. That map explains the denominators: 12 sampled
 pages, 10 table rows, 7 pages classified whole, 5 paid offers among
-them. The classification itself is part of the finding. Persona-first
-outright covers 4 of the 7 classified pages, and borderline cases
-cover 3 of 7. An expert claim with no persona measurement shown
-occurs on 5 of 7 pages. A persona outcome measurement shown on the
-page occurs on 0 of 7.
+them. The classification itself is part of the finding, and its rule is
+stated here from the sample record. A page counts as persona-first
+outright when assigning an expert role is the main mechanism sold or
+recommended on the page. A page counts as borderline when the role is
+one element of a broader course, framework or syntax example. An
+expert claim counts when the page claims expert effect with no persona
+measurement shown on the page. Under that reported classification,
+persona-first outright covers 4 of the 7 classified pages, and
+borderline cases cover 3 of 7. An expert claim with no persona
+measurement shown occurs on 5 of 7 pages. A persona outcome
+measurement shown on the page occurs on 0 of 7. The selection funnel
+behind the sample has three named gaps in the record: the literal text
+of the 8 queries was not preserved, the list of 38 records and the
+unique count after deduplication were not preserved, and inclusion and
+exclusion criteria per record were not preserved, so cherry-picking is
+undecidable from the package alone. Counting the counterexample course
+as an eighth offer page would give persona-first outright 4 of 8,
+borderline 3 of 8 and counterexample 1 of 8, so the denominator of 7
+depends on that exclusion.
 
 No seller is named in this article, because naming would require
 independent checks of affiliation, track record and homonyms outside
@@ -269,18 +298,28 @@ whole by one reader. It is a tool that compiles a person's public corpus
 into a skill file with quotations checked against a cache. The author's
 stated boundary is narrow, and the evidence fits mimeo as an inspectable
 reference on a person. Transfer of the person's judgment remains
-undemonstrated in that study. Personas without sources named
-undocumented positions in 1 to 4 cases out of 20, while the no-skill and
-mimeo conditions named none, and that contrast was not statistically
-significant. Retrieval recovered much of the observed gain, so the
-advantage of distillation over retrieval stayed unresolved. The
-quotation filter rejected 41 of 311 spans. On single-record items the
-compiled skill scored 20 of 20 against 15 to 17 of 20 for BM25
-retrieval, with an answer key drawn partly from the same corpus, which
-makes that comparison partly circular. The agent opened the skill file
-in only 5 of 16 runs, and an artefact that stays closed grounds nothing.
-No measure of recognisable voice, with its raters and contrast, is cited
-here, and transfer of method went undemonstrated. Grounding therefore
+undemonstrated in that study, which used one agent, 4 main profiles
+and four LLM judges in the record read here. Personas without sources
+named undocumented positions in a reported range of 1 to 4 cases out
+of 20, while the no-skill and mimeo conditions named 0 of 20, and that
+contrast was not statistically significant. The unit behind that range
+is not recorded in this package, so the range carries no rate here.
+How much of any gain retrieval recovered is not numbered in the
+package record, so the advantage of distillation over retrieval stayed
+unresolved, with no share stated. The quotation filter rejected 41 of
+311 spans. On single-record items among 40 questions, the compiled
+skill scored 20 of 20 against 15 to 17 of 20 for BM25 retrieval, with
+an answer key drawn partly from the same corpus, which makes that
+comparison partly circular. The agent opened the skill file in only 5
+of 16 runs, with no wider run total recorded in this package, and an
+artefact that stays closed grounds nothing. Recognisable voice was
+measured in one part of the study: across 6 prompts each persona was
+recognisable, and the sourced profile was no more recognisable than
+the from-memory profile, while task material lowered identification by
+18 to 23 points in another part, with its prompt denominator absent
+from the package record. Judgment coverage reached a ceiling of 94 to
+97 percent in one part and 94 to 100 percent in another, with transfer
+of judgment and method undemonstrated at that ceiling. Grounding therefore
 remains inconclusive on this evidence, with the key contrast
 non-significant and the no-skill condition also at zero.
 
@@ -364,7 +403,13 @@ nine, and the composition and raw values of every one of those families
 are missing from this package. Adjusted values from a family whose
 composition cannot be shown are not used here, in the abstract, or in
 the claim ledger. The intervals above are the audit intervals as
-reported, unadjusted in any way this package can show.
+reported, unadjusted in any way this package can show. Interval
+coverage is selective across the 11 contrasts reported in this
+section: 3 carry a full interval, 2 carry an upper bound only and 6
+carry no interval, and an interval level is stated for 0 of the 5
+intervals and bounds shown. Withdrawn Holm values from an earlier
+family still sit in research files in this package with correction
+notes, and they are not citable as results.
 
 Equivalence has one sourced test and it is post hoc. The audit records a
 TOST procedure at a margin of 0.5 points for the grounding contrast in
@@ -447,14 +492,17 @@ attacks reported, a FAIL verdict and the same missing denominator
 record. New deposit, publication and promotion of that version stay
 held as well.
 
-What survived differs per case, so the summary keeps them apart. In
-the pilot, the activation against label contrast survived as an
-exploratory pilot result, while the headline, the share claim and the
-package completeness failed. In the born-rule case, parts of the
-algebraic core survived as conditional results, while side files
-claimed more than the ledger allowed and citation records described a
-different version. In the Ramsey case, an audit argument survived,
-while the certification headline and presentation arithmetic failed.
+What the reported audits left standing differs per case, so the
+summary keeps them apart, as reported survival rather than survival
+established here. In the pilot, the activation against label contrast
+was reported as surviving as an exploratory pilot result, while the
+headline, the share claim and the package completeness were reported
+as failing. In the born-rule case, parts of the algebraic core were
+reported as surviving as conditional results, while side files claimed
+more than the ledger allowed and citation records described a
+different version. In the Ramsey case, an audit argument was reported
+as surviving, while the certification headline and presentation
+arithmetic were reported as failing.
 The reported audits described each artefact as unready to
 stand for its work, and a hold followed in each case. The
 underlying work may still be right, and the verdicts leave that
@@ -463,14 +511,17 @@ question where the evidence puts it.
 Three held artefacts measure nothing about gate effectiveness,
 because they carry no denominator of opportunities. We lack a count of
 passed artefacts that later audit would overturn, since no registry
-existed before these events to count opportunities. Reviewers were
-subagents of the same model, so their agreement shows independence of
-transcript rather than independence of model. The cases illustrate a
+existed before these events to count opportunities. Reviewers are counted here
+as one line of evidence, because the package record carries no roster
+of reviewers with model identifiers, so their agreement is treated as
+independence of transcript rather than independence of model, as a
+caution rather than as a recorded fact about their composition. The cases illustrate a
 sequence only, with named artefacts and held deposits. They do not
 show that the gate caused the holds. Effectiveness belongs to open
 question Q0b. A future registry would need PASS rows that later audit
 overturns and stopped artefacts that audit finds sound. Validation
-outside the model family and author team would also be needed.
+outside the counted reviewer line and author team would also be
+needed.
 
 One conflict is reported openly. A second agent system proposed a
 weaker reading of BLOCKED, under which an autonomous job would label
@@ -488,25 +539,31 @@ rewards the right words while the mechanism those words name is
 absent is the standing risk. This article claims no own case of
 it, because no artefact identifier for such a case is recorded in
 this package. The risk is stated as a design risk to be tested, not
-as an observed case. Agreement among subagents of one model is
-likewise weak evidence, because the reviewers may share the same
-evidence and the same blind spots. Decoration of this second order is
+as an observed case. Agreement among subagents counted
+as one reviewer line is likewise weak evidence, because the reviewers
+may share the same evidence and the same blind spots. Decoration of this second order is
 the failure the gate exists to catch, including in the gate's own
 paperwork.
 
 Xia studied a related problem in a simulated power grid,
 arXiv:2611.15363v1, with the supplement unread and that gap named here
-at the point of citation. A checker sharing the agent's contaminated
+at the point of citation. A checker, Twin+BDD, sharing the agent's contaminated
 telemetry approved 95 percent of dangerous states, with 147 unsafe
-cases named behind that figure. That percentage of 147 is not a whole
-number of cases, so the denominator or rounding behind it is unclear
-in the material read, and this article does not repair it by
-guesswork. A gate on an independent channel approved 3.1 percent, at
-a cost of 22 percent false rejections. At matched false-rejection
-rates the gap fell to 2.1 points with an interval crossing zero, and
-the interval values are absent from the material read. An adaptive
-attack still passed 20 percent of dangerous states, and phase-label
-errors were a weak point at 12 percent. Every percentage in this
+cases named behind that figure and no total request denominator in the
+package record. That percentage of 147 is not a whole number of cases,
+so the denominator or rounding behind it is unclear in the material
+read, and this article does not repair it by guesswork. A gate on an
+independent channel, EIV-LaR, approved 3.1 percent, at a cost of 22
+percent false rejections, with the safe-case denominator behind that
+cost absent from the package record. At matched false-rejection rates
+the down-weighted AMI-WLS comparison closed the gap to 2.1 points with
+an interval crossing zero, and the interval values are absent from the
+material read. An adaptive attack still passed 20 percent of dangerous
+states, and phase-label errors were a weak point at 12 percent, with
+the denominators behind those two percentages absent from the package
+record. The supplement stands unread at 0 of 1 in the reading record,
+the cases sat deliberately within 1 percent of the voltage limit, and
+the language-model part used one model family across 150 cases. Every percentage in this
 paragraph, the 95 percent included, is a descriptive value from that
 testbed, reported in the material read without intervals and without
 full denominators. The design lesson travels here only as an analogy and a
@@ -520,12 +577,17 @@ a price, and the residual hole stays in the picture.
 Adversarial review has a similar boundary. Qiu and Gill report three
 variants in arXiv:2608.18167v1, and the variant matters more than the
 label. Naive adversarial review scored 87 percent on 105 LiveCodeBench
-tasks and 75.2 percent on 500 SWE-bench Verified tasks, then came last
-on SWE-PRBench with F1 0.457 across 100 pull requests. A text-constraint
-variant with typed dissent won there at F1 0.533, after prompt tuning on
-the same set. All roles used one model, token cost ran about 4.5 times
-zero-shot on one benchmark, and false consensus appeared in two cases
-with no frequency reported. Typed dissent with quoted evidence is a
+tasks, a percentage that is not a whole number of those 105 tasks and
+whose rounding or repetition basis is absent from the package record,
+and 75.2 percent on 500 SWE-bench Verified tasks, then came last on
+SWE-PRBench with F1 0.457 across 100 pull requests, with the event
+denominators behind that F1 absent from the package record. A
+text-constraint variant with typed dissent won there at F1 0.533, after
+prompt tuning on the same set. All roles used one model, Claude Sonnet
+4.5, with a GPT-5.2 judge at kappa 0.75 in the record read here, token
+cost ran about 4.5 times zero-shot on SWE-bench Verified, and false
+consensus appeared in two cases with no frequency or denominator
+reported. Typed dissent with quoted evidence is a
 design hypothesis to test in this setting, with no status in the claim
 ledger below and no recommendation carried by one tuned benchmark. A
 claim that one protocol wins everywhere goes beyond that paper, and
@@ -554,7 +616,14 @@ reported executed. Fifteen rounds attacked an earlier manuscript
 version, with 123 of 135 planned attacks reported executed and rounds
 5 and 6 reporting 3 of 9 each. That denominator froze at round 15 on
 2026-12-29. Later rounds, translations and repairs sit outside it and
-belong in the gate ledger. Claim C9, that the ordering is worth its
+belong in the gate ledger. The wider ceremony counter in the package
+record stands at 476 attack instances documented numerically across
+reports and ledgers, 161 plus 127 plus 63 plus 105 plus 20, with 178
+of them under direct ledger coverage, so the 63 and 123 above are a
+named subset rather than the whole ceremony. The outline ledger behind
+the 63 carries one shared recorded time, 16:22:46 CET, on every entry,
+so it is a collective record after the fact rather than a record per
+round. Claim C9, that the ordering is worth its
 cost, therefore has the status unmeasured. No cost test has been
 performed yet. Calling it inconclusive would imply a measurement that
 came back ambiguous. No such measurement exists.
@@ -576,12 +645,17 @@ observation window for shipped errors are undesigned. The three gate
 ledgers counted for this article hold none of that. A snapshot on
 2026-12-29 at 19:08 CET counted 43 entries across three ledgers, 7
 for the outline, 12 for the priming pilot and 24 for the manuscript.
-Money, token and tool-call receipts stood at 0 of 43 in each
-category. The priming ledger sits outside this package and the other
-ledgers have grown since the snapshot. The count 0 of 43 is therefore
-a dated snapshot, not a denominator a reader can recount from the
-package today. The entries also mix event types, including plan
-records that carry no cost receipt by design.
+Money, token and tool-call receipts stood at 0 of 43 counted
+entries in each category. The priming ledger sits outside this package
+and the other ledgers have grown since the snapshot. The count 0 of 43
+is therefore a dated snapshot over mixed entries, not a denominator a
+reader can recount from the package today, and not a rate over entries
+eligible for a cost receipt. The entries mix event types, including
+plan records that carry no cost receipt by design, and the eligible
+subset among the 43 is not recorded, so no eligible denominator is
+stated here. That snapshot triple, outline, priming pilot and
+manuscript, also differs from the three ledgers in this package named
+in Appendix A, outline, English manuscript and Polish manuscript.
 
 Proportionality is a design assumption awaiting measurement. Ceremony
 should scale with risk and irreversibility, so a reversible small fix
@@ -616,11 +690,12 @@ carry.
 
 This article may also be its own counterexample, because an article
 about research-first establishes nothing about research-first by
-existing. Its outline carries a recorded PASS of 9 of 9 attacks after
-six failing rounds, under canon 1.1.0. That record comes with
-completeness BLOCKED and quoted evidence at 0 of 9 attacks. This article
-claims it as a recorded verdict with gaps rather than as a
-gate PASS under the current canon. A verdict on this manuscript would
+existing. Its outline carries a recorded verdict claim of 9 of 9 attacks
+after six failing rounds, under canon 1.1.0. That record comes with
+completeness BLOCKED and quoted evidence at 0 of 9 attacks, so it is
+not a PASS under any canon version that requires quoted evidence per
+attack. This article claims it as a recorded verdict claim with gaps
+rather than as a gate PASS under the current canon. A verdict on this manuscript would
 carry the same limit, covering this text at its hash while claims
 about the world wait for separate evidence. Stronger evidence needs a
 denominator of opportunities and validation independent of the method's
@@ -636,7 +711,8 @@ cited works and the wider reading set, with gaps counted under a
 stated definition. The priming pilot has one generator, model judges,
 no human raters and briefs reused across experiments. Its
 authoritative data version is unresolved, and its data and code are
-not in this package. Gate reviewers share one model family. Cost
+not in this package. Gate reviewers are counted as one line of evidence, with their
+model composition unrecorded in this package. Cost
 is unaccounted, and the market sample is purposive.
 
 Claim ledger, status at writing on 2026-12-29:
@@ -646,8 +722,9 @@ Claim ledger, status at writing on 2026-12-29:
 - C2, theatre of persona: a qualitative conditional hypothesis, with
   moderators named, no operational boundary or margin established,
   and the strong form retired as a claim we make.
-- C3, activation package: exploratory pilot evidence only, with
-  grounding evidence from mimeo inconclusive.
+- C3, activation package: reported pilot values only, with the
+  measurement identity unresolved and the pilot inconclusive as
+  evidence, and grounding evidence from mimeo inconclusive.
 - C4, method against generic specificity: unseparated in the pilot,
   with every share-of-gain claim withdrawn.
 - C5, holds after reported FAIL audits: three cases, none counted as
@@ -666,9 +743,10 @@ Claim ledger, status at writing on 2026-12-29:
   different claim. Nothing here tests it as stated.
 - C10, proportionality levels: assumed, with design rationale stated
   and no falsifier yet for any level.
-- C11, persona-first offers exist: observed as 4 of 7 classified
-  pages outright in a purposive sample, with the name claim bounded
-  by the arXiv search in section 7.
+- C11, persona-first offers exist: reported under the stated
+  classification rule as 4 of 7 classified pages outright in a
+  purposive sample, with the name claim bounded by the arXiv search
+  in section 7.
 - C12, self-reference as evidence: refused as proof, with this
   article admissible as a case study only.
 
@@ -719,7 +797,12 @@ archive. A hash identifies exact bytes, while quality and truth need
 separate checks. The market sample record is
 research/persona-first-market-sample.md in this package, retrieved
 2026-12-29, with the identity check in
-research/tranche-b-market-cost.md. The English and Polish
+research/tranche-b-market-cost.md. The English names of the pilot
+conditions are label, activation, method-only, generic specificity
+and NAME_ONLY. The Polish counterparts in the main text are etykieta,
+aktywacja, sama metoda, generyczna specyficzność and NAME_ONLY with a
+conflicting definition, with the name of generic specificity following
+the README. The English and Polish
 versions keep the same sentence order under a sentence-parity rule of
 the bilingual gate. The rule is held near one sentence for one
 sentence. Numbers, statuses and negations can then be checked sentence
@@ -740,10 +823,10 @@ the union is stated after the table.
 | Item | Reading status |
 |---|---|
 | Basil et al., arXiv:2512.05858v1 | Main text read whole, figures as captions |
-| Hu et al., arXiv:2603.18507v1 | Main text read whole |
+| Hu et al., arXiv:2603.18507v1 | Main text read whole at 1258 of 1258 HTML lines, Appendix A to F, condition labels absent from the package record, cited at title and abstract level only |
 | Xiao et al., arXiv:2605.29420v1 | Main text read whole |
 | Araujo et al., arXiv:2508.19764v1 | Main text read whole, appendix gap, figures as captions |
-| Kassis, arXiv:2609.00453v1 | Main text covered in a split pass, 2861 lines by a reviewer and the rest to the end, Appendix G to O included, by the coordinator, no single pass whole |
+| Kassis, arXiv:2609.00453v1 | Main text covered in a disjoint split pass at 4216 of 4216 HTML lines, 2861 lines by a reviewer and the remaining 1355 lines to the end by the coordinator, Appendix G to O included, no single pass whole, seam line ranges unrecorded |
 | Qiu and Gill, arXiv:2608.18167v1 | Main text read whole |
 | Xia, arXiv:2611.15363v1 | Main text read whole, supplement gap |
 | Wider selected set, 30 items | Main text whole for 26, in part for 4 |
@@ -751,14 +834,15 @@ the union is stated after the table.
 
 Across the wider set of 30, the union of items carrying at least one
 named gap under that definition is 19, because the counters overlap.
-Claims in the main text stay inside the main-text scope for the seven
-cited works. Three cited items carry reading gaps, four gap instances
-in all: Basil figures as captions, Araujo an appendix gap and figures
-as captions, and Xia a supplement gap. Each is named at its citation
-in sections 2 and 5. Kassis carries no gap in that count and a
-different limit instead: coverage by two readers in a split pass,
-with no single reader holding the whole main text, so claims resting
-on it are claims inside that union coverage.
+Claims in the main text stay inside the cited scope for the seven
+cited works, which for Hu is narrower than the reading scope. Five
+cited items carry reading or citation-scope gaps, six gap instances
+in all: Basil figures as captions, Hu condition labels absent with
+citation at title and abstract level, Araujo an appendix gap and
+figures as captions, Kassis a disjoint split pass with no single
+reader holding the whole main text, and Xia a supplement gap. Each is
+named at its citation in sections 2, 3 and 5, so claims resting on
+Kassis are claims inside that split coverage.
 
 A complete gate-ledger entry names the artefact and its sha256, the
 frozen plan file with its sha256 and freeze time, and times with a
@@ -774,7 +858,7 @@ Known gaps in the gate ledgers are named here as a summary at writing on
 2026-12-29,
 while the ledgers themselves govern. Completeness is BLOCKED for all
 three ledgers in the package, covering the outline, the English
-manuscript and the Polish manuscript. Final recorded PASS verdicts in
+manuscript and the Polish manuscript. Final recorded verdict claims in
 each ledger carry quoted evidence for 0 of 9 attacks. Early manuscript
 rounds lack frozen-plan entries, verdict entries for rounds 1 to 7
 lack required fields, and a round 8 corrective entry names missing
