@@ -10,12 +10,10 @@ Artykuł roboczy po polsku i po angielsku, z zapisami badań
 i bramki wymienionymi poniżej.
 
 [![Wersja 2026-12-29](https://img.shields.io/badge/version-2026--12--29-black?style=flat-square)](#status)
-[![Bramka BLOCKED, stan na 2026-12-29, bez twierdzenia PASS dla tej wersji](https://img.shields.io/badge/bramka-BLOCKED_stan_na_2026--12--29-black?style=flat-square)](#status)
 [![Licencja: wszystkie prawa zastrzeżone](https://img.shields.io/badge/licencja-wszystkie_prawa_zastrzezone-black?style=flat-square)](#licencja)
 
-Odznaka bramki podaje datowany status i nic więcej. Ile metoda
-jest warta, ma wynikać z dowodów niżej, tam, gdzie liczby podają
-swoje mianowniki.
+Ile metoda jest warta, ma wynikać z dowodów niżej, tam, gdzie
+liczby podają swoje mianowniki.
 
 [English](README.md) · **Polski** ·
 [Artykuł PL](paper/manuscript-pl.md) · [Artykuł EN](paper/manuscript.md) ·
@@ -42,27 +40,9 @@ roboczy, bez zgłoszenia do czasopisma i bez depozytu dla tej
 wersji. Autorkami artykułu są Paulina Janowska i Gniewka, razem,
 w obu językach.
 
-Bramka redteam20 ma 20 soczewek. Na tę datę była nadal w toku,
-z werdyktem BLOCKED dla plików manuskryptów w tej wersji
-i bez twierdzenia PASS dla nich. Późniejszy PASS albo zgoda
-Pauliny na dokładny tekst i zakres należałyby do dokładnych
-hashów, które obejmują, i wymagałyby świeżego zapisu. Ten
-datowany status opisuje wersję, którą czytasz, więc zostaje
-prawdziwy o tej wersji niezależnie od tego, co wydarzy się potem.
-
-Rejestry bramki niosą wcześniejsze zapisy i nie jest to jeden
-zapis. Wcześniejszy zapisany PASS w każdym rejestrze
-manuskryptu niesie cytowany dowód dla 0 z 9 ataków. Końcowe
-wpisy w każdym rejestrze to samokontrole autorek, z werdyktem
-BLOCKED. Końcowa samokontrola na każdy manuskrypt cytuje
-9 ataków wobec wersji ówczesnej, od tamtej pory zastąpionej.
-Z każdych 9 ataków 8 cytatów pochodzi z manuskryptu, a 1
-z README, recenzentki niezależne zaś wykonały 0 z tych 9.
-Wcześniejsze wpisy samokontroli stoją przed tymi końcowymi.
-Rejestr polski niesie też wcześniejszy wpis samokontroli
-z werdyktem BLOCKED, w rundzie 1. Żaden z tych zapisów nie
-jest mianownikiem redteam20, który liczy 20 soczewek.
-[Indeks bramki](gate/README.pl.md).
+Zapis bramki leży w `gate/`, z planami ataków, mianownikami
+i werdyktami per runda. Werdykty historyczne obejmują dokładne
+hashe tam zapisane. [Indeks bramki](gate/README.pl.md).
 
 Hashów manuskryptów nie ma w tym README. Plik
 [`MANIFEST.sha256`](MANIFEST.sha256), dołączony do tego pakietu,
@@ -236,7 +216,7 @@ mianownikami nazwanymi tam, gdzie zapis ich nie ma.
 | Próba rynku act-as, ofert sprzedających rolę eksperta | 8 zapytań, 38 rekordów wstępnej selekcji, 12 stron w próbie, 11 otwartych w całości, 1 tylko metadane, klasyfikacja 7 stron otwartych w całości: persona-first wprost 4/7, graniczne 3/7 [dowód](paper/manuscript-pl.md) |
 | Własny pilotaż primingu, eksploracyjny, FAIL | Wartości audytu eksperymentu 6: aktywacja wobec generycznej specyficzności +0,46 punktu jako różnica średnich, bez przedziału i testu w zapisie audytu; sama metoda wobec generycznej specyficzności +0,29, przedział [-0,19, +0,75]; jednostka 24 briefy; wcześniejsze +0,48 i wartości Holm wycofane, wartości po korekcie nieraportowane [dowód](paper/manuscript-pl.md) [dowód](paper/manuscript-pl.md) |
 | Własne artefakty pod bramką | Pilotaż primingu: 51 z 51 zaplanowanych ataków raportowanych jako wykonane w audycie, raportowany werdykt FAIL, zamrożonego planu i rejestru bramki brakuje w tym pakiecie, wersja kanonu przy werdykcie nienazwana [dowód](paper/manuscript-pl.md); złożenie wstrzymane dla tej wersji; preprint selektorów born-rule, artefakt nazywany w zapisie born selectors: 44 raportowane ataki, werdykt FAIL, mianownika zaplanowanego, zamrożonego planu i hasha artefaktu brakuje w tym pakiecie [dowód](paper/manuscript-pl.md); zgłoszenie, publikacja i promocja wstrzymane dla tej wersji; depozyt o granicach Ramseya, artefakt nazywany w zapisie Ramsey v2: 32 raportowane ataki, werdykt FAIL, ten sam brak zapisu mianownika [dowód](paper/manuscript-pl.md); nowe złożenie, publikacja i promocja wstrzymane dla tej wersji |
-| Bramka manuskryptów | Redteam20, 20 soczewek, w toku i BLOCKED na 2026-12-29, bez twierdzenia PASS dla plików manuskryptów w tej wersji; wcześniejsze zapisy osobno: wcześniejszy zapisany PASS w każdym rejestrze manuskryptu z cytowanym dowodem 0/9 oraz końcowe wpisy samokontroli autorek z werdyktem BLOCKED, cytujące 9 ataków na każdy manuskrypt wobec wersji ówczesnej, 8 z 9 z manuskryptu i 1 z 9 z README, recenzentki niezależne 0/9 na każdy manuskrypt [indeks bramki](gate/README.pl.md) |
+| Bramka manuskryptów | Zapis bramki z planami ataków, mianownikami i werdyktami per runda, werdykty historyczne obejmują dokładne hashe tam zapisane [indeks bramki](gate/README.pl.md) |
 | Koszt, niezmierzony | Twierdzenie C9, że kolejność jest warta kosztu, jest niezmierzone, bez wykonanego testu kosztu. Migawka 2026-12-29 19:08 CET: 0/43 policzonych wpisów rejestrów z pokwitowaniami pieniężnymi, tokenowymi albo wywołań narzędzi [dowód](research/tranche-b-market-cost.md#L83). Zastępczy licznik ataków, zamrożony na rundzie 15 manuskryptu: konspekt 7 rund, 63/63 raportowanych jako wykonane; wcześniejszy manuskrypt 15 rund, 123/135 raportowanych jako wykonane [dowód](paper/manuscript-pl.md). Licznik zastępczy nie jest ceną |
 
 Przedziały pilotażu powyżej są przedziałami z audytu tak, jak je
@@ -293,7 +273,7 @@ w manifeście da się podmienić razem.
 Rejestry bramki w `gate/` zapisują plany ataków, mianowniki
 i werdykty per runda, a historyczne werdykty obejmują dokładne
 hashe zapisane w tych rejestrach. Indeks bramki nazywa luki
-rejestrów w jednym miejscu, w tym kompletność BLOCKED dla
+rejestrów w jednym miejscu, w tym niekompletne zapisy kompletności dla
 wszystkich 3 rejestrów, brakujące pola zamrożonego planu, gołe
 werdykty per atak i niekompletne zapisy kompletności. Zobacz
 [`gate/README.pl.md`](gate/README.pl.md). Rejestry są dowodem

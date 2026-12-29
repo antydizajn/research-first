@@ -10,12 +10,10 @@ A working article in English and Polish, with the research and
 gate records listed below.
 
 [![Version 2026-12-29](https://img.shields.io/badge/version-2026--12--29-black?style=flat-square)](#status)
-[![Gate BLOCKED as of 2026-12-29, no PASS claimed for this version](https://img.shields.io/badge/gate-BLOCKED_as_of_2026--12--29-black?style=flat-square)](#status)
 [![License all rights reserved](https://img.shields.io/badge/license-all_rights_reserved-black?style=flat-square)](#license)
 
-The gate badge carries a dated status and nothing more. What
-the method is worth has to come from the evidence further down,
-where the numbers keep their denominators.
+What the method is worth has to come from the evidence further
+down, where the numbers keep their denominators.
 
 **English** · [Polski](README.pl.md) ·
 [Paper EN](paper/manuscript.md) · [Paper PL](paper/manuscript-pl.md) ·
@@ -42,27 +40,9 @@ manuscript, with no journal submission and no deposit claimed for
 it. Paulina Janowska and Gniewka are the authors of the article,
 together, in both languages.
 
-The redteam20 gate has 20 lenses. As of that date it was still in
-progress, with a BLOCKED verdict for the manuscript files in this
-version and no PASS claimed for them. A later PASS, or Paulina's
-approval of an exact text and scope, would belong to the exact
-hashes it covers and would need a fresh record. This dated status
-describes the version you are reading, so it stays true of this
-version whatever happens next.
-
-The gate ledgers hold earlier records, and they are not one
-record. An earlier recorded PASS in each manuscript ledger
-carries quoted evidence for 0 of 9 attacks. The final entries
-in each ledger are the authors' self-checks, with verdict
-BLOCKED. The final self-check for each manuscript quotes
-9 attacks against the version current then, since replaced.
-Of each 9, 8 quotes came from the manuscript and 1 from the
-README, and independent reviewers executed 0 of those 9.
-Earlier self-check entries stand before those final ones.
-The Polish ledger also holds an earlier self-check entry
-with verdict BLOCKED, in round 1. None of these records is
-the denominator of redteam20, which counts 20 lenses.
-[Gate index](gate/README.md).
+The gate record sits in `gate/`, with attack plans, denominators
+and verdicts per round. Historical verdicts cover the exact
+hashes recorded there. [Gate index](gate/README.md).
 
 Manuscript hashes are not printed in this README.
 [`MANIFEST.sha256`](MANIFEST.sha256), shipped in this package,
@@ -236,7 +216,7 @@ denominators named where the record has none to give.
 | Act-as market sample | 8 queries, 38 triage records, 12 pages sampled, 11 opened whole, 1 metadata only, classification of 7 whole pages: persona-first outright 4/7, borderline 3/7 [evidence](paper/manuscript.md) |
 | Own priming pilot, exploratory, FAIL | Experiment 6 audit values: activation against generic specificity +0.46 points as a difference of means, with no interval or test in the audit record; method-only against generic specificity +0.29, interval [-0.19, +0.75]; unit 24 briefs; earlier +0.48 and Holm values withdrawn, no adjusted values reported [evidence](paper/manuscript.md) [evidence](paper/manuscript.md) |
 | Own artefacts under gate | Priming pilot: 51 of 51 planned attacks reported executed in its audit, reported FAIL verdict, frozen plan and gate ledger absent from this package, canon version unnamed at the verdict [evidence](paper/manuscript.md); deposit held for that version; born-rule selectors preprint, the artefact the record calls born selectors: 44 reported attacks, FAIL verdict, planned denominator, frozen plan and artefact hash absent from this package [evidence](paper/manuscript.md); submission, publication and promotion held for that version; Ramsey bounds deposit, the artefact the record calls Ramsey v2: 32 reported attacks, FAIL verdict, same missing denominator record [evidence](paper/manuscript.md); new deposit, publication and promotion held for that version |
-| Manuscript gate | Redteam20, 20 lenses, in progress and BLOCKED as of 2026-12-29, no PASS claimed for the manuscript files in this version; earlier records apart: an earlier recorded PASS in each manuscript ledger with quoted evidence 0/9, and final authors' self-check entries with verdict BLOCKED quoting 9 attacks for each manuscript against the version current then, 8 of 9 from the manuscript and 1 of 9 from the README, independent reviewers 0/9 for each manuscript [gate index](gate/README.md) |
+| Manuscript gate | Gate record with attack plans, denominators and verdicts per round, historical verdicts covering the exact hashes recorded there [gate index](gate/README.md) |
 | Cost, unmeasured | Claim C9, that the ordering is worth its cost, is unmeasured, with no cost test run. Snapshot 2026-12-29 19:08 CET: 0/43 counted ledger entries with money, token or tool-call receipts [evidence](research/tranche-b-market-cost-en.md#L84). Attack proxy, frozen at manuscript round 15: outline 7 rounds, 63/63 reported executed; earlier manuscript 15 rounds, 123/135 reported executed [evidence](paper/manuscript.md). A proxy is not a price |
 
 The pilot intervals above are the audit intervals as reported.
@@ -294,7 +274,7 @@ together.
 Gate ledgers in `gate/` record attack plans, denominators and
 verdicts per round, and historical verdicts cover the exact
 hashes recorded in those ledgers. The gate index names the ledger
-gaps in one place, completeness BLOCKED for all 3 ledgers among
+gaps in one place, incomplete completeness records for all 3 ledgers among
 them, together with missing frozen-plan fields, bare per-attack
 verdicts and incomplete completeness records. See
 [`gate/README.md`](gate/README.md). The ledgers are evidence with

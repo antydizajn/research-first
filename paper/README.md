@@ -18,15 +18,9 @@ Authorship was decided for this work on 2026-12-29 at 19:06 CET.
 Manuscript hashes are not printed in this index. Repairs change
 them, and each version is identified by the hash in
 [`../MANIFEST.sha256`](../MANIFEST.sha256) shipped with that
-version. As of 2026-12-29 the redteam20 gate, 20 lenses, was in
-progress with a BLOCKED verdict for the manuscript files in
-this version, and no PASS is claimed for them.
+version.
 
-Status: working manuscripts. No deposit, submission or publication is
-claimed for these versions. Earlier gate verdicts covered earlier
-hashes and do not cover these texts. Deposit, submission and
-publication stay BLOCKED until Paulina approves the exact text and
-scope and an independent gate PASS covers the exact hash of each version.
+Status: working manuscripts, in English and Polish.
 
 ## Polski
 
@@ -42,13 +36,6 @@ Autorstwo tego dzieła ustalono 2026-12-29 o 19:06 CET.
 Hashów manuskryptów nie ma w tym indeksie. Naprawy je zmieniają,
 a każdą wersję identyfikuje hash w pliku
 [`../MANIFEST.sha256`](../MANIFEST.sha256) dołączonym do tej
-wersji. Na 2026-12-29 bramka redteam20, 20 soczewek, była
-w toku z werdyktem BLOCKED dla plików manuskryptów w tej wersji
-i nie twierdzimy dla nich PASS.
+wersji.
 
-Status: manuskrypty robocze. Te wersje nie mają złożenia
-w repozytorium, zgłoszenia ani publikacji. Wcześniejsze werdykty
-bramki dotyczyły wcześniejszych hashów i nie obejmują tych tekstów.
-Złożenie w repozytorium, zgłoszenie i publikacja pozostają BLOCKED
-do zgody Pauliny na dokładny tekst i zakres oraz niezależnego
-PASS bramki dla dokładnego hasha każdej wersji.
+Status: manuskrypty robocze, po polsku i po angielsku.

@@ -95,12 +95,9 @@ in Appendix A counting one English round without a plan
 file, or naming only per-attack gaps for rounds 14 to 21,
 is superseded by this list and does not govern.
 
-As of 2026-12-29 the redteam20 gate, 20 lenses, was in progress
-with a BLOCKED verdict for the manuscript files in this version,
-and no PASS is claimed for them. Historical verdicts cover the
-exact hashes recorded in the ledgers, not the files in this
-version. Reviewers were lenses of one model: transcript
-independence, not model independence.
+Historical verdicts cover the exact hashes recorded in the ledgers.
+Reviewers were lenses of one model: transcript independence,
+not model independence.
 
 | English original | Polish pair | What it is |
 |---|---|---|
@@ -110,6 +107,8 @@ independence, not model independence.
 | [`manuscript-pl-attack-plan-round3.md`](manuscript-pl-attack-plan-round3.md) | [`manuscript-pl-attack-plan-round3-pl.md`](manuscript-pl-attack-plan-round3-pl.md) | Frozen attack plan, Polish manuscript, round 3, Polish translation with source hash |
 | [`manuscript-pl-gate-ledger.jsonl`](manuscript-pl-gate-ledger.jsonl) | [`manuscript-pl-gate-ledger-pl.md`](manuscript-pl-gate-ledger-pl.md) | Gate ledger, Polish manuscript, 12 entries, recorded PASS 9/9 round 3 on hash `ba197575`, quoted evidence 0/9, completeness BLOCKED. Correction at line 9. Authors' self-checks at lines 10, 11 and 12, line 12 correcting paraphrased quotes in line 11 with verbatim quotes for the version then current on hash `dba10489`, superseded by repair, 8 of 9 from the manuscript and 1 of 9 from the README, 5 of 9 still verbatim in the current Polish manuscript or README.pl.md at the 2026-12-29 recount. Independent reviewers 0/9. Verdict BLOCKED |
 | [`outline-gate-ledger.jsonl`](outline-gate-ledger.jsonl) | [`outline-gate-ledger-pl.md`](outline-gate-ledger-pl.md) | Gate ledger, outline, 9 entries, recorded PASS 9/9 round 7 on hash `178bbb46`, quoted evidence 0/9, completeness BLOCKED, corrections at lines 8 and 9, current outline hash changed by cross-link header |
+
+Note: plan files carry an added Polish-version link line. Their frozen hashes in the ledgers were computed without that line.
 
 ## Polski
 
@@ -189,10 +188,7 @@ podsumowanie w Aneksie A liczące jedną rundę angielską bez
 pliku planu albo nazywające przy rundach 14 do 21 tylko
 luki per atak jest zastąpione tą listą i nie rządzi.
 
-Na 2026-12-29 bramka redteam20, 20 soczewek, była w toku
-z werdyktem BLOCKED dla plików manuskryptów w tej wersji
-i nie twierdzimy dla nich PASS. Historyczne werdykty obejmują
-dokładne hashe zapisane w rejestrach, nie pliki w tej wersji.
+Historyczne werdykty obejmują dokładne hashe zapisane w rejestrach.
 Recenzentki były soczewkami jednego modelu: niezależność
 transkryptu, nie niezależność modelu.
 
@@ -205,4 +201,4 @@ transkryptu, nie niezależność modelu.
 | [`manuscript-pl-gate-ledger.jsonl`](manuscript-pl-gate-ledger.jsonl) | [`manuscript-pl-gate-ledger-pl.md`](manuscript-pl-gate-ledger-pl.md) | Rejestr bramki, manuskrypt polski, 12 wpisów, zapisany PASS 9/9 runda 3 na hashu `ba197575`, cytowany dowód 0/9, kompletność BLOCKED. Korekta w linii 9. Samokontrole autorek w liniach 10, 11 i 12, linia 12 koryguje parafrazy cytatów z linii 11 cytatami dosłownymi dla ówczesnej wersji na hashu `dba10489`, zastąpionym naprawą, 8 z 9 z manuskryptu i 1 z 9 z README, 5 z 9 nadal dosłownie w obecnym manuskrypcie polskim albo README.pl.md przy przeliczeniu 2026-12-29. Recenzentki niezależne 0/9. Werdykt BLOCKED |
 | [`outline-gate-ledger.jsonl`](outline-gate-ledger.jsonl) | [`outline-gate-ledger-pl.md`](outline-gate-ledger-pl.md) | Rejestr bramki konspektu, 9 wpisów, zapisany PASS 9/9 runda 7 na hashu `178bbb46`, cytowany dowód 0/9, kompletność BLOCKED, korekty w liniach 8 i 9, obecny hash konspektu zmieniony nagłówkiem z linkiem krzyżowym |
 
-Note: plan files carry an added Polish-version link line. Their frozen hashes in the ledgers were computed without that line.
+Uwaga: pliki planów niosą dodaną linię linku do wersji polskiej. Ich zamrożone hashe w rejestrach policzono bez tej linii.

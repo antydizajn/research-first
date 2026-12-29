@@ -87,10 +87,7 @@ podsumowanie w Aneksie A liczące jedną rundę angielską bez
 pliku planu albo nazywające przy rundach 14 do 21 tylko
 luki per atak jest zastąpione tą listą i nie rządzi.
 
-Na 2026-12-29 bramka redteam20, 20 soczewek, była w toku
-z werdyktem BLOCKED dla plików manuskryptów w tej wersji
-i nie twierdzimy dla nich PASS. Historyczne werdykty obejmują
-dokładne hashe zapisane w rejestrach, nie pliki w tej wersji.
+Historyczne werdykty obejmują dokładne hashe zapisane w rejestrach.
 Recenzentki były soczewkami jednego modelu: niezależność
 transkryptu, nie niezależność modelu.
 

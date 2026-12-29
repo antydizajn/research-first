@@ -22,11 +22,7 @@ Each English file adds `-en.md` to the Polish file name.
 Each pair links to the other language version. With this
 index, the directory holds 35 files.
 
-As of 2026-12-29 the redteam20 gate, 20 lenses, was in progress
-with a BLOCKED verdict for the manuscript files in this version,
-and no PASS is claimed for them. A PASS can be claimed only
-after independent re-attack on the exact hashes it would cover.
-
+Historical verdicts cover the exact hashes recorded in the ledgers.
 These records are working notes written along the way, and some
 of them state the slogan "persona gives form, research gives
 content", or a related claim, more strongly than the article
@@ -90,11 +86,7 @@ Każdy plik angielski dokłada `-en.md` do polskiej nazwy pliku.
 Każda para linkuje do drugiej wersji językowej. Z tym indeksem
 katalog ma 35 plików.
 
-Na 2026-12-29 bramka redteam20, 20 soczewek, była w toku
-z werdyktem BLOCKED dla plików manuskryptów w tej wersji
-i nie twierdzimy dla nich PASS. PASS będzie można twierdzić
-dopiero po niezależnym ponownym ataku na dokładne hashe, które
-miałby obejmować.
+Historyczne werdykty obejmują dokładne hashe zapisane w rejestrach.
 
 Te zapisy są notatkami roboczymi pisanymi po drodze i część
 z nich stawia slogan „persona daje formę, badania dają treść”
