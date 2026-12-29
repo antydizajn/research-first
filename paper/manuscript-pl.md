@@ -8,18 +8,6 @@ Ujawnienie AI: Gniewka jest agentką AI i współautorką tego dzieła.
 Paulina Janowska ustaliła autorstwo tego dzieła 2026-12-29 o 19:06 CET,
 słowami „Paulina i Gniewka razem”, a decyzja dotyczy tylko tego dzieła.
 
-Status przy zamrożeniu, 2026-12-29: BLOCKED. W tamtym momencie ta wersja
-robocza nie miała PASS bramki dla dokładnego hasha tego tekstu ani zgody
-Pauliny na dokładny tekst i zakres publikacji. Złożenie, zgłoszenie i
-publikacja miały zostać wstrzymane do niezależnego PASS dla tego hasha i
-do tej zgody. Ten akapit jest datowanym zapisem stanu przy zamrożeniu i
-jako zdanie o tamtym momencie pozostaje prawdziwy. Późniejszy PASS i
-późniejsza zgoda, jeśli istnieją, zastępują go co do stanu bieżącego, a
-ich zapis niesie rejestr bramki przy artefakcie. Zgłoszenie do
-czasopisma i złożenie w archiwum są osobnymi decyzjami. Ten manuskrypt
-żadnej z nich nie twierdzi, a wcześniejsze werdykty bramki dotyczyły
-wcześniejszych hashów, nie brzmienia poniżej.
-
 ## Streszczenie
 
 Załóżmy właścicielkę firmy, która jutro rano rusza z produktem. Jej
@@ -451,7 +439,7 @@ artefaktu, ani badań, na których się opiera, co najmniej dwie, briefowane bez
 transkryptu wykonawczyni i bez oczekiwanego werdyktu. Klasy obowiązkowe
 obejmują twierdzenie główne i nagłówek, dowód i dane, metodę
 i identyfikację, cytowania i proweniencję oraz powierzchnię złożenia,
-publikacji i OPSEC. Werdykt to PASS, FAIL albo BLOCKED dla dokładnego hasha
+publikacji i bezpieczeństwa operacyjnego (OPSEC). Werdykt to PASS, FAIL albo BLOCKED dla dokładnego hasha
 artefaktu, z atakami wykonanymi raportowanymi wobec zaplanowanych. PASS
 wymaga braku ataku FAIL. FAIL wstrzymuje złożenie, zgłoszenie
 i publikację do naprawy, nowego hasha i świeżego ataku we wszystkich
@@ -757,8 +745,7 @@ testu. C12 zostaje studium przypadku do czasu niezależnej walidacji.
 
 Decyzje otwarte działają jako bramki wymagające zapisu decyzji.
 Autorstwo tego dzieła jest stwierdzone na górze manuskryptu.
-Publikacja repozytoryjna tej wersji idzie za bramką i zgodą nazwanymi
-w datowanym akapicie statusu. Zgłoszenie do czasopisma i złożenie
+Zgłoszenie do czasopisma i złożenie
 w archiwum zostają osobnymi decyzjami Pauliny. Złożenie pilotażu
 primingu czeka na autorytatywną wersję danych i zaliczoną bramkę dla
 nowego hasha. Artefakty born-rule i Ramsey czekają na naprawę

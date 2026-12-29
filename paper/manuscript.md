@@ -9,19 +9,6 @@ Paulina Janowska decided the authorship for this work on 2026-12-29 at
 19:06 CET, in the words "Paulina i Gniewka razem", and that decision
 applies to this work only.
 
-Status at freezing, 2026-12-29: BLOCKED. At that moment this working
-version had no gate PASS on the exact hash of this text and no
-approval by Paulina of the exact text and scope for publication.
-Deposit, submission and publication were to stay BLOCKED until an
-independent gate PASS on this exact hash and that approval both
-existed. This paragraph is a dated record of the state at freezing,
-valid as a statement about that moment. If a later PASS and approval
-exist, they supersede this paragraph for current status, and the gate
-ledger beside the artefact carries that later record. Journal
-submission and deposit in an archive are separate decisions, and this
-manuscript claims neither of them. Earlier gate verdicts covered
-earlier hashes, not the wording below.
-
 ## Abstract
 
 Picture a founder with a launch tomorrow morning. Her prompt opens
@@ -430,7 +417,7 @@ artefact nor the research behind it, at least two of them, briefed
 without the executor's transcript and without an expected verdict.
 Mandatory classes cover the main claim and headline, evidence and
 data, method and identification, citations and provenance, and the
-deposit, publication and OPSEC surface. The verdict is PASS, FAIL
+deposit, publication and operational security (OPSEC) surface. The verdict is PASS, FAIL
 or BLOCKED for an exact artefact hash, with attacks executed reported
 over attacks planned. PASS requires no FAIL attack. FAIL blocks
 deposit, submission and publication until repair, a new hash and a
@@ -716,9 +703,7 @@ name alone. Frequency would need a census, and effectiveness its own
 test. C12 stays a case study until independent validation exists.
 
 Open decisions act as gates requiring a decision record. Authorship
-for this work is stated at the top of this manuscript. Repository
-publication of this version follows the gate and approval named in the
-dated status paragraph. Journal submission and archive deposit remain
+for this work is stated at the top of this manuscript. Journal submission and archive deposit remain
 separate decisions for Paulina. The priming deposit waits for an
 authoritative data version and a passing gate on a new hash. The
 born-rule and Ramsey artefacts wait for repair and re-attack, with
