@@ -49,7 +49,8 @@ with provenance, not as consent or an order:
 5. A register before, not a review after. The denominator of opportunities to
    fail after the fact does not exist, because a gate that
    worked is invisible. Honest is a register before
-   the event. This changes the C5 measurement plan and the Q3 falsifier.
+   the event. This changes the C5 measurement plan and the Q3 weakening
+   condition.
 6. Invocation. The HSDB case: a comment in code instead of
    documentation, a fictitious number, 1 attempt and 1 error, the cause
    non-use of research-first, not lack of a source. A gate without

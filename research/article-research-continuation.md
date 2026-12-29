@@ -49,7 +49,7 @@ z proweniencją, nie jako zgoda ani rozkaz:
 5. Rejestr przed, nie przegląd po. Mianownik okazji do
    wpadnięcia po fakcie nie istnieje, bo bramka, która
    zadziałała, jest niewidoczna. Uczciwy jest rejestr przed
-   zdarzeniem. To zmienia plan pomiaru C5 i falsyfikator Q3.
+   zdarzeniem. To zmienia plan pomiaru C5 i warunek osłabienia Q3.
 6. Inwokacja. Przypadek HSDB: komentarz w kodzie zamiast
    dokumentacji, liczba fikcyjna, 1 próba i 1 błąd, przyczyna
    nieużycie research-first, nie brak źródła. Bramka bez

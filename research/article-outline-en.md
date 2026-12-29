@@ -167,14 +167,16 @@ non-significant changes on objective tasks; Shah's agreeableness trait as a hypo
 ## Article outline, sections and claims
 
 Outline principle: each section names the ledger claims it carries,
-the evidence that earned them, and a falsifier or limit. A section without
+the evidence that earned them, and a withdrawal condition or limit. A section without
 a ledger claim does not enter. Numbers only from the scope that
 earned them, with the gate verdict where the gate gave FAIL.
 
 1. Problem and working definition. Claim C1 ASSUMED as Paulina's
    definition, not a result. Main question Q0: whether the order changes
-   the result or only the reporting language. Falsifiers from the research
-   plan invoked outright, a negative answer is a result.
+   the result or only the reporting language. Weakening conditions
+   for three subclaims from the research plan invoked outright. The
+   plan holds no falsifier for Q0, and a negative answer on a
+   subclaim is a result, with Q0 open and no complete design.
 2. Persona conditionally, theatre as Paulina's hypothesis. Claim C2 mixed in non-comparative conditional form, correction note 2026-12-29: the slogan persona gives form, research gives content is a working hypothesis untested as a whole, with no direct test of the slogan. Persona gives form, register and a search heuristic as a mechanism hypothesis, not factual competence as a result. Evidence: Playing Pretend 2512.05858v1,
    PRISM 2603.18507v1, Principled Personas 2508.19764v1, label
    prestige 2611.16694v1. The act-as offer market is context, not

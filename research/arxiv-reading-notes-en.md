@@ -35,10 +35,10 @@ Diamond and MMLU-Pro, assigning an expert persona is not a
 reliable way to improve accuracy"
 
 Method: 6 OpenAI and Google models, 498 MCQ questions, GPQA Diamond
-198 and an MMLU-Pro subset 300, 9 conditions, the expert persona is an
-elaborate domain label without a person, artifact and method,
-25 trials per question and condition, temperature 1.0. Unit of
-inference question.
+198 and an MMLU-Pro subset 300, 12 conditions in total, 9 prompts
+per benchmark, the expert persona is an elaborate domain label
+without a person, artifact and method, 25 trials per question and
+condition, temperature 1.0. Unit of inference question.
 
 Result: no reliable gain from the expert persona; exceptions
 Gemini 2.0 Flash in MMLU-Pro and Young Child in GPQA. Low-knowledge
@@ -54,8 +54,8 @@ Allowed to cite: an empty expert label, even matched to
 the domain, gave no reliable accuracy gain in this arrangement.
 Not allowed: that personas never work, that specificity or the person-artifact
 pair does not work, that absence of an effect was proven.
-Verdict: a strong falsifier of the empty costume, weak evidence
-about research-first by construction.
+Verdict: a strong weakening condition for the empty costume,
+weak evidence about research-first by construction.
 
 ## 2. 2609.00453v1 Kassis, mimeo
 
@@ -239,4 +239,4 @@ a mechanism of an empty label, prestige and appearance of depth and the independ
 evidence gate as a principle. It does not yet support the claim
 that grounding in surnames transfers judgment or that the research-first
 method as a whole changes the result. That remains for own
-measurement and the research plan falsifiers.
+measurement and the research plan weakening conditions.

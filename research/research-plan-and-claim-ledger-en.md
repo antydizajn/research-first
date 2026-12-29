@@ -67,7 +67,7 @@ Detailed questions:
   from the anti-hallucination protocol do not need ceremony. The article
   is to name the scope in which the method does not apply.
 
-Falsifiers, written before research:
+Weakening conditions, written before research:
 - If role grounding does not differ from generic specificity
   within the interval, the persona theatre claim remains
   weakened to a claim about language, not about quality.

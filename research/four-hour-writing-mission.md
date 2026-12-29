@@ -10,7 +10,7 @@ Okno zlecone: 2026-12-29 19:05-23:05 CET. Tranże i bramka domknięte do 19:52 C
 albo supplement 2/7 i figury tylko w podpisach przy 2/7,
 nota korekty 2026-12-29. Rekonsyliacja triage 141 na 136 zastosowana w manuskrypcie.
 - B rynek i koszt: URL pierwotne otwarte ponownie 12/12, w całości 11/12, 1 tylko metadane, tożsamość prawna zweryfikowana niezależnie 0/10 wierszy, homonim twardy 1/5 wierszy z nazwiskiem. Ledgery 43 wpisy, receiptów pieniędzy, tokenów i wywołań 0/43 każda kategoria. C9 niezmierzone, bez testu kosztu, nota korekty 2026-12-29, dawny zapis inconclusive.
-- C pogłębienie: propozycje 10/10 jednostek, podniesień statusu 0/12. Zastosowane inserty sekcji 1-6 i 8, mianowniki Basil, mimeo, Xia, rejestr okazji, szablon kosztu, ledger z dowodem i falsyfikatorem per claim.
+- C pogłębienie: propozycje 10/10 jednostek, podniesień statusu 0/12. Zastosowane inserty sekcji 1-6 i 8, mianowniki Basil, mimeo, Xia, rejestr okazji, szablon kosztu, ledger z dowodem i warunkiem osłabienia per claim.
 - D wersja polska i pakiet: manuscript-pl.md do hasha rundy 21, tokeny liczbowe 316/316, nagłówki 11/11. Pakiet depozytu 8 plików, manifest 7/7 OK, autorstwo i licencja placeholder BLOCKED. Wersja polska jest o jedną rundę za EN finałem, do odświeżenia przed depozytem.
 - E redteam: rundy 14 FAIL 7/9, 15 FAIL 6/9, 16 FAIL 3/9, 17 FAIL 5/9, 18 FAIL 7/9, 19 FAIL 6/9, 20 FAIL 8/9, 21 FAIL 6/9, 22 zapisany PASS 9/9 bez FAIL, cytowany dowód 0/9, kompletność BLOCKED, klasy a-e, trzy soczewki, ledger z wpisem werdyktu rundy 22 i wpisem korygującym, nota korekty 2026-12-29.
 

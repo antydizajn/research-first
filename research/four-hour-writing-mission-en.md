@@ -10,7 +10,7 @@ Commissioned window: 2026-12-29 19:05-23:05 CET. Tranches and gate closed by 19:
 supplement gap 2/7 and figures as captions only at 2/7,
 correction note 2026-12-29. Triage reconciliation 141 to 136 applied in the manuscript.
 - B market and cost: primary URLs reopened 12/12, in full 11/12, 1 metadata only, legal identity verified independently 0/10 rows, hard homonym 1/5 rows with a surname. Ledgers 43 entries, receipts of money, tokens and calls 0/43 each category. C9 unmeasured, no cost test, correction note 2026-12-29, former inconclusive record.
-- C deepening: proposals 10/10 units, status raises 0/12. Applied inserts of sections 1-6 and 8, denominators Basil, mimeo, Xia, opportunity register, cost template, ledger with evidence and falsifier per claim.
+- C deepening: proposals 10/10 units, status raises 0/12. Applied inserts of sections 1-6 and 8, denominators Basil, mimeo, Xia, opportunity register, cost template, ledger with evidence and a weakening condition per claim.
 - D Polish version and package: manuscript-pl.md to the round 21 hash, numeric tokens 316/316, headings 11/11. Deposit package 8 files, manifest 7/7 OK, authorship and licence placeholder BLOCKED. The Polish version is one round behind the EN final, to be refreshed before deposit.
 - E redteam: rounds 14 FAIL 7/9, 15 FAIL 6/9, 16 FAIL 3/9, 17 FAIL 5/9, 18 FAIL 7/9, 19 FAIL 6/9, 20 FAIL 8/9, 21 FAIL 6/9, 22 recorded PASS 9/9 without FAIL, quoted evidence 0/9, completeness BLOCKED, classes a-e, three lenses, ledger with the round 22 verdict entry and a corrective entry, correction note 2026-12-29.
 

@@ -131,16 +131,18 @@ An answer to Q0a alone would leave Q0 itself open.
 
 | Failure | What the record shows |
 |---|---|
-| Expert persona labels, neighbouring test | No reliable factual accuracy gain on difficult factual questions of the kind tested, six models, 498 multiple-choice questions, 198 from GPQA Diamond and 300 from an MMLU-Pro subset, nine conditions, 25 trials per question and condition, question as inference unit, and no empty-label boundary is established in the article for that prompt to meet [evidence](paper/manuscript.md#L203) |
-| Role prompting | Hybrid retrieval contrast only: judged depth reported from 3.638 to 3.923, judged clarity from 4.896 to 4.550, aggregate from 4.390 to 4.382, comparator condition unnamed in the package record, 1140 synthetic questions, 38 roles, six domains, four conditions, six metrics, one generator and one judge without human calibration [evidence](paper/manuscript.md#L225) |
-| Undocumented positions | Personas without sources named undocumented positions in a reported range of 1 to 4 of 20 cases, unit behind the range unrecorded in this package, while the condition with no skill file and mimeo, a tool that compiles a named person's public corpus into agent skills, named 0 of 20, contrast not significant, and how much retrieval recovered is not numbered in the package record [evidence](paper/manuscript.md#L303) |
-| Act-as products, offers selling an expert role as the product mechanism | 11 of 12 pages opened whole, 1 page metadata only, classification covers 7 pages opened whole under the stated rule, main mechanism sold or recommended for outright and one element of a broader course, framework or syntax example for borderline: persona-first outright 4/7, borderline 3/7, expert claim with no persona measurement 5/7, persona outcome measurement shown on the page 0/7; among the 7, 5 paid offers and 2 advice pages; counting the counterexample course as an eighth page gives 4/8, 3/8 and 1/8 [evidence](paper/manuscript.md#L264) |
+| Expert persona labels, neighbouring test | No reliable factual accuracy gain on difficult factual questions of the kind tested, six models, 498 multiple-choice questions, 198 from GPQA Diamond and 300 from an MMLU-Pro subset, twelve conditions in total, nine prompts per benchmark, 25 trials per question and condition, question as inference unit, and no empty-label boundary is established in the article for that prompt to meet [evidence](paper/manuscript.md#L203) |
+| Role prompting | Hybrid retrieval contrast only: judged depth reported from 3.638 to 3.923, judged clarity from 4.896 to 4.550, aggregate from 4.390 to 4.382, comparator condition unnamed in the package record, 1140 synthetic questions, 38 roles, six domains, four conditions, six metrics, one generator and one judge without human calibration [evidence](paper/manuscript.md#L226) |
+| Undocumented positions | Personas without sources named undocumented positions in a reported range of 1 to 4 of 20 cases, unit behind the range unrecorded in this package [evidence](paper/manuscript.md#L304) |
+| Undocumented positions, comparison | The no-skill condition and mimeo, a tool that compiles a named person's public corpus into agent skills, named 0 of 20, contrast not significant, retrieval recovery not numbered in the package record [evidence](paper/manuscript.md#L305) |
+| Act-as products, sample | 11 of 12 pages opened whole, 1 page metadata only, classification covers 7 pages opened whole under the stated rule: main mechanism sold or recommended for outright, one element of a broader course, framework or syntax example for borderline [evidence](paper/manuscript.md#L265) |
+| Act-as products, counts | Persona-first outright 4/7, borderline 3/7, expert claim with no persona measurement 5/7, persona outcome measurement shown on the page 0/7; among the 7, 5 paid offers and 2 advice pages; counting the counterexample course as an eighth page gives 4/8, 3/8 and 1/8 [evidence](paper/manuscript.md#L265) |
 | Volume as evidence | Source count, URL count and agent agreement raise a claim only with independence and quality behind them |
 
 The 12 sampled pages came from 38 triage records returned by
 8 queries, and the sample is purposive, so it speaks about
 existence inside the sample rather than about the size of a
-market. [Evidence](paper/manuscript.md#L244). The article maps
+market. [Evidence](paper/manuscript.md#L245). The article maps
 the units behind those denominators. A table of 10 rows holds
 the 7 classified offer and advice pages, the metadata-only page,
 a GitHub profile and an article exposing the scheme. A university
@@ -150,7 +152,7 @@ and 5 paid offers among them fit together. A later identity
 check covered the 10 table rows. It verified legal identity
 independently for 0 of them, so brand, page claim, URL and
 retrieval date form the citation unit.
-[Evidence](paper/manuscript.md#L280).
+[Evidence](paper/manuscript.md#L281).
 
 Seller intent, market scale and the question whether persona
 prompting sometimes helps content all stay outside what this
@@ -221,24 +223,28 @@ denominators named where the record has none to give.
 | Evidence | Denominator and result |
 |---|---|
 | arXiv selection | Thematic search: 10 queries, 136 triage records, 30 selected, 30 of 30 identifiers verified [evidence](research/arxiv-list-en.md#L23) |
-| arXiv name query | 1 query among the 10 thematic queries, 104 results, 15 inspected in triage inside the 136, 89 not inspected, none of the 15 named this method [evidence](paper/manuscript.md#L676) |
-| Reading | Main text whole 26 of 30, partial 4 of 30, appendix or supplement gaps for 12 of 30, partial bibliography for 2 of 30, figures as captions for 3 of 30, union of any named gap 19 of 30 in that table [evidence](paper/manuscript.md#L832) [evidence](paper/manuscript.md#L833) [evidence](paper/manuscript.md#L835) |
-| Cited in the paper | 7 preprints: main text read whole for 6, covered in a disjoint split pass at 4216 of 4216 lines by two readers for Kassis, Hu read whole at 1258 of 1258 lines and cited at title and abstract level only for absent condition labels, 5 cited items carrying reading or citation-scope gaps, 6 gap instances in all, no demonstrated peer review in the material read [evidence](paper/manuscript.md#L826) |
-| Act-as market sample | 8 queries, 38 triage records, 12 pages sampled, 11 opened whole, 1 metadata only, classification of 7 whole pages: persona-first outright 4/7, borderline 3/7 [evidence](paper/manuscript.md#L264) |
+| arXiv name query | 1 query among the 10 thematic queries, 104 results, 15 inspected in triage inside the 136, 89 not inspected, none of the 15 named this method [evidence](paper/manuscript.md#L682) |
+| Reading | Main text whole 26 of 30, partial 4 of 30, appendix or supplement gaps for 12 of 30, partial bibliography for 2 of 30, figures as captions for 3 of 30, union of any named gap 19 of 30 in that table [evidence](paper/manuscript.md#L840) [evidence](paper/manuscript.md#L841) [evidence](paper/manuscript.md#L844) |
+| Cited in the paper | 7 preprints: main text read whole for 6, covered in a disjoint split pass at 4216 of 4216 lines by two readers for Kassis, Hu read whole at 1258 of 1258 lines and cited at title and abstract level only for absent condition labels, 5 cited items carrying reading or citation-scope gaps, 6 gap instances in all, no demonstrated peer review in the material read [evidence](paper/manuscript.md#L834) |
+| Act-as market sample | 8 queries, 38 triage records, 12 pages sampled, 11 opened whole, 1 metadata only, classification of 7 whole pages: persona-first outright 4/7, borderline 3/7 [evidence](paper/manuscript.md#L265) |
 | Own priming pilot, exploratory, FAIL | Experiment 6 audit values: activation against generic specificity +0.46 points as a difference of means, with no interval or test in the audit record; method-only against generic specificity +0.29, interval [-0.19, +0.75]; unit 24 briefs; earlier +0.48 and Holm values withdrawn, no adjusted values reported [evidence](paper/manuscript.md#L391) [evidence](paper/manuscript.md#L387) |
-| Own artefacts under gate | Priming pilot: 51 of 51 planned attacks reported executed in its audit, reported FAIL verdict, frozen plan and gate ledger absent from this package, canon version unnamed at the verdict [evidence](paper/manuscript.md#L433); deposit held for that version; born-rule selectors preprint, the artefact the record calls born selectors: 44 reported attacks, FAIL verdict, planned denominator, frozen plan and artefact hash absent from this package [evidence](paper/manuscript.md#L486); submission, publication and promotion held for that version; Ramsey bounds deposit, the artefact the record calls Ramsey v2: 32 reported attacks, FAIL verdict, same missing denominator record [evidence](paper/manuscript.md#L490); new deposit, publication and promotion held for that version |
+| Own artefact, priming pilot | 51 of 51 planned attacks reported executed in its audit, reported FAIL verdict, frozen plan and gate ledger not in this package, canon version unnamed at the verdict, deposit held [evidence](paper/manuscript.md#L433) |
+| Own artefact, born-rule selectors | Artefact the record calls born selectors: 44 reported attacks, FAIL verdict, planned denominator, frozen plan and artefact hash not recorded, submission, publication and promotion held [evidence](paper/manuscript.md#L492) |
+| Own artefact, Ramsey bounds | Artefact the record calls Ramsey v2: 32 reported attacks, FAIL verdict, same missing denominator record, new deposit, publication and promotion held [evidence](paper/manuscript.md#L497) |
 | Manuscript gate | Gate record with attack plans, denominators and verdicts per round, historical verdicts covering the exact hashes recorded there [gate index](gate/README.md) |
-| Cost, unmeasured | Claim C9, that the ordering is worth its cost, is unmeasured, with no cost test run. Snapshot 2026-12-29 19:08 CET: 0/43 counted ledger entries with money, token or tool-call receipts, over mixed event types including plan records with no cost receipt by design, eligible subset among the 43 unrecorded, so no eligible denominator and no rate [evidence](research/tranche-b-market-cost-en.md#L84). Attack proxy, frozen at manuscript round 15: outline 7 rounds, 63/63 reported executed; earlier manuscript 15 rounds, 123/135 reported executed, inside a wider ceremony counter of 476 attack instances documented numerically, 178 under direct ledger coverage [evidence](paper/manuscript.md#L620). A proxy is not a price |
+| Cost, unmeasured | Claim C9, that the ordering is worth its cost, is unmeasured, with no cost test run [evidence](research/tranche-b-market-cost-en.md#L91) |
+| Cost, receipt snapshot | Snapshot 2026-12-29 19:08 CET: 0/43 counted ledger entries with money, token or tool-call receipts, over mixed event types, eligible subset among the 43 unrecorded, so no eligible denominator and no rate [evidence](research/tranche-b-market-cost-en.md#L84) |
+| Cost, attack proxy | Frozen at manuscript round 15 on 2026-12-29, rounds 14 and 15 recorded at 19:14 CET: outline 7 rounds, 63/63 reported executed; earlier manuscript 15 rounds, 123/135 reported executed, inside a wider procedure counter of 494 attack instances documented numerically, extended from the 19:08 CET cost snapshot, where the manuscript component stood at 105 through round 13, by the 18 attacks of rounds 14 and 15, with 196 under direct ledger coverage, 63 plus 123 plus 10. A proxy is not a price [evidence](paper/manuscript.md#L625) |
 
 The pilot intervals above are the audit intervals as reported.
 No adjusted values are reported for the pilot. Earlier documents
 carried Holm families of six and eight contrasts. A recomputation
 after the results were seen carried nine. The composition and
-raw values of every one of those families are absent from this
-package, so adjusted values from them are withdrawn rather than
+raw values of every one of those families are not recorded, so
+adjusted values from them are withdrawn rather than
 used. The authoritative version of the experiment 6 data is
 likewise unresolved, and the estimator and judge aggregation
-behind the audit intervals are absent from this package.
+behind the audit intervals are not deposited.
 
 Activation means the full grounded condition in the pilot, role,
 named person, their artefacts and method instructions together.

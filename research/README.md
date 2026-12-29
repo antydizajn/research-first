@@ -43,6 +43,12 @@ the direction is cited at title and abstract level only,
 with no PRISM number. The governing claim statuses are the
 manuscript ledger ones for C1 to C12, correction note
 2026-12-29: side files are no stronger than the manuscript.
+Where a dated side file used stronger naming for weakening
+conditions or C9 cost fields, read that naming downgraded
+to manuscript strength: weakening conditions for subclaims
+and cost fields for C9, with no thresholds, margins or
+decision rules stated, and no falsifier with a decision
+rule claimed for Q0, C9 or C10.
 Where a dated record below reads MEASURED for C3, C5, C6,
 C7 or C8, read it downgraded to that ledger. C3 is
 exploratory pilot evidence only, with grounding
@@ -62,7 +68,7 @@ claim about seller intent.
 | Polish original | English pair | What it is |
 |---|---|---|
 | [`research-first-definition.md`](research-first-definition.md) | [`research-first-definition-en.md`](research-first-definition-en.md) | Definition and the named pattern, with dates |
-| [`research-plan-and-claim-ledger.md`](research-plan-and-claim-ledger.md) | [`research-plan-and-claim-ledger-en.md`](research-plan-and-claim-ledger-en.md) | Questions Q0 to Q6, claims C1 to C12, falsifiers |
+| [`research-plan-and-claim-ledger.md`](research-plan-and-claim-ledger.md) | [`research-plan-and-claim-ledger-en.md`](research-plan-and-claim-ledger-en.md) | Questions Q0 to Q6, claims C1 to C12, weakening conditions for three subclaims, none for Q0 |
 | [`article-outline.md`](article-outline.md) | [`article-outline-en.md`](article-outline-en.md) | Article outline |
 | [`outline-gate-report.md`](outline-gate-report.md) | [`outline-gate-report-en.md`](outline-gate-report-en.md) | Outline gate report |
 | [`arxiv-list.md`](arxiv-list.md) | [`arxiv-list-en.md`](arxiv-list-en.md) | arXiv selection list and denominator |
@@ -108,6 +114,12 @@ kierunek cytowany tylko na poziomie tytułu i abstraktu,
 bez liczby PRISM. Rządzące statusy twierdzeń to statusy
 rejestru manuskryptu dla C1 do C12, nota korekty 2026-12-29:
 pliki boczne nie są mocniejsze niż manuskrypt. Tam, gdzie
+datowany plik boczny używał mocniejszego nazewnictwa dla
+warunków osłabienia albo pól kosztu C9, czytaj to
+nazewnictwo obniżone do siły manuskryptu: warunki
+osłabienia podtwierdzeń i pola kosztu dla C9, bez progów,
+marginesów i reguł decyzyjnych, i bez falsyfikatora
+z regułą decyzyjną dla Q0, C9 albo C10. Tam, gdzie
 datowany zapis poniżej ma MEASURED przy C3, C5, C6, C7 albo
 C8, czytaj go obniżonego do tego rejestru. C3 to tylko
 eksploracyjny dowód pilotażu przy nierozstrzygniętym
@@ -128,7 +140,7 @@ twierdzenia o intencji sprzedawców.
 | Oryginał polski | Para angielska | Co to jest |
 |---|---|---|
 | [`research-first-definition.md`](research-first-definition.md) | [`research-first-definition-en.md`](research-first-definition-en.md) | Definicja i nazwany wzorzec, z datami |
-| [`research-plan-and-claim-ledger.md`](research-plan-and-claim-ledger.md) | [`research-plan-and-claim-ledger-en.md`](research-plan-and-claim-ledger-en.md) | Pytania Q0 do Q6, twierdzenia C1 do C12, falsyfikatory |
+| [`research-plan-and-claim-ledger.md`](research-plan-and-claim-ledger.md) | [`research-plan-and-claim-ledger-en.md`](research-plan-and-claim-ledger-en.md) | Pytania Q0 do Q6, twierdzenia C1 do C12, warunki osłabienia trzech podtwierdzeń, bez Q0 |
 | [`article-outline.md`](article-outline.md) | [`article-outline-en.md`](article-outline-en.md) | Konspekt artykułu |
 | [`outline-gate-report.md`](outline-gate-report.md) | [`outline-gate-report-en.md`](outline-gate-report-en.md) | Raport bramki konspektu |
 | [`arxiv-list.md`](arxiv-list.md) | [`arxiv-list-en.md`](arxiv-list-en.md) | Lista selekcji arXiv i mianownik |

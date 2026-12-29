@@ -166,14 +166,16 @@ zadaniach obiektywnych; cecha ugodowości Shah jako hipoteza poza zakresem walid
 ## Konspekt artykułu, sekcje i claimy
 
 Zasada konspektu: każda sekcja nazywa claimy ledgera, które niesie,
-dowód, który je zarobił, i falsyfikator albo granicę. Sekcja bez
+dowód, który je zarobił, i warunek wycofania albo granicę. Sekcja bez
 claimu z ledgera nie wchodzi. Liczby tylko z zakresu, który je
 zarobił, z werdyktem bramki tam, gdzie bramka dała FAIL.
 
 1. Problem i definicja robocza. Claim C1 ASSUMED jako definicja
    Pauliny, nie wynik. Pytanie główne Q0: czy kolejność zmienia
-   wynik, czy tylko język raportowania. Falsyfikatory z planu
-   badań przywołane wprost, odpowiedź negatywna jest wynikiem.
+   wynik, czy tylko język raportowania. Warunki osłabienia trzech
+   podtwierdzeń z planu badań przywołane wprost. Plan nie zawiera
+   falsyfikatora Q0, a odpowiedź negatywna na podtwierdzenie jest
+   wynikiem, przy Q0 otwartym bez kompletnego projektu.
 2. Persona warunkowo, teatr jako hipoteza Pauliny. Claim C2 mieszany w formie warunkowej nieporównawczej, nota korekty 2026-12-29: slogan persona daje formę, badania dają treść jest hipotezą roboczą nietestowaną jako całość, bez bezpośredniego testu sloganu. Persona daje formę, rejestr i heurystykę przeszukiwania jako hipoteza mechanizmu, nie kompetencję faktograficzną jako wynik. Dowód: Playing Pretend 2512.05858v1,
    PRISM 2603.18507v1, Principled Personas 2508.19764v1, prestiż
    etykiety 2611.16694v1. Rynek ofert act-as to kontekst, nie

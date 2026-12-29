@@ -99,7 +99,7 @@ W przypadku pilotażu podsumowanie audytu raportuje werdykt FAIL
 przy wstrzymanym złożeniu. Zamrożonego planu i rejestru bramki
 tego audytu w tym pakiecie brakuje, więc przypadek pokazuje
 mechanizm zatrzymania jako zdarzenie raportowane, z siłą, jaką
-zapis uniesie. [Zapis](paper/manuscript-pl.md#L451).
+zapis uniesie. [Zapis](paper/manuscript-pl.md#L453).
 
 ---
 
@@ -129,15 +129,17 @@ Odpowiedź na samo Q0a zostawiłaby Q0 otwarte.
 
 | Porażka | Co pokazuje zapis |
 |---|---|
-| Etykiety persony eksperckiej, test sąsiedni | Brak niezawodnego zysku trafności faktycznej na trudnych pytaniach faktycznych tego rodzaju, sześć modeli, 498 pytań wielokrotnego wyboru, 198 z GPQA Diamond i 300 z podzbioru MMLU-Pro, dziewięć warunków, 25 prób na pytanie i warunek, pytanie jako jednostka wnioskowania, a artykuł nie ustala granicy pustej etykiety, którą ten prompt miałby spełniać [dowód](paper/manuscript-pl.md#L213) |
-| Promptowanie roli | Tylko kontrast wyszukiwania hybrydowego: ocenianą głębię raportowano z 3,638 do 3,923, ocenianą jasność z 4,896 do 4,550, wynik zbiorczy z 4,390 do 4,382, warunek porównawczy nienazwany w zapisie pakietu, 1140 syntetycznych pytań, 38 ról, sześć dziedzin, cztery warunki, sześć metryk, jeden generator i jeden model oceniający bez kalibracji ludzkiej [dowód](paper/manuscript-pl.md#L235) |
-| Nieudokumentowane stanowiska | Persony bez źródeł nazywały nieudokumentowane stanowiska w raportowanym zakresie od 1 do 4 z 20 przypadków, jednostka za zakresem niezapisana w tym pakiecie, a warunek bez pliku umiejętności oraz mimeo, narzędzie składające publiczny korpus nazwanej osoby w umiejętności agentki, nazywały 0 z 20, kontrast nieistotny, a ile odzyskało wyszukiwanie, zapis pakietu nie liczy [dowód](paper/manuscript-pl.md#L317) |
-| Produkty act-as, oferty sprzedające przypisanie roli eksperta jako mechanizm produktu | 11 z 12 stron otwartych w całości, 1 strona tylko metadane, klasyfikacja obejmuje 7 stron otwartych w całości według podanej reguły, główny mechanizm sprzedawany albo zalecany dla wprost i jeden element szerszego kursu, frameworka albo przykładu składni dla granicznych: persona-first wprost 4/7, graniczne 3/7, twierdzenie eksperckie bez pomiaru persony 5/7, pomiar wyniku persony pokazany na stronie 0/7; wśród tych 7 jest 5 ofert płatnych i 2 strony porad; policzenie kursu kontrprzykładu jako ósmej strony daje 4/8, 3/8 i 1/8 [dowód](paper/manuscript-pl.md#L276) |
+| Etykiety persony eksperckiej, test sąsiedni | Brak niezawodnego zysku trafności faktycznej na trudnych pytaniach faktycznych tego rodzaju, sześć modeli, 498 pytań wielokrotnego wyboru, 198 z GPQA Diamond i 300 z podzbioru MMLU-Pro, dwanaście warunków łącznie, dziewięć promptów na benchmark, 25 prób na pytanie i warunek, pytanie jako jednostka wnioskowania, a artykuł nie ustala granicy pustej etykiety, którą ten prompt miałby spełniać [dowód](paper/manuscript-pl.md#L214) |
+| Promptowanie roli | Tylko kontrast wyszukiwania hybrydowego: ocenianą głębię raportowano z 3,638 do 3,923, ocenianą jasność z 4,896 do 4,550, wynik zbiorczy z 4,390 do 4,382, warunek porównawczy nienazwany w zapisie pakietu, 1140 syntetycznych pytań, 38 ról, sześć dziedzin, cztery warunki, sześć metryk, jeden generator i jeden model oceniający bez kalibracji ludzkiej [dowód](paper/manuscript-pl.md#L237) |
+| Nieudokumentowane stanowiska | Persony bez źródeł nazywały nieudokumentowane stanowiska w raportowanym zakresie od 1 do 4 z 20 przypadków, jednostka za zakresem niezapisana w tym pakiecie [dowód](paper/manuscript-pl.md#L319) |
+| Nieudokumentowane stanowiska, porównanie | Warunek bez pliku umiejętności oraz mimeo, narzędzie składające publiczny korpus nazwanej osoby w umiejętności agentki, nazywały 0 z 20, kontrast nieistotny, a ile odzyskało wyszukiwanie, zapis pakietu nie liczy [dowód](paper/manuscript-pl.md#L321) |
+| Produkty act-as, próba | 11 z 12 stron otwartych w całości, 1 strona tylko metadane, klasyfikacja obejmuje 7 stron otwartych w całości według podanej reguły: główny mechanizm sprzedawany albo zalecany dla wprost, jeden element szerszego kursu, frameworka albo przykładu składni dla granicznych [dowód](paper/manuscript-pl.md#L278) |
+| Produkty act-as, liczby | Persona-first wprost 4/7, graniczne 3/7, twierdzenie eksperckie bez pomiaru persony 5/7, pomiar wyniku persony pokazany na stronie 0/7; wśród tych 7 jest 5 ofert płatnych i 2 strony porad; policzenie kursu kontrprzykładu jako ósmej strony daje 4/8, 3/8 i 1/8 [dowód](paper/manuscript-pl.md#L278) |
 | Wolumen jako dowód | Liczba źródeł, liczba adresów URL i zgoda agentów podnoszą twierdzenie tylko z niezależnością i jakością za sobą |
 
 12 stron próby pochodzi z 38 rekordów wstępnej selekcji
 z 8 zapytań, a próba jest celowa, więc mówi o istnieniu wewnątrz
-próby, a nie o rozmiarze rynku. [Dowód](paper/manuscript-pl.md#L255).
+próby, a nie o rozmiarze rynku. [Dowód](paper/manuscript-pl.md#L257).
 Artykuł mapuje jednostki stojące za tymi mianownikami. Tabela
 10 wierszy zawiera 7 sklasyfikowanych stron ofert i porad,
 stronę tylko z metadanymi, profil GitHub i artykuł obnażający
@@ -147,7 +149,7 @@ tabelą. Tak składają się 12 stron próby, 10 wierszy tabeli,
 nich. Późniejsze sprawdzenie tożsamości objęło 10 wierszy
 tabeli. Niezależnie zweryfikowało tożsamość prawną dla 0 z nich,
 więc jednostką cytowania zostaje marka, twierdzenie strony,
-adres URL i data pobrania. [Dowód](paper/manuscript-pl.md#L292).
+adres URL i data pobrania. [Dowód](paper/manuscript-pl.md#L294).
 
 Intencje sprzedających, skala rynku i pytanie, czy promptowanie
 persony czasem pomaga treści, zostają poza tym, co ta próba może
@@ -205,7 +207,7 @@ marginesów, liczebności prób ani stref decyzyjnych, więc nie są
 falsyfikatorami z regułami decyzyjnymi. Odpowiedź negatywna
 w przyszłym kompletnym projekcie, zamrożonym przed danymi,
 liczyłaby się jako wynik badania, a nie jako brak wyniku.
-[Dowód](paper/manuscript-pl.md#L113).
+[Dowód](paper/manuscript-pl.md#L114).
 
 ---
 
@@ -221,23 +223,29 @@ mianownikami nazwanymi tam, gdzie zapis ich nie ma.
 |---|---|
 | Selekcja arXiv | Przeszukanie tematyczne: 10 zapytań, 136 rekordów wstępnej selekcji, 30 wybranych, 30 z 30 identyfikatorów zweryfikowanych [dowód](research/arxiv-list.md#L23) |
 | Zapytanie o nazwę w arXiv | 1 zapytanie spośród 10 zapytań tematycznych, 104 wyniki, 15 obejrzanych we wstępnej selekcji wewnątrz 136, 89 nieobejrzanych, żaden z 15 nie nazywał tej metody [dowód](paper/manuscript-pl.md#L704) |
-| Lektura | Tekst główny w całości 26 z 30, częściowo 4 z 30, luki dodatku albo suplementu dla 12 z 30, częściowa bibliografia dla 2 z 30, figury jako podpisy dla 3 z 30, suma zbiorów jakiejkolwiek nazwanej luki 19 z 30 w tej tabeli [dowód](paper/manuscript-pl.md#L875) [dowód](paper/manuscript-pl.md#L876) [dowód](paper/manuscript-pl.md#L878) |
-| Cytowane w artykule | 7 preprintów: tekst główny przeczytany w całości dla 6, pokryty w rozłącznym przebiegu dzielonym jako 4216 z 4216 linii przez dwie czytelniczki dla Kassis, Hu przeczytany w całości jako 1258 z 1258 linii i cytowany tylko na poziomie tytułu i abstraktu za brak etykiet warunków, 5 cytowanych pozycji z lukami lektury albo zakresu cytowania, razem 6 wystąpień luk, brak dowiedzionej recenzji w przeczytanym materiale [dowód](paper/manuscript-pl.md#L869) |
-| Próba rynku act-as, ofert sprzedających rolę eksperta | 8 zapytań, 38 rekordów wstępnej selekcji, 12 stron w próbie, 11 otwartych w całości, 1 tylko metadane, klasyfikacja 7 stron otwartych w całości: persona-first wprost 4/7, graniczne 3/7 [dowód](paper/manuscript-pl.md#L276) |
-| Własny pilotaż primingu, eksploracyjny, FAIL | Wartości audytu eksperymentu 6: aktywacja wobec generycznej specyficzności +0,46 punktu jako różnica średnich, bez przedziału i testu w zapisie audytu; sama metoda wobec generycznej specyficzności +0,29, przedział [-0,19, +0,75]; jednostka 24 briefy; wcześniejsze +0,48 i wartości Holm wycofane, wartości po korekcie nieraportowane [dowód](paper/manuscript-pl.md#L408) [dowód](paper/manuscript-pl.md#L404) |
-| Własne artefakty pod bramką | Pilotaż primingu: 51 z 51 zaplanowanych ataków raportowanych jako wykonane w audycie, raportowany werdykt FAIL, zamrożonego planu i rejestru bramki brakuje w tym pakiecie, wersja kanonu przy werdykcie nienazwana [dowód](paper/manuscript-pl.md#L451); złożenie wstrzymane dla tej wersji; preprint selektorów born-rule, artefakt nazywany w zapisie born selectors: 44 raportowane ataki, werdykt FAIL, mianownika zaplanowanego, zamrożonego planu i hasha artefaktu brakuje w tym pakiecie [dowód](paper/manuscript-pl.md#L506); zgłoszenie, publikacja i promocja wstrzymane dla tej wersji; depozyt o granicach Ramseya, artefakt nazywany w zapisie Ramsey v2: 32 raportowane ataki, werdykt FAIL, ten sam brak zapisu mianownika [dowód](paper/manuscript-pl.md#L511); nowe złożenie, publikacja i promocja wstrzymane dla tej wersji |
+| Lektura | Tekst główny w całości 26 z 30, częściowo 4 z 30, luki dodatku albo suplementu dla 12 z 30, częściowa bibliografia dla 2 z 30, figury jako podpisy dla 3 z 30, suma zbiorów jakiejkolwiek nazwanej luki 19 z 30 w tej tabeli [dowód](paper/manuscript-pl.md#L876) [dowód](paper/manuscript-pl.md#L877) [dowód](paper/manuscript-pl.md#L880) |
+| Cytowane w artykule, lektura | 7 preprintów: tekst główny przeczytany w całości dla 6, pokryty w rozłącznym przebiegu dzielonym jako 4216 z 4216 linii przez dwie czytelniczki dla Kassis, Hu przeczytany w całości jako 1258 z 1258 linii i cytowany tylko na poziomie tytułu i abstraktu za brak etykiet warunków [dowód](paper/manuscript-pl.md#L870) |
+| Cytowane w artykule, luki | 5 cytowanych pozycji z lukami lektury albo zakresu cytowania, razem 6 wystąpień luk, brak dowiedzionej recenzji w przeczytanym materiale [dowód](paper/manuscript-pl.md#L883) |
+| Próba rynku act-as, ofert sprzedających rolę eksperta | 8 zapytań, 38 rekordów wstępnej selekcji, 12 stron w próbie, 11 otwartych w całości, 1 tylko metadane, klasyfikacja 7 stron otwartych w całości: persona-first wprost 4/7, graniczne 3/7 [dowód](paper/manuscript-pl.md#L278) |
+| Własny pilotaż primingu, wartości | Aktywacja wobec generycznej specyficzności +0,46 punktu jako różnica średnich, bez przedziału i testu w zapisie audytu; sama metoda wobec generycznej specyficzności +0,29, przedział [-0,19, +0,75] [dowód](paper/manuscript-pl.md#L410) [dowód](paper/manuscript-pl.md#L406) |
+| Własny pilotaż primingu, status | Jednostka 24 briefy; wcześniejsze +0,48 i wartości Holm wycofane, wartości po korekcie nieraportowane [dowód](paper/manuscript-pl.md#L416) |
+| Własny artefakt, pilotaż primingu | 51 z 51 zaplanowanych ataków raportowanych jako wykonane w audycie, raportowany werdykt FAIL, zamrożonego planu i rejestru bramki nie ma w pakiecie, wersja kanonu przy werdykcie nienazwana, złożenie wstrzymane [dowód](paper/manuscript-pl.md#L453) |
+| Własny artefakt, selektory born-rule | Artefakt nazywany w zapisie born selectors: 44 raportowane ataki, werdykt FAIL, mianownika zaplanowanego, zamrożonego planu i hasha artefaktu nie zapisano, zgłoszenie, publikacja i promocja wstrzymane [dowód](paper/manuscript-pl.md#L512) |
+| Własny artefakt, granice Ramseya | Artefakt nazywany w zapisie Ramsey v2: 32 raportowane ataki, werdykt FAIL, ten sam brak zapisu mianownika, nowe złożenie, publikacja i promocja wstrzymane [dowód](paper/manuscript-pl.md#L516) |
 | Bramka manuskryptów | Zapis bramki z planami ataków, mianownikami i werdyktami per runda, werdykty historyczne obejmują dokładne hashe tam zapisane [indeks bramki](gate/README.pl.md) |
-| Koszt, niezmierzony | Twierdzenie C9, że kolejność jest warta kosztu, jest niezmierzone, bez wykonanego testu kosztu. Migawka 2026-12-29 19:08 CET: 0/43 policzonych wpisów rejestrów z pokwitowaniami pieniężnymi, tokenowymi albo wywołań narzędzi, wobec mieszanych typów zdarzeń łącznie z zapisami planów bez pokwitowania kosztu z projektu, podzbiór uprawniony spośród 43 niezapisany, więc bez mianownika uprawnionych i bez częstości [dowód](research/tranche-b-market-cost.md#L83). Zastępczy licznik ataków, zamrożony na rundzie 15 manuskryptu: konspekt 7 rund, 63/63 raportowanych jako wykonane; wcześniejszy manuskrypt 15 rund, 123/135 raportowanych jako wykonane, wewnątrz szerszego licznika procedury 476 instancji ataku udokumentowanych liczbowo, 178 pod bezpośrednim pokryciem rejestrów [dowód](paper/manuscript-pl.md#L645). Licznik zastępczy nie jest ceną |
+| Koszt, niezmierzony | Twierdzenie C9, że kolejność jest warta kosztu, jest niezmierzone, bez wykonanego testu kosztu [dowód](research/tranche-b-market-cost.md#L90) |
+| Koszt, migawka pokwitowań | Migawka 2026-12-29 19:08 CET: 0/43 policzonych wpisów rejestrów z pokwitowaniami pieniężnymi, tokenowymi albo wywołań narzędzi, wobec mieszanych typów zdarzeń, podzbiór uprawniony spośród 43 niezapisany, więc bez mianownika uprawnionych i bez częstości [dowód](research/tranche-b-market-cost.md#L83) |
+| Koszt, licznik zastępczy ataków | Zamrożony na rundzie 15 manuskryptu w dniu 2026-12-29, rundy 14 i 15 zapisane o 19:14 CET: konspekt 7 rund, 63/63 raportowanych jako wykonane; wcześniejszy manuskrypt 15 rund, 123/135 raportowanych jako wykonane, wewnątrz szerszego licznika procedury 494 instancji ataku udokumentowanych liczbowo, rozszerzonego z migawki kosztu z 19:08 CET, w której składnik manuskryptu stał na 105 do rundy 13, o 18 ataków rund 14 i 15, przy 196 pod bezpośrednim pokryciem rejestrów, 63 plus 123 plus 10. Licznik zastępczy nie jest ceną [dowód](paper/manuscript-pl.md#L647) |
 
 Przedziały pilotażu powyżej są przedziałami z audytu tak, jak je
 raportowano. Wartości po korekcie dla pilotażu nie raportujemy.
 Wcześniejsze dokumenty niosły rodziny Holm sześciu i ośmiu
 kontrastów. Przeliczenie po zobaczeniu wyników niosło dziewięć.
-Składu i surowych wartości każdej z tych rodzin w tym pakiecie
-brakuje, więc wartości po korekcie z tych rodzin są wycofane,
+Składu i surowych wartości żadnej z tych rodzin nie zapisano,
+więc wartości po korekcie z tych rodzin są wycofane,
 zamiast używane. Autorytatywna wersja danych eksperymentu 6 jest
 tak samo nierozstrzygnięta, a estymatora i agregacji modeli
-oceniających za przedziałami audytu w tym pakiecie brakuje.
+oceniających za przedziałami audytu w pakiecie nie złożono.
 
 Aktywacja znaczy w pilotażu pełny warunek osadzony: rolę, nazwaną
 osobę, jej artefakty i instrukcje metody razem. Generyczna
@@ -250,7 +258,7 @@ i artefaktów.
 
 Z tych oszacowań punktowych artykuł nie wyprowadza żadnego
 twierdzenia o udziale w zysku, a manuskrypt nie raportuje
-przedziału dla takiego udziału. [Dowód](paper/manuscript-pl.md#L408).
+przedziału dla takiego udziału. [Dowód](paper/manuscript-pl.md#L410).
 Werdykt FAIL pilotażu zostaje w tekście, obok jego liczb.
 
 ---

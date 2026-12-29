@@ -88,8 +88,14 @@ pliku planu albo nazywające przy rundach 14 do 21 tylko
 luki per atak jest zastąpione tą listą i nie rządzi.
 
 Historyczne werdykty obejmują dokładne hashe zapisane w rejestrach.
-Recenzentki były soczewkami jednego modelu: niezależność
-transkryptu, nie niezależność modelu.
+Recenzentki liczymy jako jedną linię dowodu, bo zapis pakietu nie
+zawiera spisu recenzentek z identyfikatorami modeli, więc ich
+zgodność traktujemy jako niezależność transkryptu, a nie
+niezależność modelu, jako ostrożność, a nie jako zapisany fakt
+o ich składzie. Czy recenzje wniesione przez Hermesa, osobno
+działającą instancję agentki, której dostawcę i model zapis
+zostawia nierozstrzygnięte, znajdują się wewnątrz zapisu bramki,
+tutaj też jest nierozstrzygnięte.
 
 | Oryginał angielski | Para polska | Co to jest |
 |---|---|---|

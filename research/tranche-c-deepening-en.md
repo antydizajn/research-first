@@ -50,7 +50,7 @@ citations."
 Proposal: after the five operational steps add a distinction of three
 failures the method is to separate, because now the definition mixes
 label, content and stopping into one move. This deepens C1 as
-a definition, assumed status unchanged, and prepares falsifiers.
+a definition, assumed status unchanged, and prepares weakening conditions.
 
 Insert EN: "Three failures are kept apart throughout. A label can
 fail to add competence. Form can improve while content does not.
@@ -198,8 +198,8 @@ the independent gate in Xia, arXiv:2611.15363v1, main text read
 whole, are prices of parts, not of the ordering."
 
 Claims: C9 unmeasured, no cost test, correction note 2026-12-29, former inconclusive record, C10 assumed with design support, no
-change. Risk: a field template is ceremony on paper. Defence: the fields
-are the C9 falsifier from section 1, not a deployment report.
+change. Risk: a field template is ceremony on paper. Defence: these are the C9 cost fields from section 1,
+not a deployment report.
 
 ## 7. The market, and this article about itself
 
@@ -230,7 +230,8 @@ Proposal: the ledger as a table with columns claim, status, evidence,
 what would change it, instead of a paragraph, because the C1-C12 paragraph is
 the manuscript's hardest place to audit, and auditability
 is the article's thesis. Statuses transcribed unchanged, the change column
-only from falsifiers already named in sections 1, 3, 4 and 6.
+only from weakening conditions and cost fields already named
+in sections 1, 3, 4 and 6.
 
 Rows, current statuses kept: C1 assumed as definition;
 C2 mixed, non-comparative conditional form, correction note 2026-12-29, former partial conditional record, strong form rejected; C3 measured with

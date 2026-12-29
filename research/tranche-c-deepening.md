@@ -50,7 +50,7 @@ citations."
 Propozycja: po pięciu krokach operacyjnych dodać rozróżnienie trzech
 awarii, które metoda ma rozdzielać, bo teraz definicja miesza
 etykietę, treść i zatrzymanie w jeden ruch. To pogłębia C1 jako
-definicję, status assumed bez zmiany, i przygotowuje falsyfikatory.
+definicję, status assumed bez zmiany, i przygotowuje warunki osłabienia.
 
 Insert EN: "Three failures are kept apart throughout. A label can
 fail to add competence. Form can improve while content does not.
@@ -198,8 +198,7 @@ the independent gate in Xia, arXiv:2611.15363v1, main text read
 whole, are prices of parts, not of the ordering."
 
 Claimy: C9 niezmierzone, bez testu kosztu, nota korekty 2026-12-29, dawny zapis inconclusive, C10 assumed with design support, bez
-zmiany. Ryzyko: szablon pól to ceremonia na papierze. Obrona: pola
-są falsyfikatorem C9 z sekcji 1, nie raportem z wdrożenia.
+zmiany. Ryzyko: szablon pól to ceremonia na papierze. Obrona: to pola kosztu C9 z sekcji 1, nie raport z wdrożenia.
 
 ## 7. The market, and this article about itself
 
@@ -229,8 +228,9 @@ Kotwica: "Claim ledger, status at writing."
 Propozycja: ledger jako tabela z kolumnami claim, status, evidence,
 what would change it, zamiast akapitu, bo akapit C1-C12 jest
 najtrudniejszym miejscem manuskryptu do audytu, a audytowalność
-jest tezą artykułu. Statusy przepisane bez zmiany, kolumna zmiany
-tylko z falsyfikatorów już nazwanych w sekcjach 1, 3, 4 i 6.
+jest tezą artykułu. Statusy przepisane bez zmiany, kolumna zmiany tylko
+z warunków osłabienia i pól kosztu już nazwanych
+w sekcjach 1, 3, 4 i 6.
 
 Wiersze, statusy obecne zachowane: C1 assumed as definition;
 C2 mieszany, forma warunkowa nieporównawcza, nota korekty 2026-12-29, dawny zapis partial conditional, forma mocna odrzucona; C3 measured with

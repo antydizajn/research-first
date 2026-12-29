@@ -96,8 +96,14 @@ file, or naming only per-attack gaps for rounds 14 to 21,
 is superseded by this list and does not govern.
 
 Historical verdicts cover the exact hashes recorded in the ledgers.
-Reviewers were lenses of one model: transcript independence,
-not model independence.
+Reviewers are counted as one line of evidence, because the package
+record carries no roster of reviewers with model identifiers, so
+their agreement is treated as independence of transcript rather than
+independence of model, as a caution rather than a recorded fact
+about their composition. Whether reviews contributed by Hermes, a
+separately running agent instance whose provider and model the
+record leaves unresolved, sit inside the gate record is likewise
+unresolved here.
 
 | English original | Polish pair | What it is |
 |---|---|---|
@@ -189,8 +195,14 @@ pliku planu albo nazywające przy rundach 14 do 21 tylko
 luki per atak jest zastąpione tą listą i nie rządzi.
 
 Historyczne werdykty obejmują dokładne hashe zapisane w rejestrach.
-Recenzentki były soczewkami jednego modelu: niezależność
-transkryptu, nie niezależność modelu.
+Recenzentki liczymy jako jedną linię dowodu, bo zapis pakietu nie
+zawiera spisu recenzentek z identyfikatorami modeli, więc ich
+zgodność traktujemy jako niezależność transkryptu, a nie
+niezależność modelu, jako ostrożność, a nie jako zapisany fakt
+o ich składzie. Czy recenzje wniesione przez Hermesa, osobno
+działającą instancję agentki, której dostawcę i model zapis
+zostawia nierozstrzygnięte, znajdują się wewnątrz zapisu bramki,
+tutaj też jest nierozstrzygnięte.
 
 | Oryginał angielski | Para polska | Co to jest |
 |---|---|---|

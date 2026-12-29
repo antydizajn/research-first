@@ -67,7 +67,7 @@ Pytania szczegółowe:
   z protokołu anti-hallucination nie potrzebują ceremonii. Artykuł
   ma nazwać zakres, w którym metoda nie obowiązuje.
 
-Falsyfikatory, zapisane przed badaniami:
+Warunki osłabienia, zapisane przed badaniami:
 - Jeśli ugruntowanie roli nie różni się od generycznej konkretności
   w granicach przedziału, twierdzenie o teatrze persony zostaje
   osłabione do twierdzenia o języku, nie o jakości.

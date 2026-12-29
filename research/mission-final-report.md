@@ -56,7 +56,7 @@ persony. Nazwy nowych tworów po angielsku, na polecenie Pauliny.
   cytowanego dowodu per atak, kompletność tego zapisu PASS
   i promocji jest BLOCKED, zapis stoi jako raport misji, nie jako
   zapis bramki przy artefakcie. Promocji twierdzenia
-  o efekcie dalej 0, audit falsyfikatora zaplanowany
+  o efekcie dalej 0, audit warunków osłabienia zaplanowany
   na 2027-01-05.
 - Hermes: inwentarz 24/24 skilli istnieje, 11/24 w archiwum,
   13/24 aktywnych. Konsument skrzynki dodany na drugiej maszynie na

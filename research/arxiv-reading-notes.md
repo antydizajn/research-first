@@ -35,10 +35,10 @@ Diamond and MMLU-Pro, assigning an expert persona is not a
 reliable way to improve accuracy"
 
 Metoda: 6 modeli OpenAI i Google, 498 pytań MCQ, GPQA Diamond
-198 i podzbiór MMLU-Pro 300, 9 warunków, persona ekspercka to
-rozbudowana etykieta dziedzinowa bez osoby, artefaktu i metody,
-25 prób na pytanie i warunek, temperatura 1.0. Jednostka
-wnioskowania pytanie.
+198 i podzbiór MMLU-Pro 300, 12 warunków łącznie, 9 promptów na
+benchmark, persona ekspercka to rozbudowana etykieta dziedzinowa
+bez osoby, artefaktu i metody, 25 prób na pytanie i warunek,
+temperatura 1.0. Jednostka wnioskowania pytanie.
 
 Wynik: brak niezawodnego zysku persony eksperckiej; wyjątki
 Gemini 2.0 Flash w MMLU-Pro i Young Child w GPQA. Persony
@@ -54,7 +54,7 @@ Wolno cytować: pusta etykieta ekspercka, nawet dopasowana do
 domeny, nie dała niezawodnego zysku trafności w tym układzie.
 Nie wolno: że persony nigdy nie działają, że konkret albo para
 osoba-artefakt nie działa, że udowodniono brak efektu.
-Werdykt: mocny falsyfikator pustego kostiumu, słaby dowód
+Werdykt: mocny warunek osłabienia pustego kostiumu, słaby dowód
 o research-first z konstrukcji.
 
 ## 2. 2609.00453v1 Kassis, mimeo
@@ -239,4 +239,4 @@ mechanizm pustej etykiety, prestiżu i pozoru głębi oraz bramkę
 niezależnego dowodu jako zasadę. Nie wspiera jeszcze twierdzenia,
 że ugruntowanie w nazwiskach transferuje osąd ani że metoda
 research-first jako całość zmienia wynik. To zostaje do pomiaru
-własnego i falsyfikatorów planu badań.
+własnego i warunków osłabienia planu badań.

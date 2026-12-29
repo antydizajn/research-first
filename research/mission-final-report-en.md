@@ -55,8 +55,8 @@ theatre. Names of new creations in English, on Paulina's instruction.
   no quoted evidence per attack, completeness of this PASS and
   promotion record is BLOCKED, the record stands as a mission
   report, not as a gate record at the artefact. Promotions of a claim
-  about the effect still 0, falsifier audit planned
-  for 2027-01-05.
+  about the effect still 0, weakening-conditions audit
+  planned for 2027-01-05.
 - Hermes: inventory 24/24 skills exist, 11/24 in the archive,
   13/24 active. Mailbox consumer added on the second machine on
   the instruction of a change on the second machine, backup before the change, a job every
