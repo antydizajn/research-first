@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/logo-antydizajn.svg" alt="ANTYDIZAJN - Paulina Janowska" width="320">
+
 # Research-first
 
 **Evidence before the costume.**
