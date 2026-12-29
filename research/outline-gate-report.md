@@ -1,7 +1,13 @@
+> Wersja angielska: [outline-gate-report-en.md](outline-gate-report-en.md). Polski oryginał jest źródłem; przy rozjeździe wygrywa wersja polska.
+
 # Bramka konspektu artykułu research-first, werdykt
 
-Werdykt: PASS 9/9 bez FAIL, runda 7, 2026-12-29 16:22 CET.
-Artefakt article-outline.md sha256
+Werdykt zapisany: PASS 9/9 bez FAIL, runda 7, 2026-12-29 16:22 CET.
+Nota korekty 2026-12-29: cytowany dowód per atak 0/9, kompletność
+BLOCKED, planu rundy 7 w pakiecie nie ma, wpis korygujący w ledgerze
+konspektu nazywa lukę. Zapisany PASS nie jest podbijany do bramki
+zaliczonej na obecnym hashu konspektu.
+Artefakt research/article-outline.md, oryginał polski, sha256
 178bbb46cb6bc96bca6a5bc327321fcd396f63dc9e74f143fe68b87fa7293605.
 Plan rundy 7 sha256
 03f780df300f17204e6e04f0f8eb0a0c9fe44aa8040d2c4f2503ecc7fc410d5a.
@@ -10,6 +16,12 @@ Kanon bramka-redteam 1.1.0, sha256 ciała
 Ledger przy artefakcie article-outline-gate-ledger.jsonl,
 łańcuch hashy 7 wpisów, głowa
 47cd7c03b6132df91c9844595756617448625c0352cbcdc61e34b52ef5c4439f.
+Nota korekty 2026-12-29: to stan historyczny z chwili werdyktu.
+Ledger w pakiecie leży jako gate/outline-gate-ledger.jsonl i ma
+obecnie 9 wpisów, głowa łańcucha zmieniła się wpisami korygującymi
+8 i 9. Hash artefaktu 178bbb46 nie jest hashem obecnego konspektu
+po nagłówku z linkiem krzyżowym, co nazywa wpis 9 ledgera.
+Historycznego werdyktu nie przepisano.
 Zero prozy manuskryptu. PASS bramki konspektu nie otwiera prozy:
 decyzje Pauliny 1-3 z receiptem, doczytanie PARTIAL i luk,
 wykonanie drogi priming i weryfikacja tożsamości osób rynku
@@ -55,7 +67,7 @@ PASS dotyczy konspektu o tym hashu i spójności wewnętrznej
 oraz proweniencji w nim, nie prawdziwości prac arXiv ani
 skuteczności metody research-first. Zmiana konspektu unieważnia
 PASS dla nowej wersji. Koszt bramki, 7 rund po 9 ataków, nie jest
-policzony jako rachunek artykułu, C9 dalej INCONCLUSIVE.
+policzony jako rachunek artykułu, C9 dalej INCONCLUSIVE w zapisie datowanym, nota korekty 2026-12-29: status rządzący to niezmierzone, bez testu kosztu.
 
 ## Decyzje Pauliny otwarte po PASS
 

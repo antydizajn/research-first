@@ -1,3 +1,5 @@
+> Wersja angielska: [mission-final-report-en.md](mission-final-report-en.md). Polski oryginał jest źródłem; przy rozjeździe wygrywa wersja polska.
+
 # Raport finałowy misji ulepszania skilli
 
 Data: 2026-12-29, okno 13:01-17:01 CET, raport spisany 15:40 CET
@@ -13,7 +15,7 @@ naprawy krytyczne w miejscu wykonania reguły, kanony wspólne
 z hashami, harness ewaluacyjny, testy behawioralne i audyty
 trzech prawdziwych prac Pauliny. Do tego powstał model pracy
 Gniewki jako skill, kanban lokalny, konsument skrzynki Hermesa
-na iMacu i badania do artykułu o research-first z teatrem
+na drugiej maszynie i badania do artykułu o research-first z teatrem
 persony. Nazwy nowych tworów po angielsku, na polecenie Pauliny.
 
 ## Co działa, z mianownikami
@@ -34,8 +36,10 @@ persony. Nazwy nowych tworów po angielsku, na polecenie Pauliny.
   wykonawczyni, autorka edycji i sędzia, to sufit, nie dowód
   zachowania w długiej sesji pod prawdziwą stawką.
 - Bramka na prawdziwych pracach powiedziała nie trzy razy:
-  priming-pilot FAIL 51 ataków, born-selectors FAIL 44 ataki,
-  Ramsey v2 FAIL 32 ataki, każdy 3/3 soczewki. Rdzenie prac
+  priming-pilot FAIL, 51 ataków raportowanych, born-selectors FAIL,
+  44 ataki raportowane, Ramsey v2 FAIL, 32 ataki raportowane, każdy
+  3/3 soczewki, liczby ataków FAIL per atak poza pakietem, nota
+  korekty 2026-12-29. Rdzenie prac
   przetrwały, nagłówki i artefakty nie. Depozyty i zgłoszenie
   wstrzymane do napraw i ponownego ataku.
 - Kanony: bramka redteam 1.1.0 i warstwa statystyki 1.0.0
@@ -47,25 +51,30 @@ persony. Nazwy nowych tworów po angielsku, na polecenie Pauliny.
   klasy a-e, promocja wykonana sama według polecenia Pauliny
   Sama robisz promocje, hash żywy
   77903b46de0092710980827c2b688ed5b54ad38d7f348e1c1bf6b4a4be5148d6
-  zweryfikowany sha256sum 15:40 CET. Promocji twierdzenia
+  zweryfikowany sha256sum 15:40 CET. Nota korekty 2026-12-29:
+  w tym pakiecie nie ma ledgera tego modelu, planu rundy 15 ani
+  cytowanego dowodu per atak, kompletność tego zapisu PASS
+  i promocji jest BLOCKED, zapis stoi jako raport misji, nie jako
+  zapis bramki przy artefakcie. Promocji twierdzenia
   o efekcie dalej 0, audit falsyfikatora zaplanowany
   na 2027-01-05.
 - Hermes: inwentarz 24/24 skilli istnieje, 11/24 w archiwum,
-  13/24 aktywnych. Konsument skrzynki dodany na iMacu na
-  polecenie Zmieniaj na iMacu, backup przed zmianą, job co
+  13/24 aktywnych. Konsument skrzynki dodany na drugiej maszynie na
+  polecenie zmiany na drugiej maszynie, backup przed zmianą, job co
   5 minut, konsumpcja 13 nowych na 0 o 13:59 CET. Odpowiedź
-  wróciła: status 15:40 CET do-muse razem 16, nowe 13
-  z 14:10-14:11 CET, do-hermesa razem 22, nowe 0. W odpowiedziach
+  wróciła: status 15:40 CET skrzynka wejściowa razem 16, nowe 13
+  z 14:10-14:11 CET, skrzynka zwrotna razem 22, nowe 0. W odpowiedziach
   redteam zmian i konspektu oraz podział skilli. Model domyślny
   nemotron nie odpowiada na poziomie providera, job stoi na
   deepseek-v4.1-flash:free.
 - Badania artykułu research-first: definicja Pauliny z teatrem
   persony zapisana, plan z pytaniami Q0-Q6 i claim ledgerem
-  C1-C12, lista arXiv 10 zapytań, 141 rekordów triage,
+  C1-C12, lista arXiv całe przeszukanie 10 zapytań, 136 rekordów triage, zapytanie o nazwę 1 zapytanie, 104 wyniki, 15 triage, nota korekty 2026-12-29,
   30 pozycji zweryfikowanych 30/30, lektura 4 prace w całości,
   1 PARTIAL, 1 bez supplementu, claim teatru z ASSUMED na
-  PARTIAL. Rynek pseudo guru: 8 zapytań, 12 źródeł pierwotnych
-  w całości, URL przy wierszu, kontrprzykład nazwany. Proza
+  PARTIAL. Rynek ofert act-as: 8 zapytań, 12 stron próby, otwartych
+  w całości 11/12, 1 tylko metadane, URL przy wierszu, kontrprzykład
+  nazwany, etykieta intencji usunięta notą korekty 2026-12-29. Proza
   artykułu nie startuje przed domknięciem badań.
 - Kanban lokalny: 22 karty, źródło prawdy kanban.json, widoki
   KANBAN.md i kanban.html wyrenderowane 15:40 CET.
@@ -88,13 +97,13 @@ persony. Nazwy nowych tworów po angielsku, na polecenie Pauliny.
   jeszcze nie istnieją jako pliki przy artefaktach.
 - Hermes: provider i model konsumenta na stałe nierozstrzygnięte,
   archiwum 11/24 skilli i synchronizacja ulepszonych skilli
-  na iMaca otwarte.
+  na drugą maszynę otwarte.
 - Błąd zakresu F8 przy markerach martwych ścieżek cofnięty
   w tej samej fazie, z zastrzeżeniem o możliwej końcowej nowej
   linii w plikach poza misją.
 - Standing budget przed zapisem finału: 83121 B wobec freeze
   75501 B przed zapisem, przekroczenie 7620 B istniało przed
-  tą tranżą. Po zapisie linii misji do MEMORY.md: 83815 B,
+  tą tranżą. Po zapisie linii misji do pamięci wewnętrznej: 83815 B,
   przekroczenie 8314 B. Demote wymaga osobnego zakresu Pauliny.
 
 ## Decyzje Pauliny, otwarte
@@ -103,7 +112,7 @@ persony. Nazwy nowych tworów po angielsku, na polecenie Pauliny.
    Pakiet napraw priming gotowy jako propozycja, bez edycji repo.
 2. Autorstwo AI i disclosure per dzieło przed depozytem.
 3. Provider i kredyt Hermesa, archiwum 11/24, synchronizacja
-   skilli na iMaca.
+   skilli na drugą maszynę.
 4. Pełne czyszczenie historycznych emdashów i references
    w głębi: tak albo nie.
 5. Ledgery redteam jako pliki przy manuskryptach.
@@ -112,20 +121,16 @@ persony. Nazwy nowych tworów po angielsku, na polecenie Pauliny.
 
 ## Pliki
 
-Indeks: README-misji.md. Kontrakt: SPEC.md. Harness:
-eval_skille.py. Kanban: ../kanban/KANBAN.md. Protokół:
-../protokol-pracy-artykuly-v2.md. Model pracy:
-../../custom-skills/gniewka-work-model/SKILL.md.
+Indeks, kontrakt, harness, kanban, protokół pracy i model pracy
+gniewka-work-model: pliki robocze poza tym pakietem, ścieżki
+wewnętrzne celowo niepublikowane. Nazwy bez ścieżek wystarczają
+do proweniencji zapisu.
 
 ## Receipt pamięci
 
-MEMORY.md: linia Misja skilli i model pracy 2026-12-29 dopisana
-przed sekcją Detail Files, grep potwierdza obecność.
-Hindsight bank gniewka-muse: retain po angielsku z polskim
-cytatem Sama robisz promocje i markerem
-MISSION-FINAL-20261229-1541, status completed, memory_ids
-2d947929-b204-47cd-a89c-99577b22418e oraz
-f79f7fbf-fee2-4150-ab80-4aacb06af340. Readback recall po markerze:
-54 wyniki, pozycja 1 zwraca wpis o PASS 9/9 runda 15 hash
-77903b46 i 24 skillach po 3 redteamach. Sam zapis bez odczytu
-nie jest tu twierdzony.
+Zapis w pamięci wewnętrznej autorów potwierdzony odczytem
+zwrotnym: status completed, recall po markerze wewnętrznym
+zwrócił 54 wyniki, pozycja 1 zwraca wpis o PASS 9/9 runda 15
+hash 77903b46 i 24 skillach po 3 redteamach. Nazwa banku,
+marker i identyfikatory rekordów celowo poza pakietem
+publicznym. Sam zapis bez odczytu nie jest tu twierdzony.

@@ -1,13 +1,15 @@
+> Wersja angielska: [tranche-d-polish-deposit-en.md](tranche-d-polish-deposit-en.md). Polski oryginał jest źródłem; przy rozjeździe wygrywa wersja polska.
+
 # Tranża D: wersja polska i pakiet depozytu bez depozytu
 
 Data: 2026-12-29 19:07 CET. Zero depozytu, zero zgłoszenia, zero publikacji.
 
 ## Wynik
 
-- manuscript-pl.md: polskie tłumaczenie manuskryptu źródłowego
-  manuscript.md, sha256 źródła
+- paper/manuscript-pl.md, wersja polska: polskie tłumaczenie manuskryptu źródłowego
+  paper/manuscript.md, wersja angielska, historyczny sha256 źródła
   15e7c525eb38382c6bac6a74cee4865f211bf947c82fbd4551dde574c6f33287,
-  sha256 tłumaczenia
+  historyczny sha256 tłumaczenia polskiego
   f15db40bb6843aca3aad55853df19ba8d1f4d37ae2ab3785a3537d179f85d8c8.
   Nota tłumaczenia w pliku nazywa hash źródła wprost i stoi poza
   tłumaczoną treścią.

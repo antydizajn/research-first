@@ -4,21 +4,32 @@
 
 # Research-first
 
-**Evidence before the costume.**
+**Paulina Janowska and Gniewka (AI agent), together.**
 
-[![Version](https://img.shields.io/badge/version-2026--12--29-black?style=flat-square)](paper/manuscript.md)
-[![Gate EN](https://img.shields.io/badge/gate_EN-PASS_9%2F9_round_22-black?style=flat-square)](gate/manuscript-gate-ledger.jsonl)
-[![Gate PL](https://img.shields.io/badge/gate_PL-PASS_9%2F9_round_3-black?style=flat-square)](gate/manuscript-pl-gate-ledger.jsonl)
-[![License](https://img.shields.io/badge/license-all_rights_reserved-black?style=flat-square)](#license)
+A working article in English and Polish, with the research and
+gate records listed below.
 
-An article and its whole research record, for the moment between
-**"you are a marketing specialist"** and **writing as if the label
-were a competence.**
+[![Version 2026-12-29](https://img.shields.io/badge/version-2026--12--29-black?style=flat-square)](#status)
+[![Gate BLOCKED as of 2026-12-29, no PASS claimed for this version](https://img.shields.io/badge/gate-BLOCKED_as_of_2026--12--29-black?style=flat-square)](#status)
+[![License all rights reserved](https://img.shields.io/badge/license-all_rights_reserved-black?style=flat-square)](#license)
 
+The gate badge carries a dated status and nothing more. What
+the method is worth has to come from the evidence further down,
+where the numbers keep their denominators.
+
+**English** · [Polski](README.pl.md) ·
 [Paper EN](paper/manuscript.md) · [Paper PL](paper/manuscript-pl.md) ·
-[The problem](#the-problem) · [Persona theatre](#persona-theatre) ·
-[How it works](#how-it-works) · [Evidence](#evidence-with-denominators) ·
-[Limits](#what-this-does-not-prove) · [Repository map](#repository-map)
+[Status](#status) · [The problem](#the-problem) ·
+[Persona theatre](#persona-theatre) · [How it works](#how-it-works) ·
+[Evidence](#evidence-with-denominators) ·
+[Verify](#verify-the-package) · [Package scope](#package-scope) ·
+[Open questions](#what-remains-open) ·
+[Repository map](#repository-map) ·
+[Authors](#authors) · [License](#license)
+
+Indexes: [Paper](paper/README.md) · [Research](research/README.md) ·
+[Gate](gate/README.md) · [Gate PL](gate/README.pl.md) ·
+[Citation](CITATION.cff).
 
 </div>
 
@@ -26,199 +37,337 @@ were a competence.**
 
 ## Status
 
-Working manuscript, version 2026-12-29, published here with the
-research record that produced it. No journal submission and no
-deposit are claimed. The article does not prove the method. It
-states the method, the evidence for its parts, its cost unknown,
-and the measurements that would falsify it.
+Status as of 2026-12-29, for the version packaged here: a working
+manuscript, with no journal submission and no deposit claimed for
+it. Paulina Janowska and Gniewka are the authors of the article,
+together, in both languages.
 
-| Artefact | Gate | Hash |
-|---|---|---|
-| [`paper/manuscript.md`](paper/manuscript.md) | PASS 9/9, round 22 | `edb0c6b1f6e733eab97646b856723fec91878bedbdfd2e11c28d6f80f92018d1` |
-| [`paper/manuscript-pl.md`](paper/manuscript-pl.md) | PASS 9/9, round 3 | `ba197575ff6fb85b19c3c3fff36c59f316940de5fe1cd7f5a1595b40e919f178` |
+The redteam20 gate has 20 lenses. As of that date it was still in
+progress, with a BLOCKED verdict for the manuscript files in this
+version and no PASS claimed for them. A later PASS, or Paulina's
+approval of an exact text and scope, would belong to the exact
+hashes it covers and would need a fresh record. This dated status
+describes the version you are reading, so it stays true of this
+version whatever happens next.
 
-A gate PASS covers the exact hash attacked. It is not a proof that
-the method works, and the reviewers were lenses of one model:
-transcript independence, not model independence.
+The gate ledgers hold earlier records, and they are not one
+record. An earlier recorded PASS in each manuscript ledger
+carries quoted evidence for 0 of 9 attacks. The final entries
+in each ledger are the authors' self-checks, with verdict
+BLOCKED. The final self-check for each manuscript quotes
+9 attacks against the version current then, since replaced.
+Of each 9, 8 quotes came from the manuscript and 1 from the
+README, and independent reviewers executed 0 of those 9.
+Earlier self-check entries stand before those final ones.
+The Polish ledger also holds an earlier self-check entry
+with verdict BLOCKED, in round 1. None of these records is
+the denominator of redteam20, which counts 20 lenses.
+[Gate index](gate/README.md).
+
+Manuscript hashes are not printed in this README.
+[`MANIFEST.sha256`](MANIFEST.sha256), shipped in this package,
+lists the hash of every other file as packaged here. A repair
+changes the bytes, so it changes the hash and needs a new
+manifest and a fresh attack on the new version.
+
+What follows sets out the method and the evidence for its parts,
+with the proposed falsifiers stated before the evidence sections.
+Whether the ordering improves outcomes is still an open question,
+and its cost is unmeasured. The reviewers in the gate record were
+lenses of one model, which gives independence of transcript
+rather than independence of model.
 
 ---
 
 ## The problem
 
-Tell a language model it is a marketing specialist, a world-class
-reviewer or an expert, and it performs what it imagines such a
-person does. The performance is smooth, confident and often empty,
-because the label carries no person, no artefact, no method and
-no error history.
+Picture a founder at 23:40, asking for a launch plan with a prompt
+that opens "you are a marketing specialist". Fluent text comes
+back, channels and all, while the customer stays unnamed, the
+failed launch stays unmentioned and no number from her own shop
+appears anywhere. The scene is invented, a variant of the opening
+scene in the manuscript, and the missing parts are exactly the
+work the label was supposed to supply.
 
-Paulina Janowska named this the **theatre of persona**: a costume
-with no actor inside it. The pseudo-guru market sells the costume
-as a product: act-as prompts, expert personas on demand, accuracy
-promised with no measurement behind the promise.
+Paulina Janowska named this pattern persona theatre: in her
+definition the label is a costume with no actor inside it. The
+market sample below gives the pattern a denominator. Of 12 sampled
+pages, 11 opened whole and 1 returned metadata only, and
+classification covered 7 pages opened whole, among them 5 paid
+offers and 2 advice pages. The metadata-only page carried a price
+in its metadata and stayed outside the classification, so it is
+counted separately rather than folded into the classified offers.
 
-Research-first is the opposite ordering. Before the agent writes
-as anyone, it establishes who actually does this work, what they
-did, what they decided, what they got wrong and what numbers
-their work produced. The role is grounded in real names and
-actions, or it is not claimed.
+Research-first reverses the order of work. The agent first names
+who does this work, what those people made and what they got
+wrong, and records the numbers their work produced. Writing comes
+after that, and its job is to report the research, including the
+places where the evidence runs out.
 
-> **Evidence precedes the claim, and evidence can stop the claim.**
-
-That second clause is the method. Research that cannot stop the
-prose is decoration with citations.
+Evidence therefore stands before the claim, and it has to be able
+to stop a claim before deposit. That is the rule the article
+proposes, stated as a rule rather than as a measured guarantee,
+because our own record contains the failure mode. Claims reached
+prose stronger than the evidence allowed. In the pilot case the
+audit summary reports a FAIL verdict with deposit held. The
+frozen plan and gate ledger for that audit are absent from this
+package, so the case illustrates the stopping mechanism as a
+reported event, at the strength the record can carry.
+[Record](paper/manuscript.md).
 
 ---
 
 ## Persona theatre
 
-The strong form of the theatre thesis, persona prompting is empty
-theatre full stop, falls on the evidence read for this article.
-Persona can help form. The conditional form is the one defended
-here: **persona gives form, research gives content.** A label is
-not a competence, and the appearance of depth is not depth.
+Persona prompting can trade one judged surface quality against
+another. The studies read here count only weakly against the
+claim that it is empty in every case. No measured
+counterexample is claimed where only direction and an
+unresolved prompt identity are in hand. The
+article therefore keeps a weaker, conditional claim, and states
+its status plainly: the slogan "persona gives form, research
+gives content" is a working hypothesis, untested as a whole. No
+cited study compares research-first against persona prompting on
+content accuracy directly, parts were tested separately below,
+and the slogan itself has no direct test.
+
+The main question, Q0, is wider than the slogan. It compares whole
+orderings: does research-first, with a gate that has consequences,
+change work outcomes against persona-first and prose-first
+orderings, or does it change only the language of reporting?
+Falsifier Q0a tests the activation package against generic
+specificity, and grounding against method-only. No contrast in
+Q0a isolates reading sources from the rest of the package.
+An answer to Q0a alone would leave Q0 itself open.
 
 | Failure | What the record shows |
 |---|---|
-| Empty expert label | No reliable factual accuracy gain on difficult factual questions of the kind tested, six models, 498 questions |
-| Role prompting | Judged depth up, clarity down, aggregate hiding the trade, 1140 questions, 38 roles |
-| Prestige label in a panel | Expert label as a prestige cue lowered decision revision accuracy in the study read |
-| Named-person grounding | Directional support on invented positions, key contrast not significant, transfer of judgment not demonstrated |
-| Act-as products | 12 pages opened whole from 38 triage records and 8 queries, accuracy claims without measurement in the offers sampled |
-| Volume as evidence | Source count, URL count and agent agreement do not raise a claim without independence and quality |
+| Expert persona labels, neighbouring test | No reliable factual accuracy gain on difficult factual questions of the kind tested, six models, 498 multiple-choice questions from GPQA Diamond and MMLU-Pro, and the record does not show that prompt meeting the 12-word empty-label boundary [evidence](paper/manuscript.md) |
+| Role prompting | Hybrid retrieval only: judged depth rose, judged clarity fell, aggregate almost unchanged, 1140 synthetic questions, 38 roles, six domains, one generator, one judge [evidence](paper/manuscript.md) |
+| Undocumented positions | Personas without sources named undocumented positions in 1 to 4 of 20 cases, while the condition with no skill file and mimeo, a tool that compiles a named person's public corpus into agent skills, named 0 of 20, contrast not significant [evidence](paper/manuscript.md) |
+| Act-as products, offers selling an expert role as the product mechanism | 11 of 12 pages opened whole, 1 page metadata only, classification covers 7 pages opened whole: persona-first outright 4/7, borderline 3/7, expert claim with no persona measurement 5/7, persona outcome measurement shown on the page 0/7; among the 7, 5 paid offers and 2 advice pages [evidence](paper/manuscript.md) |
+| Volume as evidence | Source count, URL count and agent agreement raise a claim only with independence and quality behind them |
 
-The market sample is purposive, not a census. It does not prove
-market scale, seller intent, or that persona never helps.
+The 12 sampled pages came from 38 triage records returned by
+8 queries, and the sample is purposive, so it speaks about
+existence inside the sample rather than about the size of a
+market. [Evidence](paper/manuscript.md). The article maps
+the units behind those denominators. A table of 10 rows holds
+the 7 classified offer and advice pages, the metadata-only page,
+a GitHub profile and an article exposing the scheme. A university
+page and a counterexample course stand outside the table. That
+is how 12 sampled pages, 10 table rows, 7 pages classified whole
+and 5 paid offers among them fit together. A later identity
+check covered the 10 table rows. It verified legal identity
+independently for 0 of them, so brand, page claim, URL and
+retrieval date form the citation unit.
+[Evidence](paper/manuscript.md).
+
+Seller intent, market scale and the question whether persona
+prompting sometimes helps content all stay outside what this
+sample can settle, and the article leaves them there.
 
 ---
 
 ## How it works
 
-Research-first is an ordering rule with five steps. Writing comes
-last and reports the research.
+Research-first is an ordering rule in five steps, and the prose
+sits inside the ordering rather than after it. The claim ledger
+and the measurement plan come before writing, the written draft
+is the artefact the gate then attacks, and the deposit decision
+comes separately, after the gate verdict.
 
 ```text
-QUESTION, CRITERIA, FALSIFIERS FROZEN
-  -> PRIMARY SOURCES READ WHOLE, STATUS PER SOURCE
-  -> CLAIM LEDGER BEFORE PROSE
-  -> MEASUREMENT: INFERENCE UNIT, INTERVALS, FROZEN FAMILY
-  -> ADVERSARIAL GATE: FROZEN PLAN, DENOMINATOR, VERDICT
-  -> PROSE
-  -> DEPOSIT ONLY AFTER PASS AND AUTHORSHIP DECISION
+1 QUESTION, CRITERIA, PROPOSED FALSIFIERS
+  -> 2 PRIMARY SOURCES BEFORE LOAD-BEARING CITATION, STATUS PER SOURCE
+  -> 3 CLAIM LEDGER BEFORE PROSE
+  -> 4 MEASUREMENT: INFERENCE UNIT, INTERVALS, COMPARISON FAMILY
+  -> PROSE DRAFT, the artefact to be attacked
+  -> 5 ADVERSARIAL GATE: FROZEN PLAN, DENOMINATOR, VERDICT
+then DEPOSIT DECISION, separately, after the gate
 ```
 
-Three failures are kept apart throughout:
+Step 5 attacks the exact draft, with reviewers who did not write
+it, a plan frozen before the attacks and executed attacks reported
+over planned attacks. A FAIL verdict holds deposit until the
+claim is repaired or weakened, the new version gets a new hash,
+and a fresh attack covers the mandatory classes on that hash.
 
-1. A label can fail to add competence.
-2. Form can improve while content does not.
-3. A check can exist without stopping anything.
+Three failures stay apart throughout the article, because they
+have different remedies. A label can fail to add competence. Form
+can improve while content stands still. A check can exist on
+paper and stop nothing in practice. The gate is aimed at the
+third failure, grounding roles in named people and artefacts at
+the first, and for the second the rule simply refuses to count
+form as content. Aim, in each case, is design intent, and the
+article keeps it in a separate column from measured effect.
 
-Research-first claims to address the third directly, the first by
-grounding, and the second only by refusing to count form as
-content. A null result is bounded non-detection with an interval,
-not absence of effect and not equivalence without a pre-stated
-margin. A log is not a preregistration. Agreement between agents
-of one model is not independent evidence.
+A null result without an equivalence margin or a power analysis
+is a non-detection inside its stated scope, and the scope has to
+travel with it. Read that way it leaves both absence of effect
+and equivalence undecided, which is the honest reading. A log,
+likewise, earns the name preregistration only when it was frozen
+before the data, and agreement between agents of one model counts
+as one line of evidence rather than several.
 
-The main question is Q0: does the ordering change the outcome, or
-only the language of reporting? A negative answer is a result.
-The falsifiers are stated before the evidence sections in the
-paper, and the claim ledger says which claims are measured, which
-are partial and which are assumed.
+Q0, the whole-ordering question from the persona section, is
+stated with proposed falsifiers before the evidence. Their
+thresholds are proposals to freeze before future data, written
+after a pilot they must therefore treat as background, and a
+negative answer would count as a result of the study rather than
+as a failure to produce one. [Evidence](paper/manuscript.md).
 
 ---
 
 ## Evidence with denominators
 
-Numbers below are the record as published in `research/` and
-`gate/`. Each keeps the scope that earned it.
+The numbers below come from the records in `research/` and
+`gate/`. Each row links into the paragraph that carries its
+numbers, at a line holding at least one of them. Each number is
+stated only in the scope of that paragraph, with missing
+denominators named where the record has none to give.
 
 | Evidence | Denominator and result |
 |---|---|
-| arXiv selection | 10 queries, 141 triage records, 30 selected, 30/30 identifiers verified |
-| Reading | Main text whole 26/30, partial 4/30, appendix or supplement gaps named per item |
-| Cited in the paper | 7 preprints read whole in main text, 2 appendix or supplement gaps among them, no demonstrated peer review in the material read |
-| Pseudo-guru market | 8 queries, 38 triage records, 12 pages opened whole, purposive sample |
-| Own priming pilot | Activation against generic specificity +0.48, 95 percent interval [+0.08, +0.90], Holm 0.179, inference unit 24 briefs, experiment 6 data version not established as authoritative |
-| Own artefacts under gate | Priming pilot FAIL, 51 attacks; born selectors FAIL, 44 attacks; Ramsey v2 FAIL, 32 attacks; deposits held |
-| Manuscript gates | Outline PASS 9/9; English PASS 9/9 round 22; Polish PASS 9/9 round 3 |
-| Cost | Inconclusive. Receipts for a full cost account were not there, and the paper says so |
+| arXiv selection | Thematic search: 10 queries, 136 triage records, 30 selected, 30 of 30 identifiers verified [evidence](research/arxiv-list-en.md#L23) |
+| arXiv name query | 1 query among the 10 thematic queries, 104 results, 15 inspected in triage inside the 136, 89 not inspected, none of the 15 named this method [evidence](paper/manuscript.md) |
+| Reading | Main text whole 26 of 30, partial 4 of 30, appendix or supplement gaps for 12 of 30, partial bibliography for 2 of 30, figures as captions for 3 of 30, union of any named gap 19 of 30 in that table [evidence](paper/manuscript.md) [evidence](paper/manuscript.md) [evidence](paper/manuscript.md) |
+| Cited in the paper | 7 preprints: main text read whole for 6, covered in a split pass by two readers for Kassis, 3 cited items carrying reading gaps, 4 gap instances in all, no demonstrated peer review in the material read [evidence](paper/manuscript.md) |
+| Act-as market sample | 8 queries, 38 triage records, 12 pages sampled, 11 opened whole, 1 metadata only, classification of 7 whole pages: persona-first outright 4/7, borderline 3/7 [evidence](paper/manuscript.md) |
+| Own priming pilot, exploratory, FAIL | Experiment 6 audit values: activation against generic specificity +0.46 points as a difference of means, with no interval or test in the audit record; method-only against generic specificity +0.29, interval [-0.19, +0.75]; unit 24 briefs; earlier +0.48 and Holm values withdrawn, no adjusted values reported [evidence](paper/manuscript.md) [evidence](paper/manuscript.md) |
+| Own artefacts under gate | Priming pilot: 51 of 51 planned attacks reported executed in its audit, reported FAIL verdict, frozen plan and gate ledger absent from this package, canon version unnamed at the verdict [evidence](paper/manuscript.md); deposit held for that version; born-rule selectors preprint, the artefact the record calls born selectors: 44 reported attacks, FAIL verdict, planned denominator, frozen plan and artefact hash absent from this package [evidence](paper/manuscript.md); submission, publication and promotion held for that version; Ramsey bounds deposit, the artefact the record calls Ramsey v2: 32 reported attacks, FAIL verdict, same missing denominator record [evidence](paper/manuscript.md); new deposit, publication and promotion held for that version |
+| Manuscript gate | Redteam20, 20 lenses, in progress and BLOCKED as of 2026-12-29, no PASS claimed for the manuscript files in this version; earlier records apart: an earlier recorded PASS in each manuscript ledger with quoted evidence 0/9, and final authors' self-check entries with verdict BLOCKED quoting 9 attacks for each manuscript against the version current then, 8 of 9 from the manuscript and 1 of 9 from the README, independent reviewers 0/9 for each manuscript [gate index](gate/README.md) |
+| Cost, unmeasured | Claim C9, that the ordering is worth its cost, is unmeasured, with no cost test run. Snapshot 2026-12-29 19:08 CET: 0/43 counted ledger entries with money, token or tool-call receipts [evidence](research/tranche-b-market-cost-en.md#L84). Attack proxy, frozen at manuscript round 15: outline 7 rounds, 63/63 reported executed; earlier manuscript 15 rounds, 123/135 reported executed [evidence](paper/manuscript.md). A proxy is not a price |
 
-Activation in the pilot means the full grounded condition: role
-plus a named person plus their artefacts plus method instructions.
+The pilot intervals above are the audit intervals as reported.
+No adjusted values are reported for the pilot. Earlier documents
+carried Holm families of six and eight contrasts. A recomputation
+after the results were seen carried nine. The composition and
+raw values of every one of those families are absent from this
+package, so adjusted values from them are withdrawn rather than
+used. The authoritative version of the experiment 6 data is
+likewise unresolved, and the estimator and judge aggregation
+behind the audit intervals are absent from this package.
+
+Activation means the full grounded condition in the pilot, role,
+named person, their artefacts and method instructions together.
 Generic specificity is equally specific instruction with no named
-person, artefact or method, and it carries over half of the
-activation-over-label point gain, with no interval on the ratio.
-Method carrying most of the gain is pointed against in strong
-form, not contradicted. The pilot is reported with its FAIL
-verdict in the text, not cleaned up for the article.
+person, artefact or method. Activation against generic
+specificity therefore tests the whole package, method included.
+The contrast that isolates grounding is activation against
+method-only, the same method instructions without the named
+person and artefacts.
+
+From these point estimates the article draws no claim about any
+share of a gain, and the manuscript reports no interval for such
+a share. [Evidence](paper/manuscript.md). The pilot keeps
+its FAIL verdict in the text, next to its numbers.
 
 ---
 
 ## Verify the package
 
-Every file except the manifest itself is listed in
-[`MANIFEST.sha256`](MANIFEST.sha256). From a checkout:
+[`MANIFEST.sha256`](MANIFEST.sha256) in this package lists every
+file except the manifest itself. The package includes
+`.gitattributes`, which pins LF line endings, and in an export
+without that file LF endings are the ones to use, because CRLF
+changes file bytes and the check then fails on line endings
+rather than on content. From a checkout on GNU/Linux:
 
 ```bash
 sha256sum -c MANIFEST.sha256
 ```
 
-A clean manifest proves the files match the published hashes. It
-does not prove the claims inside them. The gate ledgers in
-`gate/` record frozen attack plans, denominators, verdicts per
-attack and dispositions for the exact manuscript hashes above.
+Stock macOS ships without GNU coreutils, so the same check there
+runs through the system tool:
+
+```bash
+shasum -a 256 -c MANIFEST.sha256
+```
+
+A clean check shows internal consistency with that manifest. The
+truth of the claims inside the files needs the evidence sections,
+and publication of the hashes needs an anchor outside the
+package, since a file and its manifest entry can be replaced
+together.
+
+Gate ledgers in `gate/` record attack plans, denominators and
+verdicts per round, and historical verdicts cover the exact
+hashes recorded in those ledgers. The gate index names the ledger
+gaps in one place, completeness BLOCKED for all 3 ledgers among
+them, together with missing frozen-plan fields, bare per-attack
+verdicts and incomplete completeness records. See
+[`gate/README.md`](gate/README.md). The ledgers are evidence with
+gaps, and the article treats them that way.
 
 ---
 
-## Research record
+## Package scope
 
-This repository publishes the whole research record, not only the
-paper:
+This package contains the included research record, listed
+exactly below and in the repository map, and included means those
+files and no more. Earlier attack plans beyond those listed,
+manuscript backups, other working files outside this package and
+files that existed in this repository before the 2026-12-29
+package stay outside it and outside its claims.
 
-- [`research/research-first-definition.md`](research/research-first-definition.md)
-  - the definition and Paulina's theatre formulation, with dates.
-- [`research/research-plan-and-claim-ledger.md`](research/research-plan-and-claim-ledger.md)
-  - questions Q0 to Q6, claim ledger C1 to C12, falsifiers frozen
-  before the research.
-- [`research/arxiv-list.md`](research/arxiv-list.md) and
-  [`research/arxiv-reading-notes.md`](research/arxiv-reading-notes.md)
-  - selection denominator, reading status per work, gaps named.
-- [`research/pseudo-guru-market-research.md`](research/pseudo-guru-market-research.md)
-  - the act-as market sample, with a URL per row.
-- [`research/priming-audit.md`](research/priming-audit.md) and
-  [`research/born-ramsey-audits.md`](research/born-ramsey-audits.md)
-  - adversarial audits of the authors' own artefacts, FAIL
-  verdicts included.
-- [`research/mission-final-report.md`](research/mission-final-report.md)
-  and the tranche reports - what was done, what it means, what
-  does not work, in plain language with numbers as evidence.
+Bilingual scope, exactly: the article pair and the README pair,
+plus four index files in three directories. Research pairs and
+gate pairs are listed in the table. The Polish pairs of the gate
+ledgers carry every field of every entry in the same order, with
+Polish field names, while quoted evidence stays in the language
+of the artefact it quotes. The logo file is an SVG wrapper with
+an embedded JPEG and the manifest is hashes, so neither carries
+a language claim.
 
-Research is evidence for the article's claims, not decoration and
-not proof that the method is correct.
+| Part | Files | Languages |
+|---|---:|---|
+| Root: both READMEs, `CITATION.cff`, `LICENSE.md`, `MANIFEST.sha256`, `.gitattributes` | 6 | EN and PL, plus LF pin |
+| `assets/`: logo | 1 | no language claim |
+| `paper/`: index, English manuscript, Polish manuscript | 3 | EN and PL |
+| `research/`: index, 17 Polish originals, 17 English files with `-en.md` | 35 | PL original, EN pair |
+| `gate/`: 2 indexes (`README.md`, `README.pl.md`), 6 English originals, 6 Polish files with `-pl.md` | 14 | EN original, PL pair |
+| Total | 59 | EN and PL |
+
+The research index lists every language pair by name. See
+[`research/README.md`](research/README.md). The gate indexes do
+the same in [`gate/README.md`](gate/README.md) and
+[`gate/README.pl.md`](gate/README.pl.md). The paper index
+is [`paper/README.md`](paper/README.md).
+
+Start with the definition in
+[`research/research-first-definition.md`](research/research-first-definition.md)
+or its English pair,
+[`research/research-first-definition-en.md`](research/research-first-definition-en.md).
+Questions, claims, and falsifiers sit in
+[`research/research-plan-and-claim-ledger.md`](research/research-plan-and-claim-ledger.md)
+and
+[`research/research-plan-and-claim-ledger-en.md`](research/research-plan-and-claim-ledger-en.md).
 
 ---
 
-## What this does not prove
+## What remains open
 
-This article does **not** prove that research-first works.
+Whether research-first works, as a whole ordering against
+persona-first and prose-first alternatives, is the open question
+the falsifiers are built to answer. The same goes for the parts:
+whether grounding a role in named people transfers their
+judgment, whether a gate stops errors the authors would have
+missed anyway, and whether the ordering is worth its cost at a
+stated risk level. Seven cited preprints leave the persona
+literature largely unsettled, a purposive market sample leaves
+the market unmeasured, and agreement among same-model reviewers
+remains one line of evidence. A gate verdict on a manuscript
+hash, finally, certifies the record of attacks on those bytes,
+and the claims inside still stand or fall on their evidence.
 
-It also does not prove that:
-
-- grounding a role in named people transfers their judgment;
-- a gate stops errors the author would not have caught anyway;
-- the ordering is worth its cost at any stated risk level;
-- seven cited preprints settle the persona literature;
-- a purposive market sample measures the market;
-- agreement of same-model reviewers is independent confirmation;
-- a PASS on a manuscript hash makes its claims true.
-
-Those need fresh-task measurement against generic specificity,
-audit in use with an opportunity denominator, and a cost account
-with receipts. The paper states these as open measurements, not
-as conclusions.
-
-This is a method for making unsupported certainty harder to ship,
-not impossible.
+Closing those questions takes fresh-task measurement against
+generic specificity, audit in use with an opportunity denominator,
+and cost receipts. In the 19:08 CET snapshot named above, 0/43
+counted entries carried such receipts in any category. That
+snapshot counted 7 outline, 12 priming and 24 manuscript
+entries, and the priming ledger itself sits outside this package.
+[Evidence](research/tranche-b-market-cost-en.md#L84).
 
 ---
 
@@ -226,59 +375,112 @@ not impossible.
 
 ```text
 research-first/
-├── README.md                  # this file: status, evidence, limits
-├── CITATION.cff               # machine-readable citation and authorship
-├── LICENSE.md                 # all rights reserved, no open license
-├── MANIFEST.sha256            # sha256 of every other file
-├── paper/
-│   ├── manuscript.md          # English article, gate PASS 9/9 round 22
-│   └── manuscript-pl.md       # Polish article, gate PASS 9/9 round 3
-├── research/                  # whole research record, 17 files
-│   ├── research-first-definition.md
-│   ├── research-plan-and-claim-ledger.md
+├── .gitattributes
+├── README.md
+├── README.pl.md
+├── CITATION.cff
+├── LICENSE.md
+├── MANIFEST.sha256
+├── assets/  # 1 file
+│   └── logo-antydizajn.svg
+├── paper/  # 3 files
+│   ├── README.md
+│   ├── manuscript-pl.md
+│   └── manuscript.md
+├── research/  # 35 files
+│   ├── README.md
+│   ├── article-outline-en.md
+│   ├── article-outline.md
+│   ├── article-research-continuation-en.md
+│   ├── article-research-continuation.md
+│   ├── arxiv-list-en.md
 │   ├── arxiv-list.md
+│   ├── arxiv-reading-notes-en.md
 │   ├── arxiv-reading-notes.md
-│   ├── pseudo-guru-market-research.md
-│   ├── priming-audit.md
+│   ├── audit-gaps-en.md
+│   ├── audit-gaps.md
+│   ├── born-ramsey-audits-en.md
 │   ├── born-ramsey-audits.md
-│   └── ...tranches, audits and mission reports
-└── gate/                      # frozen plans and gate ledgers, 6 files
+│   ├── four-hour-writing-mission-en.md
+│   ├── four-hour-writing-mission.md
+│   ├── mission-final-report-en.md
+│   ├── mission-final-report.md
+│   ├── outline-gate-report-en.md
+│   ├── outline-gate-report.md
+│   ├── priming-audit-en.md
+│   ├── priming-audit.md
+│   ├── persona-first-market-sample-en.md
+│   ├── persona-first-market-sample.md
+│   ├── research-first-definition-en.md
+│   ├── research-first-definition.md
+│   ├── research-plan-and-claim-ledger-en.md
+│   ├── research-plan-and-claim-ledger.md
+│   ├── tranche-a-reading-en.md
+│   ├── tranche-a-reading.md
+│   ├── tranche-b-market-cost-en.md
+│   ├── tranche-b-market-cost.md
+│   ├── tranche-c-deepening-en.md
+│   ├── tranche-c-deepening.md
+│   ├── tranche-d-polish-deposit-en.md
+│   └── tranche-d-polish-deposit.md
+└── gate/  # 14 files
+    ├── README.md
+    ├── README.pl.md
+    ├── manuscript-attack-plan-round22-pl.md
     ├── manuscript-attack-plan-round22.md
+    ├── manuscript-gate-ledger-pl.md
     ├── manuscript-gate-ledger.jsonl
+    ├── manuscript-pl-attack-plan-round1-pl.md
+    ├── manuscript-pl-attack-plan-round1.md
+    ├── manuscript-pl-attack-plan-round3-pl.md
     ├── manuscript-pl-attack-plan-round3.md
+    ├── manuscript-pl-gate-ledger-pl.md
     ├── manuscript-pl-gate-ledger.jsonl
-    └── ...outline and Polish round 1 records
+    ├── outline-gate-ledger-pl.md
+    └── outline-gate-ledger.jsonl
 ```
 
 Files that existed in this repository before the 2026-12-29
-publication are outside this package and outside the manifest.
-
----
-
-## One rule worth stealing
-
-> **If the research cannot stop the prose, it is decoration.**
+package are outside this package. They are also outside the
+manifest.
 
 ---
 
 ## Authors
 
-**Paulina Janowska and Gniewka, together.** Authorship for this
-work was decided per work by Paulina on 2026-12-29: "Paulina i
-Gniewka razem". Gniewka is an AI agent; this disclosure applies
-to the text, the metadata in [`CITATION.cff`](CITATION.cff) and
-this README, consistently.
+**Paulina Janowska and Gniewka, together.** Paulina decided the
+authorship of this work on 2026-12-29, in the words "Paulina
+i Gniewka razem", Polish for Paulina and Gniewka together, and
+that decision, as cited in the package, covers the article.
 
-**Proudly witchcrafted in Poznań, Poland ♥**
+Gniewka is an AI agent, and the disclosure of her involvement
+covers the whole package: article, both READMEs, indexes,
+metadata in [`CITATION.cff`](CITATION.cff), and the research and
+gate records. Hermes and subagents contributed reviews and
+records, and those contributions are named as contributions.
+Authorship of the article stays Paulina and Gniewka, together.
+No decision cited in this package extends that joint authorship
+to every research record, gate record or the logo, so this README
+makes no such claim for them.
 
-Built with skepticism and an unreasonable allergy to confident
-bullshit.
+Paulina Janowska here is the ANTYDIZAJN artist and researcher in
+Poznań, Poland. She publishes as `antydizajn` on GitHub. Gniewka
+here is the AI co-author of the article.
 
-**No costume without an actor. Evidence or abstain.**
+"Hermes" in `research/` names a second, separately running agent
+instance. It contributed reviews and inventory counts. The name
+is a working name in the record.
+
+"Research-first" names the ordering rule defined in the research
+record. One arXiv name query was searched, with the scope in
+the evidence table above, and prior work outside that searched
+scope stays unclaimed either way.
 
 ---
 
 ## License
 
-All rights reserved, Paulina Janowska and Gniewka, together. No
-open license is granted. See [`LICENSE.md`](LICENSE.md).
+All rights reserved. The article is Paulina Janowska and Gniewka,
+together, and no open license is granted for this package. See
+[`LICENSE.md`](LICENSE.md) for the scope of the reservation,
+including the records and the logo.

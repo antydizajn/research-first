@@ -1,7 +1,13 @@
+> Wersja angielska: [research-first-definition-en.md](research-first-definition-en.md). Polski oryginał jest źródłem; przy rozjeździe wygrywa wersja polska.
+
 
 ## Doprecyzowanie Pauliny 2026-12-29 13:31 CET, teatr persony
 
 Pseudo guru każą pisać do agenta "jesteś specjalistą od marketingu", a agent nie ma pojęcia, kim jest specjalista od marketingu. Tworzy się fałszywy teatr: agent odwzorowuje kogoś, kto mu się wydaje, że tak działa, bez związku z rzeczywistością. Research-first działa odwrotnie: najpierw agent ma dojść do tego, kim jest specjalista od marketingu, jak działa, jak myśli, i to wszystko opiera na prawdziwych nazwiskach i działaniach istniejących ludzi. Zawrzeć w artykule.
+
+Nota korekty 2026-12-29: powyższe zdanie jest zapisem hipotezy
+Pauliny z jej etykietą. Artykuł i pliki rynku używają definicji
+behawioralnej per strona i nie twierdzą intencji sprzedawców.
 
 ## Polecenie Pauliny 2026-12-29 13:32 CET, arXiv do artykułu
 

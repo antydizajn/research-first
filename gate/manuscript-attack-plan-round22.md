@@ -1,4 +1,5 @@
 # Attack plan round 22
+Polish version: [manuscript-attack-plan-round22-pl.md](manuscript-attack-plan-round22-pl.md).
 Artefact manuscript.md sha256 edb0c6b1f6e733eab97646b856723fec91878bedbdfd2e11c28d6f80f92018d1
 Frozen 2026-12-29T19:51:30+01:00 Europe/Warsaw
 Canon bramka-redteam 1.2.0 body e7b28fa77af9fd377cf454bf4fb97d6d00e05341180c55491f6e6dfb1b7f6b96

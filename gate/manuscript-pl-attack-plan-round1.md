@@ -1,4 +1,5 @@
 # Attack plan PL round 1
+Polish version: [manuscript-pl-attack-plan-round1-pl.md](manuscript-pl-attack-plan-round1-pl.md).
 Artefact manuscript-pl.md sha256 3cd7d727d8ad4af2571910d6d3701c33f5d390c9dbff9ffa6da75489bfb470e8
 Source manuscript.md sha256 edb0c6b1f6e733eab97646b856723fec91878bedbdfd2e11c28d6f80f92018d1
 Frozen 2026-12-29T19:55:16+01:00 Europe/Warsaw

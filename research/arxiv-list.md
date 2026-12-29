@@ -1,7 +1,9 @@
+> Wersja angielska: [arxiv-list-en.md](arxiv-list-en.md). Polski oryginał jest źródłem; przy rozjeździe wygrywa wersja polska.
+
 # Lista arXiv do artykułu research-first
 
 Data przeszukania: 2026-12-29, arXiv API, surowe metadane Atom, liczby tylko z metadanych i abstraktów API, nie z ekstrakcji PDF.
-Status przeczytania każdej pozycji: abstrakt z API, pełny tekst nieprzeczytany. Claim nośny jest parafrazą abstraktu i tak oznaczony. Cytowanie w artykule wymaga przeczytania pełnego tekstu i zachowania wersji.
+Nota korekty 2026-12-29: status w tej liście jest statusem z chwili selekcji, abstrakt z API, pełny tekst wtedy nieprzeczytany, i tylko do tego czasu wiąże. Późniejszy status lektury zastępuje go w tabeli konspektu research/article-outline.md: tekst główny FULL 26/30, PARTIAL 4/30, luki appendix, supplement, bibliografii i figur policzone osobno w konspekcie. Ta lista jest listą selekcji i mianownika przeszukania, nie bieżącym statusem lektury. Wiersze Status przy pozycjach są zapisem historycznym selekcji. Claim nośny jest parafrazą abstraktu i tak oznaczony. Cytowanie w artykule wymaga zakresu z tabeli konspektu i zachowania wersji.
 
 ## Mianownik przeszukania
 
@@ -20,7 +22,7 @@ Status przeczytania każdej pozycji: abstrakt z API, pełny tekst nieprzeczytany
 
 Razem pobrano 136 rekordów triage z 10 zapytań, relevance ranking, max 15 na zapytanie. Wybrano 30 pozycji, każde id zweryfikowane osobnym lookupiem id_list, 30 na 30 zwróconych, tytuł zgodny. Withdrawn i retracted: 0 z 30 w summary i comment metadanych API. Homonimy: nie przypisano prac osobom poza listą autorów z API, afiliacji i ORCID nie sprawdzano, bo lista nie twierdzi nic o tożsamości poza autorstwem rekordu; przed cytowaniem osoby jako eksperta sprawdzić afiliację i współautorów.
 
-Zapytanie research-first jako fraza dało 104 wyniki, ale triage 15 pierwszych nie zawierało pracy o metodzie research-first w znaczeniu Pauliny; fraza jest w arXiv rozproszona i nie nazywa tej metody. To wynik negatywny w zakresie zapytania, nie dowód braku w całej literaturze.
+Zakres nazwy, nota korekty 2026-12-29: zapytanie o nazwę to 1 zapytanie z 10, all:"research-first", 104 wyniki w API, 15 rekordów w triage, 89 wyników nieobejrzanych. Triage 15 pierwszych nie zawierało pracy o metodzie research-first w znaczeniu Pauliny; fraza jest w arXiv rozproszona i nie nazywa tej metody. To wynik negatywny w zakresie tego jednego zapytania i 15 rekordów, nie dowód braku w całej literaturze. Całe przeszukanie tematyczne to osobny mianownik: 10 zapytań, 136 rekordów triage, 30 wybranych pozycji. Liczb 10 i 136 nie wolno przypisywać zapytaniu o nazwę.
 
 ## Pozycje
 
@@ -130,7 +132,7 @@ Zapytanie research-first jako fraza dało 104 wyniki, ale triage 15 pierwszych n
 
 ### 14. [2612.25399v1] Grounding Beats Evolution: An Ablation Study of Literature-Grounded LLM Agents for Alpha Factor Research
 - Autorzy: Luca Würker
-- Data: opublikowano 2026-09-02, zaktualizowano 2026-09-02, wersja 1, kategorie cs.AI
+- Data: opublikowano 2026-09-02, zaktualizowano 2026-09-02, wersja 1, kategorie cs.AI. Nota korekty 2026-12-29: prefiks identyfikatora 2612 oznacza grudzień 2026, a rekord arXiv podaje v1 złożone 2026-09-02, https://arxiv.org/abs/2612.25399 . Niespójność jest w metadanych źródła, nie w przepisaniu listy, więc obu pól nie poprawiono na zgadywane. Pozycja nie jest cytowana w manuskrypcie. Pozostałe 29 par identyfikator i data sprawdzono mechanicznie przy tej korekcie: 28 zgodnych co do miesiąca, pozycja 6 graniczna, 2026-08-31 przy prefiksie 2609.
 - Wątek: research-first, ugruntowanie w literaturze
 - Claim nośny, abstrakt: Agent ugruntowuje hipotezy w grafie wiedzy z 1723 prac, każdy kandydat jako kod, deterministyczny ewaluator, korekta wielokrotnego testowania, ablacja dziewięciu konfiguracji.
 - Użycie w artykule: Literatura przed generacją hipotez, ablacja jako dowód wkładu.

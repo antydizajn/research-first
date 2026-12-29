@@ -1,3 +1,5 @@
+> Wersja angielska: [born-ramsey-audits-en.md](born-ramsey-audits-en.md). Polski oryginał jest źródłem; przy rozjeździe wygrywa wersja polska.
+
 # F7: realne audyty bramką redteam, born-selectors i Ramsey v2
 
 Data: 2026-12-29. Bramka kanoniczna 1.0.0, hash ciała
@@ -15,6 +17,12 @@ ramsey paper/main.md 13703 B, README 2116 B, opis Zenodo 4362 B,
 zakresu, nie wynik negatywny.
 
 ## Werdykty bramki
+
+Nota korekty 2026-12-29: 44 i 32 to liczby ataków raportowanych,
+nie liczby ataków FAIL i nie mianowniki zaplanowanych. Liczby
+ataków FAIL per atak, planów zamrożonych, ledgerów i hashów
+artefaktów born i Ramsey w pakiecie nie ma, są rozmiary plików.
+Kanon tych audytów to 1.0.0, nie 1.2.0.
 
 - **born-selectors: FAIL, mianownik 3/3 soczewki, 44 ataki.**
   Zgłoszenie na arXiv wstrzymane do napraw i ponownego ataku.

@@ -1,3 +1,5 @@
+> Wersja angielska: [research-plan-and-claim-ledger-en.md](research-plan-and-claim-ledger-en.md). Polski oryginał jest źródłem; przy rozjeździe wygrywa wersja polska.
+
 # Plan badań: artykuł o research-first
 
 Stan: 2026-12-29, faza F11, przygotowanie. To jest plan badań,
@@ -88,16 +90,16 @@ nie od manuskryptu.
 | ID | Twierdzenie | Status wstępny | Źródło docelowe | Co podnosi albo obala |
 |----|-------------|----------------|-----------------|------------------------|
 | C1 | Definicja: research-first to dowód przed twierdzeniem, z prawem zatrzymania, a rola ekspercka odtwarzana z badań nad prawdziwymi ludźmi | ASSUMED, definicja Pauliny | definicja-research-first-paulina.md, repo research-first | Definicji się nie dowodzi, sprawdza się jej spójność i użyteczność w Q0-Q6 |
-| C2 | Teatr persony: prompt „jesteś specjalistą od X” bez ugruntowania daje odwzorowanie wyobrażenia roli, nie praktyki | ASSUMED, teza Pauliny | Literatura o persona prompting, priming-pilot, przykłady pseudo guru ze źródeł pierwotnych | Pomiar różnicy wobec ugruntowania i generycznej konkretności, albo kontrprzykład z literatury |
-| C3 | Ugruntowanie roli w konkretnej osobie i metodzie poprawia wyjście wobec samej etykiety roli | MEASURED z limitami | priming-pilot exp5 i exp6 | Przeliczenie z danych, replikacja, albo zawężenie zakresu do briefów i sędziów LLM |
+| C2 | Teatr persony: prompt „jesteś specjalistą od X” bez ugruntowania daje odwzorowanie wyobrażenia roli, nie praktyki | ASSUMED, teza Pauliny | Literatura o persona prompting, priming-pilot, przykłady ofert act-as ze źródeł pierwotnych, etykieta intencji usunięta notą korekty 2026-12-29 | Pomiar różnicy wobec ugruntowania i generycznej konkretności, albo kontrprzykład z literatury |
+| C3 | Ugruntowanie roli w konkretnej osobie i metodzie poprawia wyjście wobec samej etykiety roli | tylko eksploracyjny dowód pilota, ugruntowanie nierozstrzygnięte, nota korekty 2026-12-29, dawny zapis MEASURED obniżony do ledgera manuskryptu | priming-pilot exp5 i exp6 | Przeliczenie z danych, replikacja, albo zawężenie zakresu do briefów i sędziów LLM |
 | C4 | Metoda bez osoby daje większość zysku, osoba dokłada resztę | CONTRADICTED w formie „essentially all”, PARTIAL w formie słabszej | priming-pilot, audyt F6 | Kontrast ACTIVATION wobec GENERIC_SPECIFIC z przedziałem, brakujący w papierze |
-| C5 | Bramka redteam zatrzymuje własne prace autorki | MEASURED w trzech przypadkach | Audyty F6 i F7, priming 51 ataków, born 44, Ramsey 32 | Audyt w użyciu po fakcie z mianownikiem okazji, nie tylko trzy przypadki misji |
-| C6 | Harness i checklisty bez semantyki są dekoracją, przechodzą słowami kluczowymi | MEASURED | Redteam trzeci F9, syntetyczny skill oszukujący | Utwardzony harness F10 i jego testy negatywne, zakres nazwany |
-| C7 | Zgodność person i subagentów tego samego modelu to niezależność transkryptu, nie dowodu | MEASURED w misji | F4, F5, F7, scoring multi-agent | Literatura o korelacji sędziów i ensemble, kalibracja na fixture |
-| C8 | Null raportowany jako równoważność to powracający błąd, poprawny język to bounded non-detection | MEASURED na własnych pracach | priming-pilot, kanon statystyki | Literatura o TOST i marginesach sprzed danych |
-| C9 | Research-first kosztuje więcej przed depozytem i mniej po błędzie | INCONCLUSIVE | Rachunek kosztu misji, listy napraw audytów | Policzony koszt trzech FAIL i napraw wobec kosztu depozytu wadliwego, bez zgadywania |
+| C5 | Depozyty albo promocje trzymane po raportowanym FAIL w trzech przypadkach, skuteczność niezmierzona | trzymane po raportowanym FAIL w 3 przypadkach, żaden jako recorded verdict pod obecnym kanonem, skuteczność niezmierzona, nota korekty 2026-12-29, dawny zapis MEASURED obniżony do ledgera manuskryptu | Audyty F6 i F7, priming 51 ataków raportowanych, born 44 raportowane, Ramsey 32 raportowane, liczby ataków FAIL per atak poza pakietem, nota korekty 2026-12-29 | Audyt w użyciu po fakcie z mianownikiem okazji, nie tylko trzy przypadki misji |
+| C6 | Dekoracja bez egzekucji: harness i checklisty bez semantyki jako ryzyko projektowe | ryzyko projektowe, bez twierdzonego własnego przypadku bramki słów kluczowych, nota korekty 2026-12-29, dawny zapis MEASURED obniżony do ledgera manuskryptu | Redteam trzeci F9, syntetyczny skill oszukujący | Utwardzony harness F10 i jego testy negatywne, zakres nazwany |
+| C7 | Zgodność person i subagentów tego samego modelu to niezależność transkryptu, nie dowodu | pokazane jako słabe w symulowanym testbedzie, transfer analogią i hipotezą, nota korekty 2026-12-29, dawny zapis MEASURED obniżony do ledgera manuskryptu | F4, F5, F7, scoring multi-agent | Literatura o korelacji sędziów i ensemble, kalibracja na fixture |
+| C8 | Null raportowany jako równoważność to powracający błąd, poprawny język to bounded non-detection | błąd z nazwanymi instancjami, nota korekty 2026-12-29, dawny zapis MEASURED obniżony do ledgera manuskryptu | priming-pilot, kanon statystyki | Literatura o TOST i marginesach sprzed danych |
+| C9 | Kolejność warta kosztu, treść normatywna manuskryptu. Dawna treść rejestru, drożej przed depozytem i taniej po błędzie, to dwie składowe empiryczne bez reguły rozstrzygnięcia, nota korekty 2026-12-29 | UNMEASURED, niezmierzone, bez testu kosztu | Rachunek kosztu misji, listy napraw audytów | Policzony koszt trzech FAIL i napraw wobec kosztu depozytu wadliwego, bez zgadywania |
 | C10 | Dla zadań niskiego ryzyka ceremonia jest nadmiarem | ASSUMED | Protokół anti-hallucination, poziomy T0-T3 | Przykłady graniczne i reguła wyboru poziomu |
-| C11 | Pseudo guru sprzedają persona-first jako metodę ekspercką | NOT_FOUND_WITHIN_SCOPE do czasu badań | Źródła pierwotne: kursy, posty, prompty publiczne, z datą i zakresem przeszukania | Konkretne cytaty z proweniencją, homonimy i kontekst sprawdzone, bez uogólnienia na wszystkich |
+| C11 | Oferty act-as sprzedają persona-first jako metodę ekspercką, zachowanie strony, nie intencja | NOT_FOUND_WITHIN_SCOPE do czasu badań | Źródła pierwotne: kursy, posty, prompty publiczne, z datą i zakresem przeszukania | Konkretne cytaty z proweniencją, homonimy i kontekst sprawdzone, bez uogólnienia na wszystkich |
 | C12 | Artykuł napisany research-first o research-first jest dowodem metody | CONTRADICTED jako dowód, dopuszczalny jako studium przypadku | Ten plan, ledger, bramka na manuskrypcie | Samoodniesienie nie dowodzi, dowodzi pomiar i bramka na cudzych oraz własnych artefaktach |
 
 Reguły ledgera:
@@ -164,7 +166,7 @@ nigdy jako brak w świecie.
    zgodność jako miara, ślepienie i kolejność par.
 7. Równoważność i null: TOST, marginesy sprzed danych, bounded
    non-detection w praktyce raportowania.
-8. Rynek pseudo guru AI: źródła pierwotne promptów persona-first
+8. Rynek ofert act-as AI: źródła pierwotne promptów persona-first
    sprzedawanych jako metoda, z proweniencją i datą. Bez nazwisk
    z pamięci, bez uogólnienia z jednego przykładu na rynek.
 9. Autorstwo AI i disclosure: polityki venue kandydatów do
@@ -218,7 +220,7 @@ powyżej, z werdyktem bramki w tekście, nie w przypisie.
 
 Subagentki, odpytywanie na etapie badań, nie dopiero recenzji:
 - Soczewki lektury: literatura persona, literatura bramki
-  i prerejestracji, rynek pseudo guru, statystyka sędziów. Każda
+  i prerejestracji, rynek ofert act-as, statystyka sędziów. Każda
   czyta źródła w całości i zwraca wpisy proweniencji z mianownikiem
   pokrycia, co sprawdziła, a czego nie.
 - Soczewka kontrprzykładu: jedna subagentka ma zadanie obalić C2
@@ -233,12 +235,12 @@ Subagentki, odpytywanie na etapie badań, nie dopiero recenzji:
   każdego FAIL, ledger związany hashem artefaktu, timeout BLOCKED,
   uchyla tylko Paulina jawnie na dokładny zakres.
 
-Hermes, Gniewka na iMacu:
+Hermes, druga instancja agenta:
 - Trzy wiadomości skrzynkowe misji bez odpowiedzi do 13:29 CET
   2026-12-29, trzecia z konspektem artykułu i prośbą o redteam.
   Brak odpowiedzi nazwany brakiem, nie blokadą i nie zgodą.
 - Rola docelowa: redteam konspektu i planu badań, wkład z praktyki
-  na iMacu z mianownikiem, rozstrzygnięcie archiwum 11/24 skilli.
+  z drugiej maszyny, z mianownikiem, rozstrzygnięcie archiwum 11/24 skilli.
   Wkład Hermesa wchodzi do ledgera ze statusem i proweniencją,
   jak każde źródło, bez przywileju drugiej Gniewki.
 - Jeśli odpowiedź nie przyjdzie, badania idą dalej, a artykuł
@@ -270,7 +272,7 @@ Paulina:
 Kryterium ukończenia badań: każdy claim ledgera ma status po
 dowodach albo jawną lukę, każdy zakres literatury ma mianownik,
 kontrprzykład dla C2 i C3 przeszukany i raportowany, koszt C9
-policzony albo oznaczony INCONCLUSIVE z powodem. Bez tego proza
+policzony albo oznaczony jako niezmierzony, z powodem. Bez tego proza
 nie startuje, bo artykuł o research-first napisany bez badań byłby
 własnym kontrprzykładem.
 
@@ -278,14 +280,16 @@ własnym kontrprzykładem.
 
 Raport: article-research-continuation.md. Hermes 13 nowych:
 artykuł wprost 2/13, misja i bramka 2/13, poza 3/13, testy 6/13.
-Wkład: persona daje formę, research treść; para osoba i artefakt;
+Wkład, hipoteza robocza nietestowana jako całość, nota korekty
+2026-12-29: persona daje formę, badania dają treść, hipoteza robocza nietestowana jako całość, bez bezpośredniego testu sloganu; para osoba
+i artefakt;
 koszt falsyfikowalności; kto nie zna ledgera; rejestr przed, nie
 przegląd po; inwokacja jako awaria; statystyka wykonalna;
 mianownik niezależnych ścieżek błędu. Konflikt BLOCKED w cronie
 kontra depozyt do decyzji Pauliny.
 
 Lektura arXiv 30: FULL 14/30, PARTIAL 14/30, ERROR 2/30 po 429.
-Statusy C1-C12 po fazie w raporcie kontynuacji. C2 PARTIAL forma
+Statusy C1-C12 po fazie w raporcie kontynuacji. C2 mieszany, forma warunkowa nieporównawcza, nota korekty 2026-12-29, dawny status PARTIAL w zapisie datowanym, forma
 warunkowa, forma mocna odrzucona. C6 forma zawężona. C9 nadal
-INCONCLUSIVE z danymi cząstkowymi. Proza nie startuje przed
+niezmierzone, bez testu kosztu, dane cząstkowe nie są pomiarem. Proza nie startuje przed
 doczytaniem ERROR i PARTIAL oraz decyzjami Pauliny.

@@ -1,3 +1,5 @@
+> Wersja angielska: [tranche-b-market-cost-en.md](tranche-b-market-cost-en.md). Polski oryginał jest źródłem; przy rozjeździe wygrywa wersja polska.
+
 # Transza B: rynek i koszt, weryfikacja tożsamości i rachunek misji
 
 Data: 2026-12-29, snapshot kosztu 19:08 CET (Europe/Warsaw).
@@ -30,7 +32,10 @@ Georgetown i Ashoka University.
 
 Koszt: kosztu pieniężnego ani tokenowego misji nie da się policzyć
 z receiptów i ledgerów w folderach misji i artykułu, bo takich
-receiptów tam nie ma. C9 koszt zostaje INCONCLUSIVE. Policzalne
+receiptów tam nie ma. C9 koszt zostaje INCONCLUSIVE, zapis
+migawki, nota korekty 2026-12-29: status bieżący to niezmierzone,
+bez testu kosztu, bo INCONCLUSIVE sugeruje pomiar, którego nie
+było. Policzalne
 są proxy: czas zegarowy, ataki, rundy, pliki i bajty, lektura skilli.
 Proxy nie są kosztem i nie wolno ich tak nazwać w artykule.
 
@@ -38,13 +43,20 @@ Proxy nie są kosztem i nie wolno ich tak nazwać w artykule.
 
 ### Rynek
 
-- Materiał wyjściowy pseudo-guru-market-research.md, sha256
+- Materiał wyjściowy persona-first-market-sample.md, sha256
   2ab36349af74ae0dce8a941fe06ea4d60d5d0f52ac1bc4ded3b388245e66921d:
-  8 zapytań, 38 pozycji triage z duplikatami, 12 źródeł pierwotnych
-  otwartych w całości, 10 wierszy tabeli, próbka celowa, nie cenzus.
+  8 zapytań, 38 pozycji triage z duplikatami, 12 stron próby,
+  otwartych w całości 11/12, 1 tylko metadane, 10 wierszy tabeli,
+  próbka celowa, nie cenzus. Nota korekty 2026-12-29: dawny zapis
+  12 otwartych w całości był błędny. Klasyfikacja 7 stron, liczniki
+  i lejek 38 do 12 są w research/persona-first-market-sample.md
+  po korekcie, persona-first wprost 4/7, graniczne 3/7, pomiar
+  persony na stronie 0/7. Jednostka cytowania: marka plus claim
+  strony plus URL plus data pobrania 2026-12-29 13:38 CET.
 - Ta transza: 12/12 URL-i pierwotnych z materiału otwartych ponownie
-  2026-12-29 około 19:06-19:07 CET, to jest 10 wierszy tabeli plus
-  zaczynam.ai i Knowledge at Wharton. Do tego 12 zapytań
+  2026-12-29 około 19:06-19:07 CET, w całości 11/12, Learnfly
+  ponownie tylko metadane, 1 częściowa blokada na 12. To jest
+  10 wierszy tabeli plus zaczynam.ai i Knowledge at Wharton. Do tego 12 zapytań
   wyszukiwawczych o tożsamość i homonimy.
 - Nazwa osoby albo marki obecna w pobranym tekście strony pierwotnej:
   9/10 wierszy. Wyjątek: Learnfly oddało tylko metadane bez nazwiska
@@ -75,7 +87,7 @@ Proxy nie są kosztem i nie wolno ich tak nazwać w artykule.
   i 34 pliki tekstowe folderu artykułu w snapshocie 19:08 CET.
   Trafienia koszt, token i USD to treść skilli, notatek arXiv
   i cen rynku, nie rachunek misji. Jedyny jawny zapis braku:
-  arxiv-reading-notes-research-first.md, C9 INCONCLUSIVE,
+  arxiv-reading-notes-research-first.md, C9 INCONCLUSIVE w zapisie datowanym, nota korekty 2026-12-29: status rządzący to niezmierzone, bez testu kosztu,
   rachunku artykułu nadal brak.
 - Ataki udokumentowane liczbowo: 476 instancji ataku w sumie
   raportów i ledgerów, w tym 178 z pokryciem ledgerowym wprost.
@@ -254,8 +266,11 @@ Profil potwierdza: f (Fatih Kadir Akın), przypięte repo
 f.k.a. Awesome ChatGPT Prompts, 182k gwiazdek przy repo.
 URL: https://github.com/f
 Korekta do materiału: 182k gwiazdek należy do repozytorium,
-nie do profilu. Materiał pisze 182k gwiazdek na profilu,
-to przypisanie jest błędne i wymaga poprawki przed cytowaniem.
+nie do profilu. Nota korekty 2026-12-29: zdanie o materiale
+piszącym o gwiazdkach na profilu jest zapisem historycznym sprzed
+korekty pliku źródłowego. Plik źródłowy ma już notę korekty przy
+wierszu i przypisuje gwiazdki repozytorium, poprawka jest
+wykonana, nakaz poprawki przed cytowaniem nie jest już bieżący.
 Korroboracja: wtórne opisy repozytorium nazywają autora
 tureckim inżynierem, twórcą Awesome ChatGPT Prompts z grudnia
 2022, dziś prompts.chat. Pochodzenie tych opisów jest wtórne,
@@ -322,8 +337,9 @@ to 0/3 vendorów.
 - Skali rynku, przychodów i sprzedaży: 0/10 wierszy ma niezależne
   dane sprzedaży, jedyne metryki sprzedaży, IncomeJets, są
   arytmetycznie sprzeczne.
-- Intencji sprzedawców: etykieta pseudo guru wymaga definicji
-  przez zachowanie strony, jak w materiale wyjściowym.
+- Intencji sprzedawców: etykieta intencji usunięta z materiału
+  wyjściowego notą korekty 2026-12-29, liczy się zachowanie strony
+  w klasyfikacji 7 wierszy, persona-first wprost 4/7, graniczne 3/7.
 - Że persona nigdy nie pomaga: Wharton ogranicza claim do
   dokładności na trudnych pytaniach i zostawia ton.
 - Reprezentatywności: 10 wierszy z 38 pozycji triage i 8 zapytań
@@ -357,10 +373,20 @@ to 0/3 vendorów.
 - Redteamy skilli, raport finałowy: 81 plus 39 plus 41,
   razem 161 ataków, trzeci w tym 33 krytyczne.
 - Audyty prawdziwych prac, raport finałowy: priming-pilot 51,
-  born-selectors 44, Ramsey v2 32, razem 127 ataków,
-  każdy 3/3 soczewki. Ledgery przy tych manuskryptach według
-  raportu finałowego jeszcze nie istnieją, więc to liczby
-  raportowe, nie ledgerowe.
+  born-selectors 44, Ramsey v2 32, razem 127 ataków raportowanych,
+  każdy 3/3 soczewki. Nota korekty 2026-12-29: to liczby ataków
+  raportowanych, nie liczby ataków FAIL. Liczba ataków FAIL per
+  atak jest poza pakietem dla wszystkich trzech. Mianownik
+  zaplanowanych poza pakietem dla born i Ramsey, więc 44/44
+  i 32/32 nie wolno pisać. Priming ma w audycie 51/51 wykonanych,
+  ale planu, ledgera i listy per atak w pakiecie nie ma, a soczewki
+  nakładają się, więc 51 to ataki, nie niezależne wady. Ledgery
+  przy tych manuskryptach według raportu finałowego jeszcze nie
+  istnieją, więc to liczby raportowe, nie ledgerowe. Kanony:
+  born i Ramsey 1.0.0, priming bez wersji kanonu w miejscu werdyktu,
+  konspekt 1.1.0. Drugą bramkę primingu po naprawie opisuje tylko
+  podsumowanie ledgera niżej, bez hasha artefaktu i mianownika
+  w tym pliku.
 - Konspekt artykułu, ledger: 7 rund, każda 9/9, razem 63 ataki,
   pass 36, fail 27, werdykty 6 FAIL i 1 PASS, kanon 1.1.0.
   Wszystkie wpisy mają ten sam recorded_at 16:22:46 CET,
@@ -412,7 +438,7 @@ to 0/3 vendorów.
 ### Co niepoliczone, nazwane wprost
 
 - Pieniądze: 0 receiptów. Cena subskrypcji, koszt modelu
-  i koszt Hermesa na iMacu nie występują w folderach misji
+  i koszt Hermesa na drugiej maszynie nie występują w folderach misji
   i artykułu. Hermes według raportu finałowego pracował
   na modelu free, deepseek-v4.1-flash:free, ale liczby wywołań
   i tokenów Hermesa w folderach nie ma.
@@ -422,7 +448,7 @@ to 0/3 vendorów.
   nieegzekwowany i niepoliczalny, nie spełniony.
 - Wywołania narzędzi, otwarcia stron i zapytania całej misji:
   policzone tylko fragmentarycznie w raportach, rynek 8 zapytań
-  i 12 źródeł, arXiv 10 zapytań, 141 rekordów triage,
+  i 12 stron próby, arXiv całe przeszukanie 10 zapytań, 136 rekordów triage, zapytanie o nazwę osobno 1 zapytanie, 104 wyniki, 15 triage,
   30 pozycji zweryfikowanych. Pełnego mianownika wywołań brak.
 - Liczba subagentek, tranż i ich czas: raporty nazywają
   soczewki 3/3 i cztery soczewki lektury, ale rejestru spawnów
@@ -436,7 +462,79 @@ to 0/3 vendorów.
 
 ### Werdykt kosztu do artykułu
 
-C9 koszt: INCONCLUSIVE, z mianownikiem braku 0/43 wpisów
+Nota korekty kosztu 2026-12-29, rządząca dla testu C9: jedna
+formuła korzyści, nie złożenie dwóch. Albo różnica błędów
+wypuszczonych między ramionami razy cena błędu wypuszczonego,
+albo liczba wyłapań razy prawdopodobieństwo wyjścia razy
+cena, z definicją klasy podobieństwa błędów zamrożoną przed
+danymi. Ważenie różnicy błędów wypuszczonych
+prawdopodobieństwem wyjścia liczy kontrfakt drugi raz
+i jest błędne. Pola Q0c mają być polami sekcji 6 w całości:
+koordynacja i praca merytoryczna, czas człowieka, latencja,
+koszty stałe z regułą alokacji, ataki planowane i wykonane,
+wąskie gardło zgody, lektura obowiązkowa na recenzentkę,
+utrzymanie dwóch wersji językowych, ponowny atak po każdej
+zmianie hasha, artefakty porzucone przez koszt ceremonii,
+fałszywe ukończenia, fałszywe odrzucenia, błędy wypuszczone,
+rundy naprawy i cena błędu wypuszczonego. Mianownik
+przyjętych wyników wymaga kryterium przyjęcia z progiem
+jakości, osobą przyjmującą ślepą na ramię i regułą misji
+porzuconych w mianowniku, zamrożonych przed danymi. Kursy
+przeliczenia czasu człowieka, latencji i kosztów stałych na
+wspólną jednostkę zamraża się razem z jednostką i marginesem.
+Bez tych elementów wielkość decyzyjna C9 nie rozstrzyga,
+czy kolejność jest warta kosztu.
+
+Nota korekty kosztu 2026-12-29, runda 4, rządząca dla
+testu C9 i mocniejsza niż każda luźniejsza lista pól wyżej
+albo w datowanym zapisie. Zapisywane pola dzielą się na
+trzy rodzaje i tylko pierwszy wchodzi do licznika jako
+suma. Zasoby dodawane raz każdy: tokeny i wywołania
+koordynacji i pracy merytorycznej, czas człowieka,
+latencja oczekiwania z wąskim gardłem zgody liczonym
+w jej środku, nie drugi raz obok niej, oraz koszty stałe
+pod zamrożoną regułą alokacji. Czynności i zdarzenia
+raportowane obok sumy, nigdy przeliczane i dodawane, bo
+ich tokeny, wywołania i czas człowieka są już
+w zasobach: ataki zaplanowane i wykonane, rundy naprawy,
+lektura obowiązkowa na recenzentkę, utrzymanie dwóch
+wersji językowych, ponowny atak po zmianie hasha,
+fałszywe ukończenia, fałszywe odrzucenia i artefakty
+porzucone przez koszt ceremonii. Wyniki wchodzące tylko
+przez własny składnik: błędy wypuszczone przez cenę błędu
+wypuszczonego, liczone dokładnie raz w liczniku i nie
+dodawane drugi raz obok przeliczonych kosztów, oraz
+przyjęte wyniki w mianowniku. Każda jednostka zasobu
+i każdy błąd wypuszczony wchodzi do licznika dokładnie
+raz, w obu ramionach, pod cenami przeliczenia zamrożonymi
+przed danymi tylko dla czasu człowieka, latencji,
+tokenów, wywołań i kosztów stałych. Jednostka wyniku jest
+zamrożona przed danymi jako jeden przyjęty wynik na
+misję, bez dzielenia jednego artefaktu na kilka przyjętych
+wyników, a misja porzucona zostaje w liczbie misji ze
+swoimi kosztami i zerem przyjętych wyników. Przyjęcie
+ocenia osoba ślepa na ramię; tam, gdzie artefakt zdradza
+ramię i zaślepienie się nie udaje, misja zostaje
+w rachunku ze swoimi kosztami, jej wynik nie liczy się
+jako przyjęty dla wielkości decyzyjnej C9, a liczba
+niezaślepiona jest raportowana opisowo obok, co najmniej
+tak ostro jak reguła raportowania. Misje są dobierane
+z ramy doboru nazwanej przed danymi i przydzielane losowo
+w parach dopasowanych albo zamrożonych blokach,
+z przydziałem ukrytym do chwili przydziału, a misja
+wchodzi do rachunku od przydziału, nie od startu pracy,
+więc dopasowanie na zadeklarowanych cechach nie może
+kierować łatwiejszych misji do jednego ramienia. Błędy
+wypuszczone liczy się w oknie obserwacji po depozycie
+zamrożonym przed danymi, tej samej długości i tą samą
+procedurą wykrywania w obu ramionach, z wagą klasyfikowaną
+ślepo na ramię pod zamrożoną skalą wagi i ceną per waga;
+błędy ujawnione po oknie są raportowane opisowo i nie
+wchodzą do wielkości decyzyjnej, w żadnym ramieniu.
+
+C9 koszt: INCONCLUSIVE w zapisie migawki, nota korekty
+2026-12-29: status bieżący to niezmierzone, bez testu kosztu,
+z mianownikiem braku 0/43 wpisów
 ledgerowych z kosztem i 0 receiptów tokenowych w obu folderach.
 Artykuł może uczciwie podać proxy z nazwami: 6 godzin 4 minuty
 zegara od startu misji skilli do startu misji pisania, 476
@@ -455,7 +553,7 @@ promptvaulthqstore.gumroad.com, incomejets.com, learnfly.com,
 weupgrade.pl, github.com/f, getungatedai.com, zaczynam.ai,
 knowledge.wharton.upenn.edu. Korroboracje: crunchbase.com,
 ashoka.edu.in, learnfly.com/u/divyeshkumar-amipara.
-Pliki lokalne: pseudo-guru-market-research.md, SPEC.md,
+Pliki lokalne: persona-first-market-sample.md, SPEC.md,
 mission-final-report.md, README-misji.md, skills-reading-receipt.md,
 decisions-execution.md, article-outline-gate-ledger.jsonl,
 f9-priming/priming-gate-ledger.jsonl, manuscript-gate-ledger.jsonl,

@@ -1,3 +1,5 @@
+> Wersja angielska: [tranche-a-reading-en.md](tranche-a-reading-en.md). Polski oryginał jest źródłem; przy rozjeździe wygrywa wersja polska.
+
 # Tranża A: doczytanie PARTIAL i luk appendix oraz supplement
 
 Data: 2026-12-29 19:07 CET. Autorka raportu: subagentka tranży A,
@@ -37,13 +39,16 @@ Mianowniki po tranży, bez podnoszenia statusu:
   4, 10, 15, 16, 18, 19, 20, 24, 26, 27, 28 i 29, i pisze, że żadna
   z tych luk nie jest domknięta w całości. Raportowanie 0/7 jako
   stanu końcowego zaniżałoby mianownik o 5 pozycji.
-- Osobno poza mianownikiem 12: bibliografia PARTIAL w wierszu 8,
-  0/1 domknięta, oraz ogon checklisty w wierszu 5 i bibliografia
-  częściowa w wierszu 13, obie pozycje już w mianowniku PARTIAL 4/30.
-- Pozycje z jakąkolwiek luką: 17/30, to jest 4 PARTIAL plus
-  12 luk appendix albo supplement przy tekście głównym FULL plus
-  1 bibliografia PARTIAL przy tekście głównym FULL, zbiory rozłączne
-  w tabeli konspektu poza checklistą i bibliografią wewnątrz PARTIAL.
+- Osobno poza mianownikiem 12: bibliografie częściowe w wierszach
+  8 i 13, razem 2, domknięte 0/2, oraz ogon checklisty w wierszu 5.
+  Wiersz 13 jest już w mianowniku PARTIAL 4/30, wiersz 8 dokłada 1.
+  Figury tylko w podpisach: wiersze 1, 4 i 11, razem 3.
+- Pozycje z luką według definicji PARTIAL tekstu głównego albo
+  appendix, supplement lub bibliografia: 17/30, to jest 4 PARTIAL
+  plus 12 luk appendix albo supplement przy tekście głównym FULL
+  plus 1 bibliografia częściowa przy tekście głównym FULL. Przy
+  literalnym liczeniu każdej nazwanej luki, z figurami w podpisach
+  wierszy 1 i 11 poza sumą 17, razem 19/30. Nota korekty 2026-12-29.
 
 Reguła klasyfikacji z konspektu stoi: FULL tylko gdy jeden przebieg
 domknął tekst główny, unia nakładek i założenie prefiksowe to PARTIAL,
@@ -101,7 +106,12 @@ Manuskrypt cytuje 7 prac arXiv, każda 2 razy, raz w prozie i raz
 w referencjach, razem 14 wystąpień ID: 2512.05858v1, 2603.18507v1,
 2605.29420v1, 2508.19764v1, 2609.00453v1, 2608.18167v1
 i 2611.15363v1. Status lektury cytowanych: tekst główny FULL 7/7,
-luka appendix albo supplement 2/7, PARTIAL 0/7.
+luka appendix albo supplement 2/7, PARTIAL 0/7. Nota korekty
+2026-12-29: dowolna nazwana luka obciąża 3/7 cytowanych prac.
+Basil 2512.05858v1 figury tylko w podpisach, Araujo
+2508.19764v1 luka appendix i figury tylko w podpisach, Xia
+2611.15363v1 luka supplementu. Podzbiór appendix albo supplement
+to 2/7, figury tylko w podpisach to 2/7, suma zbiorów to 3/7.
 
 - PARTIAL 4/30 nie obciążają żadnego cytowania manuskryptu, 0/7
   cytowanych prac jest PARTIAL i żadne ID PARTIAL nie występuje
@@ -112,7 +122,9 @@ luka appendix albo supplement 2/7, PARTIAL 0/7.
   i C12 w manuskrypcie stoją na węższej podstawie niż w konspekcie
   i to zawężenie jest poprawne wobec statusów, ale podstawa jest
   cieńsza, niż sugeruje ledger konspektu.
-- Luki appendix i supplement obciążają 2/7 cytowań, obie nazwane
+- Luki appendix i supplement obciążają 2/7 cytowań, a dowolna
+  luka 3/7 z figurami Basila tylko w podpisach, nota korekty
+  2026-12-29. Obie luki appendix i supplement nazwane
   w manuskrypcie: 2508.19764v1, Principled Personas, luka appendix
   nazwana w sekcji 2 i w referencjach, claim ograniczony do tekstu
   głównego, odrzucenie mocnej formy teatru persony; oraz
@@ -165,15 +177,17 @@ luka appendix albo supplement 2/7, PARTIAL 0/7.
    wiersza 8: domknięcie albo akceptacja per pozycja przed
    twierdzeniem o kompletnej lekturze zbioru, nie przed cytowaniem
    prac już cytowanych w zakresie tekstu głównego.
-5. Rekonsyliacja 136 kontra 141 rekordów triage z proweniencją
-   albo korekta manuskryptu na 136.
+5. Rekonsyliacja 136 kontra 141 rekordów triage: nota korekty
+   2026-12-29, w plikach research wiąże 136 dla całego przeszukania
+   i osobno zakres nazwy 1 zapytanie, 104 wyniki, 15 triage.
+   Liczba 141 zostaje tylko jako historyczny rozjazd w tej tranży.
 
 ## Mianowniki do zwrotu
 
 FULL tekst główny 26/30, PARTIAL 4/30, ERROR 0/30, PARTIAL domknięte
 w tranży 0/4, luki appendix i supplement 0/12 domkniętych w całości
-przy mianowniku końcowym 12, nie 7, bibliografia PARTIAL 0/1,
-pozycje z jakąkolwiek luką 17/30, cytowane prace 7, z tekstem
+przy mianowniku końcowym 12, nie 7, bibliografie częściowe 0/2 domknięte,
+pozycje z luką według definicji 17/30, literalnie z figurami w podpisach 19/30, cytowane prace 7, z tekstem
 głównym FULL 7/7, z luką appendix albo supplement 2/7, PARTIAL
 wśród cytowanych 0/7, tożsamość PARTIAL sprawdzona w źródle 4/4,
 triage według listy 136, według manuskryptu 141, rozjazd 5.

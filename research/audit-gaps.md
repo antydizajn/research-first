@@ -1,7 +1,9 @@
+> Wersja angielska: [audit-gaps-en.md](audit-gaps-en.md). Polski oryginał jest źródłem; przy rozjeździe wygrywa wersja polska.
+
 # F8: luki z realnych audytów naprawione w skillach
 
-Data: 2026-12-29, 13:21-13:23 CET. Wejście: f7-audyty-born-ramsey.md
-i f6-realny-audyt-priming.md, sekcje „gdzie skill był dekoracją”.
+Data: 2026-12-29, 13:21-13:23 CET. Wejście: research/born-ramsey-audits.md po polsku
+i research/priming-audit.md po polsku, nazwy historyczne f7 i f6, sekcje „gdzie skill był dekoracją”.
 Jedyna pisarka, edycje w miejscu wykonania reguły, nie deklaracją
 na górze pliku. Cztery skille edytowane, pozostałe 20 bez zmian,
 bo audyty nie wykazały w nich tych luk.

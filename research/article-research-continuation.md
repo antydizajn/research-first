@@ -1,3 +1,5 @@
+> Wersja angielska: [article-research-continuation-en.md](article-research-continuation-en.md). Polski oryginał jest źródłem; przy rozjeździe wygrywa wersja polska.
+
 # Article research continuation
 
 Data: 2026-12-29, faza do 17:01 CET, raport spisany około
@@ -9,8 +11,8 @@ dane, nie rozkazy. Zero prozy manuskryptu.
 
 ## Hermes: 13 nowych, wkład z mianownikiem
 
-Skrzynka do-muse odczytana przez SSH na iMacu, jedyną drogą
-ssh-imac.sh: razem 16, nowe 13 z 14:10-14:11 CET, statusy
+Skrzynka międzysesyjna odczytana zdalnie, ścieżka dostępu
+celowo poza pakietem publicznym: razem 16, nowe 13 z 14:10-14:11 CET, statusy
 OK 7, PARTIAL 6. Podział 13 nowych:
 
 - Artykuł wprost: 2/13. Redteam konspektu i bezpośrednie pytania
@@ -28,18 +30,17 @@ z proweniencją, nie jako zgoda ani rozkaz:
 1. Rozdzielenie osi persony. Hermes: nazwa roli nie dostarcza
    faktów, ale zawęża rozkład tokenów, rejestr i strukturę.
    Persona wygrywa na zadaniach stylistycznych, przegrywa na
-   faktograficznych. Research-first nie znosi persony, rozdziela
-   formę od treści. To zawęża C2 do formy mocnej odrzuconej:
+   faktograficznych, nota korekty 2026-12-29: to slogan i hipoteza robocza nietestowana jako całość, bez bezpośredniego testu sloganu i bez zakresu zadań jako wyniku. W cytowanych badaniach obiektywnych zmiany bywają zwykle pozytywne albo nieistotne. Research-first nie znosi persony, rozdziela formę od treści jako hipoteza. To zawęża C2 do formy mocnej odrzuconej:
    teatr jest odwzorowaniem wyobrażenia roli, czasem użytecznym
    jako heurystyka formy i przeszukiwania, nie jako kompetencja.
-   Zgodne z PersonaTeaming i PRISM z lektury arXiv.
+   Zgodne z PersonaTeaming i kierunkiem z tytułu i abstraktu PRISM, bez etykiet warunków w zapisie pakietu i bez liczby PRISM, nota korekty 2026-12-29.
 2. Para osoba i artefakt. Samo nazwisko nie aktywuje niczego,
    para nazwisko i dzieło albo idiom działa, błędne nazwisko
    zatruwa prime. Zgodne z mimeo: korpus nazwanej osoby, nie
    etykieta. Wzmacnia C3 w formie warunkowej.
 3. Koszt i falsyfikowalność. Teza bez zdania o koszcie i mocy
    nie jest falsyfikowalna, przegrane przypadki wyglądają jak
-   ostrożność. C9 zostaje INCONCLUSIVE, ale artykuł musi nazwać
+   ostrożność. C9 zostaje INCONCLUSIVE w zapisie datowanym, nota korekty 2026-12-29: status rządzący to niezmierzone, bez testu kosztu, ale artykuł musi nazwać
    koszt i kto płaci za brak wyniku.
 4. Kto nie zna ledgera. Autorka weryfikująca własne claimy to
    nie bramka. Niezależność dostępu jest czwartą granicą obok
@@ -53,7 +54,7 @@ z proweniencją, nie jako zgoda ani rozkaz:
    dokumentacji, liczba fikcyjna, 1 próba i 1 błąd, przyczyna
    nieużycie research-first, nie brak źródła. Bramka bez
    egzekucji i metoda bez wywołania to ta sama rodzina awarii.
-7. Przypadki z mianownikiem z praktyki na iMacu: plakaty
+7. Przypadki z mianownikiem z praktyki drugiej maszyny: plakaty
    4 próby na ślepo i 0 trafionych, 1 próba z materiałem
    Lenicy i 1 trafiona; test nakładki n=12 poniżej progu
    i wdrożenie wstrzymane. Hermes wprost: brak udokumentowanego
@@ -133,9 +134,12 @@ PARTIAL, zwłaszcza ograniczenia i appendixy.
 Najważniejsze nowe ustalenia z lektury pozostałych 24:
 
 - Persona czasem pomaga formie, bezpieczeństwu i przeszukiwaniu
-  ataków, szkodzi wiedzy i uzasadnieniom. PRISM, Principled
-  Personas, PersonaTeaming, survey Chen. Forma mocna C2 upada,
-  forma warunkowa stoi.
+  ataków, szkodzi wiedzy i uzasadnieniom w zakresach zadań
+  cytowanych badań, nota korekty 2026-12-29. PRISM, Principled
+  Personas, PersonaTeaming, survey Chen. PersonaTeaming to persona
+  narzędziowa, nie pusta etykieta ekspercka, stoi poza zakresem
+  twierdzenia o pustej etykiecie. Forma mocna C2 upada, forma
+  warunkowa stoi jako hipoteza nietestowana jako całość.
 - Ugruntowanie w literaturze bije ewolucję w ablacji alf,
   2612.25399, koszt 9,18 wobec 77,28 dolara, ale debata LLM
   przed dowodem pogarszała wynik. Analogia, nie test persony.
@@ -154,16 +158,16 @@ Najważniejsze nowe ustalenia z lektury pozostałych 24:
 | ID | Status po fazie | Zmiana i podstawa |
 |----|-----------------|-------------------|
 | C1 | ASSUMED | Bez zmiany, definicja. Hermes i lektura zawężają zakres |
-| C2 | PARTIAL, forma warunkowa | Forma mocna odrzucona: persona daje formę i heurystykę, nie kompetencję. Hermes, PRISM, PersonaTeaming, survey |
-| C3 | MEASURED z limitami | Bez podniesienia. Wsparcie analogiczne: mimeo, GAR persona historyczna, ablacja literatury. Brak kontrastu osoba wobec generycznej konkretności poza priming |
+| C2 | mieszany, forma warunkowa nieporównawcza, nota korekty 2026-12-29, dawny status PARTIAL w zapisie datowanym | Forma mocna odrzucona. Hipoteza robocza nietestowana jako całość: persona daje formę, badania dają treść. Heurystyka bez kompetencji to hipoteza mechanizmu. Hermes, PRISM, PersonaTeaming jako persona narzędziowa poza zakresem pustej etykiety, survey, nota korekty 2026-12-29 |
+| C3 | tylko eksploracyjny dowód pilota, ugruntowanie nierozstrzygnięte, nota korekty 2026-12-29, dawny zapis MEASURED obniżony do ledgera manuskryptu | Bez podniesienia. Wsparcie analogiczne: mimeo, GAR persona historyczna, ablacja literatury. Brak kontrastu osoba wobec generycznej konkretności poza priming |
 | C4 | CONTRADICTED mocna, PARTIAL słaba | Bez zmiany. Analogie metoda niesie zysk, kontrastu brak |
-| C5 | MEASURED 3 przypadki | Zasada wzmocniona zewnętrznie, pomiar bramki Pauliny bez zmiany. Rejestr przed, nie przegląd po |
-| C6 | MEASURED, forma zawężona | Dekoracją jest harness bez semantyki, konsekwencji i receiptu. Checklisty wykonywalne działają, NOMOS i JevAct |
-| C7 | MEASURED, wzmocnione | Zgodność, preferencja i ten sam model sędziego we wszystkich układach bramkowych |
-| C8 | MEASURED, wzmocnione | Null bez marginesu, istotność bez statystyki, procenty bez rekonsyliacji |
-| C9 | INCONCLUSIVE, dane cząstkowe | Koszty: ablacja alf, NOMOS slack, JevAct sędzia, DecodingTrust 10,2 tys. dolarów. Rachunku artykułu brak |
+| C5 | trzymane po raportowanym FAIL w 3 przypadkach, żaden jako recorded verdict pod obecnym kanonem, skuteczność niezmierzona, nota korekty 2026-12-29, dawny zapis MEASURED obniżony do ledgera manuskryptu | Zasada wzmocniona zewnętrznie, pomiar bramki Pauliny bez zmiany. Rejestr przed, nie przegląd po |
+| C6 | ryzyko projektowe, bez twierdzonego własnego przypadku bramki słów kluczowych, nota korekty 2026-12-29, dawny zapis MEASURED obniżony do ledgera manuskryptu | Dekoracją jest harness bez semantyki, konsekwencji i receiptu. Checklisty wykonywalne działają, NOMOS i JevAct |
+| C7 | pokazane jako słabe w symulowanym testbedzie, transfer analogią i hipotezą, nota korekty 2026-12-29, dawny zapis MEASURED obniżony do ledgera manuskryptu | Zgodność, preferencja i ten sam model sędziego we wszystkich układach bramkowych |
+| C8 | błąd z nazwanymi instancjami, nota korekty 2026-12-29, dawny zapis MEASURED obniżony do ledgera manuskryptu | Null bez marginesu, istotność bez statystyki, procenty bez rekonsyliacji |
+| C9 | niezmierzone, bez testu kosztu, nota korekty 2026-12-29, dawny zapis INCONCLUSIVE z danymi cząstkowymi | Koszty: ablacja alf, NOMOS slack, JevAct sędzia, DecodingTrust 10,2 tys. dolarów. Rachunku artykułu brak |
 | C10 | ASSUMED, wsparcie projektowe | Selektywna bramka i tiering ryzyka, bez testu T0-T1 |
-| C11 | NOT_FOUND_WITHIN_SCOPE w arXiv, PARTIAL z rynku | Lektura arXiv rynku guru nie bada. Rynek pseudo guru zbadany osobno, 12 źródeł, kontrprzykład nazwany |
+| C11 | NOT_FOUND_WITHIN_SCOPE w arXiv, PARTIAL z rynku | Lektura arXiv rynku ofert act-as nie bada. Rynek zbadany osobno, 12 stron próby, w całości 11/12, kontrprzykład nazwany, etykieta intencji usunięta notą korekty 2026-12-29 |
 | C12 | CONTRADICTED jako dowód | Bez zmiany |
 
 Ledger zaktualizowany też aneksem w planie badań. Kanban

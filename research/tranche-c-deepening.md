@@ -1,6 +1,8 @@
+> Wersja angielska: [tranche-c-deepening-en.md](tranche-c-deepening-en.md). Polski oryginał jest źródłem; przy rozjeździe wygrywa wersja polska.
+
 # Tranża C: patch-propozycja pogłębienia manuskryptu
 
-Manuskrypt: manuscript.md, sha256
+Manuskrypt: paper/manuscript.md, wersja angielska, historyczny sha256 z chwili tranży,
 15e7c525eb38382c6bac6a74cee4865f211bf947c82fbd4551dde574c6f33287,
 przeczytany w całości, 411 linii. Manuskryptu nie edytowano, jedyną
 pisarką jest koordynatorka. To jest propozycja patcha, nie patch
@@ -35,7 +37,7 @@ Insert EN: "The cited literature is seven preprints read whole in
 main text, with appendix and supplement gaps named per work; none
 carries demonstrated peer review in the material read."
 
-Claimy: C2 partial, C11 partial, bez zmiany. Ryzyko: abstrakt już
+Claimy: C2 mieszany, forma warunkowa nieporównawcza, nota korekty 2026-12-29, dawny zapis partial, C11 partial, bez zmiany. Ryzyko: abstrakt już
 jest długi. Wariant minimalny: zamienić "Three gated artefacts" na
 "Seven cited preprints read whole in main text and three gated
 artefacts", bez nowego zdania.
@@ -56,7 +58,7 @@ And a check can exist without stopping anything. Research-first
 claims to address the third directly, the first by grounding, and
 the second only by refusing to count form as content."
 
-Claimy: C1 assumed, C2 partial, C6 measured in narrowed form, bez
+Claimy: C1 assumed, C2 mieszany, forma warunkowa nieporównawcza, nota korekty 2026-12-29, dawny zapis partial, C6 measured in narrowed form, bez
 zmiany. Ryzyko: powtórka sekcji 2 i 5. Obrona: jedno zdanie na awarię,
 mapa czytania, nie dowód.
 
@@ -79,7 +81,7 @@ conclusion, in scope, is that "for difficult factual questions of
 the kind captured by GPQA Diamond and MMLU-Pro, assigning an expert
 persona is not a reliable way to improve accuracy"."
 
-Claimy: C2 partial, forma mocna odrzucona, bez zmiany. Cytat 25 słów
+Claimy: C2 mieszany, forma warunkowa nieporównawcza, nota korekty 2026-12-29, dawny zapis partial, forma mocna odrzucona, bez zmiany. Cytat 25 słów
 z Discussion and Conclusion pracy przeczytanej, zakres w zdaniu.
 Ryzyko: nazwy modeli starzeją się szybko. Obrona: to mianownik
 wyjątku, nie ranking modeli, i tak ma zostać oznaczone.
@@ -195,7 +197,7 @@ arXiv:2608.18167v1, read whole, and 22 percent false rejections for
 the independent gate in Xia, arXiv:2611.15363v1, main text read
 whole, are prices of parts, not of the ordering."
 
-Claimy: C9 inconclusive, C10 assumed with design support, bez
+Claimy: C9 niezmierzone, bez testu kosztu, nota korekty 2026-12-29, dawny zapis inconclusive, C10 assumed with design support, bez
 zmiany. Ryzyko: szablon pól to ceremonia na papierze. Obrona: pola
 są falsyfikatorem C9 z sekcji 1, nie raportem z wdrożenia.
 
@@ -231,12 +233,12 @@ jest tezą artykułu. Statusy przepisane bez zmiany, kolumna zmiany
 tylko z falsyfikatorów już nazwanych w sekcjach 1, 3, 4 i 6.
 
 Wiersze, statusy obecne zachowane: C1 assumed as definition;
-C2 partial conditional, strong form rejected; C3 measured with
+C2 mieszany, forma warunkowa nieporównawcza, nota korekty 2026-12-29, dawny zapis partial conditional, forma mocna odrzucona; C3 measured with
 limits in pilot, cited as pilot not result; C4 pointed against in
 strong form, partial in weak form; C5 measured in three cases, not
 effectiveness; C6 measured in narrowed form; C7 measured in
 simulated testbed, analogy; C8 measured in cited preprints;
-C9 inconclusive; C10 assumed with design support; C11 partial from
+C9 niezmierzone, bez testu kosztu, nota korekty 2026-12-29, dawny zapis inconclusive; C10 assumed with design support; C11 partial from
 purposive sample; C12 contradicted as proof, admissible as case
 study. Kolumna "what would change it" przykładowo: C3, authoritative
 experiment 6 data version, fresh briefs, judge outside generator
@@ -287,6 +289,6 @@ w zdaniu propozycji. Qiu i Gill arXiv:2608.18167v1 cytowani liczbą
 kosztu z manuskryptu i notatek, bez cytatu słownego. PRISM
 arXiv:2603.18507v1 i Principled Personas arXiv:2508.19764v1 bez
 nowych cytatów w tej tranży, bo notatki lektury w ręku tej tranży
-nie niosą ich dokładnych spanów, a cytat z pamięci byłby dokładnie
+nie niosą ich dokładnych spanów ani etykiet warunków PRISM, etykiety są nieobecne w zapisie pakietu, nie nieuzgodnione w notatkach, kierunek PRISM tylko z tytułu i abstraktu, bez liczby, nota korekty 2026-12-29, a cytat z pamięci byłby dokładnie
 awarią, którą artykuł opisuje. Manuskrypt nietknięty, hash do
 weryfikacji po zapisie tego pliku.

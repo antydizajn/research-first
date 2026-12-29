@@ -1,7 +1,9 @@
+> Wersja angielska: [priming-audit-en.md](priming-audit-en.md). Polski oryginał jest źródłem; przy rozjeździe wygrywa wersja polska.
+
 # F6: realny audyt priming-pilot przed depozytem
 
 Data: 2026-12-29. Artefakt: PAPER.md z GitHub antydizajn/priming-pilot,
-pobrany konektorem GitHub w tej sesji, 24752 B, SHA pliku
+pobrany konektorem GitHub w tej sesji, 24752 B, SHA-1 pliku, 40 znaków szesnastkowych,
 91d9be373444e8d1e3cc0317c712a3df40cf3fa4. Zgodny co do bajta
 z notatkami notatki-priming.md z tego samego dnia. Nie przeliczano
 statystyki z danych surowych, audyt dotyczy manuskryptu i zgodności
@@ -12,6 +14,13 @@ dokumentów pakietu według notatek.
 **FAIL. Depozyt wstrzymany** do naprawy ataków blokujących i ponownego
 ataku na poprawioną wersję. Bramkę uchylić może tylko Paulina, jawnie,
 na nazwany zakres.
+
+Nota korekty 2026-12-29: 51 to liczba ataków raportowanych
+w tym audycie, nie liczba ataków FAIL. Liczby ataków FAIL per atak
+w pakiecie nie ma. Planu zamrożonego, ledgera i listy 51 ataków
+z cytowanym dowodem w pakiecie nie ma. Wersji kanonu w miejscu
+werdyktu ten raport nie nazywa. Drugiej bramki po naprawie ten
+raport nie dokumentuje hashem ani mianownikiem.
 
 Mianownik bramki: 3/3 subagentki redteam wykonane, 51/51 ataków
 wykonanych (statystyka 22, identyfikacja i pomiar 11, depozyt

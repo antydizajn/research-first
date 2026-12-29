@@ -1,3 +1,5 @@
+> Wersja angielska: [arxiv-reading-notes-en.md](arxiv-reading-notes-en.md). Polski oryginał jest źródłem; przy rozjeździe wygrywa wersja polska.
+
 # arXiv reading notes: research-first article
 
 Data lektury: 2026-12-29. Sześć najmocniejszych pozycji z listy
@@ -12,6 +14,10 @@ Pokrycie lektury, mianownik nazwany wprost:
   971 linii ekstrakcji; wykresy tylko podpisy, nie wartości.
 - 2609.00453v1: 4216/4216 linii HTML łącznie, recenzentka
   2861 linii plus koordynatorka reszta do końca, Appendix G-O.
+  Nota korekty 2026-12-29: to podział rozłączny dwóch osób, nie
+  jeden przebieg i nie unia nakładek. Status FULL w konspekcie
+  trzyma się nazwanej reguły podziału rozłącznego bez nakładki
+  i bez założenia prefiksowego.
 - 2611.16694v1: 2153/2674 linii, brak głównie checklisty
   NeurIPS i końcówek tabel; status PARTIAL.
 - 2605.29420v1: 623/623 linii.
@@ -214,16 +220,18 @@ Bramka Gniewki z mianownikiem jest epistemicznie mocniejsza.
 | ID | Status przed | Status po lekturze 6 prac | Podstawa |
 |----|--------------|---------------------------|----------|
 | C1 definicja | ASSUMED | ASSUMED, bez zmiany | Definicji się nie dowodzi lekturą |
-| C2 teatr persony | ASSUMED | PARTIAL, wsparcie kierunkowe | 2512.05858 etykieta bez zysku, 2605.29420 pozór głębi, 2611.16694 prestiż etykiety; brak pomiaru stereotypu wobec praktyki wprost |
-| C3 ugruntowanie poprawia wobec etykiety | MEASURED z limitami | MEASURED z limitami, wsparcie zewnętrzne częściowe | mimeo korpus ogranicza wymyślanie stanowisk, ale retrieval odzyskuje większość, transfer nierozstrzygnięty |
+Nota proweniencji PRISM 2026-12-29: PRISM arXiv:2603.18507v1 nie ma wpisu w tych notatkach lektury przed tą notą. Liczby MMLU stoją w konspekcie bez etykiet warunków. Etykiety warunków są nieobecne w konspekcie i w tych notatkach, nie są zapisane jako nieuzgodnione w notatkach. Kierunek, alignment rośnie i trafność spada, cytować tylko na poziomie tytułu i abstraktu źródła, bez liczby i bez atrybucji do warunku, do czasu powrotu do źródła z modelem, zbiorem i warunkiem przy każdej liczbie. Slogan persona daje formę, badania dają treść jest hipotezą roboczą nietestowaną jako całość, bez bezpośredniego testu sloganu.
+
+| C2 teatr persony | ASSUMED | mieszany, forma warunkowa nieporównawcza, nota korekty 2026-12-29, dawny zapis PARTIAL, wsparcie kierunkowe | 2512.05858 etykieta bez zysku, 2605.29420 pozór głębi, 2611.16694 prestiż etykiety; brak pomiaru stereotypu wobec praktyki wprost |
+| C3 ugruntowanie poprawia wobec etykiety | tylko eksploracyjny dowód pilota, ugruntowanie nierozstrzygnięte, nota korekty 2026-12-29, dawny zapis MEASURED obniżony do ledgera manuskryptu | tylko eksploracyjny dowód pilota, ugruntowanie nierozstrzygnięte, nota korekty 2026-12-29, dawny zapis MEASURED obniżony do ledgera manuskryptu, wsparcie zewnętrzne częściowe | mimeo korpus ogranicza wymyślanie stanowisk, ale retrieval odzyskuje większość, transfer nierozstrzygnięty |
 | C4 metoda większość zysku | CONTRADICTED i PARTIAL | bez zmiany | Żadna z 6 prac nie testuje kontrastu ACTIVATION wobec GENERIC_SPECIFIC |
-| C5 bramka zatrzymuje własne prace | MEASURED 3 przypadki | MEASURED 3 przypadki, analogia zewnętrzna | 2611.15363 niezależność dowodu, 2608.18167 false consensus; żaden nie mierzy bramki Pauliny |
-| C6 harness dekoracja | MEASURED | MEASURED, wzmocnione | mimeo checklista samooceny, AR false consensus, Xia zgoda bez niezależności |
-| C7 zgodność to nie dowód | MEASURED | MEASURED, wzmocnione | mimeo sędziowie niestabilni, AR jeden model ról, Xia wspólny skażony dowód |
-| C8 null jako równoważność błąd | MEASURED | MEASURED, wzmocnione | 2512.05858 null bez marginesu, 2605.29420 p_adj 1,0, mimeo TOST przy suficie nazwany uczciwie |
-| C9 koszt | INCONCLUSIVE | INCONCLUSIVE, dane cząstkowe | AR 4,5x tokenów, Xia 22 procent false rejections, mimeo koszt sędziowania; rachunku artykułu nadal brak |
+| C5 trzymane po raportowanym FAIL | trzymane po raportowanym FAIL w 3 przypadkach, żaden jako recorded verdict pod obecnym kanonem, skuteczność niezmierzona, nota korekty 2026-12-29, dawny zapis MEASURED obniżony do ledgera manuskryptu | trzymane po raportowanym FAIL w 3 przypadkach, żaden jako recorded verdict pod obecnym kanonem, skuteczność niezmierzona, nota korekty 2026-12-29, dawny zapis MEASURED obniżony do ledgera manuskryptu, analogia zewnętrzna | 2611.15363 niezależność dowodu, 2608.18167 false consensus; żaden nie mierzy bramki Pauliny |
+| C6 dekoracja bez egzekucji | ryzyko projektowe, bez twierdzonego własnego przypadku bramki słów kluczowych, nota korekty 2026-12-29, dawny zapis MEASURED obniżony do ledgera manuskryptu | ryzyko projektowe, bez twierdzonego własnego przypadku bramki słów kluczowych, nota korekty 2026-12-29, dawny zapis MEASURED obniżony do ledgera manuskryptu | mimeo checklista samooceny, AR false consensus, Xia zgoda bez niezależności |
+| C7 zgodność to nie dowód | pokazane jako słabe w symulowanym testbedzie, transfer analogią i hipotezą, nota korekty 2026-12-29, dawny zapis MEASURED obniżony do ledgera manuskryptu | pokazane jako słabe w symulowanym testbedzie, transfer analogią i hipotezą, nota korekty 2026-12-29, dawny zapis MEASURED obniżony do ledgera manuskryptu | mimeo sędziowie niestabilni, AR jeden model ról, Xia wspólny skażony dowód |
+| C8 null jako równoważność błąd | błąd z nazwanymi instancjami, nota korekty 2026-12-29, dawny zapis MEASURED obniżony do ledgera manuskryptu | błąd z nazwanymi instancjami, nota korekty 2026-12-29, dawny zapis MEASURED obniżony do ledgera manuskryptu | 2512.05858 null bez marginesu, 2605.29420 p_adj 1,0, mimeo TOST przy suficie nazwany uczciwie |
+| C9 koszt | niezmierzone, bez testu kosztu, nota korekty 2026-12-29 | dawny zapis INCONCLUSIVE, dane cząstkowe | AR 4,5x tokenów, Xia 22 procent false rejections, mimeo koszt sędziowania; rachunku artykułu nadal brak |
 | C10 ceremonia nadmiarem T0-T1 | ASSUMED | ASSUMED | Lektura nie testuje poziomów ryzyka |
-| C11 pseudo guru sprzedają persona-first | NOT_FOUND_WITHIN_SCOPE | NOT_FOUND_WITHIN_SCOPE | Żadna praca nie bada rynku guru, luka stoi |
+| C11 oferty act-as sprzedają persona-first, etykieta intencji usunięta notą korekty 2026-12-29 | NOT_FOUND_WITHIN_SCOPE | NOT_FOUND_WITHIN_SCOPE | Żadna praca nie bada rynku ofert act-as, luka stoi |
 | C12 samoodniesienie nie dowodzi | CONTRADICTED jako dowód | bez zmiany | Lektura tego nie zmienia |
 
 Wniosek dla artykułu: literatura wspiera teatr persony jako
