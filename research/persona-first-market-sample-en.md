@@ -109,16 +109,16 @@ The Learnfly metadata row is outside the denominator.
 | Uday Chandra, IncomeJets | boundary, role in the R-T-C-O framework | no as a persona effectiveness claim | no | no | no, metrics arithmetically contradictory |
 | WeUpgrade, Poland 2024 | boundary, syntax example | no as a persona effectiveness claim | no | no | editing reservation, separate from an outcome disclaimer |
 
-Counters, each with denominator 7: persona-first outright 4/7,
+Counters in the first classification, each with denominator 7: persona-first outright 4/7,
 boundary 3/7, expert claim without a persona measurement 5/7,
 persona outcome measurement shown on the page 0/7, costume with
 an invented track record 1/7, prompt volume as the offer unit
 2/7, outcome disclaimer on the same page 2/7, independent sales
-data 0/7. The C11 counter is 4/7 outright with 3/7 boundary,
+data 0/7. The C11 counter in the first classification is 4/7 outright with 3/7 boundary,
 not 7/7. The narrow existence claim for persona-first offers
-counts 4/7 outright. The 5/7 figure is paid in the
+counts 3/7 outright undisputed. The 5/7 figure is paid in the
 classification, including one boundary row, Mejba, and is
-not a substitute for the persona-first outright counter. A second independent classifier is absent, 0 of 1: classifier agreement unmeasured, no agreement denominator, so the 4/7 to 3/7 split is the result of this reported classification. Funnel records preserved: 0 of 3, the 8 query texts, the 38-record list after deduplication and per-record criteria were not kept, cherry-picking undecidable from the package.
+not a substitute for the persona-first outright counter. Correction note 2026-12-30: a second classification gave persona-first outright 3/7 and boundary 4/7, agreement 6/7, disagreement 1/7 on the Jonathan Miksis row, outright in the first classification and boundary in the second. That classification was made after seeing the first result, so blind measurement stands at 0 of 1 and agreement 6/7 is not blind. The exact 4/7 to 3/7 split was not reproduced, the outright counter is 3/7 to 4/7 by classifier, and 3/7 outright rows are undisputed. Funnel records preserved: 0 of 3, the 8 query texts, the 38-record list after deduplication and per-record criteria were not kept, cherry-picking undecidable from the package.
 
 ## Observations from the sample, n at each, correction note 2026-12-29
 
@@ -130,7 +130,7 @@ Vault sells turning the model into an expert and Coggno sells role
 reliability, both rows persona-first outright, 2/3 of the subset.
 Mejba sells personas for every domain, a boundary row, 1/3 of the
 subset. The 3/7 subset is not the classification counter, the
-persona-first outright counter is 4/7 with 3/7 boundary. None of
+persona-first outright counter is 3/7 to 4/7 by classifier, boundary 4/7 to 3/7. None of
 these three pages shows a persona measurement, and in the whole
 classification a measurement is shown by 0/7.
 3. Number of prompts instead of evidence, n=2/7. 1000 and 2717 prompts on pages opened in full. The 2500 number from the metadata row is removed from the observation. Volume is the offer unit in these 2 rows, independent sales data is held by 0/7. None of the 7 classified pages opened in full reports a trial denominator, a control without persona or an interval, 0/7.

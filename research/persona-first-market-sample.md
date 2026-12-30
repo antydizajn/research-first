@@ -106,16 +106,16 @@ albo przykładu składni. Wiersz metadanych Learnfly poza mianownikiem.
 | Uday Chandra, IncomeJets | graniczna, rola w frameworku R-T-C-O | nie jako claim skuteczności persony | nie | nie | nie, metryki sprzeczne arytmetycznie |
 | WeUpgrade, Polska 2024 | graniczna, przykład składni | nie jako claim skuteczności persony | nie | nie | zastrzeżenie o redakcji, osobno od disclaimera wyniku |
 
-Liczniki, każdy z mianownikiem 7: persona-first wprost 4/7,
+Liczniki w pierwszej klasyfikacji, każdy z mianownikiem 7: persona-first wprost 4/7,
 graniczne 3/7, claim eksperta bez pomiaru persony 5/7, pomiar
 wyniku persony pokazany na stronie 0/7, kostium z wymyślonym
 dorobkiem 1/7, wolumen promptów jako jednostka oferty 2/7,
 disclaimer wyniku na tej samej stronie 2/7, niezależne dane
-sprzedaży 0/7. Licznik C11 to 4/7 wprost przy 3/7 granicznych,
+sprzedaży 0/7. Licznik C11 w pierwszej klasyfikacji to 4/7 wprost przy 3/7 granicznych,
 nie 7/7. Wąskie twierdzenie istnienia ofert persona-first
-liczy 4/7 wprost. Liczba 5/7 to płatne w klasyfikacji,
+liczy 3/7 wprost bezspornie. Liczba 5/7 to płatne w klasyfikacji,
 w tym jedna graniczna, Mejba, i nie jest zamiennikiem
-licznika persona-first wprost. Drugiego niezależnego klasyfikatora brak, 0 z 1: zgodność klasyfikatorów niezmierzona, mianownika zgodności brak, więc podział 4/7 do 3/7 jest wynikiem tej raportowanej klasyfikacji. Lejek: zapisów 0 z 3, treści 8 zapytań, listy 38 rekordów po deduplikacji i kryteriów per rekord nie zachowano, cherry-picking nierozstrzygalny z pakietu.
+licznika persona-first wprost. Nota korekty 2026-12-30: druga klasyfikacja dała persona-first wprost 3/7 i graniczne 4/7, zgodność 6/7, rozjazd 1/7 na wierszu Jonathana Miksisa, wprost w pierwszej klasyfikacji i graniczny w drugiej. Klasyfikacja ta powstała po zobaczeniu pierwszego wyniku, więc ślepy pomiar stoi na 0 z 1, a zgodność 6/7 nie jest ślepa. Dokładny podział 4/7 do 3/7 nie został odtworzony, licznik wprost to od 3/7 do 4/7 zależnie od klasyfikatora, a 3/7 wierszy wprost jest bezspornych. Lejek: zapisów 0 z 3, treści 8 zapytań, listy 38 rekordów po deduplikacji i kryteriów per rekord nie zachowano, cherry-picking nierozstrzygalny z pakietu.
 
 ## Obserwacje z próby, n przy każdej, nota korekty 2026-12-29
 
@@ -127,8 +127,8 @@ dziedzin. Vault sprzedaje zamianę modelu w eksperta i Coggno
 sprzedaje niezawodność roli, oba wiersze persona-first wprost,
 2/3 podzbioru. Mejba sprzedaje persony dla każdej dziedziny,
 wiersz graniczny, 1/3 podzbioru. Podzbiór 3/7 nie jest licznikiem
-klasyfikacji, licznik persona-first wprost to 4/7 przy 3/7
-granicznych. Żadna z tych trzech stron nie pokazuje pomiaru
+klasyfikacji, licznik persona-first wprost to od 3/7 do 4/7 zależnie od
+klasyfikatora, graniczne od 4/7 do 3/7. Żadna z tych trzech stron nie pokazuje pomiaru
 persony, a w całej klasyfikacji pomiar pokazuje 0/7.
 3. Liczba promptów zamiast dowodu, n=2/7. 1000 i 2717 promptów na stronach otwartych w całości. Liczba 2500 z wiersza metadanych usunięta z obserwacji. Wolumen jest jednostką oferty w tych 2 wierszach, danych sprzedaży niezależnych ma 0/7. Żadna z 7 klasyfikowanych stron otwartych w całości nie raportuje mianownika prób, kontroli bez persony ani przedziału, 0/7.
 4. Disclaimer obok nagłówka, obserwacja n=2/7. Vault i AI Hustle Guy mają na tej samej stronie zastrzeżenia, które osłabiają claim nagłówkowy. Wyjaśnienia zgodne z danymi: wymóg platformy, porada prawna, uczciwość sprzedawcy, mechanizm wprowadzania w błąd. Materiał nie rozstrzyga między nimi i nie dowodzi intencji ani oszustwa.

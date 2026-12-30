@@ -51,9 +51,9 @@ Proxy nie są kosztem i nie wolno ich tak nazwać w artykule.
   próbka celowa, nie cenzus. Nota korekty 2026-12-29: dawny zapis
   12 otwartych w całości był błędny. Klasyfikacja 7 stron, liczniki
   i lejek 38 do 12 są w research/persona-first-market-sample.md
-  po korekcie, persona-first wprost 4/7, graniczne 3/7, pomiar
-  persony na stronie 0/7. Jednostka cytowania: marka plus claim strony plus URL plus data pobrania 2026-12-29 13:38 CET. Łańcuch hashów tego pliku: 2ab36349 wyżej to wersja sprzed not korekty 2026-12-29, mierzona przez tę transzę; d5d5d93f8696f13a84fac470361f68bc080798eb28ce532071e8f3e7c46e42e9 to wersja w manifeście 1b081106; bieżąca wersja po nocie o braku drugiego klasyfikatora 2026-12-30 ma sha256 428e4567ebe4ff3620e55106da543277407a6936943e34ceb3e9ec10fdf4848e i ten hash stoi w bieżącym manifeście pakietu.
-  Drugiego niezależnego klasyfikatora brak, 0 z 1, zgodność niezmierzona.
+  po korekcie, persona-first wprost 4/7 w pierwszej klasyfikacji, graniczne 3/7, pomiar
+  persony na stronie 0/7. Jednostka cytowania: marka plus claim strony plus URL plus data pobrania 2026-12-29 13:38 CET. Łańcuch hashów tego pliku: 2ab36349 wyżej to wersja sprzed not korekty 2026-12-29, mierzona przez tę transzę; d5d5d93f8696f13a84fac470361f68bc080798eb28ce532071e8f3e7c46e42e9 to wersja w manifeście 1b081106; 428e4567ebe4ff3620e55106da543277407a6936943e34ceb3e9ec10fdf4848e to wersja po nocie o braku drugiego klasyfikatora 2026-12-30; bieżąca wersja po nocie o drugiej klasyfikacji 2026-12-30 ma sha256 c9c148107b949d1d539896a9403b7ffd1d8665eb9cebaea1deafb67001d40405 i ten hash stoi w bieżącym manifeście pakietu.
+  Nota korekty 2026-12-30: druga klasyfikacja dała wprost 3/7 i graniczne 4/7, zgodność 6/7 nieślepa, rozjazd 1/7, ślepy pomiar 0 z 1, dokładny podział 4/7 do 3/7 nieodtworzony.
 - Ta transza: 12/12 URL-i pierwotnych z materiału otwartych ponownie
   2026-12-29 około 19:06-19:07 CET, w całości 11/12, Learnfly
   ponownie tylko metadane, 1 częściowa blokada na 12. To jest
@@ -340,7 +340,7 @@ to 0/3 vendorów.
   arytmetycznie sprzeczne.
 - Intencji sprzedawców: etykieta intencji usunięta z materiału
   wyjściowego notą korekty 2026-12-29, liczy się zachowanie strony
-  w klasyfikacji 7 wierszy, persona-first wprost 4/7, graniczne 3/7.
+  w klasyfikacji 7 wierszy, persona-first wprost od 3/7 do 4/7 zależnie od klasyfikatora, graniczne od 4/7 do 3/7.
 - Że persona nigdy nie pomaga: Wharton ogranicza claim do
   dokładności na trudnych pytaniach i zostawia ton.
 - Reprezentatywności: 10 wierszy z 38 pozycji triage i 8 zapytań

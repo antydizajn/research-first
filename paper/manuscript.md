@@ -265,9 +265,9 @@ borderline cases cover 3 of 7. An expert claim with no persona
 measurement shown occurs on 5 of 7 pages. A persona outcome
 measurement shown on the page occurs on 0 of 7. Three funnel records are missing. They are the 8 query texts plus the
 38-record list with its deduplicated count. Per-record inclusion and
-exclusion criteria are missing too. Cherry-picking is undecidable from the package alone. A second independent classifier stands at 0 of 1. Agreement awaits measurement. The 4 of 7 split is the classification in the record, awaiting validation. Counting the counterexample course
-as an eighth offer page would give persona-first outright 4 of 8,
-borderline 3 of 8, with counterexample at 1 of 8, so the denominator of 7
+exclusion criteria are missing too. Cherry-picking is undecidable from the package alone. A second classification on 2026-12-30 gave 3 of 7 outright and 4 of 7 borderline, agreement 6 of 7, disagreement 1 of 7 on one pack offer row. That classification was made after seeing the first result, so blind measurement stands at 0 of 1 and the 6 of 7 agreement is not blind. The exact 4 of 7 split was not reproduced. The outright count is classifier dependent, 3 of 7 to 4 of 7. Counting the counterexample course
+as an eighth offer page would give persona-first outright 3 of 8 to 4 of 8,
+borderline 4 of 8 to 3 of 8, with counterexample at 1 of 8, so the denominator of 7
 depends on that exclusion.
 
 No seller is named in this article, because naming would require
@@ -279,9 +279,9 @@ the same name belongs to a different, real academic. Brand and page
 claim, with the URL, therefore form the citation unit. The retrieval date belongs to that unit. The
 sample record with its URLs sits in the research files named in
 Appendix A. The narrow claim is that persona-first offers exist in
-this sample. Four of the 7 pages classified whole are persona-first
-outright. Five of 7 are paid offers in the classification, including
-one borderline case. Existence claim rests on the 4 outright
+this sample. Three of the 7 pages classified whole are persona-first
+outright in both classifications, and a fourth page is disputed between them. Five of 7 are paid offers in the classification, including
+one borderline case. Existence claim rests on the 3 undisputed outright
 pages. Paid count of 5 stands separate. Sample gives no denominator
 for whether the offers work. It says nothing about seller intent.
 
@@ -757,8 +757,8 @@ Claim ledger, status at writing on 2026-12-29:
 - C10, proportionality levels: assumed, with design rationale stated
   and no falsifier yet for any level.
 - C11, persona-first offers exist: reported under the stated
-  classification rule as 4 of 7 classified pages outright in a
-  purposive sample, with the name claim bounded by the arXiv search
+  classification rule as 3 of 7 to 4 of 7 classified pages outright in a
+  purposive sample, second classification non-blind, with the name claim bounded by the arXiv search
   in section 7.
 - C12, self-reference as evidence: refused as proof, with this
   article admissible as a case study only.
@@ -788,7 +788,7 @@ words without the mechanism, or a hardened check is shown to catch
 that case. C7 is bounded by matched false-rejection results in its
 own testbed. C8 is settled only by equivalence margins fixed before
 data. C9 belongs to open question Q0c, and C10 levels stay assumed,
-with no way to lose claimed for them. C11 would weaken if the 4 of 7
+with no way to lose claimed for them. C11 would weaken if the 3 undisputed of 7
 outright persona-first pages were reclassified as persona-first in
 name alone. Frequency would need a census, and effectiveness its own
 test. C12 stays a case study until independent validation exists.

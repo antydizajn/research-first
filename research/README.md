@@ -32,8 +32,8 @@ direct test of the slogan itself. Where a record below reads
 stronger than that, read it with that qualifier attached.
 The cost of the ordering is unmeasured and no cost test has been run.
 Older dated records that describe the cost question differently are
-snapshots from before that correction. The market narrow claim counts 4/7
-persona-first outright among 7 classified pages, 5/7 is
+snapshots from before that correction. The market narrow claim counts 3/7 undisputed
+persona-first outright among 7 classified pages, 3/7 to 4/7 by classifier, 5/7 is
 paid in the classification including one boundary row.
 PRISM condition labels are absent from the outline and the
 reading notes, not recorded as unreconciled in the notes,
@@ -101,8 +101,8 @@ samego sloganu. Tam, gdzie zapis poniżej czyta się mocniej,
 czytaj go z tym kwalifikatorem.
 Koszt kolejności jest niezmierzony i żaden test kosztu nie został
 wykonany. Starsze datowane zapisy, które opisują pytanie o koszt
-inaczej, są migawkami sprzed tej korekty. Wąskie twierdzenie rynku liczy 4/7
-persona-first wprost wśród 7 stron sklasyfikowanych, 5/7
+inaczej, są migawkami sprzed tej korekty. Wąskie twierdzenie rynku liczy 3/7 bezspornie
+persona-first wprost wśród 7 stron sklasyfikowanych, od 3/7 do 4/7 zależnie od klasyfikatora, 5/7
 to płatne w klasyfikacji, w tym jedna graniczna. Etykiety
 warunków PRISM są nieobecne w konspekcie i notatkach
 lektury, nie zapisane jako nieuzgodnione w notatkach,

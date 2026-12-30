@@ -52,9 +52,9 @@ Proxies are not cost and must not be called that in the article.
   the former record of 12 opened in full was wrong. The
   classification of 7 pages, counters and the 38 to 12 funnel are
   in research/persona-first-market-sample-en.md after correction,
-  persona-first outright 4/7, boundary 3/7, persona measurement
-  on the page 0/7. Citation unit: brand plus page claim plus URL plus fetch date 2026-12-29 13:38 CET. Hash chain for that file: 2ab36349 above is the version before the 2026-12-29 correction notes, the one this tranche measured; d5d5d93f8696f13a84fac470361f68bc080798eb28ce532071e8f3e7c46e42e9 is the version in manifest 1b081106; the current version after the 2026-12-30 second-classifier absence note has sha256 428e4567ebe4ff3620e55106da543277407a6936943e34ceb3e9ec10fdf4848e and that hash stands in the current package manifest.
-  A second independent classifier is absent, 0 of 1, agreement unmeasured.
+  persona-first outright 4/7 in the first classification, boundary 3/7, persona measurement
+  on the page 0/7. Citation unit: brand plus page claim plus URL plus fetch date 2026-12-29 13:38 CET. Hash chain for that file: 2ab36349 above is the version before the 2026-12-29 correction notes, the one this tranche measured; d5d5d93f8696f13a84fac470361f68bc080798eb28ce532071e8f3e7c46e42e9 is the version in manifest 1b081106; 428e4567ebe4ff3620e55106da543277407a6936943e34ceb3e9ec10fdf4848e was the version after the 2026-12-30 second-classifier absence note; the current version after the 2026-12-30 second-classification note has sha256 c9c148107b949d1d539896a9403b7ffd1d8665eb9cebaea1deafb67001d40405 and that hash stands in the current package manifest.
+  Correction note 2026-12-30: a second classification gave outright 3/7 and boundary 4/7, agreement 6/7 non-blind, disagreement 1/7, blind measurement 0 of 1, exact 4/7 to 3/7 split not reproduced.
 - This tranche: 12/12 primary URLs from the material opened again
   2026-12-29 around 19:06-19:07 CET, in full 11/12, Learnfly
   again metadata only, 1 partial blockage in 12. That is
@@ -343,7 +343,7 @@ is 0/3 vendors.
 - Sellers' intentions: the intention label is removed from the
   source material by correction note 2026-12-29, page behaviour
   in the classification of 7 rows counts, persona-first outright
-  4/7, boundary 3/7.
+  3/7 to 4/7 by classifier, boundary 4/7 to 3/7.
 - That a persona never helps: Wharton limits the claim to
   accuracy on hard questions and leaves tone.
 - Representativeness: 10 rows from 38 triage items and 8 queries

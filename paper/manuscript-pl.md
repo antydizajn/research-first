@@ -277,9 +277,9 @@ stron, a przypadki graniczne obejmują 3 z 7. Twierdzenie eksperckie bez pokazan
 stron. Pomiar wyniku persony pokazany na stronie występuje na 0 z 7
 stron. Brakuje trzech zapisów lejka: treści 8 zapytań plus listy 38 rekordów
 z liczbą po deduplikacji. Kryteriów włączenia i wyłączenia per rekord też brakuje.
-Cherry-picking jest nierozstrzygalny z samego pakietu. Drugi niezależny klasyfikator stoi na 0 z 1. Zgodność czeka na pomiar. Podział 4 z 7 jest klasyfikacją z zapisu próby, czekającą na walidację. Policzenie kursu kontrprzykładu jako
-ósmej strony oferty dałoby persona-first wprost 4 z 8, graniczne 3 z 8,
-z kontrprzykładem 1 z 8, więc mianownik 7 zależy od tego wyłączenia.
+Cherry-picking jest nierozstrzygalny z samego pakietu. Druga klasyfikacja z 2026-12-30 dała 3 z 7 wprost i 4 z 7 granicznych, zgodność 6 z 7, rozjazd 1 z 7 na jednym wierszu oferty paczkowej. Klasyfikacja ta powstała po zobaczeniu pierwszego wyniku, więc ślepy pomiar stoi na 0 z 1, a zgodność 6 z 7 nie jest ślepa. Dokładny podział 4 z 7 nie został odtworzony. Licznik wprost zależy od klasyfikatora, od 3 z 7 do 4 z 7. Policzenie kursu kontrprzykładu jako
+ósmej strony oferty dałoby persona-first wprost od 3 z 8 do 4 z 8,
+graniczne od 4 z 8 do 3 z 8, z kontrprzykładem 1 z 8, więc mianownik 7 zależy od tego wyłączenia.
 
 Nikogo tu nie nazywamy z imienia i nazwiska, bo
 nazwanie wymagałoby niezależnych sprawdzeń afiliacji, historii
@@ -291,10 +291,10 @@ imię i nazwisko należy do innej, prawdziwej osoby ze świata
 akademickiego. Jednostka cytowania to marka plus twierdzenie strony
 plus URL plus data pobrania. Zapis próby z adresami URL znajduje się
 w plikach research nazwanych w Aneksie A. Wąskie twierdzenie mówi, że
-oferty persona-first istnieją w tej próbie. Cztery z 7 stron
-sklasyfikowanych w całości są persona-first wprost. Pięć z 7 to
+oferty persona-first istnieją w tej próbie. Trzy z 7 stron
+sklasyfikowanych w całości są persona-first wprost w obu klasyfikacjach, a czwarta strona jest sporna między nimi. Pięć z 7 to
 oferty płatne w klasyfikacji, w tym jeden przypadek graniczny.
-Twierdzenie o istnieniu opiera się na 4 stronach wprost. Płatny
+Twierdzenie o istnieniu opiera się na 3 bezspornych stronach wprost. Płatny
 licznik 5 stoi osobno. Próba nie daje mianownika dla pytania, czy
 oferty działają. O intencjach sprzedających nie mówi niczego.
 
@@ -785,8 +785,8 @@ błędzie, jest innym twierdzeniem. Nic tutaj nie testuje go
 - C10, poziomy proporcjonalności: zakładane. Uzasadnienie projektowe
   jest podane, a falsyfikatora nie ma jeszcze dla żadnego poziomu.
 - C11, oferty persona-first istnieją: podane według zapisanej
-  reguły klasyfikacji jako 4 z 7 sklasyfikowanych stron wprost
-  w celowej próbie. Twierdzenie o nazwie ogranicza przeszukanie
+  reguły klasyfikacji jako od 3 z 7 do 4 z 7 sklasyfikowanych stron wprost
+  w celowej próbie, druga klasyfikacja nieślepa. Twierdzenie o nazwie ogranicza przeszukanie
   arXiv z sekcji 7.
 - C12, samoodniesienie jako dowód: odrzucone jako dowód. Ten
   artykuł jest dopuszczalny tylko jako studium przypadku.
@@ -820,7 +820,7 @@ przypadek łapać. C7 ograniczają wyniki przy dopasowanych fałszywych
 odrzuceniach w jego własnym środowisku. C8 rozstrzygają tylko
 marginesy równoważności ustalone przed danymi. C9 należy do pytania
 otwartego Q0c, a poziomy C10 zostają zakładane, bez twierdzonego dla
-nich sposobu przegranej. C11 słabłoby, jeśli 4 z 7 stron
+nich sposobu przegranej. C11 słabłoby, jeśli 3 bezsporne z 7 stron
 persona-first wprost zostałyby przeklasyfikowane jako persona-first
 z samej nazwy. Częstość wymagałaby spisu, a skuteczność własnego
 testu. C12 zostaje studium przypadku do czasu niezależnej walidacji.
