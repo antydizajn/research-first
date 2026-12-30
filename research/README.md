@@ -30,11 +30,9 @@ does. The governing strength is the one in the manuscript and
 the README: a working hypothesis, untested as a whole, with no
 direct test of the slogan itself. Where a record below reads
 stronger than that, read it with that qualifier attached.
-The governing cost status is likewise the manuscript one:
-C9 is unmeasured, with no cost test yet. Dated records below
-that read INCONCLUSIVE for C9 are snapshot records, read
-them with that governing status attached, correction note
-2026-12-29. The market narrow claim counts 4/7
+The cost of the ordering is unmeasured and no cost test has been run.
+Older dated records that describe the cost question differently are
+snapshots from before that correction. The market narrow claim counts 4/7
 persona-first outright among 7 classified pages, 5/7 is
 paid in the classification including one boundary row.
 PRISM condition labels are absent from the outline and the
@@ -49,8 +47,8 @@ to manuscript strength: weakening conditions for subclaims
 and cost fields for C9, with no thresholds, margins or
 decision rules stated, and no falsifier with a decision
 rule claimed for Q0, C9 or C10.
-Where a dated record below reads MEASURED for C3, C5, C6,
-C7 or C8, read it downgraded to that ledger. C3 is
+Where an older dated record states a claim more strongly than the
+manuscript does, the manuscript wording governs. C3 is
 exploratory pilot evidence only, with grounding
 inconclusive. C5 is deposits or promotions held after
 reported FAIL audits in three cases. None counts as a
@@ -101,11 +99,9 @@ Obowiązująca siła jest ta z manuskryptu i README: hipoteza
 robocza, nietestowana jako całość, bez bezpośredniego testu
 samego sloganu. Tam, gdzie zapis poniżej czyta się mocniej,
 czytaj go z tym kwalifikatorem.
-Rządzący status kosztu jest tak samo ten z manuskryptu:
-C9 jest niezmierzone, bez testu kosztu jeszcze. Datowane
-zapisy poniżej z INCONCLUSIVE przy C9 są zapisami migawki,
-czytaj je z tym statusem rządzącym, nota korekty
-2026-12-29. Wąskie twierdzenie rynku liczy 4/7
+Koszt kolejności jest niezmierzony i żaden test kosztu nie został
+wykonany. Starsze datowane zapisy, które opisują pytanie o koszt
+inaczej, są migawkami sprzed tej korekty. Wąskie twierdzenie rynku liczy 4/7
 persona-first wprost wśród 7 stron sklasyfikowanych, 5/7
 to płatne w klasyfikacji, w tym jedna graniczna. Etykiety
 warunków PRISM są nieobecne w konspekcie i notatkach
@@ -119,11 +115,10 @@ warunków osłabienia albo pól kosztu C9, czytaj to
 nazewnictwo obniżone do siły manuskryptu: warunki
 osłabienia podtwierdzeń i pola kosztu dla C9, bez progów,
 marginesów i reguł decyzyjnych, i bez falsyfikatora
-z regułą decyzyjną dla Q0, C9 albo C10. Tam, gdzie
-datowany zapis poniżej ma MEASURED przy C3, C5, C6, C7 albo
-C8, czytaj go obniżonego do tego rejestru. C3 to tylko
+z regułą decyzyjną dla Q0, C9 albo C10. Tam, gdzie starszy datowany zapis stawia twierdzenie mocniej niż
+manuskrypt, rządzi brzmienie manuskryptu. C3 to tylko
 eksploracyjny dowód pilotażu przy nierozstrzygniętym
-osadzeniu. C5 to depozyty albo promocje wstrzymane po
+osadzeniu. C5 to złożenia albo promocje wstrzymane po
 raportowanych audytach FAIL w trzech przypadkach. Żaden nie
 liczy się jako zapisany werdykt pod obecnym kanonem,
 a skuteczność jest niezmierzona. C6 to ryzyko projektowe,
@@ -147,7 +142,7 @@ twierdzenia o intencji sprzedawców.
 | [`arxiv-reading-notes.md`](arxiv-reading-notes.md) | [`arxiv-reading-notes-en.md`](arxiv-reading-notes-en.md) | Notatki z lektury, status per praca, luki nazwane |
 | [`persona-first-market-sample.md`](persona-first-market-sample.md) | [`persona-first-market-sample-en.md`](persona-first-market-sample-en.md) | Próba rynku act-as, ofert sprzedających rolę eksperta, URL per wiersz |
 | [`priming-audit.md`](priming-audit.md) | [`priming-audit-en.md`](priming-audit-en.md) | Audyt adwersarialny pilota priming, z FAIL |
-| [`born-ramsey-audits.md`](born-ramsey-audits.md) | [`born-ramsey-audits-en.md`](born-ramsey-audits-en.md) | Audyty adwersarialne preprintu selektorów born-rule i depozytu o granicach Ramseya, nazywanych w zapisie born selectors i Ramsey v2 |
+| [`born-ramsey-audits.md`](born-ramsey-audits.md) | [`born-ramsey-audits-en.md`](born-ramsey-audits-en.md) | Audyty adwersarialne preprintu selektorów born-rule i złożenia o granicach Ramseya, nazywanych w zapisie born selectors i Ramsey v2 |
 | [`audit-gaps.md`](audit-gaps.md) | [`audit-gaps-en.md`](audit-gaps-en.md) | Luki z realnych audytów i ich naprawy |
 | [`article-research-continuation.md`](article-research-continuation.md) | [`article-research-continuation-en.md`](article-research-continuation-en.md) | Zapis kontynuacji badań |
 | [`four-hour-writing-mission.md`](four-hour-writing-mission.md) | [`four-hour-writing-mission-en.md`](four-hour-writing-mission-en.md) | Zapis czterogodzinnej misji pisania |
@@ -155,4 +150,4 @@ twierdzenia o intencji sprzedawców.
 | [`tranche-a-reading.md`](tranche-a-reading.md) | [`tranche-a-reading-en.md`](tranche-a-reading-en.md) | Tranża A: lektura, częściowe i luki dodatków |
 | [`tranche-b-market-cost.md`](tranche-b-market-cost.md) | [`tranche-b-market-cost-en.md`](tranche-b-market-cost-en.md) | Tranża B: rynek i koszt |
 | [`tranche-c-deepening.md`](tranche-c-deepening.md) | [`tranche-c-deepening-en.md`](tranche-c-deepening-en.md) | Tranża C: pogłębienie manuskryptu |
-| [`tranche-d-polish-deposit.md`](tranche-d-polish-deposit.md) | [`tranche-d-polish-deposit-en.md`](tranche-d-polish-deposit-en.md) | Tranża D: wersja polska i pakiet depozytu |
+| [`tranche-d-polish-deposit.md`](tranche-d-polish-deposit.md) | [`tranche-d-polish-deposit-en.md`](tranche-d-polish-deposit-en.md) | Tranża D: wersja polska i pakiet złożenia |

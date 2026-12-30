@@ -19,6 +19,14 @@ w całości w tekście głównym według manuskryptu i notatek lektury
 misji, z zakresem w tym samym zdaniu. Nazwy sekcji i inserty po
 angielsku, raport po polsku.
 
+Nota korekty 2026-12-30: propozycje wstawiane w tej tranży nazywają
+7 cytowanych prac preprintami bez wykazanej recenzji. To zapis
+historyczny propozycji, nie bieżący status i nie tekst do
+zastosowania. Sprawdzony 2026-12-30 status stoi w manuskrypcie,
+sekcja 8 i Aneks A: 2 z 7 prac w materiałach EMNLP, 1 z 7 przyjęta
+na warsztat, 1 z 7 zgłoszona do recenzji naukowej bez pokazanego
+przyjęcia, 3 z 7 bez zapisu przyjęcia w sprawdzonym materiale.
+
 Zasada pogłębienia: dodawać mianowniki, wyjątki, mechanizm i granice,
 nie przymiotniki. Każda propozycja, która tylko wzmacnia ton, jest
 dekoracją drugiego rzędu z sekcji 5 i ma zostać odrzucona przez

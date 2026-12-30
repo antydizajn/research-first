@@ -1,11 +1,11 @@
 cff-version: 1.2.0
-version: "2026-12-29"
+version: "2026-12-30"
 message: "Cite as below. Authors: Paulina Janowska and Gniewka, together. Cytuj jak poniżej. Autorki: Paulina Janowska i Gniewka, razem."
-title: "Research-first: evidence before claims / Research-first: dowód przed twierdzeniem"
+title: "Research-first: evidence before claims / Research-first: dowód przed twierdzeniami"
 abstract: "A working article by Paulina Janowska and Gniewka, together. Research-first is an ordering rule: evidence precedes the claim and must be able to stop it before deposit. The working hypothesis is untested as a whole. Artykuł roboczy Pauliny Janowskiej i Gniewki, razem. Research-first jest regułą kolejności: dowód poprzedza twierdzenie i musi móc je zatrzymać przed złożeniem. Hipoteza robocza jest nietestowana jako całość."
 preferred-citation:
   type: article
-  title: "Research-first: evidence before claims / Research-first: dowód przed twierdzeniem"
+  title: "Research-first: evidence before claims / Research-first: dowód przed twierdzeniami"
   authors:
     - family-names: "Janowska"
       given-names: "Paulina"
@@ -21,15 +21,5 @@ keywords:
   - adversarial gate
   - teatr persony
   - bramka adwersarialna
-# No top-level type, date-released, url or repository-code field is given here.
-# The nested preferred-citation above carries type: article for the article itself.
-# This working article is not a released dataset or software release.
-# No open license is granted, so no open-license identifier is given.
-# License: all rights reserved. The article is Paulina Janowska and Gniewka together.
-# See LICENSE.md for the scope of that reservation.
-# Nie podajemy tu na poziomie głównym typu, daty wydania, adresu ani repozytorium kodu.
-# Zagnieżdżone preferred-citation powyżej niesie type: article dla samego artykułu.
-# Ten artykuł roboczy nie jest wydanym zbiorem danych ani oprogramowaniem.
-# Żadna otwarta licencja nie jest udzielona, więc nie podajemy jej identyfikatora.
-# Licencja: wszystkie prawa zastrzeżone. Artykuł to Paulina Janowska i Gniewka, razem.
-# Zakres tego zastrzeżenia jest w LICENSE.md.
+# Working article, all rights reserved, no open license. See LICENSE.md.
+# Artykuł roboczy, wszystkie prawa zastrzeżone, bez otwartej licencji. Zobacz LICENSE.md.

@@ -1,4 +1,4 @@
-# Research-first: dowód przed twierdzeniem
+# Research-first: dowód przed twierdzeniami
 
 Autorki: Paulina Janowska i Gniewka razem.
 
@@ -14,40 +14,39 @@ Załóżmy właścicielkę firmy, która jutro rano rusza z produktem. Jej
 prompt zaczyna się od nazwy stanowiska: jesteś specjalistką od
 marketingu, przygotuj kampanię. Model odpowiada płynnie tym głosem.
 Kanały brzmią pewnie. Budżet pojawia się znikąd, bo prompt dał rolę
-i prawie nic poza nią. Ta scenka jest tutaj wymyślona. Ilustruje
+i prawie nic poza nią. Ta scenka jest wymyślona. Ilustruje
 pytanie. Nie mierzy wzorca, a ten artykuł nie twierdzi łącznego faktu,
 że styl rośnie przy niezmienionej treści.
 
 Research-first jest regułą kolejności pracy agentki. Źródła pierwotne
-czyta się w tekście głównym przed cytowaniem ich dla twierdzeń
-nośnych. Każde twierdzenie nośne wchodzi do rejestru ze statusem,
-zanim powstanie proza. Pomiar nazywa jednostkę wnioskowania,
-przedziały i rodzinę porównań. Bramka adwersarialna może wstrzymać
+czyta się w tekście głównym przed cytowaniem ich dla twierdzeń,
+na których stoi wniosek. Każde takie twierdzenie wchodzi do rejestru
+ze statusem, zanim powstanie proza. Pomiar nazywa jednostkę
+wnioskowania, przedziały i rodzinę porównań. Bramka ataku może wstrzymać
 artefakt przed złożeniem. Hasło, że persona daje formę, a badania
-dają treść, zostaje tutaj hipotezą nietestowaną. Żadne cytowane
+dają treść, zostaje hipotezą nietestowaną. Żadne cytowane
 badanie nie porównuje obu kolejności wprost na trafności treści.
 
-Cytowane dowody są mieszane, wstępne i węższe od tego hasła. Zespół
+Cytowane dowody są węższe od tego hasła. Zespół
 Basila raportuje ograniczony brak wykrycia dla etykiety persony
 eksperckiej na trudnych pytaniach faktycznych. Przeczytany tu zapis
 nie pokazuje, żeby ten prompt spełniał jakąkolwiek granicę pustej
 etykiety, którą ten artykuł mógłby testować. Żaden margines
 równoważności ani analiza mocy nie ogranicza zysku, który to badanie
-wykluczyło. Zespół Xiao raportuje ocenianą głębię i jasność jako
-pary wartości, bez nazwanego komparatora w zapisie pakietu.
+wykluczyło. Zespół Xiao raportuje ocenianą głębię i jasność jako pary wartości, od
+warunku bazowego do wyszukiwania hybrydowego.
 Badanie używało pytań syntetycznych, jednego generatora i jednego
 modelu oceniającego bez kalibracji. Osadzenie roli w korpusie
-nazwanej osoby dało nierozstrzygający kontrast w badaniu mimeo. Nasz
-pilotaż primingu jest eksploracyjny, audyt raportował dla niego FAIL,
-jego raportowane wartości mają nierozstrzygniętą tożsamość pomiaru,
-a jego danych i kodu w tym pakiecie nie ma. W trzech naszych
-przypadkach złożenie albo promocję wstrzymano po raportowanym audycie
-z werdyktem FAIL. Przypadki te są tylko ilustracją kolejności zdarzeń.
-Żaden nie liczy się tutaj jako zapisany werdykt według obecnego
-kanonu i żaden nie mierzy skuteczności bramki ani nie dowodzi
-przyczyny. Koszt kolejności jest niezmierzony. Pytania pomiarowe
-poniżej są propozycjami niekompletnymi, bez stwierdzonych dla nich
-progów operacyjnych.
+nazwanej osoby dało nierozstrzygający kontrast
+w badaniu mimeo. Pilotaż primingu jest
+eksploracyjny, audyt dał mu FAIL, tożsamość jego
+raportowanych wartości jest nierozstrzygnięta,
+a danych i kodu tu nie ma. W trzech naszych
+przypadkach złożenie albo promocję wstrzymano po
+raportowanym audycie z werdyktem FAIL. Żaden nie
+jest zapisanym werdyktem, miarą skuteczności
+bramki ani dowodem przyczyny. Koszt jest
+niezmierzony (sekcja 6). Pytania pomiarowe zostają otwarte (sekcja 1).
 
 ## 1. Problem i definicja robocza
 
@@ -66,8 +65,8 @@ Sprawdza ich błędy razem z liczbami, które ich praca wytworzyła.
 Pisanie przychodzi po tej lekturze, w roli tylko wtedy, gdy rola
 nadal jest potrzebna. Dowód idzie przed twierdzeniem. Twierdzenie
 sprzeczne z lekturą wraca do
-przepisania albo wypada przed złożeniem. To norma pracy, a nie
-gwarancja dla każdego szkicu. Nasz pilotaż jest jednym przypadkiem
+przepisania albo wypada przed złożeniem. Norma rządzi pracą.
+Gwarancji dla każdego szkicu nie daje. Nasz pilotaż jest jednym przypadkiem
 tej normy w praktyce. Nagłówek wszedł do artefaktu
 mocniejszy, niż pozwalały przedziały. Audyt raportował FAIL, a
 złożenie wstrzymano. Planu i rejestru bramki tego audytu w pakiecie
@@ -80,14 +79,14 @@ Kolejność ma pięć kroków.
 1. Ustal pytanie i kryteria akceptacji przed danymi. Nazwij, jaki
    dowód zmieniłby każde twierdzenie.
 2. Czytaj tekst główny źródeł pierwotnych przed cytowaniem ich dla
-   twierdzeń nośnych. Zapisuj luki w dodatkach, suplementach,
+   twierdzeń, na których stoi wniosek. Zapisuj luki w dodatkach, suplementach,
    bibliografiach i figurach dla każdego źródła. Utrzymuj każde
    twierdzenie w zakresie faktycznie przeczytanym.
-3. Spisz każde twierdzenie nośne przed napisaniem prozy, ze statusem,
+3. Spisz każde twierdzenie, na którym stoi wniosek, przed prozą, ze statusem,
    dowodem i tym, co przemawiałoby przeciw niemu.
 4. Raportuj jednostkę wnioskowania, przedziały i rodzinę porównań.
-   Wynik zerowy nazywaj brakiem wykrycia w podanym zakresie, a nie
-   brakiem efektu.
+   Wynik zerowy nazywaj brakiem wykrycia w podanym zakresie.
+   Efektu w ten sposób nie wykluczaj.
 5. Atakuj dokładny artefakt przed złożeniem albo publikacją,
    recenzentkami, które go nie pisały, planem zamrożonym przed
    atakami. Raportuj ataki wykonane wobec zaplanowanych. Werdykt FAIL
@@ -102,8 +101,7 @@ przeciw trzeciej porażce, przez bramkę z konsekwencją, i przeciw
 pierwszej, przez osadzanie ról w osobach i artefaktach. Czy któryś
 z tych projektów działa, jest pytaniem pomiarowym. Rejestr twierdzeń
 w sekcji 8 zapisuje zamiar projektu i zmierzony skutek w osobnych
-kolumnach. Dla drugiej porażki metoda daje rozróżnienie stwierdzone
-przed wynikami w sekcji 2, żeby zyski formy przestały udawać treść.
+kolumnach. Dla drugiej porażki metoda proponuje rozróżnienie stwierdzone przed wynikami w sekcji 2, żeby zyski formy przestały udawać treść.
 
 ### Q0 i pytania otwarte
 
@@ -123,26 +121,26 @@ warunki. Generyczna specyficzność znaczy równie szczegółowe
 instrukcje bez nazwanej osoby, artefaktu ani metody; aktywacja
 znaczy pełny warunek osadzony, rolę, nazwaną osobę, artefakty
 i metodę razem; sama metoda znaczy instrukcje metody bez osoby
-i artefaktów. Otwarte punkty obejmują ramę briefów, przydział, kalibrację
+i artefaktów. Otwarte punkty obejmują pulę briefów, przydział, kalibrację
 oceniających wewnątrz każdego warunku, rodzinę porównań i moc.
-Margines zysku ważnego dla decyzji też jest niestwierdzony.
+Margines zysku ważnego dla decyzji też nie ma ustalonej wartości.
 
 Q0b pyta, czy bramka dokłada wartość ponad jej autorki. Otwarte
-punkty obejmują jednostkę, artefakt albo wersję, oraz ramę rejestru.
-Przewidywania autorki dałoby się ograć niedoflagowaniem wad.
+punkty obejmują jednostkę, artefakt albo wersję oraz zakres spisu okazji.
+Przewidywania autorek dałoby się ograć niedoflagowaniem wad.
 Zaślepienie audytorek na werdykt i przewidywanie jest
 niezaprojektowane. Mianowniki artefaktów przepuszczonych
-i zatrzymanych są niestwierdzone.
+i zatrzymanych nie mają ustalonych wartości.
 
-Q0c pyta o koszt i raportowanie. Otwarte punkty obejmują ramę misji,
+Q0c pyta o koszt i raportowanie. Otwarte punkty obejmują zakres misji,
 przydział i to, co liczy się jako jeden przyjęty wynik. Pola kosztu
 muszą być rozłączne, zanim jakakolwiek suma cokolwiek znaczy. Ceny
 przeliczenia, okno obserwacji błędów wypuszczonych i klasyfikacja
 wagi są niezaprojektowane. Agregacja treści na misję i porównanie odniesienia dla raportowania
-też są niestwierdzone.
+też nie mają ustalonych zasad.
 
-Q0d pyta o całą kolejność wobec pracy persona-first i proza-first.
-Sam zabieg jest tutaj niezdefiniowany. Pętla naprawy po werdykcie
+Q0d pyta o całą kolejność w porównaniu z pracą persona-first i proza-first.
+Sam zabieg nie ma tu definicji. Pętla naprawy po werdykcie
 FAIL bramki, liczba recenzentek i jednostka budżetu zmieniają
 kontrast. Jak punktować zatrzymane briefy, które porównanie
 raportowania się liczy i jak koszt łączy się z rozstrzygnięciem, pozostaje
@@ -151,9 +149,8 @@ otwarte.
 Warunki wycofania da się na tym etapie stwierdzić tylko jakościowo.
 Twierdzenie zostałoby wycofane, gdyby przyszły kompletny projekt,
 zamrożony przed danymi, znalazł wynik przeciw niemu według własnej
-stwierdzonej reguły tego projektu. Wynik nierozstrzygający nie
-uzasadniałby żadnego twierdzenia. Każde uzasadnione twierdzenie
-obejmowałoby tylko ramę faktycznie próbkowaną. Żadnego z tych
+stwierdzonej reguły tego projektu. Wynik nierozstrzygający nie uzasadniłby żadnego twierdzenia. Każde
+uzasadnione twierdzenie obejmowałoby tylko pulę faktycznie objętą próbą. Żadnego z tych
 pomiarów jeszcze nie mamy, co sekcja 8 zapisuje twierdzenie po
 twierdzeniu.
 
@@ -169,7 +166,7 @@ dokładać niewiele treści. Typ zadania, trafność detalu, długość
 i umieszczenie promptu oraz optymalizacja modelu mogą nieść część
 obserwowanego efektu. Ci moderatorzy są konkurencyjnymi
 wyjaśnieniami. Projekt zmieniający tylko etykietę zostawia ich
-splątanych. Czy forma porusza się łatwiej niż treść, nie ma tutaj
+splątanych. Czy forma porusza się łatwiej niż treść, nie ma
 wspólnej skali. To porównanie zostaje wewnątrz hipotezy hasła, bez
 twierdzonego dla niego testu.
 
@@ -177,9 +174,9 @@ twierdzonego dla niego testu.
 ustalona. Gdzie kończy się tytuł, a zaczyna detal, jest pytaniem
 otwartym. Których brzmień etykiety, umieszczeń i kontroli test
 powinien użyć, też jest otwarte. Marginesy dziedzinowe dla wyników
-dopasowania, bezpieczeństwa albo przeszukiwania są niestwierdzone. To
-propozycje niekompletne, a nie falsyfikator gotowy do wykonania.
-Treść znaczy tutaj trafność faktyczną, powodzenie zadania wobec
+dopasowania, bezpieczeństwa albo przeszukiwania nie mają ustalonych wartości. To
+propozycje niekompletne, dalekie od falsyfikatora gotowego do wykonania.
+Treść znaczy trafność faktyczną, powodzenie zadania wobec
 kryterium prawdy i wymyślone stanowiska przypisywane
 prawdziwym osobom. Forma znaczy ocenianą jasność i ocenianą głębię.
 Rejestru cytowany poniżej zapis nie mierzy, więc ten artykuł nie
@@ -190,27 +187,26 @@ jest wyłączona przez deklarowaną intencję budowy. Jeśli takie prompty będ�
 testowane, zakres zdefiniują tekst promptu i zadanie.
 
 Dwa cytowane badania bywają czytane przeciw silnej formie. Ich zapis
-jest tutaj cieńszy, niż takie odczytanie wymaga. Principled Personas,
+jest cieńszy, niż takie odczytanie wymaga. Principled Personas,
 arXiv:2508.19764v1, testowało 9 modeli w 27 zadaniach, z luką
 w dodatku i figurami czytanymi jako podpisy przy tym cytowaniu.
 Persony eksperckie zwykle dawały pozytywne albo nieistotne zmiany
-w zadaniach obiektywnych. Wielkości efektu tej zwykłej zmiany tutaj
+w zadaniach obiektywnych. Wielkości efektu tej zwykłej zmiany
 nie cytujemy. Kierunek bez wielkości nie jest w tym artykule
-kontrprzykładem. Jedna wielkość jest dostępna i dotyczy detalu,
-a nie zysku eksperckiego. Nietrafny detal persony potrafił kosztować
+kontrprzykładem. Jedna wielkość jest dostępna i dotyczy detalu.
+Zysk ekspercki stoi osobno. Nietrafny detal persony potrafił kosztować
 prawie 30 punktów procentowych, przy modelu, zadaniu i mianowniku za
 tą liczbą nienazwanych. To ostrzega, że detal
-może decydować o znaku. Tytuł i abstrakt PRISM, arXiv:2603.18507v1, raportują
-persony eksperckie poprawiające dopasowanie kosztem trafności.
-Zapis lektury podaje tekst główny zespołu Hu jako 1258 z 1258 linii
-HTML, z dodatkiem od A do F, i nie zawiera etykiet warunków dla
-PRISM. Cytowanie zostaje więc na poziomie tytułu i abstraktu, poniżej
-zakresu lektury, i obejmuje tylko ten raportowany kierunek oraz listę
-moderatorów powyżej, bez liczby, modelu, zbioru ani przypisania do
-warunku z PRISM. W żadnym z tych badań przeczytany tu zapis nie
+może decydować o znaku. PRISM, w tytule i abstrakcie arXiv:2603.18507v1,
+raportuje persony eksperckie poprawiające dopasowanie kosztem trafności.
+Tekst główny zespołu Hu przeczytano w całości, dodatek A do F, bez etykiet
+warunków dla PRISM w zapisie. Cytowanie zostaje na poziomie tytułu i abstraktu,
+poniżej zakresu lektury: kierunek, typ zadania, długość i umieszczenie promptu,
+optymalizacja modelu. Trafność detalu pochodzi od zespołu Araujo, Principled
+Personas, bez liczby, modelu, zbioru ani przypisania do warunku z PRISM. W żadnym z tych badań przeczytany tu zapis nie
 ustala, czy prompt persony był gołą etykietą, czy etykietą
 z detalem. Badania te oznaczają miejsca, w których twierdzenie
-warunkowe wymagałoby testu. Nie falsyfikują go i nie są tutaj
+warunkowe wymagałoby testu. Nie falsyfikują go i nie są
 twierdzone jako zmierzone kontrprzykłady.
 
 Zespół Basila testował etykiety person eksperckich
@@ -223,8 +219,8 @@ wnioskowania. Jednym warunkiem była persona ekspercka dopasowana do
 dziedziny, bez nazwanej osoby, artefaktu ani metody za nią.
 Przeczytany tu zapis nie pokazuje, żeby ten prompt spełniał
 jakąkolwiek granicę pustej etykiety. Badanie jest więc sąsiednim
-brakiem wykrycia, a nie bezpośrednim testem twierdzenia
-operacyjnego, którego ten artykuł nie zdefiniował. Zespół Basila
+brakiem wykrycia. Bezpośredniego testu twierdzenia
+operacyjnego, którego ten artykuł nie zdefiniował, tu nie ma. Zespół Basila
 wnioskuje, że etykieta nie była niezawodnym zyskiem trafności
 dla trudnych pytań faktycznych tego rodzaju, jaki testowano,
 przy wartościach p nieskorygowanych przy setkach porównań.
@@ -240,21 +236,18 @@ pytaniach. O użyciu persony w innych zadaniach niczego nie rozstrzyga.
 
 Zespół Xiao badał ocenianą jakość w arXiv:2605.29420v1, na 1140
 syntetycznych pytaniach, 38 rolach, sześciu dziedzinach, czterech
-warunkach i sześciu metrykach. W kontraście wyszukiwania hybrydowego
-ocenianą głębię ekspertyzy raportowano z 3,638 do 3,923, ocenianą
-jasność z 4,896 do 4,550, a wynik zbiorczy z 4,390 do 4,382, przy
-p_adj 1,0 i bez testu równoważności. Zapis pakietu nazywa wyszukiwanie
-hybrydowe dla tego kontrastu i nie nazywa warunku porównawczego za
-pierwszą wartością każdej pary, więc tym pierwszym wartościom nie
-przypisujemy tutaj warunku. Głębia oznacza tu postrzeganą przez model
+warunkach i sześciu metrykach. Wobec warunku bazowego wyszukiwanie hybrydowe raportowano z ocenianą
+głębią ekspertyzy z 3,638 do 3,923, ocenianą jasnością z 4,896 do 4,550
+i wynikiem zbiorczym z 4,390 do 4,382, przy p_adj 1,0 i bez testu
+równoważności. Pierwsza wartość każdej pary jest wartością bazową. Głębia oznacza tu postrzeganą przez model
 oceniający ekspertyzę, mierzoną bez kryterium prawdy dla poprawności.
 Liczby wytworzyły jeden generator, GPT-4o mini, i jeden model
 oceniający, Claude Haiku 4.5. Model oceniający nie miał kalibracji
 ludzkiej, długość odpowiedzi zostaje możliwym zakłóceniem, mianownik
 typów pytań w zapisie nie domyka się o 6, a wyniku zbiorczego nie da
-się odtworzyć z podanych metryk. Cytowane w tym zakresie
-badanie pokazuje dwie pary ocenianych wartości bez nazwanego
-komparatora pierwszych wartości. Kompetencji nie zmierzono.
+się odtworzyć z podanych metryk. Cytowane w tym zakresie badanie pokazuje ocenianą głębię rosnącą i
+ocenianą jasność malejącą od warunku bazowego do wyszukiwania
+hybrydowego, przy wyniku zbiorczym prawie bez zmiany. Kompetencji nie zmierzono.
 
 Porady persona-first są też sprzedawane jako produkt, a my
 zbadaliśmy celową próbę tego rynku 2026-12-29. Próba miała 12 stron
@@ -264,7 +257,7 @@ liczba poniżej podaje swój mianownik. Siedem stron otwartych
 w całości sklasyfikowano jako oferty albo strony z poradami
 sprzedażowymi: 5 ofert płatnych i 2 strony z poradami. Jedną dalszą
 stronę otwarto tylko jako metadane i niosła tam cenę. Nie przeszła
-klasyfikacji, więc nie wchodzi tutaj do żadnego mianownika
+klasyfikacji, więc nie wchodzi do żadnego mianownika
 klasyfikacji. Pozostałe strony to jeden profil GitHub, jedna strona
 uniwersytecka, jeden kurs kontrprzykładu i jeden artykuł obnażający
 schemat. Za próbą jest tabela 10 wierszy. Zawiera 7 sklasyfikowanych
@@ -272,7 +265,7 @@ stron, niesklasyfikowaną stronę metadanych, profil GitHub i artykuł
 obnażający. Strona uniwersytecka i kurs kontrprzykładu są poza
 tabelą. Ta mapa wyjaśnia mianowniki: 12 stron próby, 10 wierszy
 tabeli, 7 stron sklasyfikowanych w całości, 5 ofert płatnych wśród
-nich. Sama klasyfikacja jest częścią ustalenia, a jej reguła stoi tutaj
+nich. Sama klasyfikacja jest częścią ustalenia, a jej reguła pochodzi
 z zapisu próby. Strona liczy się jako persona-first wprost, gdy
 przypisanie roli eksperta jest głównym mechanizmem sprzedawanym albo
 zalecanym na stronie. Strona liczy się jako graniczna, gdy rola jest
@@ -280,14 +273,11 @@ jednym elementem szerszego kursu, frameworka albo przykładu składni.
 Twierdzenie eksperckie liczy się, gdy strona twierdzi efekt eksperta
 bez pomiaru persony pokazanego na stronie. Według tej raportowanej
 klasyfikacji persona-first wprost obejmuje 4 z 7 sklasyfikowanych
-stron, a przypadki graniczne obejmują 3 z 7. Twierdzenie eksperckie
-bez pokazanej miary persony występuje na 5 z 7 stron. Miara wyniku
-persony pokazana na stronie występuje na 0 z 7 stron. Lejek selekcji
-za próbą ma w zapisie trzy nazwane luki: dosłownej treści 8 zapytań
-nie zachowano, listy 38 rekordów i liczby unikalnych po deduplikacji
-nie zachowano, a kryteriów włączenia i wyłączenia per rekord nie
-zachowano, więc selekcja celowa jest nierozstrzygalna co do
-cherry-pickingu z samego pakietu. Policzenie kursu kontrprzykładu jako
+stron, a przypadki graniczne obejmują 3 z 7. Twierdzenie eksperckie bez pokazanego pomiaru persony występuje na 5 z 7
+stron. Pomiar wyniku persony pokazany na stronie występuje na 0 z 7
+stron. Brakuje trzech zapisów lejka: treści 8 zapytań, listy 38 rekordów z
+liczbą po deduplikacji i kryteriów włączenia i wyłączenia per rekord.
+Cherry-picking jest nierozstrzygalny z samego pakietu. Policzenie kursu kontrprzykładu jako
 ósmej strony oferty dałoby persona-first wprost 4 z 8, graniczne 3 z 8
 i kontrprzykład 1 z 8, więc mianownik 7 zależy od tego wyłączenia.
 
@@ -304,8 +294,8 @@ w plikach research nazwanych w Aneksie A. Wąskie twierdzenie mówi, że
 oferty persona-first istnieją w tej próbie. Cztery z 7 stron
 sklasyfikowanych w całości są persona-first wprost. Pięć z 7 to
 oferty płatne w klasyfikacji, w tym jeden przypadek graniczny.
-Twierdzenie o istnieniu opiera się na 4 stronach wprost, a nie na
-płatnym liczniku 5. Próba nie daje mianownika dla pytania, czy
+Twierdzenie o istnieniu opiera się na 4 stronach wprost. Płatny
+licznik 5 stoi osobno. Próba nie daje mianownika dla pytania, czy
 oferty działają. O intencjach sprzedających nie mówi niczego.
 
 ## 3. Osadzenie roli: osoba, artefakt i nasz pilotaż
@@ -313,20 +303,20 @@ oferty działają. O intencjach sprzedających nie mówi niczego.
 Osadzenie znaczy połączenie roli z nazwaną osobą i artefaktami tej
 osoby. Najbliższa przeczytana operacjonalizacja to mimeo,
 arXiv:2609.00453v1, czytane w przebiegu dzielonym nazwanym w Aneksie A,
-a nie w całości przez jedną czytelniczkę. To narzędzie kompilujące
+Jedna czytelniczka całości nie czytała. To narzędzie kompilujące
 publiczny korpus osoby do pliku umiejętności, z cytatami sprawdzanymi
 wobec pamięci podręcznej. Granica stwierdzona przez autora jest wąska, a
 dowód pasuje do mimeo jako punktu odniesienia na temat osoby, który da
 się sprawdzić. Transferu osądu tej osoby badanie nie pokazuje, przy jednej
 agentce, 4 profilach głównych i czterech modelach oceniających LLM.
-Persony bez źródeł nazywały
-nieudokumentowane stanowiska w raportowanym zakresie od 1 do 4
-przypadków na 20, podczas gdy warunki bez pliku umiejętności i z mimeo
-nazywały 0 na 20, a kontrast ten nie był istotny statystycznie.
-Jednostki za tym zakresem w tym pakiecie nie zapisano, więc zakres nie
-niesie tutaj częstości. Ile zysku odzyskało wyszukiwanie w korpusie,
-zapis pakietu nie liczy, więc przewaga destylacji nad wyszukiwaniem
-została nierozstrzygnięta, bez podanego udziału. Filtr cytatów odrzucił
+Persony z pamięci modelu przekłamywały udokumentowane
+stanowisko w raportowanym zakresie od 1 do 4 z 20 odpowiedzi
+pod każdym sędzią, podczas gdy warunki bez pliku umiejętności
+i z mimeo były na poziomie 0 na 20, a kontrast ten nie był
+istotny statystycznie. Zakres czyta się jako odpowiedzi pod
+każdym sędzią, nie jako przypadki. Ile zysku odzyskało
+wyszukiwanie w korpusie, zapis pakietu nie liczy, więc przewaga
+destylacji nad wyszukiwaniem została nierozstrzygnięta, bez podanego udziału. Filtr cytatów odrzucił
 41 z 311 fragmentów. Na pozycjach z jednym rekordem spośród 40 pytań
 skompilowana umiejętność uzyskała 20 na 20 wobec 15 do 17 na 20 dla
 wyszukiwania BM25, przy kluczu odpowiedzi wziętym częściowo z tego
@@ -352,7 +342,7 @@ drogi do odtworzenia liczb. Liczby poniżej są wartościami z audytu,
 każda przypisana swojemu eksperymentowi. Wcześniejsza wersja tej
 sekcji raportowała +1,10, +0,88, +0,48 i +0,25 punktu bez nazwanego
 eksperymentu. Wartości te nie zgadzają się z żadnym eksperymentem
-z audytu w tym pakiecie, ich źródła tutaj nie zapisano i ten artykuł
+z audytu w tym pakiecie, ich źródła nie zapisano i ten artykuł
 je wycofuje, zamiast uzgadniać zgadywaniem. Autorytatywna wersja
 danych eksperymentu 6 też zostaje w zapisie nierozstrzygnięta,
 a estymatora, modelu przedziału i agregacji oceniających, na której
@@ -366,7 +356,7 @@ prowadził 5 warunków na 24 briefach przy 360 raportowanych wywołaniach.
 Eksperyment 6 dodano po wynikach eksperymentu 5 i krytyce tych
 wyników. Używał tych samych 24 briefów, przy 432 raportowanych
 wywołaniach, i dzielił generator oraz modele oceniające. Jest więc
-pilotażem adaptacyjnym, a nie niezależną replikacją. Obu
+pilotażem adaptacyjnym. Niezależnej replikacji tu nie ma. Obu
 eksperymentów nie da się liczyć jako dwóch niezależnych pomiarów. Raportowane liczby
 wywołań nie rozkładają się z tego pakietu. Liczby 360 i 432 implikują
 trzeci czynnik 3 obok warunków i briefów. Czynnika tego nigdzie
@@ -374,14 +364,12 @@ tutaj nie nazwano powtórzeniami, generacjami ani oceniającymi. Liczby
 oceniających i ich agregacji brakuje. Sam audyt flaguje źródłowy wzór
 6 razy 24 razy 2 równy 432, co arytmetycznie daje 288. Obie liczby
 wywołań zostają więc nieuzgodnionymi wartościami raportowanymi,
-a nie odtwarzalną miarą skali. Jednostką wnioskowania jest brief, w trzech dziedzinach po 8
+Odtwarzalnej miary skali nie dają. Jednostką wnioskowania jest brief, w trzech dziedzinach po 8
 briefów, przy nazwach dziedzin nieobecnych w tym pakiecie. Wyjścia
 wytwarzał jeden generator, a jakość zadania w skali od 1 do 10 oceniały
-duże modele językowe, bez oceniających ludzi. Identyfikatorów
-generatora i modeli oceniających pakiet nie podaje, ich relacji
-rodzinnej
-tutaj nie zapisano, więc możliwa stronniczość oceniającego z rodziny
-generatora zostaje otwarta, a nie założona jako nieobecna. Etykieta
+duże modele językowe, bez oceniających ludzi. Identyfikatorów generatora i modelu oceniającego ani ich relacji
+rodzinnej tu nie zapisano, więc stronniczość oceniającego z tej samej
+rodziny zostaje otwarta. Etykieta
 znaczy gołą etykietę ekspercką. Aktywacja znaczy rolę, nazwaną osobę,
 artefakty i metodę razem. Zapis badawczy dokłada limit, który należy
 obok liczb. Aktywacja używała jednej połączonej osoby eksperckiej na
@@ -424,11 +412,11 @@ korekcie w tej sekcji nie raportujemy. Wcześniejsze dokumenty niosły
 rodziny Holm sześciu i ośmiu kontrastów, a przeliczenie po zobaczeniu
 wyników niosło dziewięć. Składu i surowych wartości żadnej z tych
 rodzin nie zapisano. Wartości po korekcie z rodziny,
-której składu nie da się pokazać, nie są tutaj używane, ani w
+której składu nie da się pokazać, nie są używane, ani w
 streszczeniu, ani w rejestrze twierdzeń. Przedziały powyżej są
 przedziałami z audytu tak, jak je raportowano, nieskorygowanymi w żaden
 sposób, który ten pakiet umie pokazać. Pokrycie przedziałami jest
-selektywne wobec 11 kontrastów raportowanych w tej sekcji: 3 mają
+selektywne przy 11 kontrastach raportowanych w tej sekcji: 3 mają
 pełny przedział, 2 mają tylko górną granicę, a 6 nie ma przedziału,
 poziom przedziału zaś stwierdzono dla 0 z 5 pokazanych przedziałów
 i granic. Wycofane wartości Holm z wcześniejszej rodziny nadal stoją
@@ -440,23 +428,22 @@ procedurę TOST przy marginesie 0,5 punktu dla kontrastu osadzenia
 w eksperymencie 6. Żaden datowany dokument w tym pakiecie nie ustala
 tego marginesu przed danymi. Margines jest szerszy niż połowa efektu
 aktywacji wobec etykiety w tym eksperymencie. Status audytu dla tego
-twierdzenia jest częściowy, ograniczony brak wykrycia. Wyniku tej
-procedury, jej statystyki, przedziału równoważności i decyzji, w tym
-pakiecie nie zapisano, więc równoważność dla kontrastu osadzenia jest
-tutaj nieustalona i ten artykuł jej nie twierdzi. Dla samej metody wobec
+twierdzenia jest częściowy, ograniczony brak wykrycia. Po tej procedurze nie ma tu zapisanego wyniku, statystyki, przedziału
+równoważności ani decyzji, więc równoważność dla kontrastu osadzenia
+nie jest ustalona. Twierdzenia o niej nie stawiamy. Dla samej metody wobec
 generycznej specyficzności przedział [-0,19, +0,75] sięga poza +0,5,
 więc równoważności przy tym marginesie ten przedział nie pokazuje, a
 audyt nie zapisuje dla niej procedury równoważności. Dla aktywacji wobec
 generycznej specyficzności nie ma przedziału ani testu, więc
-równoważność jest tam nietestowana, a nie ustalona ani obalona. Dodana
+równoważność jest tam nietestowana. Ustalenia ani obalenia tu nie ma. Dodana
 wartość nazwanej metody ponad generyczną specyficzność została w
 eksperymencie 6 nieoddzielona od zera, wewnątrz przedziału
 dopuszczającego też zysk +0,75 punktu.
 
 Audyt pilotażu raportował FAIL, a porażka jest częścią dowodu. Audyt
 raportuje 51 z 51 zaplanowanych ataków wykonanych, w trzech wariantach recenzji,
-których ataki częściowo się nakładają, więc 51 liczy ataki, a nie
-niezależne wady. Nagłówek był silniejszy, niż pozwalały przedziały. Jedno
+których ataki częściowo się nakładają, więc 51 liczy ataki.
+Niezależnych wad tu nie liczymy. Nagłówek był silniejszy, niż pozwalały przedziały. Jedno
 twierdzenie o generycznej specyficzności kłóciło się
 z oszacowaniami punktowymi. Rodzina Holm różniła się między
 dokumentami. Pakiet do złożenia nie był samowystarczalny. To
@@ -481,12 +468,12 @@ Metoda zatrzymująca tylko cudze twierdzenia jest niepełna, więc bramka
 tutaj jest zdefiniowana przez konsekwencję. Ataki są planowane
 i zamrażane przed wykonaniem, każdy atak cytuje artefakt i stwierdza
 scenariusz porażki, a recenzentkami są subagentki, które nie pisały ani
-artefaktu, ani badań, na których się opiera, co najmniej dwie, briefowane bez
-transkryptu wykonawczyni i bez oczekiwanego werdyktu. Klasy obowiązkowe
+artefaktu, ani badań, na których się opiera, co najmniej dwie, po
+instrukcji, bez transkryptu wykonawczyni i oczekiwanego werdyktu. Klasy obowiązkowe
 obejmują twierdzenie główne i nagłówek, dowód i dane, metodę
-i identyfikację, cytowania i proweniencję oraz powierzchnię złożenia,
-publikacji i bezpieczeństwa operacyjnego (OPSEC). Werdykt to PASS, FAIL albo BLOCKED dla dokładnego hasha
-artefaktu, z atakami wykonanymi raportowanymi wobec zaplanowanych. PASS
+i identyfikację, cytowania i proweniencję oraz obszar ryzyka przy
+złożeniu, publikacji i bezpieczeństwie operacyjnym (OPSEC). Werdykt to PASS, FAIL albo BLOCKED dla dokładnego hasha
+artefaktu, z atakami wykonanymi zestawionymi z zaplanowanymi. PASS
 wymaga kompletnego mianownika, czyli wykonania każdego
 zaplanowanego ataku, pokrycia każdej klasy obowiązkowej co
 najmniej jednym wykonanym atakiem, liczby zaplanowanych
@@ -496,41 +483,41 @@ zgłoszonym do bramki. Minimum zaplanowanych i wykonanych ataków
 to największa z liczb: 3, liczba klas obowiązkowych i minimum
 podniesione przez skill dziedzinowy. FAIL wstrzymuje złożenie, zgłoszenie
 i publikację do naprawy, nowego hasha i świeżego ataku we wszystkich
-klasach obowiązkowych. Timeout i brakujące raporty są BLOCKED, a zgoda
+klasach obowiązkowych. Przekroczenie czasu i brakujące raporty dają BLOCKED, a zgoda
 wymaga jawnego zapisu. Tylko Paulina może uchylić bramkę, jawnie i dla
 nazwanego zakresu, z jej dokładnymi słowami zapisanymi. Werdykt jest
 zapisywany przed złożeniem, obok artefaktu, a Aneks A opisuje pola
 rejestru i znane luki. Ta definicja idzie za kanonem bramki w wersji
 1.2.0. Przypadki poniżej szły pod wcześniejszymi albo nienazwanymi
 wersjami kanonu, stwierdzonymi przy każdym przypadku, więc definicja
-i przypadki różnią się wiekiem.
+i przypadki pochodzą z różnych wersji zasad.
 
 W trzech naszych przypadkach złożenie, zgłoszenie albo promocję
 wstrzymano po raportowanym audycie z werdyktem FAIL. Żaden z tych
-trzech przypadków nie liczy się tutaj jako zapisany werdykt według
+trzech przypadków nie jest zapisanym werdyktem według
 kanonu 1.2.0. Pilotaż primingu jest pierwszym
 przypadkiem, raportowanym w sekcji 3, przy 51 raportowanych atakach
 i raportowanym werdykcie FAIL. Jego audyt nie nazywa wersji kanonu
 przy werdykcie, a zamrożonego planu i rejestru bramki w tym pakiecie
 brakuje. Preprint selektorów born-rule jest drugim przypadkiem,
 audytowanym pod kanonem 1.0.0 w 3 z 3 wariantów recenzji, przy 44
-raportowanych atakach i werdykcie FAIL. Mianownika zaplanowanych,
-zamrożonego planu i hasha artefaktu nie zapisano. Zgłoszenie,
-publikacja i promocja tej wersji zostają wstrzymane. Depozyt o granicach Ramseya jest trzecim przypadkiem, też pod
+raportowanych atakach i werdykcie FAIL. Mianownika zaplanowanych, zamrożonego planu i hasha artefaktu brakuje w
+tym pakiecie. Zgłoszenie,
+publikacja i promocja tej wersji zostają wstrzymane. Złożenie o granicach Ramseya jest trzecim przypadkiem, też pod
 kanonem 1.0.0 w 3 z 3 wariantów recenzji, przy 32 raportowanych atakach,
 werdykcie FAIL i tym samym brakującym zapisie mianownika. Nowe
 złożenie, publikacja i promocja tej wersji też zostają wstrzymane.
 
 To, co raportowane audyty zostawiły stojące, różni się między
-przypadkami, więc streszczenie rozdziela je, jako przetrwanie
-raportowane, a nie przetrwanie tutaj ustalone. W pilotażu kontrast
-aktywacji wobec etykiety raportowano jako przetrwały w roli wyniku
-pilotażu eksploracyjnego, podczas gdy nagłówek, twierdzenie o udziale
-i kompletność pakietu raportowano jako niezaliczone. W przypadku
-born-rule części rdzenia algebraicznego raportowano jako przetrwałe
-w roli wyników warunkowych, podczas gdy pliki boczne twierdziły
+przypadkami, więc streszczenie rozdziela je: co według audytów
+ocalało, bez ustalania tego od nowa. W pilotażu audyt zostawił
+kontrast aktywacji wobec etykiety jako wynik pilotażu
+eksploracyjnego, podczas gdy nagłówek, twierdzenie o udziale
+i kompletność pakietu audyt zostawił jako niezaliczone. W przypadku
+born-rule audyt zostawił części rdzenia algebraicznego jako wyniki
+warunkowe, podczas gdy pliki boczne twierdziły
 więcej, niż pozwalał rejestr, a zapisy cytowań opisywały inną wersję.
-W przypadku Ramsey argument audytu raportowano jako przetrwały,
+W przypadku Ramsey audyt zostawił swój argument,
 podczas gdy nagłówek certyfikacji i arytmetykę prezentacji raportowano
 jako niezaliczone.
 Raportowane audyty opisały każdy artefakt jako niegotowy,
@@ -540,14 +527,13 @@ pytanie tam, gdzie stawia je dowód.
 
 Wstrzymanie trzech artefaktów niczego nie mierzy o skuteczności bramki, bo
 nie mają mianownika okazji. Brakuje nam liczby przepuszczonych
-artefaktów, które późniejszy audyt by obalił, skoro przed tymi
-zdarzeniami nie istniał rejestr liczący okazje. Recenzentki liczymy tutaj jako jedną linię dowodu, bo zapis pakietu
+artefaktów, które późniejszy audyt by obalił, skoro przed tymi zdarzeniami nie istniał spis liczący okazje. Recenzentki liczymy jako jedną linię dowodu, bo zapis pakietu
 nie zawiera spisu recenzentek z identyfikatorami modeli, więc ich
-zgodność traktujemy jako niezależność transkryptu, a nie niezależność
-modelu, jako ostrożność, a nie jako zapisany fakt o ich składzie. Przypadki ilustrują tylko
-kolejność zdarzeń, z nazwanymi artefaktami i wstrzymanymi złożeniami.
-Nie pokazują, że bramka spowodowała wstrzymania. Skuteczność należy
-do pytania otwartego Q0b. Przyszły rejestr wymagałby wierszy PASS
+zgodność traktujemy jako niezależność transkryptu. Niezależność
+modelu nie jest stwierdzona, a skład modeli ostrożnością
+zamiast zapisanego faktu. Wstrzymane złożenia ilustrują kolejność
+zdarzeń. Przyczynowości bramki te przypadki nie pokazują. Skuteczność należy
+do pytania otwartego Q0b. Przyszły spis okazji wymagałby wierszy PASS
 obalanych przez późniejszy audyt i zatrzymanych artefaktów, które
 audyt znajduje zdrowymi. Potrzebna byłaby też walidacja poza policzoną linią recenzentek
 i zespołem autorek.
@@ -555,10 +541,10 @@ i zespołem autorek.
 Jeden konflikt jest raportowany wprost. Drugi system agentowy
 zaproponował słabsze odczytanie BLOCKED, w którym zadanie autonomiczne
 oznaczałoby stan, a zapis trwałby dalej mimo oznaczenia. Kanon przyjęty
-tutaj rozstrzyga konflikt w drugą stronę. BLOCKED zatrzymuje złożenie,
+rozstrzyga konflikt w drugą stronę. BLOCKED zatrzymuje złożenie,
 zgłoszenie, publikację i promocję, a zatrzymuje też zapis normy w
 zadaniach autonomicznych, które mogą wtedy zapisać tylko raport BLOCKED
-z jego mianownikiem. Upływ czasu jest trwaniem, a nie PASS.
+z jego mianownikiem. Sam upływ czasu nie daje PASS.
 
 ## 5. Gdy metoda sama staje się dekoracją
 
@@ -567,41 +553,41 @@ właściwe słowa przy nieobecnym mechanizmie, który te słowa nazywają,
 jest stałym ryzykiem. Ten artykuł nie twierdzi własnego przypadku
 takiej bramki, bo identyfikatora artefaktu dla takiego przypadku
 w tym pakiecie nie zapisano. Ryzyko jest więc ryzykiem projektowym
-do przetestowania, a nie zaobserwowanym przypadkiem. Zgodność subagentek liczonych jako jedna linia recenzentek jest tak
+do przetestowania. Zaobserwowanego przypadku tu nie ma. Zgodność subagentek liczonych jako jedna linia recenzentek jest tak
 samo słabym dowodem, bo recenzentki mogą dzielić ten sam dowód i te
 same ślepe punkty.
 Zgodność bez niezależności jest porażką, którą bramka ma łapać,
 łącznie z własną papierologią bramki.
 
 Praca Xia dotyczy pokrewnego problemu w symulowanej sieci energetycznej,
-arXiv:2611.15363v1, z suplementem nieczytanym i tą luką nazwaną tutaj w
-miejscu cytowania. Moduł sprawdzający Twin+BDD, dzielący zanieczyszczoną telemetrię
-agentki, zatwierdził 95 procent niebezpiecznych stanów, przy 147
-niebezpiecznych przypadkach nazwanych za tą liczbą i bez całkowitego
-mianownika żądań w zapisie pakietu. Ten procent ze 147 nie jest
-całkowitą liczbą przypadków, więc mianownik albo zaokrąglenie za nim
-są w przeczytanym materiale niejasne, a ten artykuł nie naprawia ich
-zgadywaniem. Bramka na niezależnym kanale, EIV-LaR, zatwierdziła 3,1
-procent, kosztem 22 procent fałszywych odrzuceń. Przy dopasowanych
+arXiv:2611.15363v1, z suplementem nieczytanym i tą luką nazwaną w
+miejscu cytowania. Środowisko testowe ma 1654 przypadki. Moduł
+sprawdzający Twin+BDD, dzielący zanieczyszczoną telemetrię agentki,
+zatwierdził 95 procent niebezpiecznych żądań, przedział Wilsona 95
+procent od 90 do 97 procent, na 147 niebezpiecznych przypadkach przy 20
+sparowanych losowaniach odczytów na przypadek. Źródło nie nazywa
+w czytanym tekście głównym, jak 20 losowań agreguje się do procentu;
+szerokość przedziałów Wilsona zgadza się z n 147, nie z 2940 losowaniami. Bramka na niezależnym kanale,
+EIV-LaR, zatwierdziła 3,1 procent, przedział Wilsona 95 procent od 1,3
+do 7,3 procent, kosztem 22 procent fałszywych odrzuceń. Przy dopasowanych
 częstościach fałszywych odrzuceń porównanie AMI-WLS o obniżonej
 wadze zamknęło lukę do 2,1 punktu, z przedziałem przechodzącym przez
 zero. Adaptacyjny atak nadal przepuszczał 20 procent niebezpiecznych
 stanów, a błędy etykiet faz były słabym punktem na poziomie 12
 procent. Suplementu nie przeczytano, zapis lektury podaje 0 z 1,
 przypadki leżały celowo w granicach 1 procent limitu napięcia, a część z modelem językowym używała jednej rodziny
-modelu przy 150 przypadkach. Każdy procent w tym akapicie, łącznie z 95
-procent, jest wartością opisową z tego środowiska testowego, raportowaną
-w przeczytanym materiale bez przedziałów i bez pełnych mianowników.
-Lekcja projektowa przenosi się tutaj tylko jako analogia i hipoteza
-do testowania, a nie jako ustalenie przyczynowe. Moduł sprawdzający
-na niezależnym kanale może pomagać, gdy widzi dowód niedostępny
-agentce. Te procenty opisowe, bez pełnych mianowników i przy luce po
-dopasowaniu częstości, której przedział przechodzi przez zero, nie
-ustalają, że pomaga.
+modelu przy 150 przypadkach. Główna para procentów niesie przedziały Wilsona,
+których szerokość zgadza się z n 147, przy agregacji 20 losowań nienazwanej w
+czytanym tekście głównym. Pozostałe procenty w tym akapicie zostają wartościami
+opisowymi z tego środowiska testowego. Lekcja projektowa przenosi się tutaj tylko
+jako analogia i hipoteza do testowania. Ustalenia przyczynowego tu nie ma. Moduł
+sprawdzający na niezależnym kanale może pomagać, gdy widzi dowód niedostępny
+agentce. Te procenty opisowe, przy luce po dopasowaniu częstości, której przedział
+przechodzi przez zero, nie ustalają, że pomaga.
 
-Recenzja adwersarialna ma podobną granicę. Qiu i Gill raportują trzy
-warianty w arXiv:2608.18167v1, a wariant znaczy więcej od etykiety.
-Naiwna recenzja adwersarialna uzyskała 87 procent na 105 zadaniach
+Recenzja ataku ma podobną granicę. Qiu i Gill raportują dwa warianty promptu w arXiv:2608.18167v1, a
+wariant znaczy więcej od etykiety.
+Naiwna recenzja ataku uzyskała 87 procent na 105 zadaniach
 LiveCodeBench, procent niebędący całkowitą liczbą tych 105 zadań,
 i 75,2 procent na 500 zadaniach SWE-bench Verified, po czym zajęła
 ostatnie miejsce w SWE-PRBench z F1 0,457 na 100 pull requestów.
@@ -615,10 +601,9 @@ konsensus pojawił się w dwóch przypadkach bez podanej częstości ani
 mianownika. Sprzeciw oznaczony typem,
 z cytowanym dowodem, jest hipotezą projektową do testowania w tym
 kontekście, bez statusu w rejestrze twierdzeń poniżej i bez rekomendacji
-uzasadnionej jednym strojonym benchmarkiem. Twierdzenie, że jeden protokół
-wygrywa wszędzie, wykracza poza ten artykuł. Mianowników,
-przedziałów i powtórzeń dla tych wyników w przeczytanym materiale
-nie ma.
+uzasadnionej jednym strojonym benchmarkiem. Twierdzenie, że jeden protokół wygrywa wszędzie, wykracza poza tamtą
+pracę. Mianowniki są podane: 105, 500 i 100. Przedziałów i powtórzeń dla tych
+wyników w przeczytanym materiale nie ma.
 
 Statystyka bez mianowników jest trzecią formą, a ten artykuł
 popełniał jej
@@ -627,8 +612,8 @@ raportowany jako prerejestracja. Eksploracja bywa po fakcie nazywana
 konfirmacją, a procenty dryfują między dokumentami bez uzgodnienia.
 Przeciwdziałania są mechaniczne i mało efektowne: przedziały obok
 efektów, język braku wykrycia z jego zakresem, rodziny porównań
-zamrażane przed danymi, mianowniki selekcji na widoku i rejestr porażek,
-który nie znika po wstydzie. Bramki deterministyczne nadal mogą być błędne.
+zamrażane przed danymi, mianowniki selekcji na widoku i spis porażek, który nie znika po
+wstydzie. Bramki deterministyczne nadal mogą być błędne.
 Ich przewaga jest węższa i warto ją stwierdzić wprost: ich predykat da
 się sprawdzić.
 
@@ -639,7 +624,7 @@ Rozliczenie zostaje brakujące do czasu pokwitowań. Częściowe koszty
 występują w przeczytanej tu literaturze, jako mnożniki tokenów
 i częstości fałszywych odrzuceń o niepełnych granicach rozliczania.
 Nasza własna misja wydała wiele rund ataków. Rundy te tworzą
-wskaźnik zastępczy, a nie cenę. Siedem rund atakowało konspekt
+wskaźnik zastępczy. Ceny tu nie ma. Siedem rund atakowało konspekt
 artykułu, po dziewięć ataków, przy wszystkich 63 raportowanych jako
 wykonane. Piętnaście rund atakowało wcześniejszą wersję manuskryptu,
 przy 123 ze 135 zaplanowanych ataków raportowanych jako wykonane
@@ -647,12 +632,12 @@ i rundach 5 oraz 6 raportujących po 3 z 9. Ten mianownik zamrożono
 na rundzie 15 w dniu 2026-12-29, rundy 14 i 15 zapisane o 19:14 CET,
 a późniejsze rundy, tłumaczenia i naprawy leżą poza nim. Szerszy
 licznik pochodzi z migawki kosztu z 19:08 CET tego dnia, gdy składnik
-manuskryptu stał na 105 do rundy 13. Dodanie 18 ataków rund 14 i 15
-daje 494 instancje ataku udokumentowane liczbowo w raportach
-i rejestrach, 161 plus 127 plus 63 plus 123 plus 20, przy 196 pod
-bezpośrednim pokryciem rejestrów, 63 plus 123 plus 10, więc powyższe 63 i 123 są nazwanym podzbiorem, a nie całą procedurą. W rejestrze konspektu za liczbą 63, 7 wpisów
+manuskryptu stał na 105 do rundy 13. Po dodaniu 18 ataków rund 14 i 15 jest 494 instancji ataku udokumentowanych
+liczbowo (161+127+63+123+20), w tym 196 pod bezpośrednim pokryciem
+rejestrów (63+123+10). Powyższe 63 i 123 to podzbiór, nie cała
+procedura. W rejestrze konspektu za liczbą 63, 7 wpisów
 werdyktów ma jeden wspólny czas zapisu, 16:22:46 CET, więc te
-werdykty są zapisem zbiorczym po fakcie, a nie zapisem per runda.
+werdykty są zapisem zbiorczym po fakcie. Zapisu per runda tu nie ma.
 Wpisy 8 i 9, oba korygujące, mają późniejsze czasy zapisu,
 21:13:31 i 21:22:02 CET. Twierdzenie C9,
 że kolejność jest warta kosztu, ma więc status niezmierzone. Żadnego
@@ -740,8 +725,25 @@ i lista pomiarów nadal należnych.
 
 ## 8. Ograniczenia, rejestr twierdzeń i decyzje otwarte
 
-Cytowane dzieła są preprintami i żadne nie pokazało recenzji naukowej
-w przeczytanym materiale. Aneks A zawiera jedyną tabelę statusu
+Status recenzji 7 cytowanych dzieł, sprawdzony 2026-12-30 wobec
+zapisu arXiv każdej cytowanej wersji i, tam gdzie zapis miejsca
+publikacji był publicznie dostępny, wobec tego zapisu: 2 z 7 to
+prace w materiałach konferencji EMNLP, Araujo i zespół na EMNLP 2025
+oraz Hu i zespół na EMNLP 2026; 1 z 7, Qiu i Gill, niesie komentarz
+arXiv zapisujący przyjęcie na ICML 2026 Workshop on DL4C; 1 z 7,
+Xiao i zespół, niesie komentarz zapisujący zgłoszenie do recenzji
+naukowej, bez pokazanego przyjęcia w sprawdzonym materiale; a 3 z 7,
+Basil i zespół, Kassis i Xia, nie pokazały referencji czasopisma,
+powiązanego DOI ani zapisu przyjęcia w sprawdzonym materiale.
+Przyjęcie konferencyjne i warsztatowe to nie recenzja czasopisma
+i żaden status z tego akapitu nie jest dowodem jakości ani powodem,
+żeby podnieść jakiekolwiek twierdzenie. Czy teksty miejsca
+publikacji Araujo i zespołu oraz Hu i zespołu różnią się od tekstów
+arXiv v1 czytanych tutaj, nie sprawdzono pełnym porównaniem,
+a publicznego tekstu miejsca publikacji Qiu i Gill w sprawdzonym
+materiale nie znaleziono, więc każde cytowanie w tym artykule
+zostaje wewnątrz zakresu arXiv v1 nazwanego przy jego cytowaniu.
+Aneks A zawiera jedyną tabelę statusu
 lektury dzieł cytowanych i szerszego zbioru lektury, z lukami
 policzonymi według stwierdzonej definicji. Pilotaż primingu ma jeden
 generator, modele oceniające, zero oceniających ludzi i briefy
@@ -770,16 +772,15 @@ Rejestr twierdzeń, status przy pisaniu 2026-12-29:
 - C6, dekoracja bez egzekwowania: podana jako ryzyko projektowe.
   Własnego przypadku bramki słów kluczowych nie twierdzimy, bo
   w tym pakiecie nie ma identyfikatora artefaktu.
-- C7, zgodność jako zapewnienie: pokazana jako zawodna
-  w symulowanym środowisku testowym. Procenty są opisowe i nie mają
-  pełnych mianowników. Przeniesienie tutaj jest analogią i hipotezą
-  do testowania, a nie ustaleniem przyczynowym.
+- C7, zgodność jako zapewnienie: pokazana jako niedostateczna w symulowanym środowisku testowym. Procenty są opisowe,
+  główna para z przedziałami Wilsona, których szerokość zgadza się z n 147, przy agregacji 20 losowań nienazwanej w
+  czytanym tekście głównym. Przeniesienie jest analogią i hipotezą do testowania. Ustalenia przyczynowego tu nie ma.
 - C8, wynik zerowy jako równoważność: błąd z nazwanymi przykładami
   poniżej.
 - C9, kolejność warta kosztu: niezmierzone. Testu kosztu jeszcze nie
   było, a kompletnego projektu kosztu ten artykuł nie podaje.
-  Wcześniejsze brzmienie z rejestru, drożej przed złożeniem i taniej
-  po błędzie, jest innym twierdzeniem. Nic tutaj nie testuje go
+  Wcześniejsze brzmienie ze spisu, drożej przed złożeniem i taniej po
+błędzie, jest innym twierdzeniem. Nic tutaj nie testuje go
   w tym brzmieniu.
 - C10, poziomy proporcjonalności: zakładane. Uzasadnienie projektowe
   jest podane, a falsyfikatora nie ma jeszcze dla żadnego poziomu.
@@ -837,9 +838,13 @@ proza żadnej z nich nie uchyla.
 ## Aneks A. Proweniencja
 
 Ten aneks zawiera szczegóły proweniencji i terminologię wewnętrzną.
-Tekst główny używa nazw rejestr twierdzeń i rejestr bramki, zgodnie
-z README repozytorium, a złożenie znaczy umieszczenie artefaktu
-w repozytorium albo archiwum. Hash identyfikuje dokładne bajty, podczas
+Aneks znaczy tutaj część tego artykułu, dodatek znaczy dodatek cytowanej
+pracy. Tekst główny używa nazw rejestr twierdzeń i rejestr bramki,
+zgodnie z README repozytorium. Rejestr znaczy zapis prowadzony na
+bieżąco, spis znaczy spis okazji, który miałby powstać. Złożenie znaczy
+umieszczenie artefaktu w repozytorium albo archiwum i jest jedynym
+polskim odpowiednikiem angielskiego deposit w tym pakiecie poza
+cytowanymi zapisami historycznymi. Hash identyfikuje dokładne bajty, podczas
 gdy jakość i prawda wymagają osobnych sprawdzeń. Zapis próby rynkowej
 to research/persona-first-market-sample.md w tym pakiecie, pobrany
 2026-12-29, ze sprawdzeniem tożsamości w
@@ -868,30 +873,30 @@ suplement nieczytany częściowo, częściowa bibliografia albo figury
 czytane tylko jako podpisy. Liczniki nakładają się, więc suma zbiorów
 jest podana po tabeli.
 
-| Pozycja | Status lektury |
-|---|---|
-| Basil i zespół, arXiv:2512.05858v1 | Tekst główny przeczytany w całości, figury jako podpisy |
-| Hu i zespół, arXiv:2603.18507v1 | Tekst główny przeczytany w całości jako 1258 z 1258 linii HTML, dodatek od A do F, etykiet warunków brakuje w zapisie pakietu, cytowane tylko na poziomie tytułu i abstraktu |
-| Xiao i zespół, arXiv:2605.29420v1 | Tekst główny przeczytany w całości |
-| Araujo i zespół, arXiv:2508.19764v1 | Tekst główny przeczytany w całości, luka w dodatku, figury jako podpisy |
-| Kassis, arXiv:2609.00453v1 | Tekst główny pokryty w rozłącznym przebiegu dzielonym jako 4216 z 4216 linii HTML, 2861 linii przez recenzentkę i pozostałe 1355 linii do końca przez koordynatorkę, z dodatkiem G do O, bez jednego przebiegu w całości, zakresów linii styku nie zapisano |
-| Qiu i Gill, arXiv:2608.18167v1 | Tekst główny przeczytany w całości |
-| Xia, arXiv:2611.15363v1 | Tekst główny przeczytany w całości, luka w suplemencie |
-| Szerszy wybrany zbiór, 30 pozycji | Tekst główny w całości dla 26, częściowo dla 4 |
-| Szerszy wybrany zbiór, luki | Luki w dodatku albo suplemencie dla 12, częściowa bibliografia dla 2, figury jako podpisy dla 3 |
+| Pozycja | Status lektury | Status recenzji, sprawdzony 2026-12-30 |
+|---|---|---|
+| Basil i zespół, arXiv:2512.05858v1 | Tekst główny przeczytany w całości, figury jako podpisy | Brak referencji czasopisma, powiązanego DOI i zapisu przyjęcia w sprawdzonym materiale |
+| Hu i zespół, arXiv:2603.18507v1 | Tekst główny przeczytany w całości, dodatek od A do F, etykiet warunków brakuje w zapisie pakietu, cytowane tylko na poziomie tytułu i abstraktu | Materiały główne EMNLP 2026, ACL Anthology 2026.emnlp-main.14; zapis arXiv nie pokazuje referencji czasopisma ani powiązanego DOI; tekstu miejsca publikacji nie porównano w całości z arXiv v1 |
+| Xiao i zespół, arXiv:2605.29420v1 | Tekst główny przeczytany w całości | Komentarz arXiv zapisuje zgłoszenie do recenzji naukowej; przyjęcia w sprawdzonym materiale nie pokazano |
+| Araujo i zespół, arXiv:2508.19764v1 | Tekst główny przeczytany w całości, luka w dodatku, figury jako podpisy | Materiały EMNLP 2025, strony 26857-26886 w PDF miejsca publikacji, DOI 10.18653/v1/2025.emnlp-main.1364; referencja czasopisma w zapisie arXiv podaje strony 26845-26874; tekstu miejsca publikacji nie porównano w całości z arXiv v1 |
+| Kassis, arXiv:2609.00453v1 | Tekst główny pokryty w rozłącznym przebiegu dzielonym przez recenzentkę i koordynatorkę do końca, z dodatkiem G do O, bez jednego przebiegu w całości, zakresów styku nie zapisano | Brak referencji czasopisma, powiązanego DOI i zapisu przyjęcia w sprawdzonym materiale; strona publikacji K-Dense listuje pracę jako preprint arXiv pod nagłówkiem stwierdzającym, że wszystko listowane jest obecnie preprintem, który nie przeszedł recenzji naukowej (https://www.k-dense.ai/publications, pobrano 2026-12-30) |
+| Qiu i Gill, arXiv:2608.18167v1 | Tekst główny przeczytany w całości | Komentarz arXiv zapisuje przyjęcie na ICML 2026 Workshop on DL4C; referencji czasopisma ani powiązanego DOI nie pokazano, a publicznego tekstu miejsca publikacji w sprawdzonym materiale nie znaleziono |
+| Xia, arXiv:2611.15363v1 | Tekst główny przeczytany w całości, luka w suplemencie | Brak referencji czasopisma, powiązanego DOI i zapisu przyjęcia w sprawdzonym materiale |
+| Szerszy wybrany zbiór, 30 pozycji | Tekst główny w całości dla 26, częściowo dla 4 | Nie sprawdzono pozycja po pozycji na potrzeby tej tabeli |
+| Szerszy wybrany zbiór, luki | Luki w dodatku albo suplemencie dla 12, częściowa bibliografia dla 2, figury jako podpisy dla 3 | Nie sprawdzono pozycja po pozycji na potrzeby tej tabeli |
 
 W szerszym zbiorze 30 pozycji suma zbiorów pozycji mających co
 najmniej jedną nazwaną lukę według tej definicji wynosi 19, bo liczniki
-nakładają się. Twierdzenia w tekście głównym zostają wewnątrz zakresu cytowania
-dla siedmiu cytowanych dzieł, który dla Hu jest węższy od zakresu
-lektury. Pięć cytowanych pozycji ma luki lektury albo zakresu
-cytowania, razem sześć wystąpień luk: Basil figury jako podpisy, Hu
-brak etykiet warunków przy cytowaniu na poziomie tytułu i abstraktu,
-Araujo luka w dodatku i figury jako podpisy, Kassis rozłączny przebieg
-dzielony bez jednej czytelniczki znającej cały tekst główny oraz Xia
-luka w suplemencie. Każda jest nazwana przy swoim cytowaniu w sekcjach
-2, 3 i 5, więc twierdzenia oparte na Kassis są twierdzeniami wewnątrz
-tego pokrycia dzielonego.
+nakładają się. Z 7 cytowanych dzieł tekst główny przeczytano w całości dla 6,
+Kassis pokryto w rozłącznym przebiegu dzielonym, Hu przeczytano w całości
+i cytowano tylko na poziomie tytułu i abstraktu. Twierdzenia zostają wewnątrz
+zakresu cytowania, dla Hu węższego od zakresu lektury. 5 cytowanych pozycji
+ma luki lektury albo zakresu cytowania, razem 6 wystąpień luk: Basil figury
+jako podpisy, Hu brak etykiet warunków przy cytowaniu na poziomie tytułu
+i abstraktu, Araujo luka w dodatku i figury jako podpisy, Kassis rozłączny
+przebieg dzielony bez jednej czytelniczki znającej cały tekst główny oraz
+Xia luka w suplemencie. Każda jest nazwana przy swoim cytowaniu w sekcjach
+2, 3 i 5, więc twierdzenia o Kassis są wewnątrz tego pokrycia dzielonego.
 
 Kompletny wpis rejestru bramki nazywa artefakt i jego sha256, plik
 zamrożonego planu z jego sha256 i czasem zamrożenia oraz czasy ze
@@ -938,25 +943,48 @@ Dzieła cytowane:
 - Savir Basil, Ina Shapiro, Dan Shapiro, Ethan Mollick, Lilach
   Mollick, Lennart Meincke. Prompting Science Report 4: Playing
   Pretend: Expert Personas Don't Improve Factual Accuracy.
-  arXiv:2512.05858v1, 2025-12-05, cs.CL.
+  arXiv:2512.05858v1, 2025-12-05, cs.CL. Status sprawdzony
+  2026-12-30: brak referencji czasopisma, powiązanego DOI
+  i zapisu przyjęcia w sprawdzonym materiale.
 - Zizhao Hu, Mohammad Rostami, Jesse Thomason. Expert Personas
   Improve LLM Alignment but Damage Accuracy: Bootstrapping
   Intent-Based Persona Routing with PRISM. arXiv:2603.18507v1,
-  2026-03-19, cs.AI.
+  2026-03-19, cs.AI. Także w Proceedings of the 2026 Conference on
+  Empirical Methods in Natural Language Processing, ACL Anthology
+  2026.emnlp-main.14. Cytowane tutaj z arXiv v1; tekstu miejsca
+  publikacji nie porównano w całości.
 - Shuai Xiao, Su Liu, Weikai Zhou, Jialun Wu, Xinjie He, Zhiyuan
   Lin, Qiyang Xie. When Does Persona Prompting Actually Help? A
   Retrieval and Metric Analysis of Expert Role Injection in LLMs.
-  arXiv:2605.29420v1, 2026-05-28, cs.AI, cs.LG.
+  arXiv:2605.29420v1, 2026-05-28, cs.AI, cs.LG. Komentarz arXiv:
+  zgłoszone do recenzji naukowej; przyjęcia w materiale
+  sprawdzonym 2026-12-30 nie pokazano.
 - Pedro Henrique Luz de Araujo, Paul Röttger, Dirk Hovy, Benjamin
   Roth. Principled Personas: Defining and Measuring the Intended
   Effects of Persona Prompting on Task Performance.
-  arXiv:2508.19764v1, 2025-08-27, cs.CL.
+  arXiv:2508.19764v1, 2025-08-27, cs.CL. W Proceedings of the
+  2025 Conference on Empirical Methods in Natural Language
+  Processing, strony 26857-26886, Association for Computational
+  Linguistics, DOI 10.18653/v1/2025.emnlp-main.1364. Cytowane
+  tutaj z arXiv v1; referencja czasopisma w zapisie arXiv podaje
+  strony 26845-26874; tekstu miejsca publikacji nie porównano
+  w całości.
 - Timothy Kassis. mimeo: Compiling Public Expert Corpora into Agent
   Skills and Testing What Transfers. arXiv:2609.00453v1,
-  2026-08-31, cs.AI.
+  2026-08-31, cs.AI. Status sprawdzony 2026-12-30: brak
+  referencji czasopisma, powiązanego DOI i zapisu przyjęcia
+  w sprawdzonym materiale. Strona publikacji K-Dense,
+  https://www.k-dense.ai/publications, pobrano 2026-12-30,
+  listuje ją jako preprint arXiv, który nie przeszedł recenzji
+  naukowej.
 - Eric S. Qiu, Joyce Gill. Adversarial Review: Structured
   Disagreement for Grounded Agentic Code Review.
-  arXiv:2608.18167v1, 2026-08-16, cs.AI, cs.SE.
+  arXiv:2608.18167v1, 2026-08-16, cs.AI, cs.SE. Komentarz arXiv:
+  przyjęte na ICML 2026 Workshop on DL4C. Publicznego tekstu
+  miejsca publikacji w materiale sprawdzonym 2026-12-30 nie
+  znaleziono; cytowane tutaj z arXiv v1.
 - Qianxue Xia. Agreement Is Not Assurance: Evidence-Independent
   Safety Gates for Agentic AI in DER-Rich Distribution Grids.
-  arXiv:2611.15363v1, 2026-11-11, eess.SY.
+  arXiv:2611.15363v1, 2026-11-11, eess.SY. Status sprawdzony
+  2026-12-30: brak referencji czasopisma, powiązanego DOI
+  i zapisu przyjęcia w sprawdzonym materiale.

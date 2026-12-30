@@ -278,5 +278,5 @@ Name scope, correction note 2026-12-29: the name query is 1 query of 10, all:"re
 ## Gaps
 
 - No work in the triage naming the research-first method in Paulina's sense; the article can establish this name, noting the search scope.
-- Most 2026 items are preprints without review information in the metadata; review status to check before citing as an established result.
+- Most 2026 items are preprints without review information in the metadata; review status to check before citing as an established result. Correction note 2026-12-30: for the 7 works cited in the article the status was checked on 2026-12-30 and stands in the manuscript, section 8 and Appendix A; the arXiv records of Araujo et al. and Qiu and Gill carry acceptance information, and Hu et al. has an EMNLP 2026 proceedings entry despite no reference in the arXiv record.
 - Full texts, methods and numbers beyond the abstract unread; no claim from this list is ready to cite without reading in full.

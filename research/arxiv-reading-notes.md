@@ -26,6 +26,13 @@ Pokrycie lektury, mianownik nazwany wprost:
 
 Wszystkie to preprinty v1 bez wykazanej recenzji w przeczytanym
 materiale. Cytować z wersją i zakresem w tym samym zdaniu.
+Nota korekty 2026-12-30: zdanie powyżej jest zapisem z lektury
+2026-12-29 i jako twierdzenie o bieżącym statusie jest błędne dla
+Qiu i Gill 2608.18167v1, których zapis arXiv niesie komentarz
+o przyjęciu na ICML 2026 Workshop on DL4C, a Xiao i zespół
+2605.29420v1 niesie komentarz o zgłoszeniu do recenzji naukowej.
+Bieżący status recenzji 7 prac cytowanych w artykule stoi
+w manuskrypcie, sekcja 8 i Aneks A, sprawdzony 2026-12-30.
 
 ## 1. 2512.05858v1 Basil i in., Playing Pretend
 
@@ -73,11 +80,11 @@ Mianowniki: E1 galeria 22 ekspertów, 8 buildów, filtr cytatów
 odrzucił 41/311 spanów, 13,2 procent. E3 ablacja 3 ekspertów,
 bez filtra 2/36 wymyślonych cytatów. E4 40 pytań, mimeo 20/20
 single-record, closed-book co najwyżej 10/20, BM25 15-17/20,
-przewaga destylacji nierozstrzygnięta. Persony bez źródeł
-nazwały niedokumentowane stanowisko w 1-4/20, no skill i mimeo
-0/20, kontrast sam w sobie nieistotny. E5 6 promptów, każda
-persona rozpoznawalna, profil ze źródeł nie bardziej niż
-z pamięci. E5b materiał zadania obniżył identyfikację o 18-23
+przewaga destylacji nierozstrzygnięta. Persony z pamięci modelu
+przekłamywały udokumentowane stanowisko w 1-4 z 20 odpowiedzi
+pod każdym sędzią, no skill i mimeo 0/20, kontrast nieistotny.
+E5 6 promptów, każda persona rozpoznawalna, profil ze źródeł
+nie bardziej niż z pamięci. E5b materiał zadania obniżył identyfikację o 18-23
 punkty. E2 coverage 94-97 procent i E6 94-100 procent, sufit,
 transfer osądu nierozstrzygnięty, nie negatywny. Agent sam
 otwierał skill w 5/16 przebiegów.

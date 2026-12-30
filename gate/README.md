@@ -33,15 +33,17 @@ the language of the artefact it quotes, and this index claims
 no more Polish coverage than that. If a Polish pair and its
 JSONL disagree, the JSONL wins.
 
-Completeness is BLOCKED for all 3 ledgers. Each final recorded
-PASS has bare per-attack verdicts. Quoted evidence is missing
-in the gate record. It is 0/9 in the English manuscript ledger,
-round 22. It is 0/9 in the Polish manuscript ledger, round 3.
-It is 0/9 in the outline ledger, round 7. That ledger has no
-per-attack field at all. Corrective entries appended on 2026-12-29 name this gap per attack.
-History was not rewritten and no quote was invented. A recorded
-PASS 9/9 is therefore stronger than the quoted evidence retained
-here, and this index does not upgrade it.
+None of the three ledgers retains quoted evidence for every attack: the
+count is 0/9 in each final round, so each recorded PASS 9/9 is stronger
+than the evidence kept here, and this index does not upgrade it. Each
+final recorded PASS has bare per-attack verdicts: 0/9 quoted in the
+English manuscript ledger, round 22, 0/9 in the Polish manuscript
+ledger, round 3, and 0/9 in the outline ledger, round 7, which has no
+per-attack field at all. Corrective entries appended on 2026-12-29 name
+this gap per attack. History was not rewritten and no quote was
+invented. Verdicts recorded as BLOCKED in the tables below stay as
+recorded, because rewriting them would falsify the record; the sentences
+above are what they mean in plain words.
 
 The known ledger gaps, in one place. Plans for rounds 1 to 21
 are not in this package, and the round 22 plan points to attack
@@ -136,15 +138,17 @@ w języku artefaktu, który cytuje, a ten indeks nie twierdzi
 szerszego pokrycia polszczyzną niż to. Przy rozjeździe pary
 polskiej z JSONL wygrywa JSONL.
 
-Kompletność jest BLOCKED dla wszystkich 3 rejestrów. Każdy
-finalny zapisany PASS ma gołe werdykty per atak. Cytowanego
-dowodu brakuje w zapisie bramki. Jest go 0/9 w rejestrze
-manuskryptu angielskiego, runda 22. Jest go 0/9 w rejestrze
-manuskryptu polskiego, runda 3. Jest go 0/9 w rejestrze
-konspektu, runda 7. Ten rejestr nie ma w ogóle pola per atak. Wpisy korygujące
-dopisane 2026-12-29 nazywają tę lukę per atak. Historii nie przepisano i nie wymyślono żadnego
-cytatu. Zapisany PASS 9/9 jest więc mocniejszy niż cytowany dowód
-zachowany tutaj, a ten indeks nie podnosi tego werdyktu.
+Żaden z trzech rejestrów nie zachowuje cytowanego dowodu dla każdego
+ataku: liczba to 0/9 w każdej rundzie finalnej, więc każdy zapisany PASS
+9/9 jest mocniejszy niż dowód zachowany tutaj, a ten indeks go nie
+podnosi. Każdy finalny zapisany PASS ma gołe werdykty per atak: cytowane
+0/9 w rejestrze manuskryptu angielskiego, runda 22, 0/9 w rejestrze
+manuskryptu polskiego, runda 3, i 0/9 w rejestrze konspektu, runda 7,
+który nie ma w ogóle pola per atak. Wpisy korygujące dopisane 2026-12-29
+nazywają tę lukę per atak. Historii nie przepisano i nie wymyślono
+żadnego cytatu. Werdykty zapisane jako BLOCKED w tabelach poniżej
+zostają tak, jak je zapisano, bo ich przepisanie fałszowałoby zapis;
+zdania powyżej mówią po ludzku, co znaczą.
 
 Znane luki rejestrów, w jednym miejscu. Planów rund 1 do 21 nie
 ma w tym pakiecie, a plan rundy 22 odsyła do definicji ataków

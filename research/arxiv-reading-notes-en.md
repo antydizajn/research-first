@@ -26,6 +26,14 @@ Reading coverage, denominator named outright:
 
 All are v1 preprints without shown peer review in the material read.
 Cite with version and scope in the same sentence.
+Correction note 2026-12-30: the sentence above is the record of the
+2026-12-29 reading and, as a claim about current status, it is wrong
+for Qiu and Gill 2608.18167v1, whose arXiv record carries a comment
+recording acceptance to the ICML 2026 Workshop on DL4C, while Xiao
+et al. 2605.29420v1 carries a comment recording submission for peer
+review. The current review status of the 7 works cited in the
+article stands in the manuscript, section 8 and Appendix A, checked
+2026-12-30.
 
 ## 1. 2512.05858v1 Basil et al., Playing Pretend
 
@@ -73,11 +81,11 @@ Denominators: E1 gallery 22 experts, 8 builds, the quote filter
 rejected 41/311 spans, 13.2 percent. E3 ablation of 3 experts,
 without the filter 2/36 invented quotes. E4 40 questions, mimeo 20/20
 single-record, closed-book at most 10/20, BM25 15-17/20,
-the distillation advantage unresolved. Personas without sources
-named an undocumented position in 1-4/20, no skill and mimeo
-0/20, the contrast itself non-significant. E5 6 prompts, each
-persona recognisable, the sourced profile no more than
-from memory. E5b task material lowered identification by 18-23
+the distillation advantage unresolved. Personas from model
+memory distorted the documented position in 1-4 of 20 answers
+under each judge, no skill and mimeo 0/20, the contrast itself
+non-significant. E5 6 prompts, each persona recognisable, the
+sourced profile no more than from memory. E5b task material lowered identification by 18-23
 points. E2 coverage 94-97 percent and E6 94-100 percent, a ceiling,
 judgment transfer unresolved, not negative. The agent itself
 opened the skill in 5/16 runs.

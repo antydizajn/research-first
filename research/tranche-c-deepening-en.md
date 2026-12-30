@@ -19,6 +19,15 @@ in full in the main text according to the manuscript and the mission reading
 notes, with scope in the same sentence. Section names and inserts in
 English, the report in Polish.
 
+Correction note 2026-12-30: the inserts proposed in this tranche
+call the 7 cited works preprints without demonstrated peer review.
+That is the historical record of a proposal, not the current status
+and not text to apply. The status checked on 2026-12-30 stands in
+the manuscript, section 8 and Appendix A: 2 of 7 works in EMNLP
+proceedings, 1 of 7 accepted to a workshop, 1 of 7 submitted for
+peer review with no acceptance shown, 3 of 7 with no acceptance
+record in the material checked.
+
 Deepening principle: add denominators, exceptions, mechanism and limits,
 not adjectives. Each proposal that only strengthens tone is
 second-order decoration from section 5 and is to be rejected by

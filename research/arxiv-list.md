@@ -278,5 +278,5 @@ Zakres nazwy, nota korekty 2026-12-29: zapytanie o nazwę to 1 zapytanie z 10, a
 ## Luki
 
 - Brak w triage pracy nazywającej metodę research-first w znaczeniu Pauliny; artykuł może tę nazwę ustanowić, z zaznaczeniem zakresu przeszukania.
-- Większość pozycji 2026 to preprinty bez informacji o recenzji w metadanych; status recenzji do sprawdzenia przed cytowaniem jako ustalonego wyniku.
+- Większość pozycji 2026 to preprinty bez informacji o recenzji w metadanych; status recenzji do sprawdzenia przed cytowaniem jako ustalonego wyniku. Nota korekty 2026-12-30: dla 7 prac cytowanych w artykule status sprawdzono 2026-12-30 i stoi w manuskrypcie, sekcja 8 i Aneks A; zapis arXiv Araujo i Qiu i Gill niesie informację o przyjęciu, a Hu ma wpis w materiałach EMNLP 2026 mimo braku referencji w zapisie arXiv.
 - Pełne teksty, metody i liczby poza abstraktem nieprzeczytane; żaden claim z tej listy nie jest gotowy do cytowania bez lektury całości.
