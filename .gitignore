@@ -6,3 +6,5 @@ _skan.jsonl
 __pycache__/
 *.pyc
 .DS_Store
+_batch1_scored.json
+*_scored.json
