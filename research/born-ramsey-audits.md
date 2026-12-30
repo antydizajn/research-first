@@ -1,3 +1,5 @@
+> Nakładka depozytu, 2026-12-30: ten plik jest historycznym zapisem roboczym z datą, a jego twierdzenia i statusy zastępuje [rejestr twierdzeń manuskryptu w sekcji 8](../paper/manuscript-pl.md#8-ograniczenia-rejestr-twierdzeń-i-decyzje-otwarte). Czytaj go jako dowód przebiegu pracy, nie jako twierdzenie artykułu.
+
 > Wersja angielska: [born-ramsey-audits-en.md](born-ramsey-audits-en.md). Polski oryginał jest źródłem; przy rozjeździe wygrywa wersja polska.
 
 # F7: realne audyty bramką redteam, born-selectors i Ramsey v2
@@ -212,3 +214,7 @@ domknięcia kodowania, arytmetyki i wątku 656. Po naprawach ponowny
 atak tymi samymi soczewkami, mianownik 3/3 per artefakt, wpis
 w ledgerze redteam przy artefakcie przed depozytem albo zgłoszeniem.
 Uchylenie bramki tylko Paulina, jawnie, na dokładny zakres.
+
+---
+
+[Powrót do indeksu badań](README.md#polski)

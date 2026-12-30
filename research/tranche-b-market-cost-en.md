@@ -1,3 +1,5 @@
+> Deposit overlay, 2026-12-30: this file is a dated historical working record, and its claims and statuses are superseded by the [manuscript claim ledger in section 8](../paper/manuscript.md#8-limitations-claim-ledger-and-open-decisions). Read it as evidence of how the work ran, not as a claim of the article.
+
 > English translation. Polish original: [tranche-b-market-cost.md](tranche-b-market-cost.md). The Polish original is the source; in case of any discrepancy, the Polish version prevails.
 
 # Tranche B: market and cost, identity verification and the mission account
@@ -21,13 +23,12 @@ norm. The brief and the canon decided the scope.
 ## Verdict in plain terms
 
 Market: the identities in the table are mostly brands and names
-from offer pages, not verified legal identities, 0 of 10.
-Names stay in this record only as page-claimed labels with
-brand plus page claim plus URL plus retrieval date, the safe
-citation unit, asserting no legal identity or intent. A name
-may be given only with a brand disambiguator, and qualifications
-and track record are seller declarations, not verified facts.
-One homonym is hard and dangerous:
+from offer pages, not verified legal identities.
+The safe citation unit in the article is brand plus page claim
+plus URL plus retrieval date. A person's name may be given
+only with a brand or affiliation disambiguator, and qualifications
+and track record from offer pages are seller declarations, not facts
+verified independently. One homonym is hard and dangerous:
 Uday Chandra from IncomeJets is not Uday Chandra the academic from Yale,
 Georgetown and Ashoka University.
 
@@ -51,10 +52,17 @@ Proxies are not cost and must not be called that in the article.
   a purposive sample, not a census. Correction note 2026-12-29:
   the former record of 12 opened in full was wrong. The
   classification of 7 pages, counters and the 38 to 12 funnel are
-  in research/persona-first-market-sample-en.md after correction,
-  persona-first outright 4/7 in the first classification, boundary 3/7, persona measurement
-  on the page 0/7. Citation unit: brand plus page claim plus URL plus fetch date 2026-12-29 13:38 CET. Hash chain for that file: 2ab36349 above is the version before the 2026-12-29 correction notes, the one this tranche measured; d5d5d93f8696f13a84fac470361f68bc080798eb28ce532071e8f3e7c46e42e9 is the version in manifest 1b081106; 428e4567ebe4ff3620e55106da543277407a6936943e34ceb3e9ec10fdf4848e was the version after the 2026-12-30 second-classifier absence note; c9c148107b949d1d539896a9403b7ffd1d8665eb9cebaea1deafb67001d40405 was the version after the 2026-12-30 second-classification note; the current version after the 2026-12-30 price-count correction in repair 27 has sha256 bb74e9ba2bcc09d84791a6064534bb5173e09d5f266ad4c0b044ca5e650a49d4 and that hash stands in the current package manifest.
-  Correction note 2026-12-30: a second classification gave outright 3/7 and boundary 4/7, agreement 6/7 non-blind, disagreement 1/7, blind measurement 0 of 1, exact 4/7 to 3/7 split not reproduced.
+  in the [search denominator section](persona-first-market-sample-en.md#search-denominator)
+  and the [classification of the 7 pages opened in full](persona-first-market-sample-en.md#classification-of-the-7-pages-opened-in-full-correction-note-2026-12-29)
+  of research/persona-first-market-sample-en.md after correction.
+  The sha256 above is the dated source version this tranche
+  opened, not the hash of the corrected market file now in
+  this package, correction note 2026-12-29; the funnel, unit
+  map and per-row classification in those sections are the
+  denominator provenance, not a manuscript line anchor,
+  persona-first outright 4/7, boundary 3/7, persona measurement
+  on the page 0/7. Citation unit: brand plus page claim plus URL
+  plus fetch date 2026-12-29 13:38 CET.
 - This tranche: 12/12 primary URLs from the material opened again
   2026-12-29 around 19:06-19:07 CET, in full 11/12, Learnfly
   again metadata only, 1 partial blockage in 12. That is
@@ -234,7 +242,7 @@ The same course on Udemy has a price of 74.99 USD in search metadata
 and a publication date of 2023-05-11. The price therefore depends on the channel and day,
 49 USD from the material is the Learnfly metadata price, not a market price.
 The instructor bio claims an MBA from the University of London and 10+ years,
-this is their own declaration, unverified.
+this is their own declaration, not verified.
 Homonym: a rare name, in the searched scope the hits
 concern a course instructor and Melbourne, consistent with the bio, but
 this tranche does not prove identity with public Melbourne records
@@ -283,7 +291,7 @@ the name without the account would be weaker.
 Allowed: the repository of Fatih Kadir Akın, the f account on GitHub,
 formerly Awesome ChatGPT Prompts, today prompts.chat, 182k
 repo stars on the retrieval day, proof of the popularity of the act as
-convention, not of effectiveness and not of guru sales. This row
+convention, not of effectiveness and not of persona-first offer sales, correction note 2026-12-29 round 11: the former guru label is replaced by that behavioural description. This row
 is still not a seller in the sample and must be named so.
 
 ### 10. Ungated AI
@@ -299,8 +307,11 @@ and an Ungated AI brand account in social media, without a founding person
 established in this scope. There is also another project named
 Ungated, a news service from a dev.to entry, this is not the same brand
 and they must not be linked.
-Allowed: the Ungated AI brand claims the opposite of the secret
-sellers. Not allowed: an author, independence or measurement, because
+Allowed: the Ungated AI brand claims the opposite of the
+persona-first offer pages classified in the market sample,
+correction note 2026-12-29 round 11: the former secret-sellers
+label is replaced by that behavioural description. Not allowed:
+an author, independence or measurement, because
 the article is a claim about the market, not a study.
 
 ### Counterexample and counter-evidence
@@ -343,10 +354,10 @@ is 0/3 vendors.
 - Sellers' intentions: the intention label is removed from the
   source material by correction note 2026-12-29, page behaviour
   in the classification of 7 rows counts, persona-first outright
-  3/7 to 4/7 by classifier, boundary 4/7 to 3/7.
+  4/7, boundary 3/7.
 - That a persona never helps: Wharton limits the claim to
   accuracy on hard questions and leaves tone.
-- Representativeness: 10 rows from 38 triage items and 8 queries
+- Representativeness: 10 rows from 38 triage items with duplicates and 8 queries
   is a purposive sample. Altkom and Akademia Future Skills from search results
   still unopened, 0/2, outside the table.
 
@@ -382,8 +393,9 @@ is 0/3 vendors.
   of attacks reported, not counts of FAIL attacks. The FAIL attack
   count per attack is outside the package for all three. The
   planned denominator is outside the package for born and Ramsey,
-  so 44/44 and 32/32 must not be written. Priming has 51/51
-  performed in the audit, but no plan, ledger or per-attack list
+  so 44/44 and 32/32 must not be written. Priming has 51
+  attacks reported in the audit, not 51 of 51 planned,
+  correction note 2026-12-29, and no plan, ledger or per-attack list
   in the package, and the lenses overlap, so 51 is attacks, not
   independent flaws. Ledgers by these manuscripts according to
   the final report do not exist yet, so these are report numbers,
@@ -443,7 +455,7 @@ is 0/3 vendors.
 - Money: 0 receipts. The subscription price, model cost
   and the cost of Hermes on the second machine do not appear in the mission
   and article folders. Hermes according to the final report worked
-  on a free runtime model, names removed from this surface, but the count of calls
+  on a free model, deepseek-v4.1-flash:free, but the number of Hermes calls
   and tokens is not in the folders.
 - Input and output tokens of the coordinator and subagents: 0 receipts.
   Without the coordinator's log, the ceremony budget from the work model,
@@ -563,3 +575,7 @@ f9-priming/priming-gate-ledger.jsonl, manuscript-gate-ledger.jsonl,
 four-hour-writing-mission.md, arxiv-reading-notes-research-first.md.
 Every numerical cost claim comes from these files or
 from the recomputation of the 19:08 CET snapshot named in the report.
+
+---
+
+[Back to the research index](README.md#english)

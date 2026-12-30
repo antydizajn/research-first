@@ -1,3 +1,5 @@
+> Nakładka depozytu, 2026-12-30: ten plik jest historycznym zapisem roboczym z datą, a jego twierdzenia i statusy zastępuje [rejestr twierdzeń manuskryptu w sekcji 8](../paper/manuscript-pl.md#8-ograniczenia-rejestr-twierdzeń-i-decyzje-otwarte). Czytaj go jako dowód przebiegu pracy, nie jako twierdzenie artykułu.
+
 > Wersja angielska: [tranche-b-market-cost-en.md](tranche-b-market-cost-en.md). Polski oryginał jest źródłem; przy rozjeździe wygrywa wersja polska.
 
 # Transza B: rynek i koszt, weryfikacja tożsamości i rachunek misji
@@ -21,13 +23,12 @@ rządzącą. Brief i kanon rozstrzygały zakres.
 ## Werdykt wprost
 
 Rynek: tożsamości w tabeli są w większości markami i nazwiskami
-ze stron ofert, nie tożsamościami prawnymi, zweryfikowano 0 z 10.
-Nazwy zostają w tym zapisie tylko jako etykiety deklarowane na
-stronach, z marką plus twierdzeniem strony plus URL plus datą
-pobrania, bezpieczną jednostką cytowania, bez twierdzenia
-tożsamości prawnej ani intencji. Nazwisko wolno podać tylko
-z dysambiguatorem marki, a kwalifikacje i dorobek są deklaracjami
-sprzedawcy, nie zweryfikowanymi faktami. Homonim twardy i groźny:
+ze stron ofert, nie zweryfikowanymi tożsamościami prawnymi.
+Bezpieczna jednostka cytowania w artykule to marka plus claim
+strony plus URL plus data pobrania. Nazwisko osoby wolno podać
+tylko z dysambiguatorem marki albo afiliacji, a kwalifikacje
+i dorobek ze stron ofert są deklaracjami sprzedawcy, nie faktami
+zweryfikowanymi niezależnie. Jeden homonim jest twardy i groźny:
 Uday Chandra z IncomeJets to nie Uday Chandra akademik z Yale,
 Georgetown i Ashoka University.
 
@@ -50,10 +51,16 @@ Proxy nie są kosztem i nie wolno ich tak nazwać w artykule.
   otwartych w całości 11/12, 1 tylko metadane, 10 wierszy tabeli,
   próbka celowa, nie cenzus. Nota korekty 2026-12-29: dawny zapis
   12 otwartych w całości był błędny. Klasyfikacja 7 stron, liczniki
-  i lejek 38 do 12 są w research/persona-first-market-sample.md
-  po korekcie, persona-first wprost 4/7 w pierwszej klasyfikacji, graniczne 3/7, pomiar
-  persony na stronie 0/7. Jednostka cytowania: marka plus claim strony plus URL plus data pobrania 2026-12-29 13:38 CET. Łańcuch hashów tego pliku: 2ab36349 wyżej to wersja sprzed not korekty 2026-12-29, mierzona przez tę transzę; d5d5d93f8696f13a84fac470361f68bc080798eb28ce532071e8f3e7c46e42e9 to wersja w manifeście 1b081106; 428e4567ebe4ff3620e55106da543277407a6936943e34ceb3e9ec10fdf4848e to wersja po nocie o braku drugiego klasyfikatora 2026-12-30; c9c148107b949d1d539896a9403b7ffd1d8665eb9cebaea1deafb67001d40405 to wersja po nocie o drugiej klasyfikacji 2026-12-30; bieżąca wersja po korekcie liczby stron z ceną 2026-12-30 w naprawie 27 ma sha256 bb74e9ba2bcc09d84791a6064534bb5173e09d5f266ad4c0b044ca5e650a49d4 i ten hash stoi w bieżącym manifeście pakietu.
-  Nota korekty 2026-12-30: druga klasyfikacja dała wprost 3/7 i graniczne 4/7, zgodność 6/7 nieślepa, rozjazd 1/7, ślepy pomiar 0 z 1, dokładny podział 4/7 do 3/7 nieodtworzony.
+  i lejek 38 do 12 są w [sekcji mianownika przeszukania](persona-first-market-sample.md#mianownik-przeszukania)
+  i [klasyfikacji 7 stron otwartych w całości](persona-first-market-sample.md#klasyfikacja-7-stron-otwartych-w-całości-nota-korekty-2026-12-29)
+  pliku research/persona-first-market-sample.md po korekcie.
+  Sha256 wyżej to datowana wersja źródłowa, którą ta transza
+  otwierała, nie hash poprawionego pliku rynku teraz w tym
+  pakiecie, nota korekty 2026-12-29; lejek, mapa jednostek
+  i klasyfikacja per wiersz w tych sekcjach są proweniencją
+  mianownika, nie kotwica liniowa do manuskryptu, persona-first wprost 4/7, graniczne 3/7, pomiar
+  persony na stronie 0/7. Jednostka cytowania: marka plus claim
+  strony plus URL plus data pobrania 2026-12-29 13:38 CET.
 - Ta transza: 12/12 URL-i pierwotnych z materiału otwartych ponownie
   2026-12-29 około 19:06-19:07 CET, w całości 11/12, Learnfly
   ponownie tylko metadane, 1 częściowa blokada na 12. To jest
@@ -281,7 +288,7 @@ nazwisko bez konta byłoby słabsze.
 Wolno: repozytorium Fatih Kadir Akına, konto f na GitHubie,
 dawniej Awesome ChatGPT Prompts, dziś prompts.chat, 182k
 gwiazdek repo w dniu pobrania, dowód popularności konwencji
-act as, nie skuteczności i nie sprzedaży guru. Ten wiersz
+act as, nie skuteczności i nie sprzedaży ofert persona-first, nota korekty 2026-12-29 runda 11: dawna etykieta guru jest zastąpiona tym opisem behawioralnym. Ten wiersz
 nadal nie jest sprzedawcą w próbce i tak ma zostać nazwany.
 
 ### 10. Ungated AI
@@ -297,8 +304,11 @@ i konto marki Ungated AI w social mediach, bez osoby założycielki
 ustalonej w tym zakresie. Istnieje też inny projekt o nazwie
 Ungated, serwis newsowy z wpisu dev.to, to nie ta marka
 i nie wolno ich łączyć.
-Wolno: marka Ungated AI claimuje odwrotnie do sprzedawców
-sekretu. Nie wolno: autora, niezależności ani pomiaru, bo
+Wolno: marka Ungated AI claimuje odwrotnie do stron ofert
+persona-first klasyfikowanych w próbie rynku, nota korekty
+2026-12-29 runda 11: dawna etykieta sprzedawców sekretu jest
+zastąpiona tym opisem behawioralnym. Nie wolno: autora,
+niezależności ani pomiaru, bo
 artykuł jest claimem o rynku, nie badaniem.
 
 ### Kontrprzykład i dowód przeciwny
@@ -340,10 +350,10 @@ to 0/3 vendorów.
   arytmetycznie sprzeczne.
 - Intencji sprzedawców: etykieta intencji usunięta z materiału
   wyjściowego notą korekty 2026-12-29, liczy się zachowanie strony
-  w klasyfikacji 7 wierszy, persona-first wprost od 3/7 do 4/7 zależnie od klasyfikatora, graniczne od 4/7 do 3/7.
+  w klasyfikacji 7 wierszy, persona-first wprost 4/7, graniczne 3/7.
 - Że persona nigdy nie pomaga: Wharton ogranicza claim do
   dokładności na trudnych pytaniach i zostawia ton.
-- Reprezentatywności: 10 wierszy z 38 pozycji triage i 8 zapytań
+- Reprezentatywności: 10 wierszy z 38 pozycji triage z duplikatami i 8 zapytań
   to próbka celowa. Altkom i Akademia Future Skills z wyników
   wyszukiwania nadal nieotwarte, 0/2, poza tabelą.
 
@@ -379,8 +389,10 @@ to 0/3 vendorów.
   raportowanych, nie liczby ataków FAIL. Liczba ataków FAIL per
   atak jest poza pakietem dla wszystkich trzech. Mianownik
   zaplanowanych poza pakietem dla born i Ramsey, więc 44/44
-  i 32/32 nie wolno pisać. Priming ma w audycie 51/51 wykonanych,
-  ale planu, ledgera i listy per atak w pakiecie nie ma, a soczewki
+  i 32/32 nie wolno pisać. Priming ma w audycie 51 ataków
+  raportowanych, nie 51 z 51 zaplanowanych, nota korekty
+  2026-12-29, a planu, ledgera i listy per atak w pakiecie
+  nie ma, a soczewki
   nakładają się, więc 51 to ataki, nie niezależne wady. Ledgery
   przy tych manuskryptach według raportu finałowego jeszcze nie
   istnieją, więc to liczby raportowe, nie ledgerowe. Kanony:
@@ -441,7 +453,7 @@ to 0/3 vendorów.
 - Pieniądze: 0 receiptów. Cena subskrypcji, koszt modelu
   i koszt Hermesa na drugiej maszynie nie występują w folderach misji
   i artykułu. Hermes według raportu finałowego pracował
-  na darmowym modelu runtime, nazwy usunięte z powierzchni, ale wywołań
+  na modelu free, deepseek-v4.1-flash:free, ale liczby wywołań
   i tokenów Hermesa w folderach nie ma.
 - Tokeny wejścia i wyjścia koordynatorki i subagentek: 0 receiptów.
   Bez logu koordynatorki budżet ceremonii z modelu pracy,
@@ -561,3 +573,7 @@ f9-priming/priming-gate-ledger.jsonl, manuscript-gate-ledger.jsonl,
 four-hour-writing-mission.md, arxiv-reading-notes-research-first.md.
 Każdy claim liczbowy kosztu pochodzi z tych plików albo
 z przeliczenia snapshotu 19:08 CET nazwanego w raporcie.
+
+---
+
+[Powrót do indeksu badań](README.md#polski)

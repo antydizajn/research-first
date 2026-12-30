@@ -1,8 +1,18 @@
+> Deposit overlay, 2026-12-30: this file is a dated historical working record, and its claims and statuses are superseded by the [manuscript claim ledger in section 8](../paper/manuscript.md#8-limitations-claim-ledger-and-open-decisions). Read it as evidence of how the work ran, not as a claim of the article.
+
 > English translation. Polish original: [tranche-d-polish-deposit.md](tranche-d-polish-deposit.md). The Polish original is the source; in case of any discrepancy, the Polish version prevails.
 
 # Tranche D: Polish version and deposit package without deposit
 
 Date: 2026-12-29 19:07 CET. Zero deposit, zero submission, zero publication.
+
+Correction note 2026-12-30, round 20. The placeholder
+authorship and licence lines below are a dated snapshot of
+this record. They do not govern now. Paulina Janowska decided
+the article authorship on 2026-12-29 at 19:06 CET, in the
+words "Paulina i Gniewka razem", for the article only. The
+package licence is all rights reserved, with no open licence
+granted, as ../LICENSE.md states.
 
 ## Result
 
@@ -79,3 +89,7 @@ Date: 2026-12-29 19:07 CET. Zero deposit, zero submission, zero publication.
 Paulina's per-work decision on authorship and disclosure, a decision on the licence,
 then the redteam gate on the exact package hash and only then a possible
 deposit. Until then BLOCKED.
+
+---
+
+[Back to the research index](README.md#english)

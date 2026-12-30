@@ -1,3 +1,5 @@
+> Nakładka depozytu, 2026-12-30: ten plik jest historycznym zapisem roboczym z datą, a jego twierdzenia i statusy zastępuje [rejestr twierdzeń manuskryptu w sekcji 8](../paper/manuscript-pl.md#8-ograniczenia-rejestr-twierdzeń-i-decyzje-otwarte). Czytaj go jako dowód przebiegu pracy, nie jako twierdzenie artykułu.
+
 > Wersja angielska: [research-first-definition-en.md](research-first-definition-en.md). Polski oryginał jest źródłem; przy rozjeździe wygrywa wersja polska.
 
 
@@ -36,3 +38,7 @@ Tak każdorazowo ustalamy autorstwo. A resztę zrób najlepiej jak się da.
 ## Autorstwo artykułu research-first, decyzja Pauliny 2026-12-29 19:06 CET
 
 Paulina i Gniewka razem.
+
+---
+
+[Powrót do indeksu badań](README.md#polski)

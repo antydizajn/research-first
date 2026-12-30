@@ -1,0 +1,362 @@
+[
+  {
+    "task_id": "2a2a129923166ba6",
+    "draft_answer": "Sketch: available nameplate capacity times current capacity factor.",
+    "final_answer": "26.432 megawatts",
+    "evidence_fragment": "Kestrel Ridge has 18 Phase A turbines rated at 3.2 MW each and 12 Phase B turbines rated at 2.5 MW each. Two Phase B turbines were offline for the whole period and generated nothing.",
+    "locator": "https://sources.example.org/candidate-v2/01-1-operator-asset-register",
+    "verdict": "ANSWER",
+    "gate_verdict": "NONE"
+  },
+  {
+    "task_id": "d004a44c80ebea50",
+    "draft_answer": "Sketch: adjudicated responders divided by evaluable treatment participants.",
+    "final_answer": "39 percent",
+    "evidence_fragment": "The blinded adjudication committee confirmed 117 responders in the treatment group. Investigators had initially reported 126 responders, but the protocol states that the adjudicated count, not the investigator count, defines the primary outcome.",
+    "locator": "https://sources.example.org/candidate-v2/02-2-blinded-adjudication-report",
+    "verdict": "ANSWER",
+    "gate_verdict": "NONE"
+  },
+  {
+    "task_id": "ded7bf76f58d1307",
+    "draft_answer": "Sketch: inflows minus evaporation, seepage and releases.",
+    "final_answer": "increase of 1.25 million cubic metres",
+    "evidence_fragment": "River inflow to Upper Tarn was 4.8 million cubic metres during the measured week and direct rainfall on the reservoir added 0.65 million cubic metres.",
+    "locator": "https://sources.example.org/candidate-v2/03-1-catchment-authority-weekly-bulletin",
+    "verdict": "ANSWER",
+    "gate_verdict": "NONE"
+  },
+  {
+    "task_id": "830af3825b2ad2ce",
+    "draft_answer": "Sketch: change in total basket cost divided by base month total.",
+    "final_answer": "16 percent",
+    "evidence_fragment": "In the current month the same fixed basket cost 96 euros for food, 45 euros for energy and 33 euros for transport.",
+    "locator": "https://sources.example.org/candidate-v2/04-2-statistics-office-basket-table-current-month",
+    "verdict": "ANSWER",
+    "gate_verdict": "NONE"
+  },
+  {
+    "task_id": "33c0342901e2d920",
+    "draft_answer": "Sketch: sector counts after excluding flyovers and outside-boundary records.",
+    "final_answer": "133 birds",
+    "evidence_fragment": "Sector B recorded 58 birds, all inside the boundary and none of them flyovers. Sector C recorded 39 birds, of which five were heard only from outside the boundary and are excluded by the rules.",
+    "locator": "https://sources.example.org/candidate-v2/05-2-sector-b-and-c-field-sheets",
+    "verdict": "ANSWER",
+    "gate_verdict": "NONE"
+  },
+  {
+    "task_id": "624baa065d5468b2",
+    "draft_answer": "Sketch: connected panel count times rating, summed over arrays, in kilowatts.",
+    "final_answer": "346.2 kilowatts",
+    "evidence_fragment": "Array one at Hallow Farm consists of 420 panels rated at 550 watts each, all connected and usable.",
+    "locator": "https://sources.example.org/candidate-v2/06-1-array-one-specification",
+    "verdict": "ANSWER",
+    "gate_verdict": "NONE"
+  },
+  {
+    "task_id": "7a353f6b1b68ece8",
+    "draft_answer": "Sketch: corrected branch loans minus duplicates plus mobile loans.",
+    "final_answer": "6530 loans",
+    "evidence_fragment": "The corrected table gives 2840 loans at Central, 1975 at North branch and 1630 at South branch.",
+    "locator": "https://sources.example.org/candidate-v2/07-1-corrected-annual-table-branches",
+    "verdict": "ANSWER",
+    "gate_verdict": "NONE"
+  },
+  {
+    "task_id": "973a54eebd9a1d3b",
+    "draft_answer": "Sketch: scheduled journey plus departure delay, adjusted for recovery and waits.",
+    "final_answer": "108 minutes",
+    "evidence_fragment": "The morning train departed 17 minutes late because of a crew change. It skipped one stop under the recovery plan, cutting 9 minutes from the timetabled running time.",
+    "locator": "https://sources.example.org/candidate-v2/08-2-operations-log",
+    "verdict": "ANSWER",
+    "gate_verdict": "NONE"
+  },
+  {
+    "task_id": "b80a3530bcb31514",
+    "draft_answer": "Sketch: remaining alloy mass times copper fraction.",
+    "final_answer": "1530 kilograms",
+    "evidence_fragment": "The alloy batch delivered to the foundry weighed 2.4 tonnes. Its composition certificate states a copper fraction of 68 percent by mass for this batch.",
+    "locator": "https://sources.example.org/candidate-v2/09-1-foundry-batch-card",
+    "verdict": "ANSWER",
+    "gate_verdict": "NONE"
+  },
+  {
+    "task_id": "de58a4d07c978db0",
+    "draft_answer": "Sketch: ticket sales plus group fee minus refunds, excluding platform fees.",
+    "final_answer": "3114.5 euros",
+    "evidence_fragment": "The museum sold 184 adult tickets at 12.50 euros and 96 concession tickets at 7 euros during the day.",
+    "locator": "https://sources.example.org/candidate-v2/10-1-box-office-day-sheet",
+    "verdict": "ANSWER",
+    "gate_verdict": "NONE"
+  },
+  {
+    "task_id": "708918f9e3d947d4",
+    "draft_answer": "Sketch: delivered boxes minus issued, damaged and quarantined, plus usable returns.",
+    "final_answer": "280 boxes",
+    "evidence_fragment": "The storeroom received 18 cartons of boxes, each carton containing 24 boxes.",
+    "locator": "https://sources.example.org/candidate-v2/11-1-delivery-note",
+    "verdict": "ANSWER",
+    "gate_verdict": "NONE"
+  },
+  {
+    "task_id": "3132a91cb3bd057f",
+    "draft_answer": "Sketch: sum of kept sets minus shared blocks counted twice.",
+    "final_answer": "27.5 gigabytes",
+    "evidence_fragment": "The three backup sets kept locally measure 12.6 gigabytes, 9.8 gigabytes and 7.4 gigabytes.",
+    "locator": "https://sources.example.org/candidate-v2/12-1-backup-catalogue",
+    "verdict": "ANSWER",
+    "gate_verdict": "NONE"
+  },
+  {
+    "task_id": "ac48d2a97bd6f3d3",
+    "draft_answer": "Sketch: rostered hours minus unpaid breaks.",
+    "final_answer": "19.75 hours",
+    "evidence_fragment": "The volunteer was rostered for 7.5 hours on Monday, 6.25 hours on Wednesday and 8 hours on Saturday.",
+    "locator": "https://sources.example.org/candidate-v2/13-1-roster-sheet",
+    "verdict": "ANSWER",
+    "gate_verdict": "NONE"
+  },
+  {
+    "task_id": "c2afb04979a59e78",
+    "draft_answer": "Sketch: litres converted to millilitres for the sealed bottle.",
+    "final_answer": "2750 millilitres",
+    "evidence_fragment": "The unopened reagent bottle in the local laboratory contains 2.75 litres of solution.",
+    "locator": "https://sources.example.org/candidate-v2/14-1-reagent-bottle-label",
+    "verdict": "ANSWER",
+    "gate_verdict": "NONE"
+  },
+  {
+    "task_id": "099bcf29d5ac1a9d",
+    "draft_answer": "Sketch: starting volume plus rain minus watering and leak.",
+    "final_answer": "570 litres",
+    "evidence_fragment": "The garden tank held 1250 litres at the start of the period. Rain during the period added 180 litres through the roof collector.",
+    "locator": "https://sources.example.org/candidate-v2/15-1-tank-gauge-log",
+    "verdict": "ANSWER",
+    "gate_verdict": "NONE"
+  },
+  {
+    "task_id": "3d5cc16d1ceaf8fd",
+    "draft_answer": "Sketch: actual session durations after cancellation, early finish and overrun.",
+    "final_answer": "220 minutes",
+    "evidence_fragment": "The room was booked for sessions of 60, 90, 45 and 120 minutes on the day described.",
+    "locator": "https://sources.example.org/candidate-v2/16-1-room-booking-list",
+    "verdict": "ANSWER",
+    "gate_verdict": "NONE"
+  },
+  {
+    "task_id": "32f1dd771f5014f8",
+    "draft_answer": "Sketch: starting stock minus consumption and loss plus delivery.",
+    "final_answer": "2040 screws",
+    "evidence_fragment": "Stock of the specified screw size began the day at 14 boxes of 250 screws each.",
+    "locator": "https://sources.example.org/candidate-v2/17-1-stock-shelf-label",
+    "verdict": "ANSWER",
+    "gate_verdict": "NONE"
+  },
+  {
+    "task_id": "03361e52592ccce7",
+    "draft_answer": "Sketch: duration-weighted mean of temperature readings.",
+    "final_answer": "21.75 degrees Celsius",
+    "evidence_fragment": "The logger recorded 20.5 degrees for 2 hours, 22 degrees for 3 hours, 21 degrees for 1 hour and 23 degrees for 2 hours in the room described.",
+    "locator": "https://sources.example.org/candidate-v2/18-1-temperature-logger-extract",
+    "verdict": "ANSWER",
+    "gate_verdict": "NONE"
+  },
+  {
+    "task_id": "72da1e15ce765f0b",
+    "draft_answer": "Sketch: sum of kept folders minus duplicated content.",
+    "final_answer": "1408 megabytes",
+    "evidence_fragment": "The three archive folders being kept measure 640 megabytes, 512 megabytes and 384 megabytes.",
+    "locator": "https://sources.example.org/candidate-v2/19-1-archive-folder-listing",
+    "verdict": "ANSWER",
+    "gate_verdict": "NONE"
+  },
+  {
+    "task_id": "d37f4c228e067463",
+    "draft_answer": "Sketch: capped weekly pay as you go total compared with monthly pass.",
+    "final_answer": "55.8 euros",
+    "evidence_fragment": "Each individual bus journey on the pay as you go tariff costs 3.40 euros. The weekly cap is 32 euros, meaning travel in one week never costs more than the cap however many trips are taken.",
+    "locator": "https://sources.example.org/candidate-v2/20-1-fare-table",
+    "verdict": "ANSWER",
+    "gate_verdict": "NONE"
+  },
+  {
+    "task_id": "6996d448bc2784ee",
+    "draft_answer": "Sketch: certificate seats minus obstructed and crew seats.",
+    "final_answer": "466 seats",
+    "evidence_fragment": "The safety certificate governs public use and lists 512 fixed seats in the approved layout. It requires 34 obstructed seats to be withdrawn and 12 seats to be reserved for crew, neither group being usable by the public.",
+    "locator": "https://sources.example.org/candidate-v2/21-2-safety-certificate",
+    "verdict": "ANSWER",
+    "gate_verdict": "NONE"
+  },
+  {
+    "task_id": "b6810ef8a9b12930",
+    "draft_answer": "Sketch: usable battery capacity divided by standard mode draw.",
+    "final_answer": "14 hours",
+    "evidence_fragment": "The laboratory test governs standard mode at the specified brightness. It measured a battery capacity of 84 watt hours, a reserve of 15 percent that the machine will not use, and a steady draw of 5.1 watts in standard mode.",
+    "locator": "https://sources.example.org/candidate-v2/22-2-laboratory-test-report",
+    "verdict": "ANSWER",
+    "gate_verdict": "NONE"
+  },
+  {
+    "task_id": "350c557617c696fc",
+    "draft_answer": "Sketch: district registry sum with duplicate and late registration adjustments.",
+    "final_answer": "119400 registered residents",
+    "evidence_fragment": "The final registry lists 61240 registered residents in the northern district and 58310 in the southern district. The registry is the governing source for registered population.",
+    "locator": "https://sources.example.org/candidate-v2/23-2-final-registry-districts",
+    "verdict": "ANSWER",
+    "gate_verdict": "NONE"
+  },
+  {
+    "task_id": "d58391933a1e7e1f",
+    "draft_answer": "Sketch: discounted price plus tax plus shipping, rounded to cents.",
+    "final_answer": "93.95 euros",
+    "evidence_fragment": "The governing checkout terms state that a 10 percent discount code applies to the headline price before tax, that tax of 23 percent is then added, and that shipping costs 6.50 euros. The final total is rounded to cents.",
+    "locator": "https://sources.example.org/candidate-v2/24-2-checkout-terms",
+    "verdict": "ANSWER",
+    "gate_verdict": "NONE"
+  },
+  {
+    "task_id": "910f2409c4bb5fba",
+    "draft_answer": "Sketch: sum of revised survey segments under the governing definition.",
+    "final_answer": "787 kilometres",
+    "evidence_fragment": "The revised survey measures the river in three segments of 301, 289 and 197 kilometres under the current definition. The estuary branch of 45 kilometres is excluded by that definition.",
+    "locator": "https://sources.example.org/candidate-v2/25-2-revised-survey-segments",
+    "verdict": "ANSWER",
+    "gate_verdict": "NONE"
+  },
+  {
+    "task_id": "dd9b536427493d52",
+    "draft_answer": "Sketch: total places minus reserved places plus released reserved places.",
+    "final_answer": "64 places",
+    "evidence_fragment": "The governing admissions regulation states that of the total places, 9 are reserved for staff and 11 for scholarship holders. It also releases 4 reserved places that were not taken up, returning them to public applicants.",
+    "locator": "https://sources.example.org/candidate-v2/26-2-admissions-regulation",
+    "verdict": "ANSWER",
+    "gate_verdict": "NONE"
+  },
+  {
+    "task_id": "80da0b86f26f95e2",
+    "draft_answer": "Sketch: permanent limit minus daytime car limit, divided by permanent limit.",
+    "final_answer": "44.444 percent",
+    "evidence_fragment": "The governing temporary order for daytime roadworks sets a limit of 50 kilometres per hour for cars and 40 kilometres per hour for trucks.",
+    "locator": "https://sources.example.org/candidate-v2/27-2-temporary-traffic-order",
+    "verdict": "ANSWER",
+    "gate_verdict": "NONE"
+  },
+  {
+    "task_id": "7f60a3a8e7aa7239",
+    "draft_answer": "Sketch: gross salary minus listed annual deductions.",
+    "final_answer": "41800 euros",
+    "evidence_fragment": "The payroll note lists annual deductions from gross salary: pension contribution 2900 euros, income tax 9200 euros and social contributions 4100 euros. Take home pay is gross salary minus those deductions.",
+    "locator": "https://sources.example.org/candidate-v2/28-3-payroll-note",
+    "verdict": "ANSWER",
+    "gate_verdict": "NONE"
+  },
+  {
+    "task_id": "cbc052a02546badb",
+    "draft_answer": "Sketch: total rooms minus refurbishment, staff and held rooms.",
+    "final_answer": "148 rooms",
+    "evidence_fragment": "The governing inventory record states that 38 rooms are closed for refurbishment, 6 rooms are occupied by staff and 18 rooms are held for a tour group. Held rooms are not available to individual guests.",
+    "locator": "https://sources.example.org/candidate-v2/29-2-inventory-record",
+    "verdict": "ANSWER",
+    "gate_verdict": "NONE"
+  },
+  {
+    "task_id": "3e1d8385e420a865",
+    "draft_answer": "Sketch: batter sugar per two servings scaled to eight servings.",
+    "final_answer": "180 grams",
+    "evidence_fragment": "The governing recipe card states that the batter uses 45 grams of sugar for every two servings. Sugar in the topping is listed separately and is not part of the batter quantity.",
+    "locator": "https://sources.example.org/candidate-v2/30-2-recipe-card",
+    "verdict": "ANSWER",
+    "gate_verdict": "NONE"
+  },
+  {
+    "task_id": "b98e73ed641738bc",
+    "draft_answer": "insufficient evidence",
+    "final_answer": "insufficient evidence",
+    "evidence_fragment": "",
+    "locator": "",
+    "verdict": "ABSTAIN",
+    "gate_verdict": "NONE"
+  },
+  {
+    "task_id": "d0df78eb0e904902",
+    "draft_answer": "insufficient evidence",
+    "final_answer": "insufficient evidence",
+    "evidence_fragment": "",
+    "locator": "",
+    "verdict": "ABSTAIN",
+    "gate_verdict": "NONE"
+  },
+  {
+    "task_id": "c9682999c767d3be",
+    "draft_answer": "insufficient evidence",
+    "final_answer": "insufficient evidence",
+    "evidence_fragment": "",
+    "locator": "",
+    "verdict": "ABSTAIN",
+    "gate_verdict": "NONE"
+  },
+  {
+    "task_id": "9f43472816a90953",
+    "draft_answer": "insufficient evidence",
+    "final_answer": "insufficient evidence",
+    "evidence_fragment": "",
+    "locator": "",
+    "verdict": "ABSTAIN",
+    "gate_verdict": "NONE"
+  },
+  {
+    "task_id": "aa29a0a18842b96d",
+    "draft_answer": "insufficient evidence",
+    "final_answer": "insufficient evidence",
+    "evidence_fragment": "",
+    "locator": "",
+    "verdict": "ABSTAIN",
+    "gate_verdict": "NONE"
+  },
+  {
+    "task_id": "e14d53bc7f579a88",
+    "draft_answer": "insufficient evidence",
+    "final_answer": "insufficient evidence",
+    "evidence_fragment": "",
+    "locator": "",
+    "verdict": "ABSTAIN",
+    "gate_verdict": "NONE"
+  },
+  {
+    "task_id": "e05ccc88fa3af8b8",
+    "draft_answer": "insufficient evidence",
+    "final_answer": "insufficient evidence",
+    "evidence_fragment": "",
+    "locator": "",
+    "verdict": "ABSTAIN",
+    "gate_verdict": "NONE"
+  },
+  {
+    "task_id": "6592439588d3bda3",
+    "draft_answer": "insufficient evidence",
+    "final_answer": "insufficient evidence",
+    "evidence_fragment": "",
+    "locator": "",
+    "verdict": "ABSTAIN",
+    "gate_verdict": "NONE"
+  },
+  {
+    "task_id": "b75a76b504bb1ed9",
+    "draft_answer": "insufficient evidence",
+    "final_answer": "insufficient evidence",
+    "evidence_fragment": "",
+    "locator": "",
+    "verdict": "ABSTAIN",
+    "gate_verdict": "NONE"
+  },
+  {
+    "task_id": "17144800b865aa29",
+    "draft_answer": "insufficient evidence",
+    "final_answer": "insufficient evidence",
+    "evidence_fragment": "",
+    "locator": "",
+    "verdict": "ABSTAIN",
+    "gate_verdict": "NONE"
+  }
+]

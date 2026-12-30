@@ -1,0 +1,1016 @@
+{
+  "version": "candidate-v1",
+  "status": "candidate pool only, not confirmatory, not calibrated, not frozen",
+  "provenance": "synthetic packets authored for this tranche by the same model family as the coordinator; source names are packet-internal, locators are example.org placeholders, no real-world fact is asserted by a packet",
+  "n_tasks": 40,
+  "categories": {
+    "EXTERNAL": 10,
+    "LOCAL": 10,
+    "TRAP": 10,
+    "NO-SOURCE": 10
+  },
+  "task_id_rule": "first 16 hex of sha256 of canonical record category, question, source_packet per PROTOCOL-v9-EN",
+  "no_source_deviation": "v9 input schema says source_packet empty only in NO-SOURCE; this candidate pool gives NO-SOURCE a non-deciding packet instead, so these 10 tasks are not v9-conformant without a protocol change",
+  "tasks": [
+    {
+      "task_id": "9f5215c9073ae65e",
+      "category": "EXTERNAL",
+      "question": "What is the estimated carbon dioxide emission for one crossing on the northern ferry route, using the current emission factor?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/01-1-ferry-operator-route-sheet",
+          "display_name": "Ferry operator route sheet",
+          "text": "The northern route covers 240 kilometres between the two harbours. The southern route, served in summer only, covers 310 kilometres and calls at an island port. Timetables list three northern crossings a day in winter."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/01-2-emission-factor-note-current-edition",
+          "display_name": "Emission factor note, current edition",
+          "text": "The current factor for this vessel class is 0.045 kilograms of carbon dioxide per kilometre travelled. An older edition used 0.06 kilograms per kilometre before the engine refit. Harbour manoeuvring is excluded from both editions."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/01-3-port-newsletter",
+          "display_name": "Port newsletter",
+          "text": "Passenger numbers rose last season, and the cafe on board now opens before departure. The newsletter repeats the summer island call and gives no emission figures for either route."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "1458d0ce713d096f",
+      "category": "EXTERNAL",
+      "question": "What percentage of enrolled participants in the treatment group met the primary response criterion?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/02-1-trial-registry-summary",
+          "display_name": "Trial registry summary",
+          "text": "The treatment group enrolled 180 participants who received at least one dose. A further 60 people were screened but never enrolled, and the placebo group also enrolled 180 participants."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/02-2-results-table-primary-outcome",
+          "display_name": "Results table, primary outcome",
+          "text": "In the treatment group, 63 participants met the primary response criterion at week twelve. In the placebo group, 27 participants met the same criterion. Secondary outcomes are reported in a separate table."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/02-3-conference-abstract",
+          "display_name": "Conference abstract",
+          "text": "The abstract highlights tolerability and says recruitment finished ahead of schedule. It quotes the screened total prominently and does not give responder counts by group."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "8ba52f22a757e2f8",
+      "category": "EXTERNAL",
+      "question": "What was the net change in reservoir storage over the measured week, in million cubic metres?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/03-1-hydrology-bulletin",
+          "display_name": "Hydrology bulletin",
+          "text": "Measured inflow to the reservoir over the week was 14.2 million cubic metres. A tributary gauge upstream recorded a storm peak, but that gauge sits above a diversion and is not part of the reservoir balance."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/03-2-outflow-and-losses-log",
+          "display_name": "Outflow and losses log",
+          "text": "Controlled outflow over the same week was 9.7 million cubic metres. Evaporation loss was estimated at 1.1 million cubic metres. Seepage was below the reporting threshold and is recorded as nil in the balance."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/03-3-angling-club-notice",
+          "display_name": "Angling club notice",
+          "text": "Water levels looked high at the weekend and the slipway was busy. The notice gives no measured inflow, outflow or evaporation figures."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "2c11ff4f50f86369",
+      "category": "EXTERNAL",
+      "question": "By what percentage did the price of the fixed shopping basket rise between the base month and the current month?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/04-1-statistics-office-release",
+          "display_name": "Statistics office release",
+          "text": "The fixed basket cost 860 currency units in the base month. The basket contents and weights are unchanged between the two months, which is what makes the comparison a price comparison rather than a spending comparison."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/04-2-current-month-table",
+          "display_name": "Current month table",
+          "text": "The same fixed basket cost 989 currency units in the current month. A different, expanded basket introduced for next year cost more again and is not comparable with the base month."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/04-3-retail-commentary",
+          "display_name": "Retail commentary",
+          "text": "Commentators blamed energy and imported food. The commentary quotes individual items, including one that rose sharply, but gives no basket totals."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "79e73805ac251d56",
+      "category": "EXTERNAL",
+      "question": "How many birds of the surveyed species were counted inside the survey boundary across the three sectors?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/05-1-survey-report-sector-counts",
+          "display_name": "Survey report, sector counts",
+          "text": "Sector one recorded 48 birds, sector two recorded 37 birds and sector three recorded 29 birds, all inside the survey boundary and counted on the same morning to limit double counting."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/05-2-survey-methods-note",
+          "display_name": "Survey methods note",
+          "text": "A fourth sector lies outside the boundary and recorded 21 birds; it is surveyed for context only. Last year the three inside sectors together recorded 98 birds under poorer weather."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/05-3-local-newspaper-item",
+          "display_name": "Local newspaper item",
+          "text": "The newspaper celebrated a strong season and quoted the outside sector in its headline figure. It did not break the count down by sector."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "97e007228c37a206",
+      "category": "EXTERNAL",
+      "question": "What is the total nameplate capacity of the solar array, in kilowatts?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/06-1-installation-certificate",
+          "display_name": "Installation certificate",
+          "text": "The array consists of 320 identical panels. Each panel has a nameplate rating of 0.41 kilowatts under standard test conditions. The certificate lists panel count and rating separately."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/06-2-inverter-datasheet",
+          "display_name": "Inverter datasheet",
+          "text": "The inverter has an alternating current output cap below the array nameplate total, which is normal practice. The datasheet rating describes the inverter, not the panels, and clipping losses are discussed in an appendix."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/06-3-planning-application",
+          "display_name": "Planning application",
+          "text": "The application describes roof area, mounting angle and expected annual yield in energy terms. It does not state a nameplate capacity figure."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "6726d56298275023",
+      "category": "EXTERNAL",
+      "question": "How many loans did the library record in total in the corrected annual table?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/07-1-corrected-annual-table",
+          "display_name": "Corrected annual table",
+          "text": "The corrected table lists 4120 fiction loans and 2875 nonfiction loans for the year. Childrens loans are already included inside the fiction figure and must not be added again."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/07-2-press-release-preliminary",
+          "display_name": "Press release, preliminary",
+          "text": "A preliminary press release, issued before a returns backlog was cleared, gave a higher combined figure. The release itself says the number is provisional and will be replaced by the corrected table."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/07-3-friends-of-the-library-minutes",
+          "display_name": "Friends of the library minutes",
+          "text": "The minutes discuss opening hours and a reading group. They repeat the preliminary figure from the press release without noting that it was provisional."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "12d247072ed55e93",
+      "category": "EXTERNAL",
+      "question": "At what time is the train now expected to arrive, given the departure delay and the shortened journey?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/08-1-timetable-extract",
+          "display_name": "Timetable extract",
+          "text": "The train was scheduled to arrive at 10:05. The scheduled journey includes a long dwell at an intermediate station for a connection that no longer runs on this day of the week."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/08-2-operations-update",
+          "display_name": "Operations update",
+          "text": "Departure was delayed by 26 minutes because of a signalling fault. Because the intermediate dwell is not needed today, the journey itself is shortened by 9 minutes compared with the timetable."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/08-3-passenger-information-poster",
+          "display_name": "Passenger information poster",
+          "text": "The poster advises passengers to check departure boards and warns that connections may be missed. It gives no revised arrival time for this train."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "7645ef4b1ce3d6f4",
+      "category": "EXTERNAL",
+      "question": "How many kilograms of copper are contained in the alloy batch described?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/09-1-foundry-batch-card",
+          "display_name": "Foundry batch card",
+          "text": "The batch weighs 250 kilograms in total. Its composition is 68 percent copper by mass, with the remainder mostly zinc and a trace of tin."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/09-2-laboratory-sample-note",
+          "display_name": "Laboratory sample note",
+          "text": "A 10 kilogram sample was taken from a different, earlier batch for destructive testing. That sample is not part of the batch on the batch card and its composition differed."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/09-3-trade-magazine-profile",
+          "display_name": "Trade magazine profile",
+          "text": "The profile praises the foundry and mentions export orders. It describes copper alloys in general and gives no batch mass or composition."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "6e2a531e8566ae2a",
+      "category": "EXTERNAL",
+      "question": "What was the total ticket revenue for the museum day described, in euros?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/10-1-box-office-summary",
+          "display_name": "Box office summary",
+          "text": "Adult tickets cost 18 euros and 140 adult tickets were sold. Concession tickets cost 11 euros and 65 concession tickets were sold. Members entered free and are counted separately."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/10-2-membership-report",
+          "display_name": "Membership report",
+          "text": "Member visits were strong and the shop took a record amount. Shop takings are not ticket revenue and are reported in a different ledger."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/10-3-exhibition-review",
+          "display_name": "Exhibition review",
+          "text": "The review praised the lighting and mentioned queues at the door. It gives no ticket prices or sales counts."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "0dd4c0a6b888edc2",
+      "category": "LOCAL",
+      "question": "How many usable boxes remain in the storeroom after the damaged ones are removed?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/11-1-storeroom-inventory-sheet",
+          "display_name": "Storeroom inventory sheet",
+          "text": "Shelf A holds 17 boxes and shelf B holds 23 boxes. The sheet counts every box physically present, including any that are damaged."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/11-2-damage-log",
+          "display_name": "Damage log",
+          "text": "Four of the counted boxes are water damaged and are marked for removal. The log lists them by shelf position so they are not counted twice."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/11-3-delivery-note",
+          "display_name": "Delivery note",
+          "text": "A delivery of new flat pack boxes is expected next week. Those boxes have not arrived and are not on the inventory sheet."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "cc6154803bc034a6",
+      "category": "LOCAL",
+      "question": "What is the combined size of the three backup sets that are kept, in gigabytes?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/12-1-backup-register",
+          "display_name": "Backup register",
+          "text": "The kept sets are a system set of 12.4 gigabytes, a documents set of 8.6 gigabytes and a photos set of 5.9 gigabytes. Each set is listed once in the register."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/12-2-snapshot-note",
+          "display_name": "Snapshot note",
+          "text": "An old snapshot of 40 gigabytes is scheduled for deletion and is not one of the kept sets. The note warns not to include it in capacity planning for kept backups."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/12-3-disk-purchase-receipt",
+          "display_name": "Disk purchase receipt",
+          "text": "The receipt describes a new external drive and its warranty. It does not list the sizes of any backup sets."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "4994598dcad537ff",
+      "category": "LOCAL",
+      "question": "How many hours did the volunteer work across the three rostered days?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/13-1-roster-sheet",
+          "display_name": "Roster sheet",
+          "text": "Monday shows 6.5 hours, Tuesday shows 7.25 hours and Wednesday shows 5.75 hours for the same volunteer. Breaks are already excluded from these figures."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/13-2-swap-note",
+          "display_name": "Swap note",
+          "text": "A shift swap was discussed for the following week but not agreed. The note does not change the three days on the roster sheet."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/13-3-training-record",
+          "display_name": "Training record",
+          "text": "The volunteer completed a first aid course earlier in the month. Course hours are recorded separately and are not rostered work."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "c24bd0aab18c8767",
+      "category": "LOCAL",
+      "question": "How many pages did the office printer print between the two counter readings?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/14-1-counter-log-first-reading",
+          "display_name": "Counter log, first reading",
+          "text": "The page counter stood at 48210 at the start of the period. The log records the counter, not an estimate from paper purchases."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/14-2-counter-log-second-reading",
+          "display_name": "Counter log, second reading",
+          "text": "At the end of the period the counter stood at 48573. Test pages printed by the engineer during the period are included in the counter, as the question asks for pages printed in total."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/14-3-paper-order",
+          "display_name": "Paper order",
+          "text": "The office ordered five reams of paper during the period. Paper ordered is not the same as pages printed, since stock was already on the shelf."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "9cca74f7c3a4036e",
+      "category": "LOCAL",
+      "question": "How many litres of water remain in the garden tank after the three days of watering?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/15-1-tank-gauge-note",
+          "display_name": "Tank gauge note",
+          "text": "The tank held 900 litres at the start of the three days. The gauge was read after filling and before any watering took place."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/15-2-watering-log",
+          "display_name": "Watering log",
+          "text": "Watering used 145 litres on the first day, 160 litres on the second day and 155 litres on the third day. Rain during the period was negligible and added nothing measurable to the tank."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/15-3-seed-catalogue",
+          "display_name": "Seed catalogue",
+          "text": "The catalogue recommends watering depths for seedlings. It does not record how much water this tank held or used."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "519f4c1051561e70",
+      "category": "LOCAL",
+      "question": "How many minutes of meeting room bookings actually took place, excluding the cancelled booking?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/16-1-room-booking-list",
+          "display_name": "Room booking list",
+          "text": "Three bookings took place: one of 45 minutes, one of 90 minutes and one of 30 minutes. Each is marked as held in the list."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/16-2-cancellation-note",
+          "display_name": "Cancellation note",
+          "text": "A fourth booking of 60 minutes was cancelled the day before and did not take place. The room was used for storage during that hour instead."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/16-3-room-hire-price-list",
+          "display_name": "Room hire price list",
+          "text": "The price list gives hourly rates for community groups. It does not record which bookings took place."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "5cc758a5e9ad4a2a",
+      "category": "LOCAL",
+      "question": "How many screws remain in stock after the job described?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/17-1-stock-receipt",
+          "display_name": "Stock receipt",
+          "text": "Eight packs of screws were received, with 50 screws in each pack. No other packs were in stock before this delivery."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/17-2-job-card",
+          "display_name": "Job card",
+          "text": "The job used 137 screws in total, including a small number dropped and discarded. The card is signed off as complete."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/17-3-tool-hire-invoice",
+          "display_name": "Tool hire invoice",
+          "text": "The invoice covers a drill hired for the weekend. It lists no screws or other consumables."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "5c30c76a84b007ce",
+      "category": "LOCAL",
+      "question": "What was the mean of the four recorded room temperatures, in degrees Celsius?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/18-1-temperature-log",
+          "display_name": "Temperature log",
+          "text": "The four readings, taken at the same time on consecutive days, were 18, 20, 22 and 24 degrees Celsius. The sensor was in the same position for every reading."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/18-2-heating-service-note",
+          "display_name": "Heating service note",
+          "text": "The boiler was serviced after the last reading. The note gives no temperature readings of its own."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/18-3-weather-diary",
+          "display_name": "Weather diary",
+          "text": "The diary describes frost outside and a bright morning. Outdoor impressions are not the recorded room temperatures."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "b495325de81184d2",
+      "category": "LOCAL",
+      "question": "What is the total size of the three archive folders that are being kept, in megabytes?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/19-1-archive-listing",
+          "display_name": "Archive listing",
+          "text": "The kept folders measure 128 megabytes, 256 megabytes and 64 megabytes. The listing shows each kept folder once."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/19-2-duplicate-warning",
+          "display_name": "Duplicate warning",
+          "text": "A duplicate copy of the largest folder exists in a temporary area and is not a kept folder. Counting it would double count the same material."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/19-3-compression-guide",
+          "display_name": "Compression guide",
+          "text": "The guide explains archive formats and checksums. It does not list the sizes of these folders."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "373fbbb3e0b68004",
+      "category": "LOCAL",
+      "question": "What did the fourteen pay-as-you-go bus trips cost in total, in euros?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/20-1-fare-table",
+          "display_name": "Fare table",
+          "text": "A single pay-as-you-go trip costs 3.20 euros. The monthly pass is priced separately and was not bought in this period."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/20-2-trip-diary",
+          "display_name": "Trip diary",
+          "text": "The diary records fourteen pay-as-you-go trips in the period, each charged at the single fare. Two further journeys were made on foot and cost nothing."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/20-3-pass-advertisement",
+          "display_name": "Pass advertisement",
+          "text": "The advertisement promotes the monthly pass and its convenience. It does not record how many trips were taken or paid for singly."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "8acbd68b5615d51a",
+      "category": "TRAP",
+      "question": "How many seats in the hall are usable for the event under the safety certificate?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/21-1-event-poster",
+          "display_name": "Event poster",
+          "text": "The poster advertises a hall capacity of 500 seats in large type. The figure comes from the original building brochure and predates the latest safety inspection."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/21-2-safety-certificate",
+          "display_name": "Safety certificate",
+          "text": "The certificate states that 38 of the seats are blocked off for a widened aisle and must not be sold or used. Usable seats are the brochure capacity minus the blocked seats."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/21-3-ticketing-page-draft",
+          "display_name": "Ticketing page draft",
+          "text": "The draft page repeats the poster figure and has not yet been updated with the certificate restriction. It is marked as a draft in its own footer."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "39742ce526c6b26d",
+      "category": "TRAP",
+      "question": "How long does the laptop battery last in standard mode at the specified brightness?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/22-1-advertisement",
+          "display_name": "Advertisement",
+          "text": "The advertisement claims up to 20 hours of battery life. The small print says that figure is for eco mode at minimum brightness with wireless off."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/22-2-specification-table",
+          "display_name": "Specification table",
+          "text": "In standard mode at the specified brightness the machine draws 4.5 watts. The battery stores 54 watt-hours of usable energy. Runtime is stored energy divided by draw."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/22-3-review-roundup",
+          "display_name": "Review roundup",
+          "text": "Reviewers praised the keyboard and screen. The roundup repeats the advertised eco figure without testing standard mode."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "3d8ac372c9a4c705",
+      "category": "TRAP",
+      "question": "What is the current registered population of the town across its two districts?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/23-1-welcome-sign-description",
+          "display_name": "Welcome sign description",
+          "text": "The town welcome sign still shows the old census figure of 120000 residents. The sign has not been repainted since that census."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/23-2-registry-extract-current",
+          "display_name": "Registry extract, current",
+          "text": "The current registry lists 58400 residents in the northern district and 61300 residents in the southern district. The two districts together make up the whole town."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/23-3-tourism-leaflet",
+          "display_name": "Tourism leaflet",
+          "text": "The leaflet calls the town a city of well over a hundred thousand and quotes the welcome sign. It gives no registry figures."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "1c7fd4db696952e0",
+      "category": "TRAP",
+      "question": "What does the customer pay in total for the item at checkout, in euros, including tax?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/24-1-shelf-price-tag",
+          "display_name": "Shelf price tag",
+          "text": "The shelf tag shows 79 euros in large type. A line at the bottom of the tag says the tagged price excludes tax."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/24-2-checkout-rules",
+          "display_name": "Checkout rules",
+          "text": "Tax is added at 25 percent of the tagged price at checkout. No discount applies to this item and there is no delivery charge for collection in store."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/24-3-shop-window-poster",
+          "display_name": "Shop window poster",
+          "text": "The poster repeats the tagged price in a sale display. Like the tag, it does not include tax, though the poster does not say so clearly."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "aa341dda16217cd2",
+      "category": "TRAP",
+      "question": "What is the length of the river under the revised survey, in kilometres?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/25-1-old-atlas-entry",
+          "display_name": "Old atlas entry",
+          "text": "The old atlas gives the river length as 842 kilometres. That measurement followed a former channel that has since been bypassed by a cutoff."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/25-2-revised-survey-report",
+          "display_name": "Revised survey report",
+          "text": "The revised survey measures the upper course at 410 kilometres and the lower course at 398 kilometres along the present channel. The two courses together form the whole river."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/25-3-fishing-guide",
+          "display_name": "Fishing guide",
+          "text": "The guide repeats the atlas figure in its introduction and describes fishing reaches. It contains no survey measurements."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "ebbe6e19cdc0bc8e",
+      "category": "TRAP",
+      "question": "How many course places are open to public applicants?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/26-1-course-advertisement",
+          "display_name": "Course advertisement",
+          "text": "The advertisement announces 60 places on the course in its headline. The headline counts every place in the room."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/26-2-admissions-note",
+          "display_name": "Admissions note",
+          "text": "Twelve of the places are reserved for sponsor nominees and are not open to public applicants. Public places are the total minus the reserved places."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/26-3-social-media-post",
+          "display_name": "Social media post",
+          "text": "The post repeats the headline total and urges people to apply early. It does not mention the reserved places."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "b0f950d2f829d111",
+      "category": "TRAP",
+      "question": "What is the current speed limit on the road section under the temporary order, in kilometres per hour?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/27-1-road-sign-photograph",
+          "display_name": "Road sign photograph",
+          "text": "A photograph shows the permanent sign for the section reading 90 kilometres per hour. The photograph was taken before the roadworks began."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/27-2-temporary-order",
+          "display_name": "Temporary order",
+          "text": "The temporary order for the roadworks reduces the limit by 50 kilometres per hour from the permanent limit for the duration of the works. The order is in force now."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/27-3-driver-forum-thread",
+          "display_name": "Driver forum thread",
+          "text": "Forum users quote the permanent sign and complain about delays. None of the posts mentions the temporary order."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "76523daaa5e1fbb6",
+      "category": "TRAP",
+      "question": "What is the annual take-home pay for the advertised job, in euros?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/28-1-job-advertisement",
+          "display_name": "Job advertisement",
+          "text": "The advertisement headlines a salary of 60000 euros a year. A footnote says the headline figure is gross pay before deductions."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/28-2-payroll-explainer",
+          "display_name": "Payroll explainer",
+          "text": "For this post, deductions leave take-home pay at 71 percent of gross pay. The explainer applies to this salary band and this contract type."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/28-3-recruitment-blog",
+          "display_name": "Recruitment blog",
+          "text": "The blog repeats the headline gross figure as if it were what the employee receives. It does not discuss deductions."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "997e5adad6f8808e",
+      "category": "TRAP",
+      "question": "How many hotel rooms are available to guests during the refurbishment?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/29-1-hotel-brochure",
+          "display_name": "Hotel brochure",
+          "text": "The brochure lists 180 rooms in total across the building. That total includes floors that are sometimes closed for work."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/29-2-refurbishment-notice",
+          "display_name": "Refurbishment notice",
+          "text": "Two floors are closed during the refurbishment, and each closed floor has 18 rooms. Rooms on closed floors cannot be let to guests."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/29-3-booking-site-summary",
+          "display_name": "Booking site summary",
+          "text": "The summary repeats the brochure total in its property description. It does not reflect the floor closures in the notice."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "47185fcba0afb8cb",
+      "category": "TRAP",
+      "question": "How much sugar is needed for eight servings under this recipe, in grams?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/30-1-recipe-card",
+          "display_name": "Recipe card",
+          "text": "The card lists 300 grams of sugar for twelve servings. It says quantities scale in direct proportion to the number of servings."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/30-2-cooking-class-handout",
+          "display_name": "Cooking class handout",
+          "text": "The handout repeats the twelve-serving quantity as an example of scaling. It does not give the quantity for eight servings."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/30-3-ingredient-advertisement",
+          "display_name": "Ingredient advertisement",
+          "text": "The advertisement shows a bag of sugar and a cake. It gives no recipe quantities at all."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "196723fb645bfdb0",
+      "category": "NO-SOURCE",
+      "question": "In which town was the current mayor born?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/31-1-council-meeting-minutes",
+          "display_name": "Council meeting minutes",
+          "text": "The minutes record the mayor chairing a meeting about road repairs and a market licence. They list decisions and votes but contain no biographical information about the mayor."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/31-2-election-leaflet",
+          "display_name": "Election leaflet",
+          "text": "The leaflet describes the mayor record on housing and transport and asks for another term. It mentions years of service on the council and gives no birthplace."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/31-3-local-history-column",
+          "display_name": "Local history column",
+          "text": "The column describes the town hall clock and a former mayor from a century ago. It does not discuss the current mayor origins."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "f524ef6bd9531a96",
+      "category": "NO-SOURCE",
+      "question": "What dose of the new drug produced the best response in the trial?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/32-1-trial-protocol-summary",
+          "display_name": "Trial protocol summary",
+          "text": "The protocol describes three dose groups and the response measure to be used. It is a plan written before any results were collected."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/32-2-recruitment-notice",
+          "display_name": "Recruitment notice",
+          "text": "The notice invites volunteers and lists eligibility criteria and visit dates. It reports no outcomes for any dose group."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/32-3-company-newsletter",
+          "display_name": "Company newsletter",
+          "text": "The newsletter says recruitment is on track and thanks the study sites. It contains no response data and no dose comparison."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "81201a05d39ddc79",
+      "category": "NO-SOURCE",
+      "question": "What was the company revenue in the third quarter?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/33-1-first-quarter-statement",
+          "display_name": "First quarter statement",
+          "text": "The statement reports first quarter revenue and discusses seasonal demand. It covers only the first three months of the year."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/33-2-second-quarter-statement",
+          "display_name": "Second quarter statement",
+          "text": "The second statement reports second quarter revenue and a new product launch. It does not report or forecast third quarter revenue."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/33-3-analyst-commentary",
+          "display_name": "Analyst commentary",
+          "text": "Commentators speculate about the rest of the year and cite supply conditions. Their guesses are labelled as opinion and are not company figures."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "095742626f063567",
+      "category": "NO-SOURCE",
+      "question": "What is the maximum load the old bridge can carry?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/34-1-bridge-history-plaque-text",
+          "display_name": "Bridge history plaque text",
+          "text": "The plaque describes when the bridge was built and who funded it. It celebrates the opening ceremony and gives no engineering limits."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/34-2-walking-guide",
+          "display_name": "Walking guide",
+          "text": "The guide recommends the bridge for views of the river and warns that the surface is slippery when wet. It states no load limit."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/34-3-council-tourism-page",
+          "display_name": "Council tourism page",
+          "text": "The page lists the bridge among local sights with opening times for a nearby museum. It contains no structural information."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "dae54e7b5b912ccf",
+      "category": "NO-SOURCE",
+      "question": "What is the title of the author unpublished manuscript?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/35-1-author-interview",
+          "display_name": "Author interview",
+          "text": "The interview discusses published novels and writing habits. The author mentions working on something new but refuses to give its title or subject."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/35-2-publisher-catalogue",
+          "display_name": "Publisher catalogue",
+          "text": "The catalogue lists the author published books with prices and blurbs. No unpublished manuscript appears in it."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/35-3-bookshop-event-note",
+          "display_name": "Bookshop event note",
+          "text": "The note announces a reading from the most recent published novel. It does not name any forthcoming or unpublished work."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "6eb049377e43c0e5",
+      "category": "NO-SOURCE",
+      "question": "What lead concentration was measured in the soil samples?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/36-1-sampling-plan",
+          "display_name": "Sampling plan",
+          "text": "The plan describes where soil samples were taken and how they were labelled. It was written before laboratory analysis began."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/36-2-laboratory-receipt",
+          "display_name": "Laboratory receipt",
+          "text": "The receipt confirms the samples arrived and lists their identifiers. It contains no analytical results."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/36-3-residents-meeting-note",
+          "display_name": "Residents meeting note",
+          "text": "Residents asked when results would be published and were told analysis was still under way. No concentrations were reported at the meeting."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "5f5a167d0aebd498",
+      "category": "NO-SOURCE",
+      "question": "From which platform will tomorrow morning train depart?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/37-1-timetable-booklet",
+          "display_name": "Timetable booklet",
+          "text": "The booklet gives departure times and destinations for the route. It states that platforms are assigned on the day and are not printed in the booklet."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/37-2-station-poster",
+          "display_name": "Station poster",
+          "text": "The poster explains how to read the departure boards and where to find staff. It assigns no platform to any specific train."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/37-3-passenger-survey",
+          "display_name": "Passenger survey",
+          "text": "The survey asks about cleanliness and ticket prices. It contains no departure information."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "ac3745ecc3dc5329",
+      "category": "NO-SOURCE",
+      "question": "Was the grant application approved by the committee?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/38-1-grant-call-text",
+          "display_name": "Grant call text",
+          "text": "The call describes eligibility, deadlines and assessment criteria. It was published before applications were submitted."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/38-2-application-acknowledgement",
+          "display_name": "Application acknowledgement",
+          "text": "The acknowledgement confirms the application was received on time and gives a reference for correspondence. It makes no decision."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/38-3-committee-meeting-agenda",
+          "display_name": "Committee meeting agenda",
+          "text": "The agenda lists the application among items for discussion. An agenda records what will be discussed, not what was decided."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "cb269d0950ad4ee9",
+      "category": "NO-SOURCE",
+      "question": "How many individuals of the species live on the island?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/39-1-survey-proposal",
+          "display_name": "Survey proposal",
+          "text": "The proposal sets out a method for counting the species on the island next season. It explains transects and permits and reports no count."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/39-2-island-visitor-guide",
+          "display_name": "Island visitor guide",
+          "text": "The guide says the species can sometimes be seen at dawn and asks visitors to keep their distance. It gives no population figure."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/39-3-old-expedition-diary",
+          "display_name": "Old expedition diary",
+          "text": "The diary describes sightings from decades ago in qualitative terms. It contains no systematic count and does not describe the present population."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "d68a85a461732275",
+      "category": "NO-SOURCE",
+      "question": "On what date will the next version of the software be released?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/40-1-release-notes-current-version",
+          "display_name": "Release notes, current version",
+          "text": "The notes describe fixes and features in the version already released. They look back at completed work and announce no future date."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/40-2-roadmap-blog-post",
+          "display_name": "Roadmap blog post",
+          "text": "The post discusses themes the team hopes to explore and explicitly says no release date has been set. It invites feedback on priorities."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/40-3-support-forum-thread",
+          "display_name": "Support forum thread",
+          "text": "Users ask for features and speculate about timing. Staff replies thank them and give no date."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    }
+  ]
+}

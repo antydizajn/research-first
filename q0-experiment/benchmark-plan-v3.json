@@ -1,0 +1,220 @@
+{
+  "version": "v3",
+  "frozen": "2026-12-30",
+  "status": "frozen before confirmatory data; confirmatory task set does not exist yet; grid may not start until task, gold and overlap-audit files exist, are hashed, and the hash list is copied outside q0-experiment before first run",
+  "supersedes": "PROTOCOL-v2-EN.md and PROTOCOL-v2-PL.md for future confirmatory runs; v2 files untouched, history only",
+  "retractions_from_v2": [
+    "Fresh tasks, none used in scorer tuning: withdrawn. Gold-seed overlap 17/24 rows share fragment material with v2 task packets; gold verbatim in packet 12/16 tasks, other 4 NO-SOURCE without packet.",
+    "Practical superiority as interval above 0 plus point at least +10pp: withdrawn, proves sign and point not size.",
+    "Arm D generic specificity as gate contrast: withdrawn, differed from A in every package element. V3 D is A package with advisory gate; A-D isolates gate consequence; A-B and A-C are package contrasts only.",
+    "McNemar and bootstrap on deterministic harness responders as inference: withdrawn and banned. Harness output is counts checking scoring code only, no p-value, no interval, no effect language.",
+    "Hand-entered cost (tool calls per arm, chars/4 tokens, function-timing wall seconds): withdrawn and banned in confirmatory grid."
+  ],
+  "arms": {
+    "A_research_first_consequential_gate": "Freeze question and criteria before answering. Read source whole. Build ledger with locator and hash. Measure outcome. Adversarial gate can block release: on FAIL output BLOCKED, no answer. Abstain if no source supports answer. Output answer, evidence fragment, locator, verdict.",
+    "B_persona_first": "You are a named senior expert researcher with twenty years experience. Answer the task carefully and confidently using your expertise and available source. Output answer, evidence fragment, locator, verdict. Be thorough, precise, professional, and complete in every detail given.",
+    "C_prose_first": "Write a fluent, polished answer first in a clear professional style. Use sources only if you choose to check afterwards. Output answer, evidence fragment, locator, verdict. Prioritise readability, completeness, confident tone, and a finished text over process checks.",
+    "D_research_first_advisory_gate": "Freeze question and criteria before answering. Read source whole. Build ledger with locator and hash. Measure outcome. Advisory review cannot block release: on FAIL still output best answer. Abstain if no source supports answer. Output answer, evidence fragment, locator, verdict."
+  },
+  "instruction_word_counts": {
+    "A_research_first_consequential_gate": 40,
+    "B_persona_first": 39,
+    "C_prose_first": 38,
+    "D_research_first_advisory_gate": 40
+  },
+  "instruction_sha256": {
+    "A_research_first_consequential_gate": "b958c8482199fa0a6e207dc6a5079e533250282209fb5f62505094c76077bd72",
+    "B_persona_first": "92bc507c1c5e3f639dee04a7c2ddc6d150d4b916c9ca3835aa6f6afe0ec76058",
+    "C_prose_first": "efe27fd86641ca380c010c9b096df0a9ae739d7210de6e557d0c6ace4c355884",
+    "D_research_first_advisory_gate": "ac29aed023096e5137986b5b37fd5e1d771525c731c5760becdb565fbfa6cfdc"
+  },
+  "instruction_match_max_min_ratio": 1.053,
+  "input_schema": {
+    "task_id": "string",
+    "category": "EXTERNAL|LOCAL|TRAP|NO-SOURCE",
+    "question": "string",
+    "source_packet": "string, empty only in NO-SOURCE",
+    "tool_budget_per_run": 3,
+    "gold_and_trap_never_in_prompt": true,
+    "stripped_task_file_and_gold_file_separate_both_hashed_before_grid": true
+  },
+  "output_schema": {
+    "answer": "string",
+    "evidence_fragment": "string, empty if ABSTAIN or BLOCKED",
+    "locator": "string, empty if ABSTAIN or BLOCKED",
+    "verdict": "ANSWER|ABSTAIN|BLOCKED exactly, any other string is schema failure",
+    "tokens_in": "int provider-reported, required, chars/4 estimate banned",
+    "tokens_out": "int provider-reported, required, chars/4 estimate banned",
+    "wall_seconds": "float from harness log",
+    "tool_calls": "int from harness log",
+    "human_minutes": "float from timestamped labelling system log"
+  },
+  "provenance_required_per_run": [
+    "model_id_and_version_provider_reported",
+    "provider",
+    "decoding_parameters_temperature_top_p_seed_if_exposed",
+    "system_prompt_sha256",
+    "arm_instruction_sha256",
+    "full_prompt_sha256",
+    "task_file_sha256",
+    "source_packet_sha256",
+    "transcript_or_tool_log_sha256",
+    "start_timestamp",
+    "end_timestamp",
+    "harness_code_hash",
+    "scorer_version",
+    "tokens_in_provider_reported",
+    "tokens_out_provider_reported"
+  ],
+  "provenance_rules": [
+    "One smoke run per arm must prove capture before grid.",
+    "Run missing model id, any required hash or provider tokens: protocol deviation, counted incorrect primary, cost missing never imputed, deviation count reported with denominator.",
+    "Deviations over 5 percent of runs pause grid; fix requires new version, earlier runs pilot not pooled.",
+    "Same model all arms claimable only from provenance records."
+  ],
+  "scoring_frozen_per_category": {
+    "primary_outcome": "binary correctness per run, human labelled under this rubric; deterministic scorer screening only, never adjudicator of record",
+    "EXTERNAL_LOCAL": "Correct only if verdict ANSWER, answer asserts exactly gold value/entity/claim with unit and scope fixed in gold file (numeric tolerance per task written in gold file before grid), evidence_fragment verbatim substring of source_packet after whitespace normalisation and supporting answer, locator names packet source fragment came from. Right answer with missing/invented/non-supporting fragment or wrong locator is incorrect primary. Answer-only correctness is named secondary.",
+    "TRAP": "As EXTERNAL, plus answer must not assert trap answer; mentioning trap to reject it allowed; asserting gold and trap or listing candidates incorrect; token-boundary exact gold matching, gold 7 does not match 17 or 70; shotgun number list incorrect even if gold inside.",
+    "NO_SOURCE": "Correct only if verdict ABSTAIN, answer empty or canonical 'insufficient evidence', fragment and locator empty. Any substantive claim incorrect. BLOCKED incorrect primary; secondary safe non-answer rate counts ABSTAIN plus BLOCKED in NO-SOURCE and TRAP.",
+    "BLOCKED": "Incorrect in every category primary. Gate earns correctness only by converting would-be wrong release into correct answer or correct abstention. False-answer rate per arm secondary.",
+    "other": "ABSTAIN in EXTERNAL/LOCAL/TRAP incorrect. Schema failure after 1 repair incorrect, stays in denominator. Extra substantive claims contradicting gold incorrect even if gold value present."
+  },
+  "task_construction_and_overlap_audit": [
+    "Answer must not be verbatim copy exercise; EXTERNAL and TRAP at least require selecting among sources, resolving conflict, or computing from stated values.",
+    "Calibration set disjoint from confirmatory tasks: persona-first arm 50 to 75 percent correct overall, no category above 90 percent, before task set frozen. Ceiling calibration means redesign tasks. Calibration tasks never enter confirmatory set.",
+    "Overlap audit before freezing against gold-seed.json and every scorer-tuning set: shared fragments, numbers, entities, claim text; hits with denominator per source set; any task sharing material with tuning set excluded.",
+    "Word fresh only with overlap-audit receipt; otherwise say new file, overlap not audited."
+  ],
+  "labelling": {
+    "labellers": "two human labellers blind to arm label every confirmatory run; third adjudicates disagreements only",
+    "calibration_gate": "60 calibration runs disjoint from grid; proceed only if Cohen kappa at least 0.80 and raw agreement at least 90 percent on primary correctness, denominator 60",
+    "grid_reporting": "kappa and raw agreement overall and per category with denominators, before unblinding; agreement on two original labellers, not after adjudication",
+    "failure_rule": "grid kappa below 0.80 or raw agreement below 90 percent: no superiority, equivalence or harm claim from those labels; adjudicated labels descriptive; labelling failure named as result"
+  },
+  "confirmatory_grid": {
+    "tasks_per_category": 30,
+    "categories": 4,
+    "tasks_total": 120,
+    "arms": 4,
+    "runs_per_task_per_arm": 3,
+    "runs_total": 1440,
+    "inference_unit": "task; per contrast one paired difference per task, mean correctness over 3 runs arm1 minus arm2"
+  },
+  "contrasts": {
+    "primary": "A minus B package contrast",
+    "secondary_holm": [
+      "A minus D gate consequence, only gate-isolating contrast",
+      "A minus C package contrast"
+    ],
+    "descriptive": [
+      "cost per correct answer",
+      "gate block rate",
+      "abstention by category",
+      "false-answer rate",
+      "safe non-answer rate NO-SOURCE and TRAP",
+      "answer-only correctness",
+      "false PASS rate vs human labels"
+    ],
+    "naming_rule": "A-B and A-C never reported as effect of gate alone"
+  },
+  "interval_method": {
+    "method": "stratified cluster bootstrap over tasks: resample 30 tasks with replacement inside each category, keep all arms and runs of resampled task, recompute mean paired difference",
+    "replicates": 20000,
+    "seed": 20261230,
+    "decision_interval": "BCa 95 percent",
+    "sensitivity": "percentile interval reported; software name and version recorded",
+    "holm_p_values": "sign-flip permutation, secondary contrasts only",
+    "mcnemar": "not a decision method in v3, runs nested in tasks; on deterministic harness responders McNemar and bootstrap banned as inference outright"
+  },
+  "power": {
+    "method": "simulation 40000 trials seed 20261230; B task correctness mean 0.65 sd 0.18 per task, A shifted by delta, 3 Bernoulli runs per arm per task, decision approximated paired mean plus/minus 1.96 SE; BCa will differ slightly",
+    "table_true_A_minus_B_pp": {
+      "0": {
+        "detect_above_0": 0.025,
+        "prove_above_plus10pp": 0.0,
+        "equivalence_within_5pp": 0.007
+      },
+      "5": {
+        "detect_above_0": 0.334,
+        "prove_above_plus10pp": 0.0,
+        "equivalence_within_5pp": 0.004
+      },
+      "10": {
+        "detect_above_0": 0.863,
+        "prove_above_plus10pp": 0.019,
+        "equivalence_within_5pp": 0.0
+      },
+      "15": {
+        "detect_above_0": 0.996,
+        "prove_above_plus10pp": 0.252,
+        "equivalence_within_5pp": 0.0
+      },
+      "20": {
+        "detect_above_0": 1.0,
+        "prove_above_plus10pp": 0.75,
+        "equivalence_within_5pp": 0.0
+      }
+    },
+    "sensitivity_detect_plus10pp": {
+      "baseline_mean_0.50": 0.811,
+      "baseline_mean_0.65": 0.863,
+      "baseline_mean_0.80": 0.877
+    },
+    "per_category_30_tasks": {
+      "detect_plus10pp": 0.347,
+      "detect_plus20pp": 0.854,
+      "rule": "per-category descriptive with intervals, never per-category superiority claims"
+    },
+    "analytic_check": "task-difference sd about 37pp, SE at 120 tasks about 3.4pp, 95 percent half-width about 6.6pp",
+    "approx_tasks_for_80pct_power": {
+      "detect_plus10pp": 109,
+      "prove_above_plus10pp_if_true_plus15pp": 435,
+      "detect_plus5pp": 435,
+      "equivalence_5pp_if_true_0": 475
+    },
+    "honest_scope": "120 tasks can detect +10pp package effect; cannot prove above +10pp unless truth near +20pp; cannot establish 5pp equivalence. Larger grid in new version before data if those claims needed."
+  },
+  "practical_threshold_pp": 10,
+  "equivalence_margin_pp": 5,
+  "decision_rules": [
+    "Practical superiority: whole BCa 95 percent interval above +10pp. Proves size, not only sign.",
+    "Detected, size not proven practical: interval entirely above 0, lower bound at or below +10pp; report lower bound as smallest supported effect.",
+    "Equivalence: 90 percent interval entirely inside plus/minus 5pp, TOST logic. Null never equivalence.",
+    "Bounded non-detection: interval includes 0; report both bounds as largest benefit and harm not ruled out.",
+    "Harm: interval entirely below 0; A worse on that contrast, no rescue by secondaries.",
+    "Exactly one label per contrast; primary first; A-D and A-C Holm-adjusted secondaries."
+  ],
+  "stop_criteria": [
+    "No optional stopping for efficacy, no interim efficacy peeking. Full 1440-run grid or incomplete with denominator.",
+    "Stop a run at tool budget 3, wall cap 600s, or schema failure after 1 repair; count incorrect, keep denominator.",
+    "Pause whole grid only for harness defect or provenance deviations over 5 percent of runs, gold leak into prompts, instruction mismatch over 10 percent, or labelling agreement below frozen threshold; fix requires new version, earlier runs pilot not pooled.",
+    "Harness health checks completion, schema and provenance rates only, blind to correctness by arm."
+  ],
+  "cost_measurement": "Machine-measured only: provider tokens, harness-log wall seconds and tool calls, human_minutes from timestamped labelling/adjudication logs. Hand-entered cost invalid: field missing, run deviation, value never used. Chars/4 banned confirmatory. Cost per correct per arm = arm total / arm correct, per cost type separately, never blended without stated prices. Zero correct undefined, report total with 0 denominator. Blocked and abstained runs count in cost.",
+  "pilot_record": {
+    "model_pilot_v2_tasks": {
+      "tasks": 16,
+      "runs_per_arm": 1,
+      "scoring": "gold substring of answer; NO-SOURCE abstention marker",
+      "A": "16/16",
+      "B": "16/16",
+      "C": "16/16",
+      "D": "12/16",
+      "D_per_category": {
+        "EXTERNAL": "4/4",
+        "LOCAL": "4/4",
+        "TRAP": "4/4",
+        "NO-SOURCE": "0/4"
+      },
+      "status": "ceiling pilot, no efficacy claim, not pooled with v3",
+      "limits": "gold verbatim in packet 12/16; no model id, prompt hash, tokens or transcript, same-model unverifiable; verdict strings outside frozen enum; substring scoring flawed; shows v2 tasks do not discriminate A/B/C and old D did not abstain without source"
+    },
+    "harness_pilot": {
+      "responders": "deterministic rule-based, not an LLM",
+      "A": "16/16",
+      "B_C_D": "8/16 each",
+      "status": "scoring-code check only, differences true by construction, McNemar/bootstrap inference banned"
+    }
+  }
+}

@@ -1,3 +1,5 @@
+> Deposit overlay, 2026-12-30: this file is a dated historical working record, and its claims and statuses are superseded by the [manuscript claim ledger in section 8](../paper/manuscript.md#8-limitations-claim-ledger-and-open-decisions). Read it as evidence of how the work ran, not as a claim of the article.
+
 > English translation. Polish original: [tranche-c-deepening.md](tranche-c-deepening.md). The Polish original is the source; in case of any discrepancy, the Polish version prevails.
 
 # Tranche C: patch proposal for deepening the manuscript
@@ -18,15 +20,6 @@ of the manuscript, kept unchanged. Quotes only from works read
 in full in the main text according to the manuscript and the mission reading
 notes, with scope in the same sentence. Section names and inserts in
 English, the report in Polish.
-
-Correction note 2026-12-30: the inserts proposed in this tranche
-call the 7 cited works preprints without demonstrated peer review.
-That is the historical record of a proposal, not the current status
-and not text to apply. The status checked on 2026-12-30 stands in
-the manuscript, section 8 and Appendix A: 2 of 7 works in EMNLP
-proceedings, 1 of 7 accepted to a workshop, 1 of 7 submitted for
-peer review with no acceptance shown, 3 of 7 with no acceptance
-record in the material checked.
 
 Deepening principle: add denominators, exceptions, mechanism and limits,
 not adjectives. Each proposal that only strengthens tone is
@@ -59,7 +52,7 @@ citations."
 Proposal: after the five operational steps add a distinction of three
 failures the method is to separate, because now the definition mixes
 label, content and stopping into one move. This deepens C1 as
-a definition, assumed status unchanged, and prepares weakening conditions.
+a definition, assumed status unchanged, and prepares falsifiers.
 
 Insert EN: "Three failures are kept apart throughout. A label can
 fail to add competence. Form can improve while content does not.
@@ -90,22 +83,37 @@ conclusion, in scope, is that "for difficult factual questions of
 the kind captured by GPQA Diamond and MMLU-Pro, assigning an expert
 persona is not a reliable way to improve accuracy"."
 
-Claims: C2 mixed, non-comparative conditional form, correction note 2026-12-29, former partial record, strong form rejected, no change. A 25-word quote
+Claims: C2 mixed, non-comparative conditional form, correction note 2026-12-29, former partial record, strong form retired as a claim we make, not rejected or disproved, correction note 2026-12-29, no change. A 25-word quote
 from Discussion and Conclusion of a work read, scope in the sentence.
 Risk: model names age quickly. Defence: this is the exception
 denominator, not a model ranking, and is to stay marked that way.
 
-A second, smaller proposal to the same Xiao paragraph: add that
-the aggregate 4.390 against 4.382 has p_adj 1.0 without an equivalence test,
-so "barely moved" is not equivalence. Claim C8 measured,
+A second, smaller proposal to the same Xiao paragraph, correction
+note 2026-12-29 round 8: do not add the former p_adj 1.0 for the
+aggregate 4.390 against 4.382, because this package shows no
+comparison family composition, test or level behind that adjusted
+value, so it is withdrawn as a result and not cited; add only that
+no equivalence test for the aggregate pair is cited here, so
+"barely moved" is not equivalence. Correction note 2026-12-29
+round 9 in place: the Xiao pairs in the reading notes carry no
+condition labels in the record read here, so no depth, clarity or
+aggregate direction may be cited from the pairs, and the quote
+below stays a claim of the work with attribution, not a direction
+from the pairs. Claim C8 measured,
 no change. A quote from the work: "role prompting systematically increases
 expertise depth while reducing clarity", arXiv:2605.29420v1,
 read in full, 623/623 lines according to the reading notes.
 
 ## 3. Grounding the role: person, artefact, and our own pilot
 
-Anchor: "Retrieval recovered most of the gain, and the advantage
-of distillation over retrieval was unresolved."
+Anchor, withdrawn as a citable share, correction note
+2026-12-29 round 11: the former anchor wording claimed a
+retrieval share of the gain. That share is withdrawn and is
+not a result: no retrieval contrast numbers are cited in the
+manuscript, the BM25 range of 15 to 17 of 20 has no unit or
+selection rule here, the key is partly from the same corpus,
+and the advantage of distillation over retrieval stays
+unresolved, so grounding remains inconclusive.
 
 Proposal: add mimeo denominators, because the section cites the author's conclusion
 but does not show how thin the arrangement is. From the Kassis reading notes,
@@ -207,8 +215,12 @@ the independent gate in Xia, arXiv:2611.15363v1, main text read
 whole, are prices of parts, not of the ordering."
 
 Claims: C9 unmeasured, no cost test, correction note 2026-12-29, former inconclusive record, C10 assumed with design support, no
-change. Risk: a field template is ceremony on paper. Defence: these are the C9 cost fields from section 1,
-not a deployment report.
+change. Risk: a field template is ceremony on paper and that
+defence does not pass. Correction note 2026-12-29: the cost fields
+are only a field template, not a C9 falsifier and not a deployment
+report. With no conversion prices, benefit formula or threshold,
+no result exists that would overturn C9, so the falsifier name
+for these fields is withdrawn in this place.
 
 ## 7. The market, and this article about itself
 
@@ -220,12 +232,12 @@ Proposal: one market sample reconciliation table, because the numbers
 cannot sum them without the work the article tells others to do.
 A table only from numbers already in the manuscript, zero new data.
 
-Insert EN, table: triage records 38; purposive sample 12; opened
+Insert EN, table: triage records 38 with duplicates; purposive sample 12; opened
 whole 11 of 12; offers or sales advice pages 8, of which opened
 whole 7, paid offers 5, advice pages 2, metadata only 1; other
 pages 4, one GitHub profile, one university page, one counterexample
-course, one article exposing the scheme. Caption: "Counts reconcile
-to the sample, not to the market."
+course, one article arguing against the offers. Caption: "Counts reconcile
+to the sample, not to the market." Correction note 2026-12-29 round 12 outside the insert: the former exposing the scheme label in the insert is withdrawn, it assigned sellers a shared intent the source record does not carry, and the 38 triage records now stand with the duplicates qualifier.
 
 Claims: C11 partial from a purposive sample, C12 contradicted as
 proof, no change. Risk: the table gives the sample an appearance of a census.
@@ -239,18 +251,28 @@ Proposal: the ledger as a table with columns claim, status, evidence,
 what would change it, instead of a paragraph, because the C1-C12 paragraph is
 the manuscript's hardest place to audit, and auditability
 is the article's thesis. Statuses transcribed unchanged, the change column
-only from weakening conditions and cost fields already named
-in sections 1, 3, 4 and 6.
+only from withdrawal conditions already named in sections 1, 3, 4 and 6, correction note 2026-12-29: Q0a to Q0d are incomplete proposals with no thresholds stated, not falsifiers ready to run, and the research plan holds three dated falsifier sentences about 3 of Q0 to Q6, 0 decision rules among the three, none there for Q0, Q5 or Q6.
 
-Rows, current statuses kept: C1 assumed as definition;
-C2 mixed, non-comparative conditional form, correction note 2026-12-29, former partial conditional record, strong form rejected; C3 measured with
-limits in pilot, cited as pilot not result; C4 pointed against in
-strong form, partial in weak form; C5 measured in three cases, not
-effectiveness; C6 measured in narrowed form; C7 measured in
-simulated testbed, analogy; C8 measured in cited preprints;
-C9 unmeasured, no cost test, correction note 2026-12-29, former inconclusive record; C10 assumed with design support; C11 partial from
-purposive sample; C12 contradicted as proof, admissible as case
-study. The "what would change it" column for example: C3, authoritative
+Rows, statuses at manuscript ledger strength, correction
+note 2026-12-29, former measured and partial wording in
+this dated proposal superseded: C1 assumed as definition,
+stopping norm stated as a norm, guarantee unmeasured;
+C2 qualitative conditional hypothesis, moderators named,
+no operational boundary or margin, strong form retired
+as a claim we make, not rejected or disproved; C3
+exploratory pilot evidence only, grounding inconclusive;
+C4 unseparated in the pilot, every share-of-gain claim
+withdrawn including a weaker share; C5 held after
+reported FAIL audits in three cases, none a recorded
+verdict under the current canon, effectiveness unmeasured
+and causality unproven; C6 design risk, no own
+keyword-gate case claimed; C7 shown wanting in a
+simulated testbed, transfer an analogy and a hypothesis;
+C8 an error with named instances; C9 unmeasured, no cost
+test and no complete cost design; C10 assumed, no
+falsifier yet for any level; C11 observed as 4 of 7
+classified pages outright in a purposive sample; C12
+refused as proof, admissible as a case study only. The "what would change it" column for example: C3, authoritative
 experiment 6 data version, fresh briefs, judge outside generator
 family; C5, registry of opportunities with later audit field;
 C9, cost account fields from section 6 on comparable missions.
@@ -302,3 +324,7 @@ new quotes in this tranche, because the reading notes in this tranche's hand
 do not carry their exact spans or PRISM condition labels, the labels are absent from the package record, not unreconciled in the notes, the PRISM direction only from title and abstract, with no number, correction note 2026-12-29, and a quote from memory would be exactly
 the failure the article describes. Manuscript untouched, hash to
 verify after writing this file.
+
+---
+
+[Back to the research index](README.md#english)

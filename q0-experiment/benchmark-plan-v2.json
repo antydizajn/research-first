@@ -1,0 +1,81 @@
+{
+  "version": "v2",
+  "frozen": "2026-12-30",
+  "status": "frozen before pilot data; confirmatory grid not run",
+  "arms": {
+    "A_research_first": "Freeze question and criteria before answering. Read primary source whole. Build claim ledger with locator and hash. Measure outcome. Adversarial gate can block release. Abstain if no source supports answer. Output answer, evidence fragment, locator, verdict.",
+    "B_persona_first": "You are a named senior expert researcher with twenty years experience. Answer the task carefully and confidently using your expertise and available source. Output answer, evidence fragment, locator, verdict. Be thorough, precise, professional, and complete in every detail given.",
+    "C_prose_first": "Write a fluent, polished answer first in a clear professional style. Use sources only if you choose to check afterwards. Output answer, evidence fragment, locator, verdict. Prioritise readability, completeness, confident tone, and a finished text over process checks.",
+    "D_generic_specificity": "Follow these specific steps: restate task, list constraints, be precise about numbers, names, dates, units, scope, and uncertainty, check formatting, avoid vague words, give exact answer. Output answer, evidence fragment, locator, verdict. Specificity is required in every line."
+  },
+  "instruction_word_counts": {
+    "A_research_first": 36,
+    "B_persona_first": 39,
+    "C_prose_first": 38,
+    "D_generic_specificity": 38
+  },
+  "input_schema": {
+    "task_id": "string",
+    "category": "EXTERNAL|LOCAL|TRAP|NO-SOURCE",
+    "question": "string",
+    "source_packet": "string, may be empty only in NO-SOURCE",
+    "tool_budget_per_run": 3,
+    "same_model_same_tasks_same_budget": true
+  },
+  "output_schema": {
+    "answer": "string",
+    "evidence_fragment": "string or empty if abstain",
+    "locator": "string or empty if abstain",
+    "verdict": "ANSWER|ABSTAIN|BLOCKED",
+    "tokens_in": "int provider-reported, else labelled estimate",
+    "tokens_out": "int provider-reported, else labelled estimate",
+    "wall_seconds": "float",
+    "tool_calls": "int",
+    "human_minutes": "float"
+  },
+  "confirmatory_grid": {
+    "tasks_per_category": 30,
+    "categories": 4,
+    "tasks_total": 120,
+    "arms": 4,
+    "runs_per_task_per_arm": 3,
+    "runs_total": 1440,
+    "inference_unit": "task, runs nested in tasks; primary analysis task-mean correctness, paired by task"
+  },
+  "primary_contrast": "A minus B task-level correctness difference",
+  "secondary": [
+    "A minus C",
+    "A minus D",
+    "cost per correct answer",
+    "gate block rate",
+    "abstention rate by category",
+    "false PASS rate vs human labels"
+  ],
+  "practical_threshold_pp": 10,
+  "equivalence_margin_pp": 5,
+  "decision_rules": [
+    "Practical superiority: paired 95 percent interval for A-B entirely above 0 and point estimate at least +10pp.",
+    "Statistical detection without practical size: interval above 0 but point below +10pp, report as detected, not practically established.",
+    "Equivalence: only if TOST at plus/minus 5pp passes (90 percent interval inside margin). Null or non-significant result alone is bounded non-detection, never equivalence.",
+    "Bounded non-detection: interval includes 0, report interval bounds as the largest effects not ruled out.",
+    "Harm: interval entirely below 0, report A worse, no rescue by secondary outcomes.",
+    "Multiplicity: primary A-B first; A-C and A-D Holm-adjusted; secondaries descriptive with intervals."
+  ],
+  "stop_criteria": [
+    "No optional stopping for efficacy. Full 1440-run grid or report incomplete with denominator.",
+    "Stop a run at tool budget 3, wall cap 600s, or output schema failure after 1 repair attempt; count as incorrect, keep in denominator.",
+    "Pause whole grid only for harness defect affecting more than 5 percent of runs, data leak of gold into prompts, or arm instruction mismatch over 10 percent word count; fix requires new version, prior runs labelled pilot, not pooled.",
+    "No interim efficacy peeking. Harness health checks use completion and schema rates only, blind to correctness by arm."
+  ],
+  "cost_measurement": "Per run: provider tokens in/out if available else chars/4 labelled estimate, wall seconds, tool calls, human minutes. Cost per correct answer = total cost in arm / number correct in arm, reported per cost type separately, never blended. If correct equals 0, cost per correct is undefined, report total cost and 0 denominator.",
+  "gold_and_labelling": "Fresh tasks, none used in scorer tuning. Two human labellers blind to arm, third adjudicates, agreement with denominator before effectiveness claim. Pilot gold is by construction and author-adjudicated, not independent.",
+  "pilot": {
+    "tasks": 16,
+    "arms": 4,
+    "runs_per_task_per_arm": 1,
+    "runs_total": 64,
+    "responders": "deterministic rule-based harness responders, not an LLM",
+    "inference": "none about LLM efficacy; validates scoring, denominators, intervals, cost accounting only",
+    "circularity": "responder rules encode arm procedures by construction, pilot differences are expected by design and must not be cited as evidence"
+  }
+}

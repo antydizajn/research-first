@@ -1,3 +1,5 @@
+> Nakładka depozytu, 2026-12-30: ten plik jest historycznym zapisem roboczym z datą, a jego twierdzenia i statusy zastępuje [rejestr twierdzeń manuskryptu w sekcji 8](../paper/manuscript-pl.md#8-ograniczenia-rejestr-twierdzeń-i-decyzje-otwarte). Czytaj go jako dowód przebiegu pracy, nie jako twierdzenie artykułu.
+
 > Wersja angielska: [tranche-a-reading-en.md](tranche-a-reading-en.md). Polski oryginał jest źródłem; przy rozjeździe wygrywa wersja polska.
 
 # Tranża A: doczytanie PARTIAL i luk appendix oraz supplement
@@ -24,6 +26,27 @@ jest tu twierdzony.
   nie w folderze research-first-article, sha256
   178bbb46cb6bc96bca6a5bc327321fcd396f63dc9e74f143fe68b87fa7293605,
   274 linie. Hash zgodny z hashem konspektu cytowanym w manuskrypcie.
+
+Nota korekty 2026-12-30, runda 21, obowiązująca dla liczb i miejsc
+luk w tym zapisie. Hu 2603.18507v1 rządzi się statusem najwęższym,
+tylko tytuł i abstrakt, także w szerszym zbiorze 30 pozycji, mimo
+wiersza FULL w tabeli konspektu. Przeliczenie: tekst główny
+w całości 25/30, częściowo 5/30, to jest 4 PARTIAL i Hu, ERROR 0/30,
+unia luk według definicji manuskryptu z figurami tylko w podpisach
+20/30, według węższej definicji konspektu bez figur 18/30. Dawne
+26/30, 4/30, 19/30 i 17/30 w tym zapisie są zastąpione jako opis
+obowiązującego statusu i zostają tylko jako datowany rachunek.
+Druga korekta tej samej rundy: zdanie poniżej, że luka appendix
+Araujo 2508.19764v1 jest nazwana w sekcji 2 i w referencjach,
+a luka supplementu Xia 2611.15363v1 w referencjach, było fałszywe
+dla manuskryptów rundy 20. W bibliografii manuskryptu angielskiego
+o sha256 51ee802f1c8c899eeb618df9785994bf16390434105c7c9e3ec6d997510e1f9a
+i polskiego o sha256 4579ae4a8d4a326dcdeb77409aa1ae65b8af6c94defb5eab620912cef3cc19b1
+żadna luka lektury nie stoi. Luka Araujo stoi w sekcji 2 i w tabeli
+Aneksu A, luka Xia w sekcji 5 i w tabeli Aneksu A. Ten zapis nie
+daje zapewnienia, że zastrzeżenie stoi w bibliografii, a bieżące
+miejsce luki trzeba sprawdzić w bieżącym manuskrypcie, nie w tym
+zdaniu.
 
 ## Werdykt wprost
 
@@ -102,16 +125,22 @@ bibliografia PARTIAL, niecytowana w manuskrypcie.
 
 ## Wpływ na cytowania manuskryptu
 
-Manuskrypt cytuje 7 prac arXiv, każda 2 razy, raz w prozie i raz
-w referencjach, razem 14 wystąpień ID: 2512.05858v1, 2603.18507v1,
-2605.29420v1, 2508.19764v1, 2609.00453v1, 2608.18167v1
-i 2611.15363v1. Status lektury cytowanych: tekst główny FULL 7/7,
-luka appendix albo supplement 2/7, PARTIAL 0/7. Nota korekty
-2026-12-29: dowolna nazwana luka obciąża 3/7 cytowanych prac.
-Basil 2512.05858v1 figury tylko w podpisach, Araujo
-2508.19764v1 luka appendix i figury tylko w podpisach, Xia
-2611.15363v1 luka supplementu. Podzbiór appendix albo supplement
-to 2/7, figury tylko w podpisach to 2/7, suma zbiorów to 3/7.
+Nota korekty 2026-12-29, runda 10, zastępująca liczby rundy 8 w tej sekcji
+w pierwszym zapisie: manuskrypt w tym pakiecie cytuje 7 prac arXiv,
+każdą 3 razy na wersję językową, w prozie, w tabeli lektury
+i w bibliografii, razem 21 wystąpień ID na wersję, nie 14:
+2512.05858v1, 2603.18507v1, 2605.29420v1, 2508.19764v1,
+2609.00453v1, 2608.18167v1 i 2611.15363v1. Status lektury
+cytowanych: tekst główny przeczytany w całości dla 5/7, Hu
+2603.18507v1 tylko z tytułu i abstraktu, a Kassis 2609.00453v1
+pokryty w przebiegu dzielonym przez dwie czytelniczki bez jednego
+przebiegu w całości, nie FULL 7/7. Cztery cytowane pozycje niosą
+luki lektury, pięć wystąpień luk w sumie: Basil 2512.05858v1
+figury tylko w podpisach, Hu 2603.18507v1 tytuł i abstrakt tylko,
+Araujo 2508.19764v1 luka appendix i figury tylko w podpisach,
+Xia 2611.15363v1 luka supplementu. Podzbiór appendix albo
+supplement to 2/7, figury tylko w podpisach to 2/7, suma zbiorów
+to 4 pozycje i 5 wystąpień, PARTIAL 0/7.
 
 - PARTIAL 4/30 nie obciążają żadnego cytowania manuskryptu, 0/7
   cytowanych prac jest PARTIAL i żadne ID PARTIAL nie występuje
@@ -123,8 +152,8 @@ to 2/7, figury tylko w podpisach to 2/7, suma zbiorów to 3/7.
   i to zawężenie jest poprawne wobec statusów, ale podstawa jest
   cieńsza, niż sugeruje ledger konspektu.
 - Luki appendix i supplement obciążają 2/7 cytowań, a dowolna
-  luka 3/7 z figurami Basila tylko w podpisach, nota korekty
-  2026-12-29. Obie luki appendix i supplement nazwane
+  luka 4/7 z figurami Basila tylko w podpisach i Hu tylko
+  z tytułu i abstraktu, nota korekty 2026-12-29 runda 10. Obie luki appendix i supplement nazwane
   w manuskrypcie: 2508.19764v1, Principled Personas, luka appendix
   nazwana w sekcji 2 i w referencjach, claim ograniczony do tekstu
   głównego, odrzucenie mocnej formy teatru persony; oraz
@@ -146,27 +175,31 @@ to 2/7, figury tylko w podpisach to 2/7, suma zbiorów to 3/7.
   przed spełnieniem własnego warunku, a manuskrypt raportuje to
   uczciwie w ograniczeniach jako 26/30 tekstu głównego, 4 PARTIAL
   i luki nazwane per pozycja.
-- Rozjazd mianownika przeszukiwania, znaleziony przy okazji
-  i obciążający cytowanie zakresu: lista liczy 136 rekordów triage
-  z 10 zapytań i tabela zapytań sumuje się do 136, a konspekt
-  i manuskrypt w sekcji 7 podają 141 rekordów triage. Różnica
-  5 rekordów nie ma źródła w plikach czytanych w tej tranży.
-  Claim NOT_FOUND_WITHIN_SCOPE o frazie research-first stoi tylko
-  na zakresie, który da się policzyć z listy, czyli 10 zapytań,
-  136 rekordów triage i 30 wybranych pozycji, dopóki 141 nie
-  dostanie proweniencji. To jest do naprawy w manuskrypcie albo
-  do udokumentowania, nie do przemilczenia.
+- Mianownik przeszukiwania, nota korekty 2026-12-29, runda 8: lista
+  liczy 136 rekordów triage z 10 zapytań, tabela zapytań sumuje się
+  do 136 i manuskrypt w tym pakiecie też podaje 136. Dawne 141
+  w tym punkcie było historycznym rozjazdem wobec wcześniejszej
+  wersji manuskryptu i jest zastąpione; nie jest bieżącym rozjazdem
+  i żadna różnica 5 rekordów w tym pakiecie nie stoi. Claim
+  NOT_FOUND_WITHIN_SCOPE o frazie research-first stoi na policzonym
+  zakresie: 10 zapytań, 136 rekordów triage i 30 wybranych pozycji.
 - Abstrakt manuskryptu mówi, że źródła pierwotne są czytane
   w całości w tekście głównym ze statusem per źródło. Wobec
   mianownika 26/30 i 4/30 PARTIAL to zdanie jest prawdziwe tylko
-  dla źródeł cytowanych, 7/7, a jako opis całej lektury zbioru
+  dla źródeł cytowanych, 5/7 w całości, Hu tylko z tytułu
+  i abstraktu, z Kassisem w przebiegu dzielonym, nota korekty
+  2026-12-29 runda 10, a jako opis całej
+  lektury zbioru
   jest za mocne. Sekcja 8 prostuje to liczbami, abstrakt nie.
 
 ## Co dalej, kolejność doczytania
 
-1. Najpierw 2 luki cytowane, 2508.19764v1 Appendix B i supplement
-   2611.15363v1, bo tylko one dotykają cytowań. Domknięcie albo
-   akceptacja Pauliny z receiptem per pozycja.
+1. Najpierw luki cytowane, 4 pozycje i 5 wystąpień, nota korekty
+   2026-12-29 runda 10: Basil 2512.05858v1 figury tylko w podpisach,
+   Hu 2603.18507v1 tytuł i abstrakt tylko, Araujo 2508.19764v1
+   Appendix B i figury tylko w podpisach oraz supplement
+   2611.15363v1, bo tylko one dotykają cytowań.
+   Domknięcie albo akceptacja Pauliny z receiptem per pozycja.
 2. Potem wiersz 23, 2610.11030v2, jedyny PARTIAL treściowy,
    jeśli NOMOS ma wrócić do prozy jako kontrprzykład bramki
    deterministycznej. Bez doczytania środka nie wraca.
@@ -187,7 +220,14 @@ to 2/7, figury tylko w podpisach to 2/7, suma zbiorów to 3/7.
 FULL tekst główny 26/30, PARTIAL 4/30, ERROR 0/30, PARTIAL domknięte
 w tranży 0/4, luki appendix i supplement 0/12 domkniętych w całości
 przy mianowniku końcowym 12, nie 7, bibliografie częściowe 0/2 domknięte,
-pozycje z luką według definicji 17/30, literalnie z figurami w podpisach 19/30, cytowane prace 7, z tekstem
-głównym FULL 7/7, z luką appendix albo supplement 2/7, PARTIAL
-wśród cytowanych 0/7, tożsamość PARTIAL sprawdzona w źródle 4/4,
-triage według listy 136, według manuskryptu 141, rozjazd 5.
+pozycje z luką według definicji 17/30, literalnie z figurami w podpisach 19/30, cytowane prace 7, tekst główny
+w całości 5/7, Hu tylko z tytułu i abstraktu, z Kassisem
+w przebiegu dzielonym przez dwie czytelniczki, luki cytowane
+4 pozycje i 5 wystąpień, luka appendix albo supplement 2/7,
+PARTIAL wśród cytowanych 0/7, tożsamość PARTIAL sprawdzona
+w źródle 4/4, triage 136 na liście i w manuskrypcie, dawne 141
+zastąpione, nota korekty 2026-12-29 runda 10.
+
+---
+
+[Powrót do indeksu badań](README.md#polski)

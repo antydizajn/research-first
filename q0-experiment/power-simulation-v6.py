@@ -1,0 +1,312 @@
+#!/usr/bin/env python3
+"""Power simulation for Q0 protocol v6. Stdout is JSON.
+
+Frozen design choices, named so the table can be recomputed exactly:
+- Baseline per-task correctness in arm B: p_B ~ Beta(alpha, beta),
+  iid across tasks, with alpha and beta solved from the stated mean
+  and standard deviation. Beta support is [0, 1], so no truncation
+  of the baseline draw is needed or applied.
+- Arm A on the same task: p_A = clip(p_B + delta, 0, 1). The clip
+  is the only truncation in the simulation. It bites only when
+  p_B + delta exceeds 1, so the realised mean shift is slightly
+  below delta at large delta; the realised shift is reported.
+- Arms share p_B, which is the only source of cross-arm correlation
+  on a task. Conditional on p_B and p_A, the 3 runs per arm are
+  independent Bernoulli draws, counted with a binomial draw.
+- Decision approximation: task differences d_i, mean plus or minus
+  1.96 standard errors for the 95 percent interval and 1.644854
+  standard errors for the 90 percent interval. The confirmatory
+  BCa bootstrap interval will differ slightly.
+- Seed 20261230, numpy default_rng (PCG64), 40000 trials per cell.
+  Main, sensitivity and per-category cells are simulated in the
+  order printed below, all from the one seeded generator, so the
+  main table is identical to v4 cell for cell.
+- Analytic task counts use the task-difference standard deviation
+  at the delta the count is about, never one sd for every claim:
+  detection and proof counts use sd at that delta, and the
+  equivalence count uses sd at delta zero. Equivalence within
+  5pp at true zero is a TOST statement: the whole 90 percent
+  interval must fit inside the margin, so 80 percent power needs
+  the 0.90 quantile 1.281552, not the 0.80 quantile 0.841621.
+  The v4 formula used 0.841621 with sd at delta +10pp and gave
+  291 tasks; that number is retracted. The correct normal
+  approximation is ((1.644854 + 1.281552) * sd_at_zero / 0.05)^2,
+  about 446 tasks. Two extra simulation cells at 291 and 446
+  tasks, delta zero, separate seed 20261231, check the formula
+  by simulation instead of trusting the algebra.
+- V6 additions, all after the v5 cells in the same seeded stream, so
+  the v5 main table is reproduced cell for cell: transport
+  sensitivity for the equal-category-weight estimand (heterogeneous
+  per-category delta, arm-level noise on top of shared task p,
+  baseline sd and mean sensitivity, unequal category baseline
+  means), a secondary-equivalence check where the whole 95 percent
+  interval must fit inside 5pp (Bonferroni TOST alpha 0.025 per
+  secondary contrast, seed 20261232), a joint check that a raw
+  two-sided p at most 0.05 almost never coexists with 90 percent
+  equivalence at delta zero (seed 20261233, normal approximation to
+  the permutation p, named as an approximation), and a deterministic
+  arm-dependent-missingness construction with Manski bounds.
+  The homogeneous independent-runs table is one scenario, not the
+  power of the four-category experiment.
+"""
+import json
+import math
+
+import numpy as np
+
+SEED = 20261230
+EQUIVALENCE_CHECK_SEED = 20261231
+SECONDARY_EQUIVALENCE_SEED = 20261232
+JOINT_HOLM_EQUIVALENCE_SEED = 20261233
+TRIALS = 40000
+RUNS_PER_ARM = 3
+Z95 = 1.96
+Z90 = 1.644854
+Z_POWER80 = 0.841621
+Z_090 = 1.281552
+
+
+def beta_params(mean, sd):
+    var = sd * sd
+    common = mean * (1.0 - mean) / var - 1.0
+    return mean * common, (1.0 - mean) * common
+
+
+def simulate_raw(rng, n_tasks, mean, sd, delta):
+    alpha, beta = beta_params(mean, sd)
+    p_b = rng.beta(alpha, beta, size=(TRIALS, n_tasks))
+    p_a = np.clip(p_b + delta, 0.0, 1.0)
+    correct_b = rng.binomial(RUNS_PER_ARM, p_b) / RUNS_PER_ARM
+    correct_a = rng.binomial(RUNS_PER_ARM, p_a) / RUNS_PER_ARM
+    diff = correct_a - correct_b
+    estimate = diff.mean(axis=1)
+    se = diff.std(axis=1, ddof=1) / math.sqrt(n_tasks)
+    return alpha, beta, p_b, p_a, diff, estimate, se
+
+
+def simulate(rng, n_tasks, mean, sd, delta):
+    alpha, beta, p_b, p_a, diff, estimate, se = simulate_raw(
+        rng, n_tasks, mean, sd, delta)
+    lo95 = estimate - Z95 * se
+    hi95 = estimate + Z95 * se
+    lo90 = estimate - Z90 * se
+    hi90 = estimate + Z90 * se
+    return {
+        "n_tasks": n_tasks,
+        "baseline_mean": mean,
+        "baseline_sd": sd,
+        "beta_alpha": round(alpha, 6),
+        "beta_beta": round(beta, 6),
+        "delta_pp": round(delta * 100),
+        "realised_mean_shift_pp": round(float((p_a - p_b).mean()) * 100, 3),
+        "task_diff_sd_pp": round(float(diff.std()) * 100, 2),
+        "detect_above_0": round(float((lo95 > 0).mean()), 3),
+        "prove_above_plus10pp": round(float((lo95 > 0.10).mean()), 3),
+        "equivalence_within_5pp": round(
+            float(((lo90 >= -0.05) & (hi90 <= 0.05)).mean()), 3
+        ),
+        "harm_below_0": round(float((hi95 < 0).mean()), 3),
+        "equivalence_95ci_within_5pp": round(
+            float(((lo95 >= -0.05) & (hi95 <= 0.05)).mean()), 3),
+    }
+
+def simulate_categories(rng, deltas, means=(0.65, 0.65, 0.65, 0.65),
+                        sds=(0.18, 0.18, 0.18, 0.18), arm_noise_sd=0.0,
+                        tasks_per_category=30):
+    """Equal-category-weight estimand over 4 categories.
+
+    Arm noise is an independent per task and arm latent shift with
+    the stated sd, clipped to 0 to 1, on top of the shared task p.
+    It makes the 3 runs of one arm on one task correlated beyond
+    the shared p. Category order is EXTERNAL, LOCAL, TRAP,
+    NO-SOURCE as listed by the caller.
+    """
+    estimates = []
+    variances = []
+    for delta, mean, sd in zip(deltas, means, sds):
+        alpha, beta = beta_params(mean, sd)
+        p_b = rng.beta(alpha, beta, size=(TRIALS, tasks_per_category))
+        if arm_noise_sd:
+            p_a = np.clip(
+                p_b + delta
+                + rng.normal(0.0, arm_noise_sd, size=p_b.shape), 0.0, 1.0)
+            p_b_arm = np.clip(
+                p_b + rng.normal(0.0, arm_noise_sd, size=p_b.shape),
+                0.0, 1.0)
+        else:
+            p_a = np.clip(p_b + delta, 0.0, 1.0)
+            p_b_arm = p_b
+        diff = (rng.binomial(RUNS_PER_ARM, p_a) / RUNS_PER_ARM
+                - rng.binomial(RUNS_PER_ARM, p_b_arm) / RUNS_PER_ARM)
+        estimates.append(diff.mean(axis=1))
+        variances.append(diff.var(axis=1, ddof=1) / tasks_per_category)
+    estimate = np.mean(estimates, axis=0)
+    se = np.sqrt(np.sum(variances, axis=0)) / len(deltas)
+    lo95 = estimate - Z95 * se
+    hi95 = estimate + Z95 * se
+    lo90 = estimate - Z90 * se
+    hi90 = estimate + Z90 * se
+    return {
+        "tasks_per_category": tasks_per_category,
+        "categories": len(deltas),
+        "delta_pp_per_category": [round(d * 100) for d in deltas],
+        "baseline_mean_per_category": list(means),
+        "baseline_sd_per_category": list(sds),
+        "arm_noise_sd": arm_noise_sd,
+        "mean_estimate_pp": round(float(estimate.mean()) * 100, 3),
+        "detect_above_0": round(float((lo95 > 0).mean()), 3),
+        "prove_above_plus10pp": round(float((lo95 > 0.10).mean()), 3),
+        "equivalence_within_5pp": round(
+            float(((lo90 >= -0.05) & (hi90 <= 0.05)).mean()), 3),
+        "equivalence_95ci_within_5pp": round(
+            float(((lo95 >= -0.05) & (hi95 <= 0.05)).mean()), 3),
+        "harm_below_0": round(float((hi95 < 0).mean()), 3),
+    }
+
+
+def missingness_construction():
+    """Deterministic arm-dependent missingness, no simulation.
+
+    108 complete tasks with A minus B difference 0. 12 incomplete
+    tasks, each missing 1 of 3 arm A runs, observed A mean 0 and
+    B mean 1 on those tasks. Missing runs are 12 of 1440, that is
+    0.83 percent. Complete-case estimate is 0pp. Counting missing
+    runs incorrect over all 120 tasks gives -10pp. Manski bounds
+    impute the missing A run as 0 or 1 and keep every observed run.
+    """
+    complete_tasks = 108
+    incomplete_tasks = 12
+    total_tasks = complete_tasks + incomplete_tasks
+    missing_runs = incomplete_tasks * 1
+    total_runs = total_tasks * 4 * RUNS_PER_ARM
+    complete_case_pp = 0.0
+    # Incomplete task difference, missing counted incorrect: 0 - 1.
+    missing_incorrect_pp = incomplete_tasks * (-1.0) / total_tasks * 100
+    # Bounds: missing A run 0 gives A mean 0, difference -1;
+    # missing A run 1 gives A mean 1/3, difference -2/3.
+    bound_lo_pp = incomplete_tasks * (-1.0) / total_tasks * 100
+    bound_hi_pp = incomplete_tasks * (-2.0 / 3.0) / total_tasks * 100
+    return {
+        "complete_tasks": complete_tasks,
+        "incomplete_tasks": incomplete_tasks,
+        "missing_runs": missing_runs,
+        "total_runs": total_runs,
+        "missing_share_percent": round(missing_runs / total_runs * 100, 2),
+        "complete_case_estimate_pp": complete_case_pp,
+        "missing_counted_incorrect_estimate_pp": round(
+            missing_incorrect_pp, 3),
+        "manski_bound_lo_pp": round(bound_lo_pp, 3),
+        "manski_bound_hi_pp": round(bound_hi_pp, 3),
+    }
+
+
+def tasks_for(z_sum, sd, distance):
+    return math.ceil((z_sum * sd / distance) ** 2)
+
+
+def main():
+    rng = np.random.default_rng(SEED)
+    main_table = [simulate(rng, 120, 0.65, 0.18, d)
+                  for d in (0.0, 0.05, 0.10, 0.15, 0.20)]
+    sensitivity = [simulate(rng, 120, m, 0.18, 0.10) for m in (0.50, 0.80)]
+    per_category = [simulate(rng, 30, 0.65, 0.18, d) for d in (0.10, 0.20)]
+    sd_at = {row["delta_pp"]: row["task_diff_sd_pp"] / 100.0
+             for row in main_table}
+    analytic = {
+        "task_diff_sd_pp_at_delta_0pp": main_table[0]["task_diff_sd_pp"],
+        "task_diff_sd_pp_at_delta_5pp": main_table[1]["task_diff_sd_pp"],
+        "task_diff_sd_pp_at_delta_10pp": main_table[2]["task_diff_sd_pp"],
+        "task_diff_sd_pp_at_delta_15pp": main_table[3]["task_diff_sd_pp"],
+        "se_pp_at_120_tasks_delta_10pp": round(
+            sd_at[10] / math.sqrt(120) * 100, 2),
+        "half_width_95_pp_at_120_tasks_delta_10pp": round(
+            Z95 * sd_at[10] / math.sqrt(120) * 100, 2),
+        "tasks_80pct_detect_10pp_sd_at_10pp": tasks_for(
+            Z95 + Z_POWER80, sd_at[10], 0.10),
+        "tasks_80pct_detect_5pp_sd_at_5pp": tasks_for(
+            Z95 + Z_POWER80, sd_at[5], 0.05),
+        "tasks_80pct_prove_above_10pp_if_true_15pp_sd_at_15pp": tasks_for(
+            Z95 + Z_POWER80, sd_at[15], 0.05),
+        "tasks_80pct_equivalence_5pp_if_true_0_sd_at_0pp": tasks_for(
+            Z90 + Z_090, sd_at[0], 0.05),
+        "equivalence_formula": (
+            "ceil(((1.644854 + 1.281552) * sd_at_delta_0 / 0.05)^2); "
+            "TOST at true zero, 0.90 quantile, sd at zero. "
+            "The v4 count 291 used 0.841621 and sd at delta +10pp "
+            "and is retracted."),
+        "retracted_v4_tasks_equivalence": 291,
+        "tasks_80pct_secondary_equivalence_95ci_5pp_if_true_0": tasks_for(
+            Z95 + Z_090, sd_at[0], 0.05),
+        "secondary_equivalence_formula": (
+            "ceil(((1.96 + 1.281552) * sd_at_delta_0 / 0.05)^2); "
+            "whole 95 percent interval inside 5pp, Bonferroni TOST "
+            "alpha 0.025 per secondary contrast, sd at zero."),
+    }
+    # V6 transport sensitivity, after every v5 cell in this stream.
+    transport = {
+        "heterogeneous_delta_15_15_5_0pp": simulate_categories(
+            rng, (0.15, 0.15, 0.05, 0.0)),
+        "arm_noise_sd_0_15_delta_10pp": simulate_categories(
+            rng, (0.10, 0.10, 0.10, 0.10), arm_noise_sd=0.15),
+        "arm_noise_sd_0_10_delta_10pp": simulate_categories(
+            rng, (0.10, 0.10, 0.10, 0.10), arm_noise_sd=0.10),
+        "baseline_sd_0_10_delta_10pp": simulate(rng, 120, 0.65, 0.10, 0.10),
+        "baseline_sd_0_25_delta_10pp": simulate(rng, 120, 0.65, 0.25, 0.10),
+        "baseline_mean_0_35_delta_10pp": simulate(rng, 120, 0.35, 0.18, 0.10),
+        "baseline_mean_0_90_delta_10pp": simulate(rng, 120, 0.90, 0.18, 0.10),
+        "category_means_0_80_0_65_0_65_0_50_delta_10pp":
+            simulate_categories(
+                rng, (0.10, 0.10, 0.10, 0.10),
+                means=(0.80, 0.65, 0.65, 0.50)),
+    }
+    check_rng = np.random.default_rng(EQUIVALENCE_CHECK_SEED)
+    equivalence_check = [
+        simulate(check_rng, n, 0.65, 0.18, 0.0) for n in (291, 446)
+    ]
+    secondary_rng = np.random.default_rng(SECONDARY_EQUIVALENCE_SEED)
+    secondary_equivalence_check = [
+        simulate(secondary_rng, n, 0.65, 0.18, 0.0)
+        for n in (120, 291, 446, 547, 600)
+    ]
+    joint_rng = np.random.default_rng(JOINT_HOLM_EQUIVALENCE_SEED)
+    joint_check = []
+    for n in (120, 446):
+        _, _, _, _, _, estimate, se = simulate_raw(
+            joint_rng, n, 0.65, 0.18, 0.0)
+        lo90 = estimate - Z90 * se
+        hi90 = estimate + Z90 * se
+        equivalence = (lo90 >= -0.05) & (hi90 <= 0.05)
+        raw_p_at_most_0_05 = np.abs(estimate / se) > Z95
+        joint_check.append({
+            "n_tasks": n,
+            "delta_pp": 0,
+            "equivalence_90ci_within_5pp": round(
+                float(equivalence.mean()), 3),
+            "raw_p_at_most_0_05_normal_approx": round(
+                float(raw_p_at_most_0_05.mean()), 3),
+            "both_together": round(
+                float((equivalence & raw_p_at_most_0_05).mean()), 4),
+        })
+    print(json.dumps({
+        "seed": SEED,
+        "equivalence_check_seed": EQUIVALENCE_CHECK_SEED,
+        "trials_per_cell": TRIALS,
+        "numpy_version": np.__version__,
+        "main_table_120_tasks": main_table,
+        "sensitivity_detect_10pp": sensitivity,
+        "per_category_30_tasks": per_category,
+        "analytic_check": analytic,
+        "equivalence_power_check_delta_0": equivalence_check,
+        "transport_sensitivity_v6": transport,
+        "secondary_equivalence_seed": SECONDARY_EQUIVALENCE_SEED,
+        "secondary_equivalence_95ci_check_delta_0":
+            secondary_equivalence_check,
+        "joint_holm_equivalence_seed": JOINT_HOLM_EQUIVALENCE_SEED,
+        "joint_raw_p_and_equivalence_delta_0": joint_check,
+        "arm_dependent_missingness_construction":
+            missingness_construction(),
+    }, indent=2))
+
+
+if __name__ == "__main__":
+    main()

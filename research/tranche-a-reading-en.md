@@ -1,3 +1,5 @@
+> Deposit overlay, 2026-12-30: this file is a dated historical working record, and its claims and statuses are superseded by the [manuscript claim ledger in section 8](../paper/manuscript.md#8-limitations-claim-ledger-and-open-decisions). Read it as evidence of how the work ran, not as a claim of the article.
+
 > English translation. Polish original: [tranche-a-reading.md](tranche-a-reading.md). The Polish original is the source; in case of any discrepancy, the Polish version prevails.
 
 # Tranche A: finishing reading PARTIAL and appendix and supplement gaps
@@ -24,6 +26,29 @@ claimed here.
   not in the research-first-article folder, sha256
   178bbb46cb6bc96bca6a5bc327321fcd396f63dc9e74f143fe68b87fa7293605,
   274 lines. Hash consistent with the outline hash cited in the manuscript.
+
+Correction note 2026-12-30, round 21, governing for the counts
+and gap locations in this record. Hu 2603.18507v1 is governed by
+the narrowest status, title and abstract only, including in the
+wider set of 30 items, despite the FULL row in the outline table.
+Recount: main text whole for 25/30, in part for 5/30, that is
+4 PARTIAL and Hu, ERROR 0/30, the gap union under the manuscript
+definition with figures as captions only is 20/30, under the
+narrower outline definition without figures it is 18/30. The former
+26/30, 4/30, 19/30 and 17/30 in this record are superseded as a
+description of the governing status and remain only as dated
+accounting. Second correction of the same round: the sentence below
+saying that the appendix gap of Araujo 2508.19764v1 is named in
+section 2 and in the references, and the supplement gap of Xia
+2611.15363v1 in the references, was false for the round 20
+manuscripts. In the references of the English manuscript with
+sha256 51ee802f1c8c899eeb618df9785994bf16390434105c7c9e3ec6d997510e1f9a
+and of the Polish manuscript with sha256 4579ae4a8d4a326dcdeb77409aa1ae65b8af6c94defb5eab620912cef3cc19b1
+no reading gap stands. The Araujo gap stands in section 2 and in
+the Appendix A table, the Xia gap in section 5 and in the Appendix A
+table. This record gives no assurance that a qualification stands
+in the references, and the current gap location must be checked in
+the current manuscript, not in that sentence.
 
 ## Verdict outright
 
@@ -102,16 +127,21 @@ PARTIAL bibliography, not cited in the manuscript.
 
 ## Impact on manuscript citations
 
-The manuscript cites 7 arXiv works, each 2 times, once in prose and once
-in the references, together 14 ID occurrences: 2512.05858v1, 2603.18507v1,
-2605.29420v1, 2508.19764v1, 2609.00453v1, 2608.18167v1
-and 2611.15363v1. Reading status of the cited: main text FULL 7/7,
-appendix or supplement gap 2/7, PARTIAL 0/7. Correction note
-2026-12-29: any named gap burdens 3/7 cited works. Basil
-2512.05858v1 figures as captions only, Araujo 2508.19764v1
-appendix gap and figures as captions only, Xia 2611.15363v1
-supplement gap. The appendix or supplement subset is 2/7,
-figures as captions only is 2/7, the union is 3/7.
+Correction note 2026-12-29, round 10, superseding the round 8 counts in this
+section as first written: the manuscript in this package cites 7 arXiv
+works, each 3 times per language version, in prose, in the reading
+table and in the references, together 21 ID occurrences per version,
+not 14: 2512.05858v1, 2603.18507v1, 2605.29420v1, 2508.19764v1,
+2609.00453v1, 2608.18167v1 and 2611.15363v1. Reading status of the
+cited: main text read whole for 5/7, Hu 2603.18507v1 from title
+and abstract only, and Kassis 2609.00453v1 covered in a split pass
+by two readers with no single pass whole, not FULL 7/7. Four cited
+items carry reading gaps, five gap instances in all: Basil
+2512.05858v1 figures as captions only, Hu 2603.18507v1 title and
+abstract only, Araujo 2508.19764v1 appendix gap and figures as
+captions only, Xia 2611.15363v1 supplement gap. The appendix or
+supplement subset is 2/7, figures as captions only is 2/7, the
+union is 4 items with 5 instances, PARTIAL 0/7.
 
 - PARTIAL 4/30 do not burden any manuscript citation, 0/7
   cited works are PARTIAL and no PARTIAL ID occurs
@@ -123,8 +153,8 @@ figures as captions only is 2/7, the union is 3/7.
   and this narrowing is correct against the statuses, but the basis is
   thinner than the outline ledger suggests.
 - Appendix and supplement gaps burden 2/7 citations, and any
-  gap 3/7 with Basil figures as captions only, correction note
-  2026-12-29. Both appendix and supplement gaps named
+  gap 4/7 with Basil figures as captions only and Hu from title
+  and abstract only, correction note 2026-12-29 round 10. Both appendix and supplement gaps named
   in the manuscript: 2508.19764v1, Principled Personas, appendix gap
   named in section 2 and in the references, claim limited to the main
   text, rejection of the strong form of persona theatre; and
@@ -146,27 +176,32 @@ figures as captions only is 2/7, the union is 3/7.
   before meeting its own condition, and the manuscript reports this
   honestly in the limitations as 26/30 main text, 4 PARTIAL
   and gaps named per item.
-- Search denominator divergence, found in passing
-  and burdening scope citation: the list counts 136 triage records
-  from 10 queries and the query table sums to 136, and the outline
-  and manuscript in section 7 give 141 triage records. The difference
-  of 5 records has no source in the files read in this tranche.
-  The NOT_FOUND_WITHIN_SCOPE claim about the research-first phrase stands only
-  on the scope that can be counted from the list, that is 10 queries,
-  136 triage records and 30 selected items, until 141
-  gets provenance. This is to be repaired in the manuscript or
-  documented, not passed over in silence.
+- Search denominator, correction note 2026-12-29, round 8: the list
+  counts 136 triage records from 10 queries, the query table sums to
+  136, and the manuscript in this package also gives 136. The former
+  141 in this bullet was a historical divergence against an earlier
+  manuscript version and is superseded; it is not a current
+  divergence and no difference of 5 records stands in this package.
+  The NOT_FOUND_WITHIN_SCOPE claim about the research-first phrase
+  stands on the counted scope: 10 queries, 136 triage records and
+  30 selected items.
 - The manuscript abstract says that primary sources are read
   in full in the main text with a status per source. Against
   the denominator 26/30 and 4/30 PARTIAL that sentence is true only
-  for cited sources, 7/7, and as a description of the whole set reading
+  for cited sources, 5/7 read whole, Hu from title and abstract
+  only, with Kassis in a split pass, correction note 2026-12-29
+  round 10, and as a description of the
+  whole set reading
   it is too strong. Section 8 straightens this with numbers, the abstract does not.
 
 ## What next, reading order
 
-1. First the 2 cited gaps, 2508.19764v1 Appendix B and the supplement
-   2611.15363v1, because only they touch citations. Closing or
-   Paulina's acceptance with a receipt per item.
+1. First the cited gaps, 4 items and 5 instances, correction note
+   2026-12-29 round 10: Basil 2512.05858v1 figures as captions only,
+   Hu 2603.18507v1 title and abstract only, Araujo 2508.19764v1
+   Appendix B and figures as captions only, and the supplement
+   2611.15363v1, because only they touch citations.
+   Closing or Paulina's acceptance with a receipt per item.
 2. Then row 23, 2610.11030v2, the only content PARTIAL,
    if NOMOS is to return to prose as a deterministic gate
    counterexample. Without reading the middle it does not return.
@@ -188,7 +223,14 @@ figures as captions only is 2/7, the union is 3/7.
 FULL main text 26/30, PARTIAL 4/30, ERROR 0/30, PARTIAL closed
 in the tranche 0/4, appendix and supplement gaps 0/12 closed in full
 at the final denominator 12, not 7, partial bibliographies 0/2 closed,
-items with a gap under the definition 17/30, literally with caption-only figures 19/30, cited works 7, with main
-text FULL 7/7, with an appendix or supplement gap 2/7, PARTIAL
-among cited 0/7, PARTIAL identity checked in the source 4/4,
-triage according to the list 136, according to the manuscript 141, divergence 5.
+items with a gap under the definition 17/30, literally with caption-only figures 19/30, cited works 7, main text
+read whole 5/7, Hu from title and abstract only, with Kassis in
+a split pass by two readers, cited gaps 4 items and 5 instances,
+appendix or supplement gap 2/7, PARTIAL among cited 0/7, PARTIAL
+identity checked in the source 4/4, triage 136 in the list and in
+the manuscript, the former 141 superseded, correction note
+2026-12-29 round 10.
+
+---
+
+[Back to the research index](README.md#english)

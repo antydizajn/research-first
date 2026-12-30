@@ -1,3 +1,5 @@
+> Deposit overlay, 2026-12-30: this file is a dated historical working record, and its claims and statuses are superseded by the [manuscript claim ledger in section 8](../paper/manuscript.md#8-limitations-claim-ledger-and-open-decisions). Read it as evidence of how the work ran, not as a claim of the article.
+
 > English translation. Polish original: [audit-gaps.md](audit-gaps.md). The Polish original is the source; in case of any discrepancy, the Polish version prevails.
 
 # F8: gaps from real audits fixed in skills
@@ -103,3 +105,7 @@ Limit outright: the harness is lexical, PASS proves the presence of the rule
 in the text, not behaviour at the next deposit. The first real
 test is a renewed gate attack on the corrected born and Ramsey and
 recalculation of priming from raw data, which this phase did not do.
+
+---
+
+[Back to the research index](README.md#english)

@@ -1,0 +1,68 @@
+{
+  "n": 24,
+  "author_true": 12,
+  "scorer_supports": 14,
+  "labeller_a_true": 10,
+  "labeller_b_true": 10,
+  "a_uncertain": [
+    "G01",
+    "G02",
+    "G09",
+    "G10",
+    "G11"
+  ],
+  "b_uncertain": [
+    "G01",
+    "G10"
+  ],
+  "ab_agree": 24,
+  "ab_agreement_kappa": [
+    1.0,
+    1.0
+  ],
+  "a_vs_author": {
+    "tp": 10,
+    "fp": 0,
+    "tn": 12,
+    "fn": 2,
+    "accuracy": 0.9166666666666666
+  },
+  "b_vs_author": {
+    "tp": 10,
+    "fp": 0,
+    "tn": 12,
+    "fn": 2,
+    "accuracy": 0.9166666666666666
+  },
+  "scorer_vs_author": {
+    "tp": 11,
+    "fp": 3,
+    "tn": 9,
+    "fn": 1,
+    "accuracy": 0.8333333333333334
+  },
+  "a_vs_scorer_agree": 20,
+  "b_vs_scorer_agree": 20,
+  "a_author_agreement_kappa": [
+    0.9166666666666666,
+    0.8333333333333333
+  ],
+  "b_author_agreement_kappa": [
+    0.9166666666666666,
+    0.8333333333333333
+  ],
+  "disagree_ab": [],
+  "disagree_labellers_author": [
+    "G01",
+    "G10"
+  ],
+  "scorer_false_positive_ids": [
+    "G15",
+    "G18",
+    "G22"
+  ],
+  "scorer_false_negative_ids": [
+    "G10"
+  ],
+  "note": "Same model labellers, blind to author labels and scorer verdicts, not human gold. Scorer positive means scorer_verdict supports."
+}

@@ -1,3 +1,5 @@
+> Deposit overlay, 2026-12-30: this file is a dated historical working record, and its claims and statuses are superseded by the [manuscript claim ledger in section 8](../paper/manuscript.md#8-limitations-claim-ledger-and-open-decisions). Read it as evidence of how the work ran, not as a claim of the article.
+
 > English translation. Polish original: [article-outline.md](article-outline.md). The Polish original is the source; in case of any discrepancy, the Polish version prevails.
 
 # Article outline: research-first
@@ -50,6 +52,24 @@ of rows 5 and 13 and the prefix assumption of row 7 stay PARTIAL.
 Without this note the row 6 classification looked contrary to the
 one-pass rule. Appendix and supplement gaps
 remain and are named below, so FULL does not mean a complete package.
+
+Correction note 2026-12-30, round 21, governing for row 2
+and the counts below. The package records on Hu 2603.18507v1
+conflict: the table below gives FULL and 1258/1258 HTML lines with
+appendix A-F, while citation is governed by the narrowest status,
+title and abstract only. That narrowest status governs everywhere,
+including in the wider set of 30 items. Row 2 below is a dated
+outline classification, not the governing reading status of Hu.
+Recount under the governing status: main text whole for 25/30,
+in part for 5/30, that is 4 PARTIAL and Hu from title and abstract
+only, ERROR 0/30. The union of items with at least one gap under
+the manuscript definition, main text read in part or appendix or
+supplement unread in part or partial bibliography or figures read
+as captions only, is 20/30. Under the narrower outline definition
+without figures it is 18/30. The former counts 26/30, 4/30, 19/30
+and 17/30 below are superseded by these counts wherever they
+describe the governing status, and remain only as the dated
+accounting of the outline classification.
 
 | No | ID | Status after the phase | Scope and gap |
 |----|----|-----------------|---------------|
@@ -120,13 +140,12 @@ Most important new findings, scope at the claim:
   to the source with model, set and condition at each number.
   Direction only from the source title and abstract: form and format grow, knowledge falls. Provenance, correction note 2026-12-29: condition labels are absent from this outline and are not in the arxiv-reading-notes reading notes, they are not recorded as unreconciled in the notes. No number and no attribution of direction to a condition until a return to the source with model, set and condition.
   Principled Personas 2508.19764v1: on objective tasks
-  an expert usually helps or null, irrelevant detail harms,
+  an expert helps or null in the cited contrasts, with no denominator for the frequency of direction cited in this package, irrelevant detail harms,
   harm size without a scale in the outline, so without a number. Shah 2604.10733v1: the direction of agreeableness and persona against
   baseline does not enter the ledger as a measurement, because detector
   validation is outside scope, appendices unread, and the effect
   number is for reconciliation before citation. Status: a hypothesis
-  to close, not support for C2. The strong form of C2
-  still falls, the conditional form stands.
+  to close, not support for C2. The strong form of C2 is retired as a claim we make, not rejected or disproved by that direction, correction note 2026-12-29, the conditional form stands.
 - Gate cost named, no article account. NOMOS
   2610.11030v2, DISCERN 2609.33357v2 and DecodingTrust-Lab
   2612.14029v1 carry partial costs with incomplete account
@@ -147,9 +166,16 @@ Finishing reading strengthens the basis within scope, does not raise the label.
 | ID | Status after the phase | Basis change |
 |----|-----------------|-----------------|
 | C1 | ASSUMED, definition | Operational support: forced confrontation, target R2 measurement before simulation, a grounding level dictionary |
-| C2 | mixed, non-comparative conditional form, correction note 2026-12-29, former PARTIAL status in the dated record | Strong form still rejected on the basis of the direction from the title and abstract of PRISM 2603.18507v1, with no condition labels in the package record, and Principled Personas 2508.19764v1. Shah 2604.10733v1 and Van Buren 2306.03104v1 are context that is not evidence, outside the rejection basis. Working hypothesis untested as a whole, correction note 2026-12-29: persona gives form, research gives content. A heuristic without competence is a mechanism hypothesis, not a result. Knowledge harm only within the task scope of the cited studies, with Principled Personas usually positive or non-significant changes on objective tasks; Shah's agreeableness trait as a hypothesis outside validation scope, not support |
+| C2 | mixed, non-comparative conditional form, correction note 2026-12-29, former PARTIAL status in the dated record | Strong form retired as a claim we make, not rejected or disproved by direction, correction note 2026-12-29: the former basis, direction from the title and abstract of PRISM 2603.18507v1 with no condition labels in the package record, and Principled Personas 2508.19764v1, carries no rejection and no measured counterexample is claimed. Shah 2604.10733v1 and Van Buren 2306.03104v1 are context that is not evidence. Working hypothesis untested as a whole, correction note
+2026-12-29: persona gives form, research gives content. A
+heuristic without competence is a mechanism hypothesis, not a
+result. Knowledge harm only within the task scope of the cited
+studies, with Principled Personas positive or
+non-significant changes on objective tasks, with no
+denominator for the frequency of direction cited in this
+package, correction note 2026-12-29; Shah's agreeableness trait as a hypothesis outside validation scope, not support |
 | C3 | exploratory pilot evidence only, grounding inconclusive, correction note 2026-12-29, former MEASURED record downgraded to the manuscript ledger | No raise. Specificity and person data support the direction, no person against generic specificity contrast outside priming |
-| C4 | CONTRADICTED strong, PARTIAL weak | Weak support: context, length and specificity carry part of the gain |
+| C4 | unseparated in the pilot, every share-of-gain claim withdrawn including a weaker share, correction note 2026-12-29, former CONTRADICTED and PARTIAL record superseded | No surviving share status: context, length and specificity carrying part of the gain was the withdrawn share claim |
 | C5 | held after reported FAIL audits in 3 cases, none a recorded verdict under the current canon, effectiveness unmeasured, correction note 2026-12-29, former MEASURED record downgraded to the manuscript ledger | Principle strengthened: NOT PASS in 2607.02329, gate pressure in 2610.22779, state receipt in 2608.10669. Measurement of Paulina's gate unchanged |
 | C6 | design risk, no own keyword-gate case claimed, correction note 2026-12-29, former MEASURED record downgraded to the manuscript ledger | Declaration without enforcement at the action boundary, rules cited without a checkpoint, DISCERN heuristic metric 2609.33357v2 |
 | C7 | shown wanting in a simulated testbed, transfer an analogy and a hypothesis, correction note 2026-12-29, former MEASURED record downgraded to the manuscript ledger | The same backbone, a different evidence view, different labels; DISCERN dimensions 2609.33357v2, correlation without scope in the outline, so without a number; judge without human validation |
@@ -162,39 +188,43 @@ Finishing reading strengthens the basis within scope, does not raise the label.
 ## Article outline, sections and claims
 
 Outline principle: each section names the ledger claims it carries,
-the evidence that earned them, and a withdrawal condition or limit. A section without
+the evidence that earned them, and a falsifier or limit, with the research plan holding three dated falsifier sentences about 3 of Q0 to Q6, 0 decision rules among the three and none there for Q0, Q5 or Q6, correction note 2026-12-29. A section without
 a ledger claim does not enter. Numbers only from the scope that
 earned them, with the gate verdict where the gate gave FAIL.
 
 1. Problem and working definition. Claim C1 ASSUMED as Paulina's
    definition, not a result. Main question Q0: whether the order changes
-   the result or only the reporting language. Weakening conditions
-   for three subclaims from the research plan invoked outright. The
-   plan holds no falsifier for Q0, and a negative answer on a
-   subclaim is a result, with Q0 open and no complete design.
+   the result or only the reporting language. Three dated falsifier sentences from the research plan, about 3 of Q0 to Q6, 0 decision rules among the three with none there for Q0 as a whole ordering, Q5 cost or Q6 limits and an undefined interval in the first, correction note 2026-12-29, a negative answer is a result.
 2. Persona conditionally, theatre as Paulina's hypothesis. Claim C2 mixed in non-comparative conditional form, correction note 2026-12-29: the slogan persona gives form, research gives content is a working hypothesis untested as a whole, with no direct test of the slogan. Persona gives form, register and a search heuristic as a mechanism hypothesis, not factual competence as a result. Evidence: Playing Pretend 2512.05858v1,
    PRISM 2603.18507v1, Principled Personas 2508.19764v1, label
    prestige 2611.16694v1. The act-as offer market is context, not
    evidence: the persona-first-market-sample.md study, 8 queries,
-   38 triage, 12 pages in the market report: 8 offers or sales
+   38 triage items with duplicates, 12 pages in the market report: 8 offers or sales
    advice, including one offer metadata only, without a name in the outline and prose until opened in full and a weaker
    row, 1 GitHub profile page, the repository as the object of the stars claim, 1 university page, 1 counterexample
-   course zaczynam.ai, 1 article exposing the scheme.
-   Opened in full 11/12, the metadata offer not, rows not opened in full do not enter prose with a name or classification. The outline carries no market person names, legal identity verified independently for 0 of 10 market rows, brand labels kept only in the market record with URL and fetch date,
+   course zaczynam.ai, 1 article arguing against the offers,
+   correction note 2026-12-29 round 12: the former exposing
+   the scheme label is withdrawn in this file, because it
+   assigned sellers a shared intent and the source record
+   carries only a claim about prompt template variants.
+   Opened in full 11/12, the metadata offer not, rows not opened in full do not enter prose with a name or classification. The outline carries no market person names,
    prose takes them only from the market report with a URL and
    only after independent checking of affiliation, track record and
    homonyms outside the offer page, a purposive sample of 12 pages,
    not a market census.
-3. Role grounding. Claim C3 exploratory pilot evidence only, grounding inconclusive, correction note 2026-12-29, former MEASURED record downgraded to the manuscript ledger and C4
-   CONTRADICTED in strong form. Evidence: mimeo 2609.00453v1 as
+3. Role grounding. Claim C3 exploratory pilot evidence only, grounding inconclusive, correction note 2026-12-29, former MEASURED record downgraded to the manuscript ledger and C4 unseparated in the pilot with every share-of-gain claim withdrawn, correction note 2026-12-29. Evidence: mimeo 2609.00453v1 as
    the closest operationalisation of the person and artifact pair, priming
    exp5 and exp6 with numbers, limits and a gate FAIL verdict
    51 attacks reported in the priming audit, the planned denominator
    and per-attack list outside the package, lenses overlap, generic
-   specificity with a point estimate +0.46 against an activation gain
-   +0.92 in exp6, without the ACTIVATION against GENERIC_SPECIFIC contrast
-   and without citing as a result before Paulina's decision, absence
-   of the ACTIVATION against GENERIC_SPECIFIC contrast. Paulina's decision
+   specificity with a point estimate +0.46 in exp6 and an ACTIVATION
+   against GENERIC_SPECIFIC mean difference of +0.46 with no interval,
+   test or equivalence procedure in the audit record, correction note
+   2026-12-29 round 11: the former wording claimed that contrast was
+   absent and set +0.46 against the +0.92 activation gain, which
+   invited a share-of-gain reading; both are withdrawn, every
+   share-of-gain claim stays withdrawn, and the pilot is not cited
+   as a result before Paulina's decision. Paulina's decision
    on recalculation and replication before citing as a result.
 4. Gate against the author. Claim C5 held after reported
    FAIL audits in three cases, none a recorded verdict under
@@ -206,9 +236,13 @@ earned them, with the gate verdict where the gate gave FAIL.
    born FAIL, 44 attacks reported, Ramsey FAIL, 32 attacks reported,
    the planned denominator and the FAIL attack count per attack outside
    the package, report research/born-ramsey-audits.md in Polish, held per artifact according to
-   the canon: priming deposit, publication and promotion, born
-   submission, publication and promotion, Ramsey a new deposit,
-   publication and promotion of the existing version. Reports bound
+   the canon: priming deposit, submission, publication and
+   promotion, born submission, publication and promotion,
+   Ramsey a new deposit, publication and promotion of the
+   existing version, correction note 2026-12-29 round 12: the
+   former three-item priming hold without submission is
+   withdrawn, canon bramka-redteam 1.2.0 names deposit,
+   submission, publication and promotion. Reports bound
    by historical hash from outline time, with path and language:
    research/priming-audit.md, Polish original, sha256
    5e192be56debe12d33ed5c649c81f5a63a1a1a83a7ee07b3a676e7d011888f67,
@@ -257,8 +291,8 @@ earned them, with the gate verdict where the gate gave FAIL.
    research/persona-first-market-sample-en.md in English, identity
    verification in research/tranche-b-market-cost.md. The file name was changed 2026-12-29 to a behavioural one, the intention label is removed from the title, conclusions and file name. Market: 12 pages in the market report, 8 offers or sales
    advice including one offer metadata only, without a name in the outline and prose until opened in full, a GitHub profile page with the repository as the object of the stars claim,
-   a university page, a counterexample course and an exposing
-   article, opened in full 11/12.
+   a university page, a counterexample course and an article
+   arguing against the offers, opened in full 11/12.
    Claim C12 CONTRADICTED as evidence, admissible as a case
    study: an article about research-first does not prove the method,
    measurement with an opportunity denominator and validation independent
@@ -315,3 +349,7 @@ for main text requires finished reading, appendix gap acceptance
 does not reclassify it and does not release from finished reading, a FULL
 row appendix gap requires closing or acceptance per item. Kanban updated in the
 same change as this report.
+
+---
+
+[Back to the research index](README.md#english)

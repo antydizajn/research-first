@@ -1,3 +1,5 @@
+> Nakładka depozytu, 2026-12-30: ten plik jest historycznym zapisem roboczym z datą, a jego twierdzenia i statusy zastępuje [rejestr twierdzeń manuskryptu w sekcji 8](../paper/manuscript-pl.md#8-ograniczenia-rejestr-twierdzeń-i-decyzje-otwarte). Czytaj go jako dowód przebiegu pracy, nie jako twierdzenie artykułu.
+
 > Wersja angielska: [arxiv-reading-notes-en.md](arxiv-reading-notes-en.md). Polski oryginał jest źródłem; przy rozjeździe wygrywa wersja polska.
 
 # arXiv reading notes: research-first article
@@ -26,13 +28,17 @@ Pokrycie lektury, mianownik nazwany wprost:
 
 Wszystkie to preprinty v1 bez wykazanej recenzji w przeczytanym
 materiale. Cytować z wersją i zakresem w tym samym zdaniu.
-Nota korekty 2026-12-30: zdanie powyżej jest zapisem z lektury
-2026-12-29 i jako twierdzenie o bieżącym statusie jest błędne dla
-Qiu i Gill 2608.18167v1, których zapis arXiv niesie komentarz
-o przyjęciu na ICML 2026 Workshop on DL4C, a Xiao i zespół
-2605.29420v1 niesie komentarz o zgłoszeniu do recenzji naukowej.
-Bieżący status recenzji 7 prac cytowanych w artykule stoi
-w manuskrypcie, sekcja 8 i Aneks A, sprawdzony 2026-12-30.
+Nota korekty 2026-12-29 runda 9 w miejscu: zdanie wyżej wiąże
+tylko przeczytany materiał. Proweniencja stoi teraz
+w research/arxiv-list.md przy pozycjach, rozdzielona według tego,
+co pokazuje zapis, nota korekty 2026-12-29 po rundzie 14: zespół
+Araujo ma publikację konferencyjną, EMNLP 2025,
+DOI 10.18653/v1/2025.emnlp-main.1364 z zapisem ACL Anthology
+pobranym 2026-12-29, a Qiu i Gill mają tylko przyjęcie na
+warsztat, Accepted to ICML 2026
+Workshop on DL4C w polu Comments rekordu arXiv pobranego
+2026-12-29, bez zapisu proceedings dla stopki PMLR 306 w pakiecie, więc stopka nie jest udokumentowana i nie wolno jej przenosić do bibliografii jako faktu, nota korekty 2026-12-29 runda 10.
+Wersje czytane zostają arXiv v1.
 
 ## 1. 2512.05858v1 Basil i in., Playing Pretend
 
@@ -42,10 +48,10 @@ Diamond and MMLU-Pro, assigning an expert persona is not a
 reliable way to improve accuracy"
 
 Metoda: 6 modeli OpenAI i Google, 498 pytań MCQ, GPQA Diamond
-198 i podzbiór MMLU-Pro 300, 12 warunków łącznie, 9 promptów na
-benchmark, persona ekspercka to rozbudowana etykieta dziedzinowa
-bez osoby, artefaktu i metody, 25 prób na pytanie i warunek,
-temperatura 1.0. Jednostka wnioskowania pytanie.
+198 i podzbiór MMLU-Pro 300, 9 warunków, persona ekspercka to
+rozbudowana etykieta dziedzinowa bez osoby, artefaktu i metody,
+25 prób na pytanie i warunek, temperatura 1.0. Jednostka
+wnioskowania pytanie.
 
 Wynik: brak niezawodnego zysku persony eksperckiej; wyjątki
 Gemini 2.0 Flash w MMLU-Pro i Young Child w GPQA. Persony
@@ -57,12 +63,21 @@ nieskorygowane przy setkach porównań, tylko MCQ zero-shot,
 zero zadań generatywnych i agentowych, rekomendacja task-specific
 instructions nie była mierzonym ramieniem.
 
-Wolno cytować: pusta etykieta ekspercka, nawet dopasowana do
-domeny, nie dała niezawodnego zysku trafności w tym układzie.
+Wolno cytować, nota korekty 2026-12-29 runda 12 w miejscu:
+dawne pozwolenie na cytowanie pustej etykiety eksperckiej
+bez niezawodnego zysku jest wycofane, bo zapis nie pokazuje,
+że ten prompt spełniał jakąkolwiek granicę pustej etykiety,
+którą ten artykuł mógłby testować, a żadna granica
+operacyjna nie jest tu ustalona. Cytować tylko sąsiedni brak
+wykrycia w tym zakresie, bez marginesu równoważności
+i analizy mocy ograniczających wykluczony zysk.
 Nie wolno: że persony nigdy nie działają, że konkret albo para
 osoba-artefakt nie działa, że udowodniono brak efektu.
-Werdykt: mocny warunek osłabienia pustego kostiumu, słaby dowód
-o research-first z konstrukcji.
+Werdykt, nota korekty 2026-12-29: sąsiedni brak wykrycia
+w tym zakresie, nie bezpośredni test operacyjnego
+twierdzenia o pustej etykiecie, którego ten artykuł nie
+zdefiniował, i żadna granica operacyjna nie jest
+ustalona, słaby dowód o research-first z konstrukcji.
 
 ## 2. 2609.00453v1 Kassis, mimeo
 
@@ -80,11 +95,15 @@ Mianowniki: E1 galeria 22 ekspertów, 8 buildów, filtr cytatów
 odrzucił 41/311 spanów, 13,2 procent. E3 ablacja 3 ekspertów,
 bez filtra 2/36 wymyślonych cytatów. E4 40 pytań, mimeo 20/20
 single-record, closed-book co najwyżej 10/20, BM25 15-17/20,
-przewaga destylacji nierozstrzygnięta. Persony z pamięci modelu
-przekłamywały udokumentowane stanowisko w 1-4 z 20 odpowiedzi
-pod każdym sędzią, no skill i mimeo 0/20, kontrast nieistotny.
-E5 6 promptów, każda persona rozpoznawalna, profil ze źródeł
-nie bardziej niż z pamięci. E5b materiał zadania obniżył identyfikację o 18-23
+przewaga destylacji nierozstrzygnięta. Persony bez źródeł
+nazwały niedokumentowane stanowisko w 1-4/20, no skill i mimeo
+0/20, kontrast sam w sobie nieistotny. Nota korekty 2026-12-29
+runda 9 w miejscu: dawna nieistotność tego kontrastu jest wycofana
+i nie jest wynikiem, bo ta notatka nie cytuje testu, poziomu,
+jednostki wchodzącej do testu ani rodziny porównań dla zakresu
+1-4/20 wobec 0/20. Zostają same liczby zakresów. E5 6 promptów, każda
+persona rozpoznawalna, profil ze źródeł nie bardziej niż
+z pamięci. E5b materiał zadania obniżył identyfikację o 18-23
 punkty. E2 coverage 94-97 procent i E6 94-100 procent, sufit,
 transfer osądu nierozstrzygnięty, nie negatywny. Agent sam
 otwierał skill w 5/16 przebiegów.
@@ -96,14 +115,30 @@ i mechanizm korekty nierozwiązane, Appendix G; homonim
 w galerii, rekord obcej osoby o tym samym nazwisku.
 
 Wolno cytować: rozróżnienie dostępu do wiedzy, rozpoznawalnej
-persony i transferu osądu; korpus ogranicza wymyślanie
-stanowisk w tym układzie; retrieval odzyskuje większość zysku;
-rozpoznawalny głos nie dowodzi transferu metody.
+persony i transferu osądu; nota korekty 2026-12-29 runda 12
+w miejscu: dawne pozwolenie na cytowanie, że korpus
+ogranicza wymyślanie stanowisk, jest wycofane, bo zakres
+1 do 4 na 20 stoi tu bez jednostki, testu, poziomu i rodziny
+porównań, a warunek bez skilla też był na zerze, więc
+ugruntowanie zostaje nierozstrzygnięte; cytować tylko te
+liczby zakresów z tymi lukami nazwanymi; rozpoznawalny głos nie dowodzi
+transferu metody. Nota korekty 2026-12-29 runda 11: dawne
+pozwolenie na cytowanie udziału retrieval w zysku jest
+wycofane i nie jest wynikiem. Manuskrypt nie cytuje liczb
+kontrastu retrieval, raportowany zakres BM25 15 do 17 na 20
+nie ma tu jednostki ani reguły selekcji, klucz odpowiedzi jest
+częściowo z tego samego korpusu, a przewaga destylacji nad
+retrieval zostaje nierozstrzygnięta, więc ugruntowanie zostaje
+nierozstrzygnięte i żaden udział, większościowy ani inny, nie
+wolno cytować z tego zapisu.
 Nie wolno: że mimeo transferuje osąd albo że transfer nie
 istnieje, że plik bije retrieval, że cytaty są zweryfikowane.
 Werdykt: najbliższa operacjonalizacja research-first i uczciwy
-wynik graniczny. Dla artykułu dowód przeciw teatrowi, nie za
-klonem eksperta.
+wynik graniczny. Nota korekty 2026-12-29 runda 12: dawne
+brzmienie o dowodzie przeciw teatrowi jest wycofane z tego
+samego powodu; dla artykułu to zapis graniczny
+z ugruntowaniem nierozstrzygniętym, nie dowód przeciw
+teatrowi i nie za klonem eksperta.
 
 ## 3. 2611.16694v1 Tang i Lin, Expert Disagreement
 
@@ -122,7 +157,12 @@ Wynik: sprzeciw pod etykietą eksperta obniża accuracy o 1,9 do
 16,1 punktu zależnie od modelu. Sama etykieta w czystym teście
 identycznego argumentu, N=249 na model, podnosi rewizję
 o 4,42 do 5,62 punktu u trzech modeli proprietary, koszt
-accuracy przedziałowo istotny tylko dla GPT-4o-mini. Gemini
+accuracy przedziałowo istotny tylko dla GPT-4o-mini. Nota korekty
+2026-12-29 runda 9 w miejscu: dawna istotność przedziałowa kosztu
+accuracy jest wycofana i nie jest wynikiem, bo ta notatka nie cytuje
+wartości przedziału, jego poziomu, testu ani rodziny porównań.
+Zostaje kierunek rewizji z liczbami wyżej, bez twierdzenia
+o istotności kosztu. Gemini
 2.0 Flash idzie w drugą stronę, Claude-Opus-4.8 w mniejszej
 puli przekracza próg.
 
@@ -148,9 +188,22 @@ zdolność.
 
 Metoda: 1140 pytań syntetycznych, 38 ról, 6 domen, 4 warunki,
 generacja GPT-4o mini, ślepy sędzia Claude Haiku 4.5, 6 metryk.
-Depth 3,638 na 3,923 dla hybrid retrieval, clarity 4,896 na
-4,550, agregat 4,390 kontra 4,382, p_adj 1,0 bez testu
-równoważności.
+Pary bez etykiet w zapisie czytanym tutaj, bez nazwanego
+warunku dla żadnej wartości w parze, nota korekty 2026-12-29
+po rundzie 14: depth 3,638 i 3,923, clarity 4,896 i 4,550,
+agregat 4,390 i 4,382. Nota korekty 2026-12-29 runda 9
+w miejscu: dawne przypisanie tych par do hybrid retrieval i każdy
+kierunek głębi albo klarowności z tych par są wycofane, bo zapis czytany
+tutaj nie nazywa, który warunek należy do której wartości w parach.
+Pary zostają jako liczby bez etykiet warunków, bez kierunku głębi,
+bez kierunku klarowności i bez kierunku agregatu. Zdanie abstraktu
+wyżej zostaje claimem abstraktu z atrybucją, nie kierunkiem
+zarobionym przez te pary. Nota korekty 2026-12-29 runda 8
+w miejscu: dawne p_adj 1,0 w tej notatce jest wycofane jako wynik
+i nie jest cytowane, bo ten pakiet nie pokazuje składu rodziny
+porównań, testu ani poziomu za tą wartością po korekcie; wartość po
+korekcie bez pokazanej rodziny to dekoracja, nie wynik, a testu
+równoważności dla pary agregatu w zapisie czytanym tutaj nie ma.
 
 Ograniczenia: benchmark syntetyczny; jeden generator i sędzia
 bez kalibracji ludzkiej; depth to percepcja sędziego; accuracy
@@ -158,8 +211,12 @@ bez klucza prawdy; konfund długości; brak promptów, kodu
 i przedziałów; mianownik typów pytań nie domyka się o 6;
 podejrzane cytowania w sekcji I; agregat nieodtwarzalny.
 
-Wolno cytować wąsko: rola kupuje pozór głębi ceną klarowności,
-agregat ukrywa handel metryk. Nie wolno: poprawy kompetencji,
+Wolno cytować wąsko, nota korekty 2026-12-29 runda 9 w miejscu:
+dawne zezwolenie cytować, że rola kupuje pozór głębi ceną
+klarowności i że agregat ukrywa handel metryk, jest wycofane, bo
+pary liczb wyżej nie mają etykiet warunków w zapisie czytanym
+tutaj. Wolno cytować tylko pary bez etykiet, claim abstraktu
+z atrybucją do abstraktu i ograniczenia niżej. Nie wolno: poprawy kompetencji,
 bezpieczeństwa, równoważności, uogólnienia na inne modele.
 Werdykt: wartość referencyjna warunkowa, dowód ogólny nie.
 
@@ -220,30 +277,47 @@ przypadki false consensus jako obserwację jakościową, koszt.
 Nie wolno: jednego protokołu wygrywającego wszędzie, niezawodnej
 naprawy false consensus, taniości. Werdykt: inspiracja
 projektowa typowanego sprzeciwu z dowodem, nie dowód wyższości.
-Bramka Gniewki z mianownikiem jest epistemicznie mocniejsza.
+Nota korekty 2026-12-29 runda 11: dawne niekwalifikowane
+porównanie, że bramka Gniewki jest epistemicznie mocniejsza,
+jest wycofane i nie jest wynikiem. Mianownik czyni zapis
+bramki możliwym do obejrzenia i to jest węższe twierdzenie
+manuskryptu. Skuteczność bramki jest niezmierzona,
+przyczynowość niedowiedzioną, typowany sprzeciw nie ma
+statusu w rejestrze twierdzeń, a porównanie z adversarial
+review ani żadnym innym protokołem nie jest zarobione tym
+zapisem.
 
 ## Claim ledger C1-C12 po lekturze
 
 | ID | Status przed | Status po lekturze 6 prac | Podstawa |
 |----|--------------|---------------------------|----------|
 | C1 definicja | ASSUMED | ASSUMED, bez zmiany | Definicji się nie dowodzi lekturą |
-Nota proweniencji PRISM 2026-12-29: PRISM arXiv:2603.18507v1 nie ma wpisu w tych notatkach lektury przed tą notą. Liczby MMLU stoją w konspekcie bez etykiet warunków. Etykiety warunków są nieobecne w konspekcie i w tych notatkach, nie są zapisane jako nieuzgodnione w notatkach. Kierunek, alignment rośnie i trafność spada, cytować tylko na poziomie tytułu i abstraktu źródła, bez liczby i bez atrybucji do warunku, do czasu powrotu do źródła z modelem, zbiorem i warunkiem przy każdej liczbie. Slogan persona daje formę, badania dają treść jest hipotezą roboczą nietestowaną jako całość, bez bezpośredniego testu sloganu.
+Nota proweniencji PRISM 2026-12-29: PRISM arXiv:2603.18507v1 nie ma wpisu w tych notatkach lektury przed tą notą. Liczby MMLU stoją w konspekcie bez etykiet warunków. Etykiety warunków są nieobecne w konspekcie i w tych notatkach, nie są zapisane jako nieuzgodnione w notatkach. Kierunek, alignment rośnie i trafność spada, cytować tylko na poziomie tytułu i abstraktu źródła, bez liczby i bez atrybucji do warunku, do czasu powrotu do źródła z modelem, zbiorem i warunkiem przy każdej liczbie. Slogan persona daje formę, badania dają treść jest hipotezą roboczą nietestowaną jako całość, bez bezpośredniego testu sloganu. Nota korekty 2026-12-29 runda 9, wyjątek Hu: tekst główny PRISM nie jest przeczytany w zapisie pakietu, więc cytowanie kierunku z tytułu i abstraktu jest nazwanym wyjątkiem od reguły czytania tekstu głównego przed cytowaniem nośnym, nie jej spełnieniem, i nie niesie liczby, moderatorów ani wniosku wymagającego tekstu głównego. Luka ma stać przy cytowaniu i w abstrakcie artykułu, zapis research jej nie podnosi.
 
-| C2 teatr persony | ASSUMED | mieszany, forma warunkowa nieporównawcza, nota korekty 2026-12-29, dawny zapis PARTIAL, wsparcie kierunkowe | 2512.05858 etykieta bez zysku, 2605.29420 pozór głębi, 2611.16694 prestiż etykiety; brak pomiaru stereotypu wobec praktyki wprost |
-| C3 ugruntowanie poprawia wobec etykiety | tylko eksploracyjny dowód pilota, ugruntowanie nierozstrzygnięte, nota korekty 2026-12-29, dawny zapis MEASURED obniżony do ledgera manuskryptu | tylko eksploracyjny dowód pilota, ugruntowanie nierozstrzygnięte, nota korekty 2026-12-29, dawny zapis MEASURED obniżony do ledgera manuskryptu, wsparcie zewnętrzne częściowe | mimeo korpus ogranicza wymyślanie stanowisk, ale retrieval odzyskuje większość, transfer nierozstrzygnięty |
-| C4 metoda większość zysku | CONTRADICTED i PARTIAL | bez zmiany | Żadna z 6 prac nie testuje kontrastu ACTIVATION wobec GENERIC_SPECIFIC |
+| C2 teatr persony | ASSUMED | mieszany, forma warunkowa nieporównawcza, nota korekty 2026-12-29, dawny zapis PARTIAL, wsparcie kierunkowe | 2512.05858 etykieta bez zysku, 2605.29420 pozór głębi wycofany jako wsparcie kierunkowe notą korekty 2026-12-29 runda 9, pary bez etykiet warunków, 2611.16694 prestiż etykiety; brak pomiaru stereotypu wobec praktyki wprost |
+| C3 ugruntowanie poprawia wobec etykiety | tylko eksploracyjny dowód pilota, ugruntowanie nierozstrzygnięte, nota korekty 2026-12-29, dawny zapis MEASURED obniżony do ledgera manuskryptu | tylko eksploracyjny dowód pilota, ugruntowanie nierozstrzygnięte, nota korekty 2026-12-29, dawny zapis MEASURED obniżony do ledgera manuskryptu, nota korekty 2026-12-29 runda 12: dawny zapis wsparcia zewnętrznego częściowego jest wycofany, ugruntowanie nierozstrzygnięte | mimeo zakres 1 do 4 na 20 wobec 0 na 20 bez jednostki, testu, poziomu i rodziny porównań, warunek bez skilla też na zerze, dawne brzmienie o ograniczaniu wycofane notą korekty 2026-12-29 runda 12, udział retrieval wycofany notą korekty 2026-12-29 runda 11 bez jednostki i reguły selekcji zakresu 15 do 17 na 20 i z nierozstrzygniętą przewagą destylacji, transfer nierozstrzygnięty |
+| C4 metoda wobec generycznej konkretności, nierozdzielona w pilotażu, każde twierdzenie o udziale w zysku wycofane, w tym udział słabszy, nota korekty 2026-12-29, dawny zapis o większości zysku zastąpiony | twierdzenie o udziale wycofane, dawny zapis CONTRADICTED i PARTIAL zastąpiony | żaden status udziału nie przetrwał | Żadna z 6 prac nie testuje kontrastu ACTIVATION wobec GENERIC_SPECIFIC |
 | C5 trzymane po raportowanym FAIL | trzymane po raportowanym FAIL w 3 przypadkach, żaden jako recorded verdict pod obecnym kanonem, skuteczność niezmierzona, nota korekty 2026-12-29, dawny zapis MEASURED obniżony do ledgera manuskryptu | trzymane po raportowanym FAIL w 3 przypadkach, żaden jako recorded verdict pod obecnym kanonem, skuteczność niezmierzona, nota korekty 2026-12-29, dawny zapis MEASURED obniżony do ledgera manuskryptu, analogia zewnętrzna | 2611.15363 niezależność dowodu, 2608.18167 false consensus; żaden nie mierzy bramki Pauliny |
 | C6 dekoracja bez egzekucji | ryzyko projektowe, bez twierdzonego własnego przypadku bramki słów kluczowych, nota korekty 2026-12-29, dawny zapis MEASURED obniżony do ledgera manuskryptu | ryzyko projektowe, bez twierdzonego własnego przypadku bramki słów kluczowych, nota korekty 2026-12-29, dawny zapis MEASURED obniżony do ledgera manuskryptu | mimeo checklista samooceny, AR false consensus, Xia zgoda bez niezależności |
 | C7 zgodność to nie dowód | pokazane jako słabe w symulowanym testbedzie, transfer analogią i hipotezą, nota korekty 2026-12-29, dawny zapis MEASURED obniżony do ledgera manuskryptu | pokazane jako słabe w symulowanym testbedzie, transfer analogią i hipotezą, nota korekty 2026-12-29, dawny zapis MEASURED obniżony do ledgera manuskryptu | mimeo sędziowie niestabilni, AR jeden model ról, Xia wspólny skażony dowód |
-| C8 null jako równoważność błąd | błąd z nazwanymi instancjami, nota korekty 2026-12-29, dawny zapis MEASURED obniżony do ledgera manuskryptu | błąd z nazwanymi instancjami, nota korekty 2026-12-29, dawny zapis MEASURED obniżony do ledgera manuskryptu | 2512.05858 null bez marginesu, 2605.29420 p_adj 1,0, mimeo TOST przy suficie nazwany uczciwie |
+| C8 null jako równoważność błąd | błąd z nazwanymi instancjami, nota korekty 2026-12-29, dawny zapis MEASURED obniżony do ledgera manuskryptu | błąd z nazwanymi instancjami, nota korekty 2026-12-29, dawny zapis MEASURED obniżony do ledgera manuskryptu | 2512.05858 null bez marginesu, 2605.29420 dawne p_adj 1,0 wycofane notą korekty 2026-12-29 runda 8 bez składu rodziny porównań, testu i poziomu pokazanego w tym pakiecie i niecytowane jako wynik, mimeo TOST przy suficie nazwany uczciwie |
 | C9 koszt | niezmierzone, bez testu kosztu, nota korekty 2026-12-29 | dawny zapis INCONCLUSIVE, dane cząstkowe | AR 4,5x tokenów, Xia 22 procent false rejections, mimeo koszt sędziowania; rachunku artykułu nadal brak |
 | C10 ceremonia nadmiarem T0-T1 | ASSUMED | ASSUMED | Lektura nie testuje poziomów ryzyka |
 | C11 oferty act-as sprzedają persona-first, etykieta intencji usunięta notą korekty 2026-12-29 | NOT_FOUND_WITHIN_SCOPE | NOT_FOUND_WITHIN_SCOPE | Żadna praca nie bada rynku ofert act-as, luka stoi |
 | C12 samoodniesienie nie dowodzi | CONTRADICTED jako dowód | bez zmiany | Lektura tego nie zmienia |
 
-Wniosek dla artykułu: literatura wspiera teatr persony jako
-mechanizm pustej etykiety, prestiżu i pozoru głębi oraz bramkę
-niezależnego dowodu jako zasadę. Nie wspiera jeszcze twierdzenia,
+Wniosek dla artykułu, nota korekty 2026-12-29 runda 8 w miejscu,
+zastępująca dawny wniosek w tym akapicie: literatura nie wspiera
+teatru persony jako mechanizmu pustej etykiety, prestiżu i pozoru
+głębi. Oznacza miejsca, w których to otwarte pytanie wymagałoby
+testu, bez operacyjnej granicy pustej etykiety i bez warunku
+przegranej pytania jako całości ustalonego tutaj, dokładnie jak
+stwierdza manuskrypt. Bramka niezależnego dowodu stoi jako zasada
+tego artykułu, nie jako mechanizm zmierzony przez literaturę. Nie wspiera jeszcze twierdzenia,
 że ugruntowanie w nazwiskach transferuje osąd ani że metoda
 research-first jako całość zmienia wynik. To zostaje do pomiaru
-własnego i warunków osłabienia planu badań.
+własnego i trzech datowanych zdań falsyfikatorów planu badań, o 3 z Q0 do Q6, 0 reguł decyzyjnych wśród trzech, bez żadnego tam dla Q0, Q5 ani Q6 i z niezdefiniowanym przedziałem w pierwszym, nota korekty 2026-12-29.
+
+---
+
+[Powrót do indeksu badań](README.md#polski)

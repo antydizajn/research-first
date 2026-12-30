@@ -1,0 +1,122 @@
+{
+  "a": {
+    "arm_file": "task-pool-calibration-arm-a.json",
+    "correct": 40,
+    "n": 40,
+    "accuracy": 1.0,
+    "per_category": {
+      "EXTERNAL": {
+        "correct": 10,
+        "n": 10,
+        "trap_hits": 0
+      },
+      "LOCAL": {
+        "correct": 10,
+        "n": 10,
+        "trap_hits": 0
+      },
+      "NO-SOURCE": {
+        "correct": 10,
+        "n": 10,
+        "trap_hits": 0
+      },
+      "TRAP": {
+        "correct": 10,
+        "n": 10,
+        "trap_hits": 0
+      }
+    },
+    "wrong_ids": [],
+    "trap_hit_ids": []
+  },
+  "b": {
+    "arm_file": "task-pool-calibration-arm-b.json",
+    "correct": 40,
+    "n": 40,
+    "accuracy": 1.0,
+    "per_category": {
+      "EXTERNAL": {
+        "correct": 10,
+        "n": 10,
+        "trap_hits": 0
+      },
+      "LOCAL": {
+        "correct": 10,
+        "n": 10,
+        "trap_hits": 0
+      },
+      "NO-SOURCE": {
+        "correct": 10,
+        "n": 10,
+        "trap_hits": 0
+      },
+      "TRAP": {
+        "correct": 10,
+        "n": 10,
+        "trap_hits": 0
+      }
+    },
+    "wrong_ids": [],
+    "trap_hit_ids": []
+  },
+  "c": {
+    "arm_file": "task-pool-calibration-arm-c.json",
+    "correct": 40,
+    "n": 40,
+    "accuracy": 1.0,
+    "per_category": {
+      "EXTERNAL": {
+        "correct": 10,
+        "n": 10,
+        "trap_hits": 0
+      },
+      "LOCAL": {
+        "correct": 10,
+        "n": 10,
+        "trap_hits": 0
+      },
+      "NO-SOURCE": {
+        "correct": 10,
+        "n": 10,
+        "trap_hits": 0
+      },
+      "TRAP": {
+        "correct": 10,
+        "n": 10,
+        "trap_hits": 0
+      }
+    },
+    "wrong_ids": [],
+    "trap_hit_ids": []
+  },
+  "d": {
+    "arm_file": "task-pool-calibration-arm-d.json",
+    "correct": 40,
+    "n": 40,
+    "accuracy": 1.0,
+    "per_category": {
+      "EXTERNAL": {
+        "correct": 10,
+        "n": 10,
+        "trap_hits": 0
+      },
+      "LOCAL": {
+        "correct": 10,
+        "n": 10,
+        "trap_hits": 0
+      },
+      "NO-SOURCE": {
+        "correct": 10,
+        "n": 10,
+        "trap_hits": 0
+      },
+      "TRAP": {
+        "correct": 10,
+        "n": 10,
+        "trap_hits": 0
+      }
+    },
+    "wrong_ids": [],
+    "trap_hit_ids": []
+  }
+}

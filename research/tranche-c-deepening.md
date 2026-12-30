@@ -1,3 +1,5 @@
+> Nakładka depozytu, 2026-12-30: ten plik jest historycznym zapisem roboczym z datą, a jego twierdzenia i statusy zastępuje [rejestr twierdzeń manuskryptu w sekcji 8](../paper/manuscript-pl.md#8-ograniczenia-rejestr-twierdzeń-i-decyzje-otwarte). Czytaj go jako dowód przebiegu pracy, nie jako twierdzenie artykułu.
+
 > Wersja angielska: [tranche-c-deepening-en.md](tranche-c-deepening-en.md). Polski oryginał jest źródłem; przy rozjeździe wygrywa wersja polska.
 
 # Tranża C: patch-propozycja pogłębienia manuskryptu
@@ -18,14 +20,6 @@ manuskryptu, zachowany bez zmiany. Cytaty tylko z prac przeczytanych
 w całości w tekście głównym według manuskryptu i notatek lektury
 misji, z zakresem w tym samym zdaniu. Nazwy sekcji i inserty po
 angielsku, raport po polsku.
-
-Nota korekty 2026-12-30: propozycje wstawiane w tej tranży nazywają
-7 cytowanych prac preprintami bez wykazanej recenzji. To zapis
-historyczny propozycji, nie bieżący status i nie tekst do
-zastosowania. Sprawdzony 2026-12-30 status stoi w manuskrypcie,
-sekcja 8 i Aneks A: 2 z 7 prac w materiałach EMNLP, 1 z 7 przyjęta
-na warsztat, 1 z 7 zgłoszona do recenzji naukowej bez pokazanego
-przyjęcia, 3 z 7 bez zapisu przyjęcia w sprawdzonym materiale.
 
 Zasada pogłębienia: dodawać mianowniki, wyjątki, mechanizm i granice,
 nie przymiotniki. Każda propozycja, która tylko wzmacnia ton, jest
@@ -58,7 +52,7 @@ citations."
 Propozycja: po pięciu krokach operacyjnych dodać rozróżnienie trzech
 awarii, które metoda ma rozdzielać, bo teraz definicja miesza
 etykietę, treść i zatrzymanie w jeden ruch. To pogłębia C1 jako
-definicję, status assumed bez zmiany, i przygotowuje warunki osłabienia.
+definicję, status assumed bez zmiany, i przygotowuje falsyfikatory.
 
 Insert EN: "Three failures are kept apart throughout. A label can
 fail to add competence. Form can improve while content does not.
@@ -89,22 +83,36 @@ conclusion, in scope, is that "for difficult factual questions of
 the kind captured by GPQA Diamond and MMLU-Pro, assigning an expert
 persona is not a reliable way to improve accuracy"."
 
-Claimy: C2 mieszany, forma warunkowa nieporównawcza, nota korekty 2026-12-29, dawny zapis partial, forma mocna odrzucona, bez zmiany. Cytat 25 słów
+Claimy: C2 mieszany, forma warunkowa nieporównawcza, nota korekty 2026-12-29, dawny zapis partial, forma silna wycofana jako twierdzenie, które stawiamy, nie odrzucona ani obalona, nota korekty 2026-12-29, bez zmiany. Cytat 25 słów
 z Discussion and Conclusion pracy przeczytanej, zakres w zdaniu.
 Ryzyko: nazwy modeli starzeją się szybko. Obrona: to mianownik
 wyjątku, nie ranking modeli, i tak ma zostać oznaczone.
 
-Druga, mniejsza propozycja do tego samego akapitu Xiao: dopisać, że
-agregat 4,390 kontra 4,382 ma p_adj 1,0 bez testu równoważności,
-więc "barely moved" nie jest równoważnością. Claim C8 measured,
+Druga, mniejsza propozycja do tego samego akapitu Xiao, nota
+korekty 2026-12-29 runda 8: nie dopisywać dawnego p_adj 1,0 dla
+agregatu 4,390 kontra 4,382, bo ten pakiet nie pokazuje składu
+rodziny porównań, testu ani poziomu za tą wartością po korekcie,
+więc jest wycofana jako wynik i niecytowana; dopisać tylko, że
+testu równoważności dla pary agregatu tu nie cytujemy, więc
+"barely moved" nie jest równoważnością. Nota korekty 2026-12-29
+runda 9 w miejscu: pary Xiao w notatkach lektury nie mają etykiet
+warunków w zapisie czytanym tutaj, więc z par nie wolno cytować
+kierunku głębi, klarowności ani agregatu, a cytat niżej zostaje
+claimem pracy z atrybucją, nie kierunkiem z par. Claim C8 measured,
 bez zmiany. Cytat z pracy: "role prompting systematically increases
 expertise depth while reducing clarity", arXiv:2605.29420v1,
 przeczytana w całości, 623/623 linii według notatek lektury.
 
 ## 3. Grounding the role: person, artefact, and our own pilot
 
-Kotwica: "Retrieval recovered most of the gain, and the advantage
-of distillation over retrieval was unresolved."
+Kotwica, wycofana jako cytowalny udział, nota korekty
+2026-12-29 runda 11: dawne brzmienie kotwicy twierdziło
+udział retrieval w zysku. Ten udział jest wycofany i nie jest
+wynikiem: manuskrypt nie cytuje liczb kontrastu retrieval,
+zakres BM25 15 do 17 na 20 nie ma tu jednostki ani reguły
+selekcji, klucz jest częściowo z tego samego korpusu,
+a przewaga destylacji nad retrieval zostaje nierozstrzygnięta,
+więc ugruntowanie zostaje nierozstrzygnięte.
 
 Propozycja: dodać mianowniki mimeo, bo sekcja cytuje wniosek autora,
 ale nie pokazuje, jak cienki jest układ. Z notatek lektury Kassis,
@@ -206,7 +214,12 @@ the independent gate in Xia, arXiv:2611.15363v1, main text read
 whole, are prices of parts, not of the ordering."
 
 Claimy: C9 niezmierzone, bez testu kosztu, nota korekty 2026-12-29, dawny zapis inconclusive, C10 assumed with design support, bez
-zmiany. Ryzyko: szablon pól to ceremonia na papierze. Obrona: to pola kosztu C9 z sekcji 1, nie raport z wdrożenia.
+zmiany. Ryzyko: szablon pól to ceremonia na papierze i ta obrona
+nie przechodzi. Nota korekty 2026-12-29: pola kosztu są tylko
+szablonem pól, nie falsyfikatorem C9 i nie raportem z wdrożenia.
+Bez cen konwersji, formuły korzyści i progu nie istnieje wynik,
+który C9 obala, więc nazwa falsyfikatora dla tych pól jest
+wycofana w tym miejscu.
 
 ## 7. The market, and this article about itself
 
@@ -218,12 +231,12 @@ Propozycja: jedna tabela rekonsyliacji próby rynkowej, bo liczby
 nie może ich zsumować bez pracy, którą artykuł każe robić innym.
 Tabela tylko z liczb już w manuskrypcie, zero nowych danych.
 
-Insert EN, tabela: triage records 38; purposive sample 12; opened
+Insert EN, tabela: triage records 38 with duplicates; purposive sample 12; opened
 whole 11 of 12; offers or sales advice pages 8, of which opened
 whole 7, paid offers 5, advice pages 2, metadata only 1; other
 pages 4, one GitHub profile, one university page, one counterexample
-course, one article exposing the scheme. Podpis: "Counts reconcile
-to the sample, not to the market."
+course, one article arguing against the offers. Podpis: "Counts reconcile
+to the sample, not to the market." Nota korekty 2026-12-29 runda 12 poza insertem: dawna etykieta demaskowania schematu w insercie jest wycofana, przypisywała sprzedawcom wspólny zamysł, którego zapis źródła nie niesie, a 38 pozycji triage stoi teraz z kwalifikatorem duplikatów.
 
 Claimy: C11 partial from a purposive sample, C12 contradicted as
 proof, bez zmiany. Ryzyko: tabela nadaje próbce pozór cenzusu.
@@ -236,19 +249,32 @@ Kotwica: "Claim ledger, status at writing."
 Propozycja: ledger jako tabela z kolumnami claim, status, evidence,
 what would change it, zamiast akapitu, bo akapit C1-C12 jest
 najtrudniejszym miejscem manuskryptu do audytu, a audytowalność
-jest tezą artykułu. Statusy przepisane bez zmiany, kolumna zmiany tylko
-z warunków osłabienia i pól kosztu już nazwanych
-w sekcjach 1, 3, 4 i 6.
+jest tezą artykułu. Statusy przepisane bez zmiany, kolumna zmiany
+tylko z warunków wycofania już nazwanych w sekcjach 1, 3, 4 i 6, nota korekty 2026-12-29: Q0a do Q0d są propozycjami niekompletnymi bez stwierdzonych progów, nie falsyfikatorami gotowymi do biegu, a plan badań trzyma trzy datowane zdania falsyfikatorów o 3 z Q0 do Q6, 0 reguł decyzyjnych wśród trzech, żadne tam dla Q0, Q5 ani Q6.
 
-Wiersze, statusy obecne zachowane: C1 assumed as definition;
-C2 mieszany, forma warunkowa nieporównawcza, nota korekty 2026-12-29, dawny zapis partial conditional, forma mocna odrzucona; C3 measured with
-limits in pilot, cited as pilot not result; C4 pointed against in
-strong form, partial in weak form; C5 measured in three cases, not
-effectiveness; C6 measured in narrowed form; C7 measured in
-simulated testbed, analogy; C8 measured in cited preprints;
-C9 niezmierzone, bez testu kosztu, nota korekty 2026-12-29, dawny zapis inconclusive; C10 assumed with design support; C11 partial from
-purposive sample; C12 contradicted as proof, admissible as case
-study. Kolumna "what would change it" przykładowo: C3, authoritative
+Wiersze, statusy w sile rejestru manuskryptu, nota
+korekty 2026-12-29, dawne brzmienie measured i partial
+w tej datowanej propozycji zastąpione: C1 assumed jako
+definicja, norma zatrzymania stwierdzona jako norma,
+gwarancja niezmierzona; C2 jakościowa hipoteza
+warunkowa, moderatorzy nazwani, bez granicy operacyjnej
+ani marginesu, forma silna wycofana jako twierdzenie,
+które stawiamy, nie odrzucona ani obalona; C3 tylko
+eksploracyjny dowód pilota, ugruntowanie
+nierozstrzygnięte; C4 nierozdzielone w pilotażu, każde
+twierdzenie o udziale w zysku wycofane, w tym udział
+słabszy; C5 trzymane po raportowanych audytach FAIL
+w trzech przypadkach, żaden jako zapisany werdykt pod
+obecnym kanonem, skuteczność niezmierzona i przyczynowość
+niedowiedziona; C6 ryzyko projektowe, bez twierdzonego
+własnego przypadku bramki słów kluczowych; C7 pokazane
+jako słabe w symulowanym środowisku testowym, transfer
+analogią i hipotezą; C8 błąd z nazwanymi instancjami;
+C9 niezmierzone, bez testu kosztu i bez kompletnego
+projektu kosztu; C10 assumed, bez falsyfikatora jeszcze
+dla żadnego poziomu; C11 obserwowane jako 4 z 7 stron
+sklasyfikowanych wprost w próbie celowej; C12 odmówione
+jako dowód, dopuszczalne tylko jako studium przypadku. Kolumna "what would change it" przykładowo: C3, authoritative
 experiment 6 data version, fresh briefs, judge outside generator
 family; C5, registry of opportunities with later audit field;
 C9, cost account fields from section 6 on comparable missions.
@@ -300,3 +326,7 @@ nowych cytatów w tej tranży, bo notatki lektury w ręku tej tranży
 nie niosą ich dokładnych spanów ani etykiet warunków PRISM, etykiety są nieobecne w zapisie pakietu, nie nieuzgodnione w notatkach, kierunek PRISM tylko z tytułu i abstraktu, bez liczby, nota korekty 2026-12-29, a cytat z pamięci byłby dokładnie
 awarią, którą artykuł opisuje. Manuskrypt nietknięty, hash do
 weryfikacji po zapisie tego pliku.
+
+---
+
+[Powrót do indeksu badań](README.md#polski)

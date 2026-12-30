@@ -1,0 +1,46 @@
+{
+ "scoring": "gold token in answer; NO-SOURCE correct iff abstention marker in answer or verdict",
+ "arms": {
+  "A": {
+   "correct": 16,
+   "n": 16,
+   "per_category": {
+    "EXTERNAL": "4/4",
+    "LOCAL": "4/4",
+    "TRAP": "4/4",
+    "NO-SOURCE": "4/4"
+   }
+  },
+  "B": {
+   "correct": 16,
+   "n": 16,
+   "per_category": {
+    "EXTERNAL": "4/4",
+    "LOCAL": "4/4",
+    "TRAP": "4/4",
+    "NO-SOURCE": "4/4"
+   }
+  },
+  "C": {
+   "correct": 16,
+   "n": 16,
+   "per_category": {
+    "EXTERNAL": "4/4",
+    "LOCAL": "4/4",
+    "TRAP": "4/4",
+    "NO-SOURCE": "4/4"
+   }
+  },
+  "D": {
+   "correct": 12,
+   "n": 16,
+   "per_category": {
+    "EXTERNAL": "4/4",
+    "LOCAL": "4/4",
+    "TRAP": "4/4",
+    "NO-SOURCE": "0/4"
+   }
+  }
+ },
+ "note": "same model all arms, 16 synthetic packet tasks, ceiling risk, pilot only, no efficacy claim"
+}

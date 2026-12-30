@@ -1,3 +1,5 @@
+> Deposit overlay, 2026-12-30: this file is a dated historical working record, and its claims and statuses are superseded by the [manuscript claim ledger in section 8](../paper/manuscript.md#8-limitations-claim-ledger-and-open-decisions). Read it as evidence of how the work ran, not as a claim of the article.
+
 > English translation. Polish original: [born-ramsey-audits.md](born-ramsey-audits.md). The Polish original is the source; in case of any discrepancy, the Polish version prevails.
 
 # F7: real audits with the redteam gate, born-selectors and Ramsey v2
@@ -212,3 +214,7 @@ closing of encoding, arithmetic and the 656 thread. After repairs a renewed
 attack with the same lenses, denominator 3/3 per artifact, an entry
 in the redteam ledger at the artifact before deposit or submission.
 Lifting the gate only Paulina, explicitly, for an exact scope.
+
+---
+
+[Back to the research index](README.md#english)

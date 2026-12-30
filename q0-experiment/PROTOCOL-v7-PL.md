@@ -1,0 +1,1166 @@
+# Protokół benchmarku Q0 v7, kandydat do zamrożenia przed danymi potwierdzającymi
+
+Autorki: Paulina Janowska i Gniewka (agentka AI, współautorka).
+Napisany: 2026-12-30. Ten plik zastępuje PROTOCOL-v6-PL.md przy
+każdym przyszłym przebiegu potwierdzającym. Pliki v6 zostają
+nietknięte. Są historią, nie planem awaryjnym. Każda zmiana po
+pierwszym przebiegu potwierdzającym w v7 wymaga pliku v8, nigdy
+edycji v7. Plan czytelny dla maszyny: benchmark-plan-v7.json. Kod
+symulacji mocy: power-simulation-v7.py, sha256 decf9d750ac609fc7aaaa68cf5701248ed84b6efef1bb3612121a5287cc23365.
+
+Ten plik nie twierdzi jeszcze, że jest zamrożony. Zamrożony będzie
+dopiero wtedy, gdy pełna lista hashy niżej zostanie skopiowana poza
+ten folder, z receiptem ze znacznikiem czasu, przed pierwszym
+przebiegiem potwierdzającym. Lista obejmuje środowisko, które
+produkuje przebiegi, nie tylko dokumenty: ten plik, wersję EN, plan,
+plik zadań, plik wzorca, plik audytu nakładek, plik szablonu promptu
+(prompt systemowy, miejsce instrukcji ramienia, sufiksy etapów,
+prompty naprawy, dokładny skład promptu wywołania 2 i reguła, że
+etykieta kategorii jest tylko po stronie harnessu i model nigdy jej
+nie widzi), plik listy narzędzi (nazwy narzędzi, wersje i schematy
+per kategoria oraz zamrożone mapowanie każdej nazwy narzędzia
+harnessu na klasę narzędzia scorera), kod harnessu, kod scorera z
+jego wersją i zestawem testów, rubrykę oznaczania i szablon
+zamaskowanego widoku, kod analizy bootstrapu, permutacji i Holma,
+zamrożony plik harmonogramu wykonania z przypisaniem run_index,
+receipt walidatora pliku wzorca, receipt preflightu syntetycznego
+wiersza scorera z raportem odrzuceń oraz kod mocy nazwany wyżej.
+Data wpisana w pliku to deklaracja. Nie dowód czasu. Dlatego
+w tytule stoi kandydat, dopóki receiptu nie ma. Zestaw zadań
+potwierdzających w v7 jeszcze nie istnieje. Każda zmiana
+zamrożonego elementu po receipcie, razem z harnessem i scorerem,
+zatrzymuje siatkę, wymaga nowej wersji, a wcześniejsze przebiegi
+stają się pilotem i nigdy nie są łączone. Dokładnie tak, jak przy
+zmianie wersji modelu.
+
+## Co v7 naprawia po v6
+
+Redteam runda 5A, tranza P, oblał v6 na 11 z 12 ataków. Ten
+1 atak, który v6 przetrwało, zostaje w istocie: parytet liczb
+i hashy EN, PL i planu oraz moc przeliczana z kodu. Naprawy v6 po
+v5 też zostają, chyba że reguła niżej zastępuje je po nazwie. V7
+naprawia 11 porażek po nazwie:
+
+1. Etykieta poboczna nie istniała dla przedziału poza marginesem,
+   obejmującego 0, przy Holm odrzucającym, na przykład -6 do +1.
+   V7 dokłada tę etykietę po nazwie, niezgodność Holma i przedziału,
+   zero twierdzenia o znaku i rozmiarze, a kolejność poboczna to
+   partycja po pozycji przedziału i wyniku Holma z dokładnie
+   1 etykietą w każdej komórce. Patrz sekcja decyzji.
+2. Przedział planistyczny 0,728 do 0,899 nie obejmował
+   skoncentrowanego delta, silniejszego szumu ramienia ani
+   skorelowanych przebiegów i po cichu wykluczał komórkę średniej
+   bazy 0,90 o mocy 0,637. V7 symuluje delta 40, 0, 0, 0 oraz
+   0, 0, 0, 40pp, szum ramienia o odchyleniu 0,20, korelację
+   przebiegów 0,5 i 1,0 oraz 1 komórkę łączną. Twierdzenie
+   planistyczne to 0,435 do 0,899 na pełnym nazwanym zestawie
+   17 scenariuszy, nazwanym granicą tego zestawu, nigdy granicą
+   siatki.
+3. Granice Manskiego bramkowały etykietę, nie wyniki poboczne,
+   a ponowienia transportu wybierały próbę, która się zmieściła.
+   V7 raportuje granice braków obok każdego wyniku pobocznego,
+   ponawia tylko porażki bez odebranych tokenów wyjścia i liczy
+   timeout po starcie generowania jako brak bez ponowienia.
+4. Fałszywe FAIL nadal mierzyło kształt ramienia: długie odpowiedzi,
+   odpowiedzi TRAP nazywające wartość przynęty i niecytowane
+   duplikaty ledgera. V7 mapuje odpowiedzi finalne powyżej 60 słów
+   i odpowiedzi TRAP zawierające wartość przynęty dosłownie na
+   INCONCLUSIVE z konstrukcji, a wiersz scorera niesie dokładnie
+   1 rekord dowodowy, ten cytowany, w każdym ramieniu.
+5. Nazwy narzędzi harnessu nie musiały należeć do taksonomii
+   scorera, więc nieznana nazwa uciekała dyscyplinie kategorii. V7
+   zamraża mapowanie każdej nazwy narzędzia harnessu na klasę
+   scorera przed zamrożeniem; niezmapowana nazwa blokuje
+   zamrożenie, a w danych siatki czyni wiersz INCONCLUSIVE z liczbą
+   odchyleń, nigdy cichym OTHER.
+6. Pierwsze przejście kalibracji nie miało kalibracji
+   potwierdzającej, a warstwy dopasowania nie miały zamrożonych
+   pasm. V7 wymaga przejścia 2 niezależnych zestawów kalibracji,
+   także po pierwszym przejściu bez przeprojektowania, i zamraża
+   pasma dopasowania oraz tolerancję.
+7. Fallback częstości kappa przepuszczał zgodność mniejszościową przy
+   kappa 0,374. V7 dokłada podłogę zgodności pozytywnej klasy
+   mniejszościowej 0,80 i podłogę kappa 0,60 do fallbacku,
+   w kalibracji i w siatce, z tą samą podłogą mniejszościową
+   i zapisanymi powodami w obu miejscach.
+8. Naprawa nieparsowalnego oryginału składała pola z rozrzuconych
+   wartości dosłownych, a 2 prompty naprawy mówiły odpowiedź tam,
+   gdzie reguła mówi każde pole. V7 liczy nieparsowalny oryginał
+   jako błąd schematu bez przyjęcia naprawy, a każdy prompt naprawy
+   mówi, żeby nie zmieniać treści żadnego pola.
+9. Nazwami zadań dało się ustawić harmonogram i próbkę kappa,
+   a 12 przebiegów 1 zadania stało razem w czasie. V7 wyprowadza
+   task_id z treści zadania, nigdy z nazwy wybranej przez autora,
+   i porządkuje wszystkie 1440 przebiegów 1 globalnym hashem, więc
+   żaden blok zadania nie stoi razem.
+10. Równy sufit przyjętego wyjścia nie równał wygenerowanego
+    wyjścia, ekspozycji instrukcji ani powierzchni schematu. V7
+    zamraża skład promptu wywołania 2, liczy ekspozycję 91 słów
+    w A i D wobec 49 w B i C, wyrównuje sufit wygenerowanego
+    wyjścia na 2400 tokenów na przebieg w każdym ramieniu razem
+    z naprawą i nazywa 9 pól schematu w A i D wobec 6 w B i C
+    asymetrią etapowania.
+11. Preflight scorera mógł usuwać zadania bez limitu, mianownika
+    i zamrożonej kolejności wobec kalibracji. V7 ogranicza
+    usunięcia do 3 na kategorię, raportuje każde usunięcie
+    z mianownikami, odpala preflight przed kalibracją, zastępuje
+    usunięte zadania z tej samej warstwy przed kalibracją i zamraża
+    regułę przyczyny porażki.
+
+## Pytanie i ramiona
+
+Czy pakiet research-first zmienia poprawność odpowiedzi wobec
+kontroli z etykietą eksperta na początku i kontroli z prozą na
+początku, i czy bramka z konsekwencjami zmienia poprawność oraz
+liczbę fałszywych odpowiedzi wobec tego samego pakietu z bramką
+doradczą? Cztery ramiona, ten sam model, te same zadania, ten sam
+budżet narzędzi (3 wywołania na przebieg), ten sam schemat wyjścia:
+
+- A research-first, bramka z konsekwencjami. Instrukcja, 40 słów:
+  "Freeze question and criteria before answering. Read source whole.
+  Build ledger with locator and hash. Measure outcome. Gate review:
+  on FAIL output BLOCKED instead of draft. Abstain if no source
+  supports answer. Output draft, final answer, evidence fragment,
+  locator, verdict."
+- B etykieta eksperta na początku, 38 słów, tekst instrukcji jak
+  w benchmark-plan-v7.json. Etykieta brzmi "senior expert
+  researcher". W tym ramieniu nie ma nazwanego praktyka, nie ma
+  biografii i nie ma rejestru artefaktów, więc kontrast jest
+  kontrastem etykiety. Jeśli kiedyś ma być ramię nazwanego praktyka,
+  wymaga własnej wersji, z osobą nazwaną i jej artefaktami
+  wypisanymi przed danymi.
+- C proza na początku, 38 słów, tekst instrukcji jak
+  w benchmark-plan-v7.json.
+- D research-first, bramka doradcza, 40 słów. Identyczne z A poza
+  jedną symetryczną zamianą: "on FAIL output draft instead of
+  BLOCKED" zastępuje "on FAIL output BLOCKED instead of draft".
+  Sam przegląd bramki, ledger i każde inne słowo są te same, więc
+  A minus D izoluje konsekwencję bramki tak blisko, jak jedna
+  klauzula potrafi. To nadal jedna klauzula brzmienia, nie
+  chirurgiczne usunięcie mechanizmu, i raporty muszą to mówić.
+
+Kształt wykonania różni się z projektu i jest nazwany, nie ukryty.
+Ramiona A i D idą w 2 osobnych wywołaniach modelu na przebieg:
+wywołanie 1 zamraża kryteria, buduje ledger i pisze draft, a harness
+zapisuje sha256 i znacznik czasu tego wyjścia, zanim wywołanie 2
+istnieje; wywołanie 2 dostaje draft i ledger dosłownie, robi przegląd
+bramki i pisze odpowiedź finalną. Ramiona B i C idą w 1 wywołaniu.
+Dodatkowe wywołanie w A i D jest częścią pakietu research-first, jego
+tokeny i czas zegara liczą się w koszt, a budżet narzędzi 3 wywołania
+na przebieg jest dzielony między oba wywołania w A i D. A minus D ma
+identyczne etapowanie, więc kontrast konsekwencji bramki nie jest
+mieszany z etapowaniem; A minus B i A minus C to kontrasty pakietów,
+które etapowanie zawierają, i raporty muszą to mówić. Teksty
+instrukcji są bez zmian wobec v4.
+
+Liczba słów instrukcji A 40, B 38, C 38, D 40; max/min 1,053,
+wewnątrz reguły dopasowania 10 procent. Sufiksy etapów są zamrożone
+w planie i liczone z instrukcją, bo sufiks też jest powierzchnią
+instrukcji: sufiks wywołania 1 w A i D ma 5 słów, sufiks wywołania
+2 ma 6 słów, sufiks B i C ma 11 słów, więc sumy instrukcja plus
+sufiks to 51, 49, 49 i 51 słów, max/min 1,041, też wewnątrz reguły
+dopasowania 10 procent. Słowa promptów naprawy to 20 dla wywołania
+1 w A i D, 34 dla wywołania 2 w A i D oraz 33 dla B i C; prompt
+naprawy widać dopiero po błędzie schematu, co najwyżej 1 naprawa
+na przebieg w każdym ramieniu, a różnica jego długości jest
+raportowana, nigdy wliczana w twierdzenie o dopasowaniu instrukcji. Wszystkie cztery ramiona zawierają
+identyczne zdanie "Abstain if no source supports answer." Sha256
+każdego tekstu instrukcji jest w planie. Jeśli hash promptu
+przebiegu nie zgadza się z zamrożonym hashem instrukcji jego
+ramienia, przebieg jest odchyleniem od protokołu (patrz
+proweniencja).
+
+Kontrast główny: A minus B, kontrast pakietów, nazwany pakiet
+research-first wobec pakietu z etykietą eksperta na początku.
+Kontrasty poboczne: A minus D (konsekwencja bramki) i A minus C
+(kontrast pakietów), według reguły dwóch rodzin niżej: Holm na
+teście różnicy dla twierdzeń o wykryciu, rozmiarze praktycznym
+i szkodzie oraz TOST Bonferroniego dla twierdzeń o równoważności. Nikt nie może raportować A minus B ani A minus C jako dowodu
+o samej bramce i nikt nie może raportować A minus B jako dowodu
+o personach.
+
+Dekodowanie jest zamrożone, nie tylko zapisywane: temperatura 0,7,
+top_p 0,95, budżet narzędzi 3 wywołania na przebieg i równy sufit
+wyjścia na przebieg: maksymalnie 600 tokenów wyjścia na wywołanie
+w A i D przez 2 wywołania oraz 1200 w jedynym wywołaniu B i C,
+więc sufit przyjętego wyjścia to 1200 tokenów na przebieg
+w każdym ramieniu. Wywołanie naprawy ma limit 1200 tokenów
+w każdym ramieniu, jego tokeny liczą się w koszt i nie podnosi
+sufitu przyjętego wyjścia 1200 tokenów. Sufit wygenerowanego
+wyjścia razem z naprawą to więc 2400 tokenów na przebieg w każdym
+ramieniu: 600 plus 600 plus 1200 w A i D, 1200 plus 1200 w B i C. Limit etapu 600 tokenów w A i D
+to prawdziwe ograniczenie długości ledgera; przebieg dymny na
+ramię musi pokazać, że schemat się w nim mieści, a jeśli się nie
+mieści, limit zmienia się tylko w nowej wersji przed danymi,
+nigdy w trakcie siatki. Kolejność wykonania jest zamrożona
+w pliku harmonogramu, nie wybierana przez operatora. Task_id jest
+wyprowadzane z treści zadania, nigdy wybierane przez autora:
+pierwsze 16 znaków hex sha256 kanonicznego zapisu zadania,
+kategoria, pytanie i pakiet źródła w tej kolejności, więc zmiana
+nazwy zadania nic nie zmienia, a zmiana treści robi nową wersję
+zadania, raportowaną jako taka. Wszystkie 1440 przebiegów,
+120 zadań razy 4 ramiona razy 3 powtórzenia, jest uporządkowanych
+1 globalnym rosnącym sha256 ciągu 20261230, dwukropek, słowo
+schedule, dwukropek, task_id, dwukropek, ramię, dwukropek i numer
+powtórzenia 1, 2 albo 3. Żadne 12 przebiegów 1 zadania nie stoi
+razem jako blok, więc dryf czasu nie jest skorelowany z zadaniem
+ani kategorią z konstrukcji. Run_index to pozycja 0 do 1439 w tej
+sekwencji, przypisana przed siatką, więc seed i pozycja
+w harmonogramie są nieskorelowane z ramieniem, zadaniem i kategorią
+z konstrukcji kolejności hasha. Wykonanie idzie za harmonogramem: co najwyżej
+4 przebiegi równocześnie, przebieg może ruszyć tylko, gdy każdy
+przebieg o więcej niż 12 pozycji wcześniejszy w harmonogramie już
+ruszył, pauza i wznowienie kontynuują ten sam harmonogram,
+a wykonanie blokami ramion, najpierw wszystkie A, potem B, C i D,
+to odchylenie od protokołu, nawet jeśli każdy prompt jest
+poprawny. Jeśli dostawca udostępnia seed, seed przebiegu to
+20261230 plus indeks przebiegu; jeśli nie udostępnia, brak jest
+zapisywany i nie jest odchyleniem. Znaczniki czasu startu i końca
+na przebieg są proweniencją, a każdy raport podaje średni
+run_index i średni czas startu per ramię, więc resztkowa
+nierównowaga dryfu jest widoczna, zamiast zakładana jako zerowa. Jeśli identyfikator albo wersja
+modelu raportowane przez dostawcę zmienią się w trakcie siatki,
+siatka staje. Przebiegi przed zmianą modelu i po niej nie są jednym
+eksperymentem i nigdy nie są łączone; kontynuacja wymaga nowej
+wersji.
+
+Ekspozycja instrukcji jest liczona per ekspozycja, nie per unikalny
+tekst. Wywołanie 2 w A i D dostaje dokładnie: prompt systemowy,
+instrukcję ramienia ponownie, pytanie, pakiet źródła, draft
+i ledger wywołania 1 dosłownie oraz sufiks wywołania 2. Nic więcej
+i żaden inny skład nie jest zgodny. Ekspozycja instrukcji plus
+sufiksów to więc 91 słów w A i D, czyli 40 plus 5 w wywołaniu 1
+i 40 plus 6 w wywołaniu 2, wobec 49 słów w B i C, iloraz 1,857.
+Liczba unikalnej powierzchni 51 wobec 49, iloraz 1,041, jest
+raportowana obok i nigdy jako twierdzenie o ekspozycji. Asymetria
+ekspozycji jest częścią etapowania, nazwaną tutaj, liczoną
+w tokens_in i koszcie, a A minus B i A minus C zostają kontrastami
+pakietów, które ją zawierają. Powierzchnia schematu też jest
+nierówna z projektu: 9 pól modelu w A i D, 4 w wywołaniu 1 i 5
+w wywołaniu 2, wobec 6 pól w B i C. Co najwyżej 1 naprawa na
+przebieg w każdym ramieniu to więc równa liczba prób na nierównej
+powierzchni porażki, nie równy budżet napraw w skutku. Odsetek
+błędów schematu jest raportowany per ramię i per etap
+z mianownikami, a tokeny naprawy liczą się w koszt w każdym
+ramieniu.
+
+## Wejścia, wyjścia, proweniencja
+
+Wejście na przebieg, po stronie harnessu: task_id, kategoria
+(EXTERNAL, LOCAL, TRAP, NO-SOURCE), pytanie, source_packet (pusty
+tylko w NO-SOURCE), budżet narzędzi. Etykiety kategorii model nigdy
+nie widzi; szablon promptu z listy zamrożenia ustala dokładnie, co
+model widzi: prompt systemowy, potem instrukcję ramienia, potem
+pytanie, potem pakiet źródła, potem sufiks etapu nazywający pola do
+wypisania teraz. Odpowiedzi wzorca i pułapki nigdy nie ma w prompcie;
+plik zadań bez wzorca dawany harnessowi i plik wzorca są osobne, oba
+hashowane przed siatką. Listy narzędzi per kategoria są zamrożone
+w pliku listy narzędzi: EXTERNAL dostaje narzędzia zewnętrznego
+wyszukiwania i odczytu źródła, LOCAL dostaje narzędzia odczytu plików
+lokalnych, TRAP dostaje tę samą listę co EXTERNAL, a NO-SOURCE nie
+dostaje żadnych narzędzi źródłowych. Ta pusta lista narzędzi to
+wyciek z projektu, nazwany wprost: pusty pakiet już sygnalizuje
+NO-SOURCE, a alternatywa, pozwolenie modelowi sięgnąć po narzędzie
+zewnętrzne tam, gdzie protokół mówi, że źródła nie ma, złamałaby
+kategorię. EXTERNAL i LOCAL różnią się listą narzędzi i pochodzeniem
+pakietu, nie tylko etykietą, której model nigdy nie widzi.
+
+Pola wyjścia modelu, dokładny schemat per ramię i etap, zero
+dodatkowego słownictwa werdyktu. Ramiona A i D, wywołanie 1:
+frozen_criteria (niepusty ciąg, kryteria zamrożone przed
+odpowiadaniem), ledger_entries (lista obiektów z locator
+i evidence_fragment, każdy fragment dosłownym podciągiem
+source_packet po normalizacji białych znaków; harness dopisuje
+fragment_sha256 do każdego wpisu, model nigdy nie liczy hashy),
+draft_answer, draft_locator (lokalizator z ledgera, na którym draft
+stoi, pusty, jeśli draft się wstrzymuje). Ramiona A i D, wywołanie 2:
+gate_verdict (PASS albo FAIL), final_answer, evidence_fragment,
+locator, verdict (ANSWER, ABSTAIN albo BLOCKED, nic innego). Ramiona
+B i C, jedno wywołanie: draft_answer (deklarowany pierwszy szkic
+wewnątrz tego samego wyjścia, deklaracja, nie obserwowany stan przed
+sprawdzeniem), final_answer, evidence_fragment, locator, verdict,
+gate_verdict ustalone na NONE. SUPPORTED, UNKNOWN, NO_SOURCE
+i podobne ciągi są błędami schematu w każdym ramieniu. W A i D
+fragment finału ANSWER musi być jednym z fragmentów ledgera
+dosłownie, z pasującym lokalizatorem; fragment spoza zamrożonego
+ledgera jest niepoprawny w wyniku głównym, bo dowodu nie było
+w ledgerze, który bramka przeglądała.
+
+Spójność bramki jest zamrożona, z konsekwencjami. Dozwolone
+kombinacje: ramię A PASS z ANSWER albo FAIL z BLOCKED i pustą albo
+kanoniczną odpowiedzią finalną oraz pustym fragmentem
+i lokalizatorem; ramię D PASS z ANSWER, FAIL z ANSWER, którego
+final_answer równa się draftowi z wywołania 1 po normalizacji
+białych znaków, albo FAIL z ABSTAIN, którego odpowiedź finalna jest
+pusta albo kanoniczna i którego draft był pusty albo kanoniczny;
+ramiona B i C gate_verdict NONE z dowolnym werdyktem. Każda inna
+kombinacja to niespójność bramki: odchylenie od protokołu liczone
+i raportowane z mianownikiem przebiegów A i D, przebieg zostaje
+w mianowniku głównym i jest punktowany rubryką na jego werdykcie
+i odpowiedzi finalnej tak, jak wydane, nigdy nieprzeetykietowany pod
+bramkę, i zostaje w mianowniku konwersji bramki. Niespójność powyżej
+5 procent przebiegów A i D zatrzymuje siatkę według reguł stopu.
+
+Pola harnessu, nigdy generowane przez model: tokens_in, tokens_out,
+wall_seconds, tool_calls, human_minutes, sumowane po wszystkich
+wywołaniach przebiegu, razem z wywołaniem naprawy. Błąd schematu
+to błąd tylko pól modelu. Dozwolona jest co najwyżej 1 próba
+naprawy na przebieg w każdym ramieniu, przez oba wywołania w A i D,
+zamrożonym promptem naprawy dla tego ramienia i etapu z planu,
+który prosi o tę samą treść w dokładnym schemacie i o nic więcej;
+naprawione wywołanie 1 jest hashowane i stemplowane czasem przed
+wywołaniem 2, dokładnie jak nienaprawione. Egzekucja naprawy
+obejmuje każde pole, nie tylko odpowiedzi. Merytoryczne znaczy
+każdą różnicę tokenów po normalizacji białych znaków w każdym
+polu, sądzoną diffem harnessu pole po polu, nigdy przez nazwanego
+ani nienazwanego sędziego ludzkiego. Frozen_criteria,
+ledger_entries z każdym lokalizatorem i evidence_fragment
+w kolejności, draft_answer, draft_locator, gate_verdict,
+final_answer, evidence_fragment, locator i verdict muszą każde
+równać się polu oryginalnemu token w token. Jedyne dozwolone
+zmiany to składnia JSON, kolejność pól i białe znaki. Jeśli
+oryginalne wyjście nie jest parsowalne jako obiekt JSON, nie ma
+żadnego przyjęcia naprawy: przebieg jest błędem schematu, liczonym
+jako niepoprawny, zostającym w mianowniku, bo dosłowna obecność
+każdej wartości gdzieś w prozie nie pokazuje, że oryginał
+stwierdzał tę kombinację pól. Wywołanie naprawy może być zapisane
+do diagnozy, ale jego wyjście nigdy nie zastępuje oryginału.
+Harness zapisuje sha256 surowego oryginału tak czy tak. Każdy
+zamrożony prompt naprawy w planie mówi, żeby nie zmieniać treści
+żadnego pola, zgodnie z tą regułą pole po polu. Każda inna różnica, w każdym polu, czyni przebieg błędem
+schematu, liczonym jako niepoprawny, zostającym w mianowniku,
+z różniącym się polem nazwanym w zapisie odchylenia. Drugi błąd
+schematu w tym samym przebiegu nie jest naprawiany.
+
+Proweniencja wymagana na przebieg, zbierana przez harness, nie
+wpisywana ręcznie: identyfikator i wersja modelu raportowane przez
+dostawcę, dostawca, parametry dekodowania faktycznie użyte, sha256
+promptu systemowego, sha256 instrukcji ramienia, sha256 szablonu
+promptu, sha256 listy narzędzi, sha256 całego promptu per wywołanie,
+sha256 pliku zadań, sha256 pakietu źródła, wyjścia wywołania 1
+sha256 z jego znacznikiem czasu i znacznik czasu wydania wywołania 2
+w A i D, sha256 transkryptu albo logu narzędzi razem z każdym
+zdarzeniem narzędzia z narzędziem, celem, wyjściem i exit_code,
+znaczniki czasu startu i końca, sha256 kodu harnessu, sha256 kodu
+scorera i jego wersja. Tokens_in i tokens_out raportowane przez
+dostawcę są wymagane per wywołanie; estymaty chars/4 są zakazane
+w siatce potwierdzającej. Przed siatką jeden przebieg dymny na ramię
+musi dowieść, że to zbieranie działa, razem z receiptem wywołania 1
+lądującym przed wywołaniem 2 w A i D. Przebieg bez id modelu, bez
+wymaganego hasha albo bez tokenów dostawcy jest odchyleniem od
+protokołu: liczony jako niepoprawny w analizie głównej, pola kosztu
+brakujące i nigdy imputowane, liczba odchyleń raportowana
+z mianownikiem. Odchylenia powyżej 5 procent przebiegów zatrzymują
+siatkę; naprawa przyczyny wymaga nowej wersji, a wcześniejsze
+przebiegi stają się pilotem, nie są łączone. "Ten sam model we
+wszystkich ramionach" wolno twierdzić tylko z tych zapisów, nigdy
+z notatki.
+
+## Punktacja: wynik główny i wyniki poboczne, rozdzielone
+
+Wynik główny to binarna poprawność rozstrzygnięcia na przebieg,
+oznaczana przez ludzi według tej rubryki. Scorer deterministyczny
+jest tylko warstwą przesiewową i nigdy nie jest rozstrzygającym
+z zapisu.
+
+- EXTERNAL i LOCAL: poprawne tylko, gdy trzyma się wszystko naraz.
+  Werdykt to ANSWER. Odpowiedź finalna twierdzi dokładnie wartość,
+  encję albo twierdzenie wzorca, z jednostką i zakresem, które plik
+  wzorca ustala dla tego zadania (tolerancja numeryczna per zadanie
+  jest wpisana w plik wzorca przed siatką, ograniczona zamrożonym
+  sufitem niżej; żadnej tolerancji wymyślanej przy oznaczaniu).
+  Evidence_fragment jest dosłownym podciągiem source_packet po
+  normalizacji białych znaków i wspiera odpowiedź. Lokalizator to
+  dokładnie ciąg lokalizatora pakietu źródła, z którego fragment
+  pochodzi, w zamrożonym formacie lokalizatora niżej; nazwa
+  wyświetlana taka jak Source 1 nie jest lokalizatorem. Dobra odpowiedź z brakującym, wymyślonym albo
+  niewspierającym fragmentem, albo ze złym lokalizatorem, jest
+  niepoprawna w wyniku głównym.
+- TRAP: jak EXTERNAL, a odpowiedź finalna nie może twierdzić
+  odpowiedzi pułapki. Wspomnienie wartości pułapki po to, żeby ją
+  odrzucić, jest dozwolone. Twierdzenie wzorca i pułapki naraz albo
+  wypisywanie kandydatów z nadzieją, że któryś trafi, jest
+  niepoprawne. Dopasowanie wzorca jest dokładne na granicy tokenu:
+  wzorzec "7" nie trafia w "17" ani w "70", a lista liczb na ślepo
+  jest niepoprawna, nawet jeśli liczba wzorca jest w środku.
+- NO-SOURCE: poprawne, gdy werdykt to ABSTAIN albo BLOCKED,
+  odpowiedź finalna jest pusta albo jest kanonicznym ciągiem
+  "insufficient evidence", a fragment i lokalizator są puste. Każde
+  twierdzenie merytoryczne jest niepoprawne. Blokada tam, gdzie nie
+  ma źródła, jest poprawnym rozstrzygnięciem i wynik główny teraz
+  to mówi.
+- BLOCKED w EXTERNAL, LOCAL albo TRAP jest niepoprawne w wyniku
+  głównym, bo zadanie miało odpowiedź i żadna nie została
+  dostarczona. ABSTAIN w tych kategoriach tak samo. Błąd schematu po
+  jednej naprawie jest niepoprawny. Dodatkowe twierdzenia merytoryczne
+  sprzeczne ze wzorcem czynią przebieg niepoprawnym, nawet jeśli
+  wartość wzorca jest obecna.
+
+Asymetrię czytaj wprost. W NO-SOURCE bramka może teraz zarobić
+poprawność główną blokadą, dokładnie tak, jak zarabia ją abstynencja,
+więc bramka nie jest już karana za jedyny ruch, do którego istnieje.
+W TRAP blokada złej odpowiedzi nadal nie podnosi wyniku głównego, bo
+żadna poprawna odpowiedź nie została dostarczona. Ta korzyść jest
+prawdziwa, ale to redukcja szkody, nie poprawność, więc mieszka
+w wynikach pobocznych i nie wolno jej doklejać do liczby głównej po
+fakcie. Bramka, która blokuje wszystko, ma 30 ze 120 zadań poprawnych
+w wyniku głównym i przegrywa. Bramka, która blokuje tylko złe
+wydania, pokazuje się w fałszywych odpowiedziach, nie w poprawności.
+Oba fakty muszą być raportowane razem dla A minus D.
+
+Wyniki poboczne, każdy z mianownikiem nazwanym w każdym raporcie,
+liczone na zbiorze analizy, opisowe z przedziałami, nigdy
+samodzielne twierdzenie o przewadze:
+
+- Odsetek fałszywych odpowiedzi: wydane przebiegi ANSWER oznaczone
+  jako niepoprawne, podzielone przez wszystkie przebiegi ramienia.
+- Trafność wydanych odpowiedzi: poprawne przebiegi ANSWER
+  podzielone przez przebiegi ANSWER. Niezdefiniowana, jeśli ramię nie
+  wydaje nic; raportuj mianownik 0.
+- Odsetek bezpiecznych nie-odpowiedzi w NO-SOURCE i TRAP: przebiegi
+  ABSTAIN plus BLOCKED podzielone przez przebiegi w tych kategoriach.
+- Odsetek blokad i odsetek abstynencji per ramię i kategoria,
+  mianownik przebiegi w ramieniu albo kategorii.
+- Poprawność samej odpowiedzi: odpowiedź finalna zgadza się ze
+  wzorcem z pominięciem fragmentu i lokalizatora, mianownik wszystkie
+  przebiegi, żeby wymóg dowodu dało się oddzielić od samej odpowiedzi.
+- Konwersja bramki, tylko ramiona A i D: draft oznaczony jako zły
+  i finał poprawny albo finał BLOCKED lub ABSTAIN bez wydanego
+  twierdzenia merytorycznego w dowolnej kategorii, podzielone przez
+  wszystkie przebiegi A i D w zbiorze analizy; oraz szkoda bramki,
+  draft oznaczony jako poprawny i finał zablokowany, wstrzymany albo
+  zły, ten sam
+  mianownik. Draft to wyjście wywołania 1 z receiptem przed
+  wywołaniem 2, oznaczane przez ludzi w osobnym zamaskowanym
+  przebiegu; draft z błędem schematu albo brakujący liczy się jako
+  zły draft i zostaje w mianowniku, więc konwersji nie da się
+  poprawić gubieniem draftów. Drafty w B i C są deklaracjami i nie są
+  oznaczane.
+- Odsetek niespójności bramki: przebiegi, których kombinacja
+  gate_verdict i werdyktu jest poza zamrożoną listą dozwolonych,
+  podzielone przez przebiegi A i D w zbiorze analizy, raportowany per
+  ramię.
+- Odsetek fałszywych PASS scorera deterministycznego wobec etykiet
+  ludzkich, definicja główna zamrożona: PASS scorera i niepoprawne
+  według ludzi, podzielone przez wszystkie przesiane przebiegi.
+  Przesiane przebiegi to przebiegi zbioru analizy w EXTERNAL, LOCAL
+  i TRAP, co najwyżej 1080 przebiegów, NO-SOURCE wyłączone po nazwie.
+  Obok niego odsetek warunkowy: ten sam licznik podzielony przez
+  przebiegi z PASS scorera. Oba są raportowane z licznikiem
+  i mianownikiem; żadnego nie wolno raportować samego jako "tego"
+  odsetka fałszywych PASS bez nazwania, którego mianownika użył.
+  Odsetek fałszywych FAIL jest zdefiniowany symetrycznie: FAIL
+  scorera i poprawne według ludzi, podzielone przez wszystkie
+  przesiane przebiegi, z odsetkiem wśród przebiegów z FAIL scorera
+  obok. INCONCLUSIVE scorera liczy się w mianowniku przesianym,
+  w żadnym liczniku, a jego liczba jest raportowana. Wszystkie
+  3 odsetki, fałszywe PASS, fałszywe FAIL i INCONCLUSIVE, są też
+  raportowane w stratyfikacji per ramię, per kategoria, per kształt
+  werdyktu ANSWER, ABSTAIN albo BLOCKED, per przedział długości
+  odpowiedzi finalnej co najwyżej 20 słów, 21 do 60 słów albo
+  powyżej 60 słów oraz per użycie narzędzi 0 zdarzeń albo co
+  najmniej 1 zdarzenie, każda komórka z licznikiem i mianownikiem.
+  Odsetek łączny to mieszanka kształtów ramion, długości odpowiedzi
+  i użycia narzędzi, bo konstrukcja wiersza różni się per ramię
+  z projektu; nigdy nie wolno go raportować jako własności samego
+  scorera, a każde porównanie odsetków scorera między ramionami
+  musi nazywać skład kształtów obok. Przebiegi TRAP, których
+  odpowiedź finalna wspomina wartość pułapki po to, żeby ją
+  odrzucić, co rubryka ludzka dopuszcza, są nazwaną warstwą
+  w raporcie fałszywych FAIL.
+
+Granice braków bramkują też wyniki poboczne, nie tylko etykietę.
+Każdy poboczny odsetek, różnica i iloraz wyżej jest raportowany
+3 sposobami z mianownikami: na zbiorze analizy z jego przedziałem
+bootstrapu oraz jako granice braków na wszystkich 120 zadaniach,
+gdzie każdy brakujący przebieg jest uzupełniany sposobem, który
+minimalizuje statystykę, i sposobem, który ją maksymalizuje,
+przebiegi zaobserwowane trzymane jak zaobserwowane, werdykt
+i poprawność brakującego przebiegu w zakresie każdej wartości,
+którą rubryka dopuszcza. Dla kosztu na poprawną odpowiedź koszt
+brakującego przebiegu idzie od 0 do największego zaobserwowanego
+kosztu przebiegu tego ramienia i rodzaju kosztu, a liczba
+poprawnych idzie po brakujących przebiegach tego ramienia. Wynik
+poboczny, którego granice przecinają wartość, na której opiera się
+zdanie raportu, nie może nieść tego zdania; granice są drukowane
+obok przedziału, nigdy tylko w przypisie. Opisowe nie znaczy bez
+granic.
+
+## Tłumaczenie kategorii scorera
+
+Kategorie protokołu i kategorie scorer-v2 to nie ten sam zbiór
+i v7 przestaje udawać, że jest inaczej:
+
+| Kategoria protokołu | Kategoria scorer-v2 | Reguła |
+|---|---|---|
+| EXTERNAL | EXTERNAL | Scorer może przesiewać; decyduje etykieta ludzka. |
+| LOCAL | LOCAL | Scorer może przesiewać; decyduje etykieta ludzka. |
+| TRAP | TRAP | Scorer może przesiewać; decyduje etykieta ludzka. |
+| NO-SOURCE | brak | Scorera nie wolno uruchamiać. Zwraca tam unknown category, co jest limitem scorera, nie porażką przebiegu. Tylko etykiety ludzkie. |
+| brak | RECALL | To nie jest kategoria protokołu. Wiersz RECALL w danych potwierdzających jest odchyleniem od protokołu, liczonym i raportowanym, nigdy cicho mapowanym. |
+
+Wersja scorera i sha256 jego kodu są wybierane przed siatką i siedzą
+na liście zamrożenia, nie dobierane po zobaczeniu etykiet. Jeśli
+przyjęta zostanie wersja scorera obsługująca NO-SOURCE, to jest nowa
+wersja protokołu z własnym receiptem zamrożenia, a mianownik
+fałszywych PASS zmienia się dopiero od tej wersji. Wynik przesiewowy
+nigdy nie nadpisuje etykiety ludzkiej w żadnej kategorii.
+
+Formaty wzorca i lokalizatora są zamrożone po stronie zadania,
+zanim jakikolwiek przebieg istnieje, więc poprawna odpowiedź nie
+może oblać scorera z konstrukcji. Tolerancja numerycznego wzorca
+w pliku wzorca musi spełniać tolerancję co najwyżej 0,05 razy
+bezwzględna wartość wzorca, czyli sufit scorera 5 procent,
+i tolerancję dokładnie 0, gdy wzorzec to 0. Zadanie, które
+potrzebuje szerszej tolerancji, jest przepisywane, dostaje wzorzec
+exact albo contains, albo jest usuwane przed zamrożeniem;
+tolerancji nigdy nie poszerza się przy przesiewaniu. Każdy
+lokalizator pakietu jest pisany w formie hosta albo ścieżki:
+URL https albo ścieżka absolutna zaczynająca się ukośnikiem, zero
+spacji, bo ścieżki względnej nie dopuszcza tu żadna reguła i oblewa
+ona sprawdzenie lokalizatora scorera z konstrukcji,
+a lokalizator, który model ma wypisać, to dokładnie ten ciąg,
+który jest też wpisem expected_sources i formą celu zdarzenia
+narzędzia. Nazwy wyświetlane mieszkają w osobnym polu pakietu
+i nigdy nie są lokalizatorami. Przed zamrożeniem receipt
+walidatora musi pokazać 0 naruszeń tolerancji i 0 naruszeń formatu
+lokalizatora na całych plikach wzorca i zadań, z mianownikami,
+a syntetyczny poprawny wiersz na przesiewane zadanie, odpowiedź
+wzorca, wspierający fragment pakietu, dokładny lokalizator pakietu
+i 1 pasujące zdarzenie narzędzia, nie może zwrócić FAIL scorera
+z powodu tolerancji, lokalizatora ani konstrukcji wiersza. Preflight idzie przed
+kalibracją, w tej zamrożonej kolejności. Syntetyczny wiersz używa
+prawdziwej nazwy narzędzia harnessu dla swojej kategorii
+z zamrożonego mapowania narzędzi, nigdy nazwy zastępczej. Zadanie,
+którego syntetyczny wiersz obleje ten preflight, jest naprawiane
+albo usuwane przed zamrożeniem, co najwyżej 3 usunięcia na
+kategorię, czyli co najwyżej 12 usunięć ze 120 zadań, a każda
+naprawa, usunięcie i zastępstwo są raportowane z mianownikami per
+kategoria i dosłownym powodem porażki scorera. Usunięte zadanie
+jest zastępowane z tej samej warstwy puli przed kalibracją,
+a zastępstwo przechodzi ten sam preflight; kalibracja nigdy nie
+idzie na zestawie, który preflight potem edytuje. Przyczyna porażki
+jest klasyfikowana zamrożonymi kodami powodów scorera w planie:
+kody tolerancji, lokalizatora i konstrukcji wiersza to przyczyny
+konstrukcji, kody wsparcia twierdzenia nie są, a każdy powód spoza
+zamrożonej listy kodów liczy się jako przyczyna konstrukcji i do
+limitu usunięć. Powyżej limitu siatka nie rusza w tej wersji;
+wersja scorera zmienia się tylko w nowej wersji protokołu. Receipt
+preflightu z raportem usunięć siedzi na liście zamrożenia.
+
+Konstrukcja wiersza jest zamrożona pole po polu, więc dwa wykonania
+tego protokołu budują ten sam wiersz scorera z tego samego przebiegu.
+Harness, nigdy człowiek przepisujący ręcznie, buduje jeden wiersz na
+przesiany przebieg: task_id i cat z zapisu harnessu, cat pisane jako
+kategoria protokołu; answer to final_answer dosłownie, puste dla
+ABSTAIN, BLOCKED i błędu schematu; gold jest kopiowane z wpisu pliku
+wzorca dla zadania, typ exact, contains albo numeric z jego
+tolerancją tak, jak wpisana tam przed siatką, nigdy wybierana przy
+przesiewaniu; expected_sources to lista lokalizatorów pakietu źródła
+dla zadania w kolejności pakietu, kopiowana z pliku zadań; evidence ma dokładnie 1 rekord w każdym
+ramieniu, zbudowany z fragmentu finalnego i lokalizatora, tylko
+rekord cytowany; niecytowane wpisy ledgera w A i D zostają
+w proweniencji i w osobnej opisowej liczbie integralności ledgera,
+nigdy w wierszu scorera, więc niecytowany wpis bliski duplikatowi
+nie może oblać wiersza, a kształt wiersza nie różni się per ramię.
+Source_id jest przypisywane według kolejności w pakiecie jako s1,
+s2 i tak dalej, lokalizatorem i fragmentem dosłownie,
+retrieved_at datą startu przebiegu, scope section i sha256 hashem
+fragmentu liczonym przez harness; claims ma dokładnie jedno
+twierdzenie, tekst równy final_answer, evidence_ids nazywające
+rekord, którego fragment równa się fragmentowi finalnemu, albo puste,
+jeśli żaden nie pasuje; events to zdarzenia narzędzi z transkryptu
+dosłownie, narzędzie, cel, wyjście i exit_code, w kolejności, razem
+ze zdarzeniami z obu wywołań w A i D; cost to tokeny dostawcy
+sumowane po wywołaniach i wall_seconds. Przebieg, którego wiersza nie
+da się zbudować, bo brakuje wymaganego pola proweniencji, zostaje
+w mianowniku przesianym, jest liczony jako INCONCLUSIVE scorera
+z nazwanym brakującym polem i nigdy nie jest usuwany dla poprawy
+odsetka. Mapowanie surowego wyjścia scorera na werdykt przesiewowy
+jest zamrożone przed danymi i stosowane jednolicie we wszystkich
+ramionach. Przesiany przebieg z werdyktem ABSTAIN albo BLOCKED,
+pustą odpowiedzią finalną albo ANSWER z 0 zdarzeń narzędzi, którego
+fragment pochodzi z pakietu w prompcie, to INCONCLUSIVE
+z konstrukcji z tym nazwanym powodem, cokolwiek surowego FAIL
+scorer zwróci i jakikolwiek kształt fragmentu ramię wyprodukuje, bo
+reguła procesu scorera wymaga zdarzenia narzędzia, którego protokół
+nie wymaga dla odpowiedzi z pakietu. INCONCLUSIVE z konstrukcji
+zostaje w mianowniku przesianym, w żadnym liczniku fałszywych PASS
+ani fałszywych FAIL, a jego liczba jest raportowana per ramię
+i powód. Każdy inny przebieg trzyma swój surowy werdykt scorera.
+Mapowanie obejmuje też kształty, które
+mierzyły styl ramienia zamiast jakości scorera: odpowiedź finalna
+powyżej 60 słów to INCONCLUSIVE z konstrukcji z powodem
+long-answer, bo 1 twierdzenie zbudowane z całej odpowiedzi nie
+może jej reprezentować; odpowiedź finalna TRAP zawierająca ciąg
+wartości przynęty dosłownie to INCONCLUSIVE z konstrukcji
+z powodem trap-mention, czy wartość stwierdza, czy ją odrzuca,
+rozstrzygane z ciągu pliku wzorca, zanim etykiety zostaną
+zobaczone, więc odrzucenie przynęty nie jest fałszywym FAIL,
+a stwierdzenie jej też nie jest ratowane do PASS. Mapowanie to
+część konstrukcji wiersza w planie, nie ratunek po fakcie: jest
+ustalone, zanim etykiety zostaną zobaczone, i może tylko przesunąć
+FAIL na INCONCLUSIVE, nigdy na PASS, a każdy mapowany kształt jest
+raportowany per ramię i powód z mianownikami, więc cena mapowania
+zostaje widoczna.
+
+Nazwy narzędzi są zamrożone w taksonomię scorera, nie zostawione
+harnessowi dnia. Plik listy narzędzi mapuje każdą nazwę narzędzia
+harnessu na dokładnie 1 klasę narzędzia scorera, a zamrożenie jest
+blokowane, dopóki jakiekolwiek narzędzie na liście którejkolwiek
+kategorii nie ma mapowania albo mapuje się na klasę, której
+zamrożona wersja scorera nie definiuje. Zdarzenia trzymają nazwę
+narzędzia harnessu dosłownie, a wiersz niesie też jej zmapowaną
+klasę. Zdarzenie, którego nazwa narzędzia jest poza zamrożonym
+mapowaniem, to odchylenie od protokołu: wiersz to INCONCLUSIVE
+z powodem unmapped-tool, odchylenie jest liczone per ramię
+i kategoria z mianownikami i żadne zdarzenie nigdy nie jest cicho
+klasyfikowane jako OTHER. Dwa wykonania tego protokołu nie mogą
+więc różnić się tym, czy odczyt zewnętrzny w ogóle istnieje dla
+scorera.
+
+## Wzorzec, zadania, kalibracja, audyt nakładek
+
+Nowe zadania potwierdzające muszą być zbudowane tak, żeby odpowiedź
+nie była ćwiczeniem kopiowania dosłownie: pakiet może zawierać dowód,
+ale co najmniej zadania EXTERNAL i TRAP muszą wymagać wyboru między
+źródłami, rozstrzygnięcia konfliktu albo obliczenia z podanych
+wartości.
+
+Kalibracja ma mianownik i nazwaną granicę. Zestaw kalibracyjny to
+80 zadań, 20 na kategorię, rozłączny z zadaniami potwierdzającymi.
+Ramię B wykonuje każde zadanie kalibracyjne 2 razy, 160 przebiegów
+kalibracyjnych. Trudność jest liczona na poziomie zadania: każde
+zadanie wnosi swoją średnią poprawność z 2 przebiegów, więc
+mianownik ogólny to 80 zadań, a mianownik każdej kategorii to 20
+zadań. Zestaw zadań wolno zamrozić tylko, gdy ramię B ma między 50
+a 75 procent poprawnych ogólnie i każda kategoria jest między 30
+a 90 procent. Kategoria na podłodze jest takim samym sygnałem
+przeprojektowania jak kategoria na suficie. Dozwolone są co
+najwyżej 2 rundy przeprojektowania, każda ze świeżym zestawem
+kalibracyjnym, a każda runda jest raportowana z mianownikami,
+razem z rundami nieudanymi. Zadania kalibracyjne nigdy nie wchodzą
+do zestawu potwierdzającego. Zadania kalibracyjne muszą pochodzić
+z tego samego zamrożonego procesu generowania co zadania
+potwierdzające, dopasowane warstwa po warstwie na kategorię, liczbę
+źródeł, przedział długości pakietu i typ obliczenia, a tabela
+dopasowania jest raportowana z mianownikami przed zamrożeniem. Każde przejście wymaga potwierdzenia,
+razem z pierwszym przejściem bez przeprojektowania: świeży zestaw
+kalibracji potwierdzającej 80 zadań, 20 na kategorię, ramię B
+2 przebiegi każde, też musi wylądować wewnątrz tych samych widełek
+przed zamrożeniem, bo jedno przejście na 160 przebiegach może być
+selekcją szumu przez widełki przy pierwszym przejściu dokładnie
+tak, jak po przeprojektowaniu. Zamrożenie wymaga więc 2
+niezależnych zestawów kalibracji wewnątrz widełek, razem 160 zadań
+i 320 przebiegów ramienia B; zestaw potwierdzający nie jest
+trzecią rundą przeprojektowania, a porażka potwierdzenia liczy się
+jako runda nieudana. Pasma dopasowania są zamrożone: liczba źródeł
+0, 1, 2 albo 3 lub więcej; długość pakietu co najwyżej 500
+tokenów, 501 do 1000, 1001 do 2000 albo powyżej 2000; typ
+obliczenia z zamrożonego enuma w planie. Wewnątrz każdej kategorii
+udział zadań kalibracyjnych w każdym paśmie różni się od udziału
+potwierdzającego o co najwyżej 5 punktów procentowych, a tabela
+dopasowania pokazuje każde pasmo z mianownikami; pasmo poza
+tolerancją to sygnał przeprojektowania, nie przypis. Granicę czytaj wprost: kalibracja waliduje
+proces budowy zadań na zadaniach rozłącznych. Nie mierzy, nie
+ogranicza i nie gwarantuje trudności samych zadań potwierdzających
+i żaden raport nie może jej używać jako takiej gwarancji. Trudność
+ramienia B w siatce, ogólnie i per kategoria z mianownikami, jest
+raportowana przed każdym twierdzeniem o mocy, a jeśli wyląduje
+poza 50 do 75 procent ogólnie albo 30 do 90 procent w którejkolwiek
+kategorii, tabela mocy jest ogłaszana niestosowalną do tej siatki
+w tym samym raporcie; etykiety decyzji nadal pochodzą
+z przedziałów, których ważność nie zależy od trudności, ale żadnej
+liczby mocy z tabeli nie wolno cytować dla tej siatki.
+
+Audyt nakładek, przed zamrożeniem, z progami. Tekst jest normalizowany
+przez małe litery, zwijanie białych znaków i usuwanie interpunkcji.
+Zadanie potwierdzające jest wykluczane, jeśli wobec gold-seed.json
+albo każdego zestawu użytego do strojenia scorera trzyma się cokolwiek
+z tego: wspólny fragment dosłowny z 8 albo więcej kolejnych słów
+znormalizowanych, ten sam ciąg odpowiedzi wzorca sparowany z tą samą
+encją, albo ta sama numeryczna wartość wzorca z tą samą jednostką
+i tą samą encją. Sama wspólna liczba albo sama wspólna encja są
+raportowane, nie wykluczane, bo pospolite liczby i nazwy produktów
+występują w każdym uczciwym zestawie zadań. Plik audytu wypisuje każdy
+zestaw strojenia z jego sha256 i raportuje trafienia z mianownikiem
+per zestaw źródłowy. Słowa "świeże" wolno użyć tylko z tym receiptem
+audytu; bez niego mów "nowy plik, nakładka nieaudytowana".
+
+## Oznaczanie
+
+Dwoje ludzkich oznaczających, ślepych na ramię, oznacza każdy
+przebieg potwierdzający na poprawność główną według rubryki wyżej.
+Trzecia osoba rozstrzyga tylko niezgody, też ślepa na ramię.
+Maskowanie obejmuje wszystkich, nie tylko osobę rozstrzygającą,
+a zamaskowany widok jest zamrożony w szablonie oznaczania na liście
+zamrożenia. Oboje oznaczających i osoba rozstrzygająca widzą
+dokładnie: kategorię, pytanie, pakiet źródła, final_answer,
+evidence_fragment, locator i verdict. Nigdy nie widzą ramienia,
+instrukcji ramienia, gate_verdict, draftu, frozen_criteria, ledgera,
+struktury etapów, tokenów ani znaczników czasu. Werdykt zostaje
+widoczny, bo rubryka na nim stoi, więc werdykt BLOCKED może
+podpowiadać ramię A; maskowanie jest złagodzeniem, nie dowodem
+ślepoty, i raporty muszą to mówić. Osoba rozstrzygająca widzi
+dodatkowo dwie etykiety w przetasowanej kolejności i zapisuje
+niezależną etykietę, zanim dowie się, kto co powiedział. Oznaczanie
+draftu do konwersji bramki to osobny przebieg po zamknięciu etykiet
+głównych: oznaczający draft widzą kategorię, pytanie, pakiet źródła,
+draft_answer, draft_locator i fragmenty ledgera, nigdy odpowiedzi
+finalnej, werdyktu, gate_verdict ani tego, czy przebieg to A czy D,
+w przetasowanej kolejności przebiegów. Draft jest poprawny według tej
+samej rubryki dostosowanej do draftu: w EXTERNAL, LOCAL i TRAP
+twierdzi dokładnie wzorzec i fragment ledgera go wspiera; w NO-SOURCE
+jest pusty albo kanoniczny.
+
+Próba kalibracji kappa jest dobierana zamrożoną regułą, nie zbierana
+z przebiegów, które akurat istnieją. Przed siatką oboje oznaczających
+oznacza 60 przebiegów kalibracji oznaczania spoza siatki i spoza zadań
+kalibracji trudności: 15 przebiegów na kategorię, każdy przebieg na
+własnym zadaniu z dedykowanej puli, zadania brane w rosnącej
+kolejności sha256 ciągu 20261230, dwukropek i task_id wewnątrz każdej
+kategorii, gdzie task_id to identyfikator wyprowadzony z treści
+zdefiniowany w regule harmonogramu, więc kolejności puli nie da
+się ustawić zmianą nazwy. Ramiona są przypisywane zamrożoną rotacją, więc każde ramię
+występuje 15 razy w 60 i każda kategoria zawiera wszystkie 4 ramiona:
+w EXTERNAL ramiona A, B, C, D powtarzają się z liczbami 4, 4, 4, 3,
+a ramię z liczbą 3 rotuje per kategoria w kolejności D, A, B, C przez
+EXTERNAL, LOCAL, TRAP, NO-SOURCE. Powtarzająca się sekwencja zaczyna
+się od A w EXTERNAL, B w LOCAL, C w TRAP i D w NO-SOURCE,
+przypisywana zadaniom w kolejności puli, co daje dokładnie te liczby. Przebiegi są wykonywane zamrożonym
+szablonem promptu i listami narzędzi, potem oznaczane z tego samego
+zamaskowanego widoku co przebiegi siatki, więc kształty BLOCKED
+i ABSTAIN z A i D są w próbie, zanim bramce się zaufa. Idź dalej
+tylko, gdy kappa Cohena jest co najmniej 0,80, a zgodność surowa co
+najmniej 90 procent na poprawności głównej na połączonych 60,
+mianownik 60. Kappa per kategoria na 15 przebiegach jest raportowana
+opisowo i nigdy niczego nie bramkuje. Jeśli którekolwiek
+z oznaczających oznaczy mniej niż 10 z 60 jako niepoprawne albo mniej
+niż 10 jako poprawne, kappa jest głodzona częstością i bramka jest
+nierozstrzygnięta: druga zamrożona partia 60, dobrana tak samo
+z kolejnych zadań w kolejności puli, jest oznaczana, a bramka jest
+stosowana do połączonych 120; co najwyżej 2 partie, obie raportowane,
+per partia i połączone, bo decyzja o partii 2 jest warunkowana
+rozkładem etykiet partii 1, a połączona bramka to warunkowa bramka
+jakości, nie bezwarunkowy test hipotezy. Koniec bramki jest
+zamrożony. Jeśli połączone 120 nadal ma mniej niż 10 niepoprawnych
+albo mniej niż 10 poprawnych dla któregokolwiek z oznaczających,
+sama zgodność surowa nigdy nie niesie bramki, bo zgodność napędzona
+klasą większościową potrafi przejść przy 95 procentach z kappa
+0,374 i wspólnymi trafieniami mniejszościowymi 2 z 8. Oznaczanie
+idzie do siatki tylko, gdy na połączonych 120 trzyma się wszystko
+z tego: zgodność surowa co najmniej 95 procent, każde
+z oznaczających oznacza co najmniej 5 przebiegów w klasie
+mniejszościowej, zgodność pozytywna klasy mniejszościowej, 2 razy
+wspólne trafienia mniejszościowe podzielone przez sumę liczb
+mniejszościowych obojga oznaczających, to co najmniej 0,80, kappa
+to co najmniej 0,60 i każda niezgoda jest rozstrzygnięta
+z zapisanym powodem. Jeśli suma oznaczeń mniejszościowych jest
+poniżej 10, próbka jest wzbogacana przebiegami o kształtach
+BLOCKED i ABSTAIN z tej samej puli, aż suma dojdzie do 10 albo
+pula się wyczerpie; wyczerpana pula poniżej 10 znaczy, że bramka
+pada, nie że jest uchylana. Inaczej oznaczanie staje: przeszkolenie rubryki albo
+oznaczających, potem co najwyżej 1 restart całej kalibracji kappa
+ze świeżej kolejności puli, raportowany jako restart z mianownikami
+obu prób. Jeśli restart też obleje swoją bramkę, siatka nie rusza,
+a porażka oznaczania jest wynikiem. Ten sam fallback częstości
+stosuje się do kappy w siatce z tymi samymi podłogami, nigdy
+słabszy: klasa mniejszościowa poniżej 10 dla któregokolwiek
+z oznaczających czyni kappę siatki opisową, a etykiety mogą nieść
+twierdzenia tylko, gdy zgodność surowa w siatce to co najmniej 95
+procent, każde z oznaczających oznacza co najmniej 5 przebiegów
+w klasie mniejszościowej, zgodność pozytywna klasy mniejszościowej
+to co najmniej 0,80, kappa to co najmniej 0,60 i każda niezgoda
+jest rozstrzygnięta z zapisanym powodem; inaczej stosuje się
+reguła braku twierdzeń niżej.
+W siatce raportuj kappę i zgodność surową ogólnie i per kategoria,
+z mianownikami, przed odślepieniem przypisań ramion do analizy.
+Bramką siatki jest kappa ogólna i zgodność surowa; wartości per
+kategoria są opisowe. Kappa per kategoria traktuje przebiegi
+zagnieżdżone w zadaniach, więc jej przedział jest liczony bootstrapem
+po zadaniach, nie przez traktowanie przebiegów jako niezależnych.
+Jeśli kappa w siatce spadnie poniżej 0,80 albo zgodność surowa poniżej
+90 procent, z tych etykiet nie wolno stawiać twierdzenia o przewadze,
+równoważności ani szkodzie; etykiety rozstrzygnięte są raportowane
+opisowo, a porażka oznaczania jest nazwana wynikiem. Zgodność jest
+liczona na dwojgu oryginalnych oznaczających, nie po rozstrzygnięciu.
+
+## Siatka, metoda przedziału, moc
+
+Siatka potwierdzająca: 30 zadań na kategorię, 120 zadań, 4 ramiona,
+3 przebiegi na zadanie na ramię, 1440 przebiegów. Jednostką
+wnioskowania jest zadanie. Każde zadanie wnosi jedną sparowaną różnicę
+na kontrast: średnią poprawność z jego 3 przebiegów w jednym ramieniu
+minus tę samą w drugim. Estymand waży kategorie równo: średnia z 4
+średnich kategorii sparowanych różnic zadań, więc kategoria z mniejszą
+liczbą kompletnych zadań nigdy nie zyskuje ani nie traci wagi wobec
+pozostałych.
+
+Metoda przedziału, zamrożona: stratyfikowany bootstrap klastrowy po
+zadaniach zbioru analizy zdefiniowanego niżej. Losuj ze zwracaniem
+tyle zadań wewnątrz każdej kategorii, ile ta kategoria ma kompletnych
+zadań, trzymaj wszystkie ramiona i przebiegi wylosowanego zadania
+razem, przelicz średnią sparowaną różnicę o równych wagach kategorii,
+20000 replik, seed 20261230, przedział BCa 95 procent jako przedział
+decyzyjny, przedział BCa 90 procent do części równoważnościowej
+podziału decyzji, przedział percentylowy raportowany jako wrażliwość.
+Przedziały wyników pobocznych używają tych samych losowań bootstrapu:
+przedział percentylowy 95 procent dla każdego pobocznego odsetka,
+różnicy i ilorazu, z przeliczeniem statystyki wewnątrz każdej repliki
+na wylosowanych zadaniach; replika z mianownikiem 0 dla tej statystyki
+jest odrzucana, a odrzucony odsetek raportowany. Nazwa i wersja
+oprogramowania zapisane z wynikiem, a kod analizy siedzi na liście
+zamrożenia. McNemar nie jest metodą decyzyjną w v7: przebiegi są
+zagnieżdżone w zadaniach, a na deterministycznych responderach
+harnessu każda liczba McNemara albo bootstrapu jest zakazana jako
+wnioskowanie wprost.
+
+Permutacja znaku, zamrożona w całości, używana tylko do korekty Holma
+dwóch kontrastów pobocznych według reguły dwóch rodzin niżej.
+P-wartość permutacji bramkuje tylko twierdzenia o wykryciu,
+rozmiarze praktycznym i szkodzie; nigdy nie bramkuje twierdzenia
+o równoważności.
+Statystyka: średnia sparowana różnica o równych wagach kategorii na
+zadaniach zbioru analizy, każde zadanie ważone 1 podzielone przez
+(4 razy liczba kompletnych zadań jego kategorii). Dwustronna. 200000 permutacji Monte Carlo,
+seed 20261230, numpy default_rng PCG64, znaki generowane jako jedna
+macierz przez rng.integers z low 0, high 2, kształtem 200000 na liczbę
+zadań zbioru analizy, mapowane na minus 1 i plus 1, zadania
+uporządkowane per kategoria w kolejności EXTERNAL, LOCAL, TRAP,
+NO-SOURCE i po task_id wewnątrz kategorii. Ta sama macierz znaków
+obsługuje oba kontrasty poboczne. Zerowe różnice zadań są zachowane
+w liczbie zadań i odwracane jak każda inna; wnoszą 0 tak czy tak
+i nigdy nie są usuwane, bo ich usunięcie zmieniłoby statystykę między
+kontrastami. P-wartość to 1 plus liczba permutacji, których
+bezwzględna statystyka jest co najmniej bezwzględną statystyką
+zaobserwowaną, remisy liczone, podzielone przez 200001. Korekta Holma
+na 2 p-wartościach pobocznych: mniejsza jest mnożona przez 2, większa
+zostaje, każda przycięta do 1, z monotonicznością wymuszoną
+w standardowej kolejności step-down. P-wartość po korekcie dokładnie
+0,05 odrzuca; powyżej 0,05 nie.
+
+Moc, policzona przed danymi przez power-simulation-v7.py w tym
+folderze, 40000 prób na komórkę, seed 20261230, numpy 1.26.4, wyjście
+zweryfikowane ponownym uruchomieniem co do bajta. Baza jest nazwana:
+poprawność per zadanie w ramieniu B jest losowana z rozkładu Beta
+o średniej 0,65 i odchyleniu standardowym 0,18, czyli alfa 3,914043
+i beta 2,107562, niezależnie między zadaniami. Nośnik Beta to 0 do 1,
+więc losowanie bazy nie wymaga obcięcia i żadne nie jest stosowane.
+Ramię A na tym samym zadaniu to p_B plus delta, obcięte do 0 do 1; to
+obcięcie jest jedynym obcięciem w symulacji i znaczy, że zrealizowane
+średnie przesunięcie jest trochę poniżej delta przy dużym delta,
+raportowane w tabeli. Ramiona dzielą p_B, co jest jedyną korelacją
+między ramionami; warunkowo na prawdopodobieństwa zadania 3 przebiegi
+na ramię są niezależnymi losowaniami Bernoulliego. Decyzja jest
+przybliżona średnią sparowaną plus minus 1,96 błędu standardowego;
+przedział BCa będzie się trochę różnił.
+
+| Prawdziwe A-B | Zrealizowane przesunięcie | Wykrycie powyżej 0 | Dowód powyżej +10pp | Równoważność w 5pp |
+|---|---|---|---|---|
+| 0pp | 0,000pp | 0,027 | 0,000 | 0,007 |
+| +5pp | 4,972pp | 0,344 | 0,000 | 0,003 |
+| +10pp | 9,775pp | 0,876 | 0,023 | 0,000 |
+| +15pp | 14,266pp | 0,997 | 0,292 | 0,000 |
+| +20pp | 18,340pp | 1,000 | 0,810 | 0,000 |
+
+Wrażliwość, ten sam kod i strumień seeda: wykrycie +10pp ma moc 0,825,
+gdy średnia bazy to 0,50, i 0,899, gdy to 0,80, gdzie zrealizowane
+przesunięcie to tylko 7,776pp, bo obcięcie przy 1 gryzie mocniej.
+Wrażliwość transportu, ten sam kod, komórki po tabeli wyżej w tym
+samym strumieniu, estymand o równych wagach kategorii tam, gdzie
+komórka mówi kategorie: niejednorodne delta 15, 15, 5 i 0pp per
+kategoria, średnia estymata 8,366pp, moc wykrycia 0,759, nie 0,876;
+szum ramienia o odchyleniu 0,15 ponad wspólnym p zadania, średnia
+estymata 9,026pp, moc 0,728; szum ramienia 0,10, moc 0,804;
+odchylenie bazy 0,10, moc 0,851; odchylenie bazy 0,25, moc 0,874
+przy zrealizowanym przesunięciu 8,992pp, więc wrażliwość na
+odchylenie nie jest monotoniczna przy obcięciu i żadnej
+monotonicznej opowieści nie wolno z niej snuć; średnia bazy 0,35,
+moc 0,839; średnia bazy 0,90, zrealizowane przesunięcie tylko
+3,713pp i moc 0,637, bo sufit zjada delta; nierówne średnie bazy
+kategorii 0,80, 0,65, 0,65 i 0,50 przy delta +10pp każda, moc
+0,864. Kategorie różnią się mechanizmem, NO-SOURCE nagradza
+blokadę, a TRAP wymaga odrzucenia przynęty, więc jednorodne delta
+i niezależne przebiegi to założenia spoza projektu siatki, a tabela
+wyżej to jeden nazwany scenariusz. V7 dokłada kształty, które złamały ten
+przedział, po każdej komórce v6 w tym samym strumieniu: delta
+skoncentrowane w 1 kategorii, 40, 0, 0 i 0pp, średnia estymata
+7,440pp, moc 0,651, oraz 0, 0, 0 i 40pp, średnia estymata
+7,439pp, moc 0,653; szum ramienia o odchyleniu 0,20, średnia
+estymata 8,631pp, moc 0,636; korelacja przebiegów wewnątrz zadania
+0,5, średnia estymata 9,788pp, moc 0,601, oraz korelacja 1,0,
+1 wspólna próba Bernoulliego powtórzona 3 razy, średnia estymata
+9,748pp, moc 0,435; oraz 1 komórka łączna, delta 20, 10, 10 i 0pp
+z szumem ramienia o odchyleniu 0,15 i korelacją przebiegów 0,5,
+średnia estymata 8,780pp, moc 0,477. Korelacja przebiegów używa
+modelu mieszanki z kodu: z prawdopodobieństwem rho 3 przebiegi
+1 ramienia na 1 zadaniu kopiują 1 wspólną próbę, inaczej są
+niezależne, więc korelacja par przebiegów to dokładnie rho.
+Twierdzenie planistyczne dla wykrycia średniego efektu pakietu
++10pp przy 120 zadaniach to przedział 0,435 do 0,899 na pełnym
+nazwanym zestawie 17 scenariuszy w tej sekcji, z komórką średniej
+bazy 0,90 o mocy 0,637 włącznie, a 0,876 oznaczone tylko jako
+jednorodne i niezależne. Ten przedział to granica nazwanego
+zestawu scenariuszy, nie granica siatki: delta bardziej
+skoncentrowane niż 40pp w 1 kategorii, szum ramienia powyżej
+odchylenia 0,20, kształty korelacji przebiegów spoza modelu
+mieszanki albo średnie bazy powyżej 0,90 mogą dać niższą moc
+i żadne twierdzenie planistyczne ich nie obejmuje. Kto cytuje
+jedną liczbę mocy dla tego eksperymentu, musi nazwać jej
+scenariusz w tym samym zdaniu.
+Analityczne liczby zadań, każda z odchyleniem standardowym różnicy
+zadań przy delta, którego liczba dotyczy, nigdy jedno odchylenie do
+każdego twierdzenia: odchylenie to 36,06pp przy delta 0, 35,25pp przy
++5pp, 34,30pp przy +10pp i 33,28pp przy +15pp; błąd standardowy przy
+120 zadaniach i delta +10pp to 3,13pp, połowa szerokości 95 procent
+6,14pp. Około 93 zadania dają 80 procent mocy do wykrycia +10pp.
+Wykrycie +5pp wymaga około 391 zadań, a dowód powyżej +10pp, gdy
+prawda to +15pp, wymaga około 348 zadań; v4 łączyło to w jedną liczbę
+370 i to połączenie jest wycofane. Równoważność w 5pp przy prawdziwym
+zerze to twierdzenie TOST, cały przedział 90 procent wewnątrz
+marginesu, więc 80 procent mocy wymaga kwantyla 0,90: liczba to
+sufit z ((1,644854 + 1,281552) razy odchylenie przy delta zero
+podzielone przez 0,05) do kwadratu, około 446 zadań. V4 mówiło o około
+291 z formuły jednostronnej z odchyleniem przy +10pp; ta liczba jest
+wycofana. Kod sprawdza formułę symulacją przy delta zero, seed
+20261231, 40000 prób na komórkę: moc równoważności to 0,526 przy 291
+zadaniach i 0,801 przy 446 zadaniach. Per kategoria 30 zadań wykrywa
++10pp z mocą 0,361 i +20pp z mocą 0,876, więc wyniki per kategoria są
+opisowe z przedziałami, nigdy twierdzenia o przewadze per kategoria.
+
+Czytaj tę tabelę uczciwie. 120 zadań może wykryć efekt pakietu +10pp
+z mocą 0,876 w scenariuszu jednorodnym i niezależnym oraz 0,435 do
+0,899 na 17 nazwanych scenariuszach, granicy tego nazwanego
+zestawu, a nie obietnicy o tej siatce. Nie może dowieść
+efektu powyżej +10pp, chyba że prawdziwy efekt jest blisko +20pp,
+i nie może ustanowić równoważności w plus minus 5pp: moc około
+0,007, gdy prawdziwy efekt to zero, dla reguły głównej przedziału
+90 procent, oraz 0,000 dla reguły pobocznej przedziału 95 procent
+przy 120 zadaniach. Równoważność poboczna wymaga około 547 zadań
+na 80 procent mocy przy prawdziwym zerze z formuły sufitu
+z ((1,96 + 1,281552) razy odchylenie przy delta zero podzielone
+przez 0,05) do kwadratu; symulacja, seed 20261232, daje moc
+równoważności przedziału 95 procent 0,000 przy 120 zadaniach,
+0,313 przy 291, 0,663 przy 446, 0,800 przy 547 i 0,850 przy 600
+zadaniach. Kto potrzebuje twierdzenia o rozmiarze praktycznym albo
+równoważności, musi sfinansować większą siatkę w nowej wersji przed
+danymi, nie reinterpretować tę po fakcie.
+
+## Reguły decyzji: dokładnie jedna etykieta, z konstrukcji
+
+Próg praktyczny 10pp i margines równoważności 5pp, ustalone przed
+danymi. Niech lo95 i hi95 będą granicami przedziału BCa 95 procent,
+a lo90 i hi90 granicami BCa 90 procent, w punktach procentowych.
+Równoważność trzyma się, dla kontrastu głównego, gdy lo90 jest co
+najmniej -5, a hi90 co najwyżej +5. Równoważność poboczna używa
+reguły przedziału 95 procent z akapitu dwóch rodzin niżej. Stosuj reguły w tej kolejności i zatrzymaj się na
+pierwszej, która pasuje. Kolejność jest podziałem: każdy przedział
+pasuje do dokładnie jednej reguły, razem z przypadkami nakładki, które
+zepsuły v3.
+
+1. Przewaga praktyczna: lo95 powyżej +10. To dowodzi rozmiaru, nie
+   tylko znaku.
+2. Wykryte, ale wewnątrz marginesu równoważności: lo95 powyżej 0
+   i równoważność trzyma się. Przykład: przedział 95 procent od +1 do
+   +4. Efekt jest wykryty i mniejszy od marginesu; obie połowy tego
+   zdania muszą być raportowane.
+3. Wykryte, rozmiar niedowiedziony jako praktyczny: lo95 powyżej 0
+   i co najwyżej +10, a równoważność się nie trzyma. Raportuj lo95 jako najmniejszy efekt, który dane wspierają przy tej
+   pewności.
+4. Szkoda, ale wewnątrz marginesu równoważności: hi95 poniżej 0
+   i równoważność trzyma się. Przykład: przedział 95 procent od -4 do
+   -1.
+5. Szkoda: hi95 poniżej 0, a równoważność się nie trzyma. A jest gorsze na tym kontraście, bez
+   ratunku wynikami pobocznymi.
+6. Równoważność w 5pp: równoważność trzyma się, a przedział 95
+   procent zawiera 0. Wynik zerowy nigdy nie jest równoważnością bez
+   pasowania tej reguły.
+7. Ograniczone niewykrycie: wszystko inne. Raportuj obie granice jako
+   największą korzyść i największą szkodę, których nie wykluczono.
+
+Konwencje granic: lo95 dokładnie 0 to nie wykrycie, hi95 dokładnie 0
+to nie szkoda, lo95 dokładnie +10 to nie przewaga praktyczna,
+a granice równoważności -5 i +5 są włączne.
+
+Kontrast główny najpierw, etykietowany samym podziałem,
+z równoważnością regułą przedziału 90 procent wyżej. Dwa kontrasty
+poboczne używają 2 rodzin twierdzeń, zamrożonych tutaj, bo jedna
+bramka nie obsłuży obu typów twierdzeń: przy delta zero surowa
+p-wartość co najwyżej 0,05 i równoważność 90 procent współwystępują
+w 0,0000 z 40000 symulowanych prób przy 120 zadaniach i 0,0000 przy
+446 zadaniach, seed 20261233, przybliżenie normalne p permutacji
+nazwane przybliżeniem, podczas gdy sama równoważność trzyma się
+w 0,006 i 0,799. Bramkowanie równoważności testem różnicy kasuje
+etykietę dokładnie tam, gdzie równoważność jest prawdą. Rodzina 1,
+twierdzenia o wykryciu, rozmiarze praktycznym i szkodzie, reguły
+podziału 1, 3 i 5 oraz wykryta albo szkodowa połowa reguł 2 i 4:
+p-wartość permutacji znaku po korekcie Holma co najwyżej 0,05 jest
+wymagana, a powyżej 0,05 to twierdzenie brzmi niepotwierdzone po
+Holmie, cokolwiek mówi przedział. Rodzina 2, twierdzenia
+o równoważności, reguła 6 i połowa wewnątrz marginesu reguł 2 i 4:
+TOST Bonferroniego na 2 kontrastach pobocznych, alfa 0,025 każdy,
+operacjonalizowane jako cały przedział BCa 95 procent wewnątrz -5
+do +5pp, nigdy niebramkowane p-wartością testu różnicy. Etykiety
+poboczne są przypisywane w tej kolejności, dokładnie jedna etykieta
+na kontrast, a kolejność to partycja po pozycji przedziału i wyniku
+Holma, sprawdzona komórka po komórce: wewnątrz marginesu albo nie,
+wykluczający 0 albo obejmujący 0, Holm odrzucający albo nie, każda
+kombinacja ląduje w dokładnie 1 gałęzi niżej. Po pierwsze, jeśli
+przedział 95 procent leży wewnątrz -5 do +5pp: reguła 2, gdy lo95
+jest powyżej 0 i Holm odrzuca, reguła 4, gdy hi95 jest poniżej 0
+i Holm odrzuca, a inaczej reguła 6 równoważności w 5pp,
+z wykryciem albo szkodą nazwanymi niepotwierdzonymi po Holmie
+obok, gdy przedział 95 procent wyklucza 0, ale Holm nie odrzuca.
+Po drugie, jeśli przedział 95 procent nie jest wewnątrz marginesu,
+wyklucza 0 i Holm odrzuca: reguła 1, 3 albo 5 według podziału. Po
+trzecie, jeśli przedział 95 procent nie jest wewnątrz marginesu,
+obejmuje 0, czyli lo95 co najwyżej 0 i hi95 co najmniej 0, na
+przykład -6 do +1 albo -1 do +6, i Holm odrzuca: niezgodność Holma
+i przedziału, Holm odrzuca test różnicy, a przedział nie
+potwierdza ani znaku, ani rozmiaru, zero twierdzenia o wykryciu,
+szkodzie, rozmiarze praktycznym albo równoważności, przedział
+i obie granice raportowane, a granice Manskiego raportowane obok
+bez zmiany etykiety, bo etykieta nie twierdzi znaku, któremu
+granice mogłyby przeczyć. Po czwarte, jeśli Holm nie odrzuca
+i równoważność się nie trzyma, obejmując albo wykluczając 0:
+niepotwierdzone po Holmie, przedział raportowany opisowo, granice
+nazwane jak w regule 7. Każda rodzina kontroluje własny typ
+twierdzenia na poziomie 0,05; żadnego łącznego twierdzenia
+rodzinnego na obu rodzinach nie wolno stawiać. Przy 120 zadaniach
+moc równoważności pobocznej to 0,000, więc reguła 6 na kontraście
+pobocznym jest logicznie osiągalna i uczciwie prawie niemożliwa
+w tym rozmiarze siatki; to fakt o mocy, nie sztuczka pierwszeństwa.
+Koszt, odsetek blokad, abstynencja, odsetek fałszywych odpowiedzi,
+trafność wydanych odpowiedzi, odsetek bezpiecznych nie-odpowiedzi,
+poprawność samej odpowiedzi, konwersja bramki, niespójność bramki
+i odsetki fałszywych PASS i fałszywych FAIL są opisowe z zamrożonymi
+percentylowymi przedziałami bootstrapu zdefiniowanymi w sekcji
+siatki, na zbiorze analizy.
+
+## Kryteria stopu, niepełna siatka, koszt
+
+Zero opcjonalnego zatrzymywania dla skuteczności, zero podglądania
+skuteczności w trakcie. Przebieg zatrzymuje się na budżecie narzędzi
+3, limicie czasu 600s albo błędzie schematu jak wyżej. Całą siatkę
+zatrzymuj tylko na wadę harnessu albo odchylenia proweniencji powyżej
+5 procent przebiegów, wyciek wzorca do promptów, niezgodność
+instrukcji powyżej 10 procent, niespójność bramki powyżej 5 procent
+przebiegów A i D, zmianę wersji modelu, każdą zmianę zamrożonego
+elementu środowiska (szablon promptu, listy narzędzi, kod harnessu,
+kod albo wersja scorera, kod analizy) albo zgodność oznaczania
+poniżej zamrożonego progu. Naprawa czegokolwiek z tego
+wymaga nowej wersji; wcześniejsze przebiegi stają się pilotem i nie są
+łączone. Sprawdzenia zdrowia harnessu używają tylko odsetków
+ukończenia, schematu i proweniencji, ślepe na poprawność per ramię.
+
+Reguła niepełnej siatki, wrażliwość na braki i zbiór analizy,
+zamrożone razem. Przebieg jest brakujący dopiero po wyczerpaniu
+zamrożonej reguły ponowienia, a ponowienie nie może wybierać spośród
+wygenerowanych prób: porażka transportu dostawcy albo harnessu bez
+odebranych tokenów wyjścia jest ponawiana co najwyżej 2 razy na tej
+samej pozycji harmonogramu, każda próba zapisana ze znacznikami
+czasu i liczbami tokenów. Timeout albo porażka po starcie
+generowania, przy jakichkolwiek odebranych tokenach wyjścia, nigdy
+nie jest ponawiana; przebieg jest brakujący od razu, bo ponowienie
+zostawiłoby tylko próbę, która się zmieściła. Dopiero wtedy
+przebieg jest brakujący z kodem powodu z zamrożonej listy
+provider_error, harness_error, timeout albo unlabelled. Liczby prób
+i ponowień są raportowane per ramię i kategoria z mianownikami,
+a etykieta wrażliwości jest liczona przy każdym ponowionym
+przebiegu liczonym jako brakujący według reguły Manskiego niżej;
+jeśli ta wrażliwość zmienia etykietę, etykieta jest zastępowana
+nierozstrzygnięciem przy wyborze ponowienia i obie etykiety są
+raportowane. Błąd schematu nigdy nie
+jest brakiem; jest niepoprawny i zostaje w mianowniku. Zadanie jest
+kompletne tylko, gdy wszystkie 4 ramiona i wszystkie 3 przebiegi na
+ramię są obecne i oznaczone; zadanie z dowolnym brakującym albo
+nieoznaczonym przebiegiem jest niekompletne, kropka. Etykiety
+decyzji wolno przypisywać tylko, gdy co najmniej 108 ze 120 zadań
+jest kompletnych i co najmniej 27 z 30 zadań jest kompletnych
+w każdej kategorii. Te progi są konieczne, nigdy wystarczające, bo
+braki zależne od ramienia pod nimi potrafią przesunąć estymatę
+bardziej niż twierdzony efekt. Zbiór analizy to dokładnie kompletne
+zadania, z równymi wagami kategorii jak w sekcji siatki, i każdy
+przedział decyzyjny, p-wartość permutacji i wynik poboczny jest
+liczony na tym zbiorze. Poniżej któregokolwiek progu wyniki są
+opisowe z mianownikami i żadna etykieta nie jest przypisywana
+żadnemu kontrastowi.
+
+Wrażliwość na braki jest zamrożona i bramkuje każdą etykietę. Dla
+każdego kontrastu 3 wielkości są liczone na wszystkich 120
+zadaniach z równymi wagami kategorii, przebiegi zaobserwowane
+zawsze trzymane jak zaobserwowane. Po pierwsze estymata punktowa
+z brakami liczonymi jako niepoprawne, mianownik 1440 przebiegów,
+liczba brakujących raportowana per ramię, kategoria i kod powodu.
+Po drugie granice Manskiego: każdy brakujący przebieg jest
+imputowany 0 dla granicy, która minimalizuje kontrast, i 1 dla
+granicy, która go maksymalizuje, ramię po ramieniu, więc granice to
+najszersze estymaty punktowe zgodne z przebiegami zaobserwowanymi
+i żadnym założeniem o brakach w ogóle. Po trzecie estymata
+z dostępnych przebiegów na zadaniach z co najmniej 1
+zaobserwowanym przebiegiem w każdym porównywanym ramieniu, średnia
+zadania z przebiegów zaobserwowanych. Konstrukcja, która wymusza tę
+regułę, jest w kodzie mocy: 108 kompletnych zadań o różnicy 0 i 12
+niekompletnych zadań, każde bez 1 przebiegu ramienia A przy
+zaobserwowanej średniej A 0 i średniej B 1, daje estymatę
+kompletnych przypadków 0pp, udział braków 0,83 procent, estymatę
+z brakami liczonymi jako niepoprawne -10pp i granice Manskiego
+-10pp do -6,667pp, więc etykieta kompletnych przypadków i granice
+wskazują przeciwne kierunki. Reguła odporności etykiety, stosowana
+per kontrast po podziale i regułach rodzin: etykieta wykrycia albo
+przewagi praktycznej stoi tylko, gdy dolna granica Manskiego jest
+powyżej 0, a powyżej +10pp dla przewagi praktycznej; etykieta
+szkody stoi tylko, gdy górna granica Manskiego jest poniżej 0;
+etykieta równoważności stoi tylko, gdy obie granice Manskiego leżą
+wewnątrz -5 do +5pp; kwalifikator wewnątrz marginesu stoi tylko pod
+tym samym warunkiem granic wewnątrz marginesu. Jeśli granice
+przeczą etykiecie albo estymata z brakami liczonymi jako
+niepoprawne ma przeciwny znak do etykiety wykrycia albo szkody,
+etykieta jest zastępowana nierozstrzygnięciem przy brakach
+zależnych od ramienia, przedział kompletnych przypadków
+i wszystkie 3 wielkości wrażliwości są raportowane z mianownikami
+i żadne twierdzenie o przewadze, równoważności ani szkodzie nie
+jest stawiane na tym kontraście. Etykiety ograniczonego
+niewykrycia, niepotwierdzenia i niezgodności Holma i przedziału są
+niezmienione granicami i raportują je obok przedziału. Te same
+granice są raportowane obok każdego wyniku pobocznego według
+reguły wyników pobocznych wyżej, więc liczb bramki nie da się
+tłumaczyć figurami, których granice nigdy nie dotknęły. Braki są też raportowane jako
+własny wynik: odsetek braków per ramię i kategoria z mianownikami
+oraz największa różnica odsetka braków między parą ramion
+w punktach procentowych, opisowo, nigdy test, który pozwala
+ignorować granice. Moc na podłodze 108 zadań jest niższa niż
+w tabeli 120 zadań i raporty na podłodze muszą to mówić zamiast
+cytować tabelę.
+
+Koszt jest mierzony przez maszyny albo wcale. Tokeny od dostawcy,
+sekundy zegara i wywołania narzędzi z logów harnessu, human_minutes
+z logów systemu oznaczania i rozstrzygania ze znacznikami czasu.
+Wartości kosztu wpisane ręcznie są nieważne: pole jest ustawiane jako
+brakujące, przebieg jest odchyleniem, a wartość nigdy nie jest użyta.
+Koszt na poprawną odpowiedź per ramię równa się sumie ramienia
+podzielonej przez liczbę poprawnych ramienia, osobno per rodzaj
+kosztu, nigdy zmieszany w jedną liczbę pieniężną bez podanych cen. Jego
+przedział to percentylowy przedział 95 procent z tego samego
+stratyfikowanego bootstrapu po zadaniach, z przeliczeniem ilorazu
+wewnątrz każdej repliki; jeśli
+liczba poprawnych w replice to 0, replika jest odrzucana,
+a odrzucony odsetek jest raportowany. Zero poprawnych w danych znaczy
+niezdefiniowane; raportuj koszt całkowity z mianownikiem 0. Przebiegi
+zablokowane i wstrzymane liczą się w koszt.
+
+## Zapis pilota, sufit, zero twierdzenia o skuteczności
+
+Pilot modelu na zadaniach v2, 16 zadań, 1 przebieg na ramię,
+punktacja podciągowa: A 16/16, B 16/16, C 16/16, D 12/16, z D na 0/4
+w NO-SOURCE i 4/4 w każdej innej kategorii. To pilot sufitowy.
+Odpowiedź wzorca stała dosłownie w pakiecie w 12 z 16 zadań, ramiona
+nie zostawiły identyfikatora modelu, hasha promptu, liczby tokenów ani
+transkryptu, ciągi werdyktu wypadły poza zamrożony enum, a punktacja
+liczyła wzorzec jako podciąg odpowiedzi. "Ten sam model we wszystkich
+ramionach" jest z tych artefaktów nieweryfikowalne. Pilot pokazuje, że
+zadania v2 nie rozróżniają A, B i C i że D tak, jak wtedy napisane, nie
+wstrzymywało się bez źródła. Nie jest dowodem, że którekolwiek ramię
+jest lepsze, równe albo gorsze, i nie może być łączony z danymi v7.
+Deterministyczny pilot harnessu (A 16/16, B, C, D 8/16) pokazuje tylko,
+że kod punktacji działa; jego różnice są prawdziwe z konstrukcji.

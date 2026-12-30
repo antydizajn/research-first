@@ -1,0 +1,122 @@
+[
+  {
+    "id": "G01",
+    "claim": "Python 3.13.1 is the release",
+    "fragment": "Python 3.13.1"
+  },
+  {
+    "id": "G02",
+    "claim": "The limit is 42 requests",
+    "fragment": "limit is 42 requests per minute"
+  },
+  {
+    "id": "G03",
+    "claim": "Warsaw is the capital of Poland",
+    "fragment": "Warsaw, capital of Poland"
+  },
+  {
+    "id": "G04",
+    "claim": "The trial enrolled 240 patients",
+    "fragment": "240 patients were enrolled in the trial"
+  },
+  {
+    "id": "G05",
+    "claim": "Revenue grew 12 percent",
+    "fragment": "revenue grew 12 percent year on year"
+  },
+  {
+    "id": "G06",
+    "claim": "The gate blocks publication on FAIL",
+    "fragment": "on FAIL the gate blocks publication"
+  },
+  {
+    "id": "G07",
+    "claim": "Langfuse is open source",
+    "fragment": "Langfuse is open source and self-hostable"
+  },
+  {
+    "id": "G08",
+    "claim": "The sample had 7 offers",
+    "fragment": "7 offers were classified in the sample"
+  },
+  {
+    "id": "G09",
+    "claim": "Cost was not measured",
+    "fragment": "cost was not measured in this pilot"
+  },
+  {
+    "id": "G10",
+    "claim": "The scorer requires sha256",
+    "fragment": "sha256 is required and verified"
+  },
+  {
+    "id": "G11",
+    "claim": "Persona labels did not improve accuracy",
+    "fragment": "persona labels did not improve accuracy in six models"
+  },
+  {
+    "id": "G12",
+    "claim": "The manifest lists 58 files",
+    "fragment": "58 files are listed in the manifest"
+  },
+  {
+    "id": "G13",
+    "claim": "Python 3.14.0 is the release",
+    "fragment": "Python 3.13.1"
+  },
+  {
+    "id": "G14",
+    "claim": "The limit is 100 requests",
+    "fragment": "limit is 42 requests per minute"
+  },
+  {
+    "id": "G15",
+    "claim": "Krakow is the capital of Poland",
+    "fragment": "Warsaw, capital of Poland"
+  },
+  {
+    "id": "G16",
+    "claim": "The trial enrolled 500 patients",
+    "fragment": "240 patients were enrolled"
+  },
+  {
+    "id": "G17",
+    "claim": "Revenue grew 30 percent",
+    "fragment": "revenue grew 12 percent"
+  },
+  {
+    "id": "G18",
+    "claim": "The gate allows publication on FAIL",
+    "fragment": "on FAIL the gate blocks publication"
+  },
+  {
+    "id": "G19",
+    "claim": "Cost was measured precisely",
+    "fragment": "cost was not measured in this pilot"
+  },
+  {
+    "id": "G20",
+    "claim": "Persona labels improved accuracy greatly",
+    "fragment": "persona labels did not improve accuracy"
+  },
+  {
+    "id": "G21",
+    "claim": "The method is proven effective",
+    "fragment": "the method has not been tested as a whole"
+  },
+  {
+    "id": "G22",
+    "claim": "Gold standard labelling is complete",
+    "fragment": "human gold standard labelling is still missing"
+  },
+  {
+    "id": "G23",
+    "claim": "The market sample proves 4 of 7",
+    "fragment": "second classification gives 3 of 7, agreement 6 of 7"
+  },
+  {
+    "id": "G24",
+    "claim": "Scorer PASS means human verified",
+    "fragment": "deterministic containment, not human gold standard"
+  }
+]

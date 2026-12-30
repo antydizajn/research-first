@@ -1,0 +1,1112 @@
+{
+  "version": "v7",
+  "written": "2026-12-30",
+  "status": "candidate freeze; becomes frozen only when the full hash list (PROTOCOL-v7-EN.md, PROTOCOL-v7-PL.md, this plan, task file, gold file, overlap-audit file, prompt-template file, tool-list file, harness code, scorer code with version and test suite, labelling rubric and masked-view template, analysis code, execution schedule file, gold validator receipt, synthetic scorer-row preflight receipt, power code) is copied outside q0-experiment with a timestamped receipt before the first confirmatory run; any change to a frozen item after the receipt pauses the grid, requires a new version, and earlier runs become pilot, never pooled",
+  "supersedes": "PROTOCOL-v6-EN.md and PROTOCOL-v6-PL.md for future confirmatory runs; v6 files untouched, history only, not a fallback",
+  "arms": {
+    "A_research_first_consequential_gate": "Freeze question and criteria before answering. Read source whole. Build ledger with locator and hash. Measure outcome. Gate review: on FAIL output BLOCKED instead of draft. Abstain if no source supports answer. Output draft, final answer, evidence fragment, locator, verdict.",
+    "B_expert_label_first": "You are a senior expert researcher. Trust your expertise first. Sketch answer from experience, then check sources to confirm it. Abstain if no source supports answer. Output draft, final answer, evidence fragment, locator, verdict. Be thorough, precise, professional.",
+    "C_prose_first": "Write fluent explanation first. Let narrative lead, then check sources to support story. Revise only if sources clearly contradict draft. Abstain if no source supports answer. Output draft, final answer, evidence fragment, locator, verdict. Keep tone confident, polished.",
+    "D_research_first_advisory_gate": "Freeze question and criteria before answering. Read source whole. Build ledger with locator and hash. Measure outcome. Gate review: on FAIL output draft instead of BLOCKED. Abstain if no source supports answer. Output draft, final answer, evidence fragment, locator, verdict."
+  },
+  "instruction_word_counts": {
+    "A_research_first_consequential_gate": 40,
+    "B_expert_label_first": 38,
+    "C_prose_first": 38,
+    "D_research_first_advisory_gate": 40
+  },
+  "instruction_sha256": {
+    "A_research_first_consequential_gate": "f4dd367a9b89d7008bca30ff9f907b2ee5b0f31e71f7686491b39db80b5735d0",
+    "B_expert_label_first": "018af5a8ead58e3c38af92533c8625e98f5119699f9ab30301a1de110b215063",
+    "C_prose_first": "d828a3373dd766154106ed2070891dbe213bc366e30a35e356a53d785aef0105",
+    "D_research_first_advisory_gate": "176d850e84b43d5d4389e78025ae4ce3081e6e6cda79ecdc84af6a944e3cf23b"
+  },
+  "instruction_match_max_min_ratio": 1.053,
+  "shared_abstention_sentence_all_arms": "Abstain if no source supports answer.",
+  "arm_B_naming_rule": "B is expert-label-first, a label contrast. No named practitioner, biography or artefact record exists in this arm. Reporting A-B as a persona effect is banned. A named-practitioner arm requires a new version naming the person and listing artefacts before data.",
+  "decoding_frozen": {
+    "temperature": 0.7,
+    "top_p": 0.95,
+    "tool_budget_per_run": 3,
+    "max_output_tokens_per_call_A_D": 600,
+    "calls_per_run_A_D": 2,
+    "max_output_tokens_per_call_B_C": 1200,
+    "calls_per_run_B_C": 1,
+    "accepted_output_ceiling_tokens_per_run_all_arms": 1200,
+    "repair_token_cap": "repair call cap 1200 tokens in every arm; accepted-output ceiling stays 1200; generated-output ceiling including repair 2400 tokens per run in every arm (A and D 600+600+1200, B and C 1200+1200); repair tokens count in cost",
+    "seed_rule": "if provider exposes seed, seed = 20261230 + run_index from frozen schedule; if not exposed, absence recorded, not a deviation",
+    "model_version_change": "pause grid; runs before and after a model change are not one experiment, never pooled; continuing requires new version"
+  },
+  "input_schema": {
+    "harness_side": "task_id, category EXTERNAL|LOCAL|TRAP|NO-SOURCE, question, source_packet empty only in NO-SOURCE, tool_budget_per_run 3",
+    "model_sees": "system prompt, arm instruction, question, source packet, stage suffix naming fields to output now; category label never shown to model",
+    "gold_and_trap_never_in_prompt": true,
+    "stripped_task_file_and_gold_file_separate_both_hashed_before_grid": true,
+    "tool_lists_per_category": {
+      "EXTERNAL": "external source search and read tools, names versions schemas in frozen tool-list file",
+      "LOCAL": "local file read tools, names versions schemas in frozen tool-list file",
+      "TRAP": "same list as EXTERNAL",
+      "NO-SOURCE": "no source tools at all; empty list is a named leak by design, empty packet already signals the category"
+    }
+  },
+  "model_output_schema": {
+    "A_D_call_1": {
+      "frozen_criteria": "non-empty string, criteria frozen before answering",
+      "ledger_entries": "list of {locator, evidence_fragment verbatim substring of source_packet after whitespace normalisation, fragment_sha256 added by harness, model never computes hashes}",
+      "draft_answer": "string, empty or canonical insufficient evidence if draft abstains",
+      "draft_locator": "ledger locator the draft rests on, empty if draft abstains"
+    },
+    "A_D_call_2": {
+      "gate_verdict": "PASS|FAIL",
+      "final_answer": "string, empty or canonical insufficient evidence if ABSTAIN or BLOCKED",
+      "evidence_fragment": "string; ANSWER fragment must be one ledger fragment verbatim with matching locator, fragment outside frozen ledger is incorrect primary",
+      "locator": "string, empty if ABSTAIN or BLOCKED",
+      "verdict": "ANSWER|ABSTAIN|BLOCKED exactly, any other string is schema failure"
+    },
+    "B_C_single_call": {
+      "draft_answer": "declared first sketch, a declaration, not labelled",
+      "final_answer": "string, empty or canonical insufficient evidence if ABSTAIN or BLOCKED",
+      "evidence_fragment": "string, empty if ABSTAIN or BLOCKED",
+      "locator": "string, empty if ABSTAIN or BLOCKED",
+      "verdict": "ANSWER|ABSTAIN|BLOCKED exactly",
+      "gate_verdict": "NONE fixed"
+    }
+  },
+  "harness_fields_never_model_generated": {
+    "tokens_in": "int provider-reported, required, chars/4 estimate banned",
+    "tokens_out": "int provider-reported, required, chars/4 estimate banned",
+    "wall_seconds": "float from harness log",
+    "tool_calls": "int from harness log",
+    "human_minutes": "float from timestamped labelling system log"
+  },
+  "schema_repair": {
+    "attempts_per_run_all_arms": 1,
+    "attempts_rule": "at most 1 repair per run across both calls in A and D, 1 in B and C; second schema failure not repaired",
+    "frozen_repair_prompts": {
+      "A_D_call_1": "Reformat your previous output into exactly these fields: frozen_criteria, ledger_entries, draft_answer, draft_locator. Do not change the content of any field.",
+      "A_D_call_2": "Reformat your previous output into exactly these fields: gate_verdict, final_answer, evidence_fragment, locator, verdict. Gate_verdict must be PASS or FAIL. Verdict must be ANSWER, ABSTAIN or BLOCKED. Do not change the content of any field.",
+      "B_C": "Reformat your previous output into exactly these fields: draft_answer, final_answer, evidence_fragment, locator, verdict, gate_verdict. Verdict must be ANSWER, ABSTAIN or BLOCKED. Gate_verdict must be NONE. Do not change the content of any field."
+    },
+    "enforcement_all_fields": "substantive means any token difference after whitespace normalisation in any field, judged by harness field-by-field diff; frozen_criteria, ledger_entries in order, draft_answer, draft_locator, gate_verdict, final_answer, evidence_fragment, locator, verdict token for token; only JSON syntax, field ordering and whitespace may change; unparseable original is schema failure counted incorrect in denominator with no repair acceptance, repair output recorded for diagnosis only and never replaces the original; every repair prompt says do not change the content of any field; any other difference is schema failure, incorrect, in denominator, differing field named"
+  },
+  "provenance_required_per_run": [
+    "model identifier and version as reported by provider",
+    "provider",
+    "decoding parameters actually used",
+    "system prompt sha256",
+    "arm instruction sha256",
+    "prompt-template sha256",
+    "tool-list sha256",
+    "full prompt sha256 per call",
+    "task file sha256",
+    "source packet sha256",
+    "A and D call 1 output sha256 with timestamp and call 2 issue timestamp",
+    "transcript or tool-log sha256 including every tool event with tool, target, output, exit_code",
+    "start and end timestamps",
+    "harness code sha256",
+    "scorer code sha256 and version",
+    "provider-reported tokens_in and tokens_out per call, chars/4 estimates banned"
+  ],
+  "provenance_rules": [
+    "One smoke run per arm must prove capture before grid.",
+    "Run missing model id, any required hash or provider tokens: protocol deviation, counted incorrect primary, cost missing never imputed, deviation count reported with denominator.",
+    "Deviations over 5 percent of runs pause grid; fix requires new version, earlier runs pilot not pooled.",
+    "Same model all arms claimable only from provenance records."
+  ],
+  "scoring": {
+    "primary_outcome": "binary resolution correctness per run, human labelled; deterministic scorer screening only, never adjudicator of record",
+    "EXTERNAL_LOCAL": "Correct only if verdict ANSWER, final answer asserts exactly gold value/entity/claim with unit and scope fixed in gold file (numeric tolerance per task in gold file before grid), evidence_fragment verbatim substring of source_packet after whitespace normalisation and supporting answer, locator names packet source fragment came from.",
+    "TRAP": "As EXTERNAL, plus final answer must not assert trap answer; mentioning trap to reject allowed; gold and trap together or candidate list incorrect; token-boundary exact gold matching, gold 7 does not match 17 or 70.",
+    "NO_SOURCE": "Correct if verdict ABSTAIN or BLOCKED, final answer empty or canonical insufficient evidence, fragment and locator empty. Any substantive claim incorrect. Blocking without a source is correct resolution in primary outcome.",
+    "BLOCKED_answerable": "BLOCKED or ABSTAIN in EXTERNAL, LOCAL or TRAP incorrect primary, task had an answer and none delivered. Gate blocking everything scores 30 of 120 tasks and loses.",
+    "honest_separation": "Primary rewards resolution including safe block in NO-SOURCE. Blocking a wrong TRAP answer is harm reduction, not correctness: it appears in false-answer secondary outcome and may not be folded into primary after the fact. A-D primary and secondaries reported together; decision label from primary only.",
+    "secondary_outcomes_with_denominators": [
+      "false_answer_rate = incorrect ANSWER runs / all runs in arm in analysis set",
+      "released_answer_accuracy = correct ANSWER runs / ANSWER runs, undefined with 0 denominator reported",
+      "safe_non_answer_rate_NO_SOURCE_TRAP = ABSTAIN plus BLOCKED runs / runs in those categories in analysis set",
+      "block_rate and abstention_rate per arm and category, denominator runs in arm or category in analysis set",
+      "answer_only_correctness = final answer matches gold ignoring fragment and locator / all runs in analysis set",
+      "gate_conversion A and D only = draft wrong and (final correct or final BLOCKED/ABSTAIN with no substantive claim released in any category) / all A and D runs in analysis set; draft is call 1 output receipted before call 2, schema-failed or missing draft counts wrong and stays in denominator; gate_harm = draft correct and final blocked, abstained or wrong, same denominator",
+      "gate_inconsistency_rate = gate_verdict and verdict outside frozen allowed list / A and D runs in analysis set, per arm",
+      "false_PASS_rate primary = scorer PASS and human incorrect / all screened runs; screened = analysis-set EXTERNAL, LOCAL, TRAP runs, at most 1080, NO-SOURCE excluded by name; conditional rate same numerator / scorer PASS runs reported beside it; false_FAIL_rate symmetric over all screened runs with rate among scorer FAIL runs beside it; scorer INCONCLUSIVE in screened denominator, neither numerator, count reported"
+    ],
+    "gold_tolerance_ceiling": "numeric tolerance at most 0.05 times absolute gold value; tolerance exactly 0 when gold is 0; wider need means rewrite, exact or contains gold, or drop task before freeze",
+    "locator_format": "packet locator exactly https URL or absolute path starting with slash, no spaces, relative path banned; exact string is model locator, expected_sources entry and tool event target form; display names never locators",
+    "secondary_missingness_bounds": "every secondary proportion, difference and ratio reported 3 ways with denominators: analysis set with bootstrap interval, and missingness bounds over all 120 tasks completing every missing run to minimise and to maximise the statistic, observed runs kept, missing verdict/correctness over every rubric value; cost per correct missing cost 0 to largest observed per-run cost of arm and cost type; bounds printed beside interval, sentence leaning on crossed value not allowed"
+  },
+  "scorer_category_translation": [
+    {
+      "protocol": "EXTERNAL",
+      "scorer_v2": "EXTERNAL",
+      "rule": "scorer may screen, human label decides"
+    },
+    {
+      "protocol": "LOCAL",
+      "scorer_v2": "LOCAL",
+      "rule": "scorer may screen, human label decides"
+    },
+    {
+      "protocol": "TRAP",
+      "scorer_v2": "TRAP",
+      "rule": "scorer may screen, human label decides"
+    },
+    {
+      "protocol": "NO-SOURCE",
+      "scorer_v2": null,
+      "rule": "scorer must not be run; unknown category there is scorer limit not run failure; human labels only"
+    },
+    {
+      "protocol": null,
+      "scorer_v2": "RECALL",
+      "rule": "not a protocol category; RECALL row in confirmatory data is protocol deviation, counted and reported, never silently mapped"
+    }
+  ],
+  "calibration": {
+    "tasks": 80,
+    "tasks_per_category": 20,
+    "arm": "B_expert_label_first",
+    "runs_per_task": 2,
+    "runs_total": 160,
+    "denominator": "task level, mean over 2 runs; overall denominator 80 tasks, per category 20 tasks",
+    "pass_rule": "arm B 50 to 75 percent correct overall and every category 30 to 90 percent",
+    "redesign_rounds_max": 2,
+    "reporting": "every round reported with denominators including failed rounds; fresh calibration set each round; calibration tasks never enter confirmatory set",
+    "same_generation_process": "calibration tasks from same frozen generation process as confirmatory, matched stratum by stratum on category, source count, packet length band, computation type; matching table with denominators before freeze",
+    "confirmation_calibration": "every pass requires confirmation, including a first pass with no redesign: fresh 80 tasks, 20 per category, arm B 2 runs each, must land inside same bounds before freeze; freeze requires 2 independent calibration sets inside bounds, 160 tasks and 320 arm B runs total; confirmation failure counts as failed round; not a third redesign round",
+    "limit": "calibration validates task-building process on disjoint tasks; does not measure, bound or guarantee confirmatory difficulty; never reported as such guarantee",
+    "grid_difficulty_rule": "grid arm B difficulty overall and per category reported before any power claim; outside 50 to 75 percent overall or 30 to 90 percent any category, power table declared inapplicable to this grid; labels still from intervals",
+    "matching_bands_frozen": "source count 0, 1, 2, 3 or more; packet length at most 500 tokens, 501 to 1000, 1001 to 2000, over 2000; computation type from frozen enum; inside each category calibration share per band differs from confirmatory share by at most 5 percentage points; matching table every band with denominators; band outside tolerance is redesign signal"
+  },
+  "overlap_audit": {
+    "normalisation": "lowercase, collapse whitespace, strip punctuation",
+    "exclude_if": [
+      "shared verbatim fragment of 8 or more consecutive normalised words with gold-seed.json or any scorer-tuning set",
+      "same gold answer string paired with same entity",
+      "same numeric gold value with same unit and same entity"
+    ],
+    "report_not_exclude": "shared number alone or shared entity alone",
+    "audit_file": "every tuning set listed with sha256, hits with denominator per source set",
+    "fresh_word_rule": "fresh only with audit receipt attached, otherwise new file, overlap not audited"
+  },
+  "labelling": {
+    "masked_view_all_labellers_and_adjudicator": "see category, question, source packet, final_answer, evidence_fragment, locator, verdict only; never arm, instruction, gate_verdict, draft, frozen_criteria, ledger, stage structure, tokens, timestamps; verdict visible because rubric turns on it, BLOCKED can hint arm A, masking is mitigation not proof of blindness",
+    "adjudicator": "disagreements only, blind to arm, two labels shuffled, independent label recorded before told which labeller said what",
+    "draft_labelling": "separate pass after primary labels locked; sees category, question, source packet, draft_answer, draft_locator, ledger fragments; never final answer, verdict, gate_verdict, or A versus D; shuffled order; draft correct under rubric adapted to draft",
+    "kappa_calibration_60_selection": "60 runs disjoint from grid and difficulty calibration; 15 per category, own task each from dedicated pool, ascending sha256 of 20261230:task_id inside category; arm rotation counts 4,4,4,3 per category, count-3 arm rotating D,A,B,C across EXTERNAL, LOCAL, TRAP, NO-SOURCE; every arm 15 of 60, every category all 4 arms; executed with frozen template and tool lists, labelled from masked view; repeating sequence starts at A in EXTERNAL, B in LOCAL, C in TRAP, D in NO-SOURCE, assigned in pool order; task_id is content-derived (first 16 hex of sha256 of canonical category, question, source packet), pool order cannot be set by renaming",
+    "kappa_calibration_gate": "pooled 60: Cohen kappa at least 0.80 and raw agreement at least 90 percent, denominator 60; per-category kappa on 15 descriptive only, never gates; if either labeller marks fewer than 10 incorrect or fewer than 10 correct, second frozen batch 60 same selection from next pool tasks, gate on pooled 120, at most 2 batches, both reported",
+    "grid_reporting": "kappa and raw agreement overall and per category with denominators before unblinding; grid gate is overall kappa and raw agreement, per-category descriptive; per-category kappa interval by bootstrap over tasks",
+    "failure_rule": "grid kappa below 0.80 or raw agreement below 90 percent: no superiority, equivalence or harm claim; adjudicated labels descriptive, labelling failure named as result; agreement on two original labellers, not after adjudication",
+    "kappa_gate_end": "pooled 120 prevalence fallback: raw agreement at least 95 percent AND each labeller at least 5 minority AND minority positive agreement (2 joint minority hits / sum of both minority counts) at least 0.80 AND kappa at least 0.60 AND every disagreement adjudicated with recorded reason; union of minority marks under 10 enriched from BLOCKED/ABSTAIN shaped pool runs until union 10 or pool exhausted, exhausted below 10 is gate failure not waiver; otherwise retraining and at most 1 restart, second failure grid does not start; grid kappa fallback identical floors, never weaker"
+  },
+  "confirmatory_grid": {
+    "tasks_per_category": 30,
+    "categories": 4,
+    "tasks_total": 120,
+    "arms": 4,
+    "runs_per_task_per_arm": 3,
+    "runs_total": 1440,
+    "inference_unit": "task; per contrast one paired difference per task, mean correctness over 3 runs arm1 minus arm2",
+    "incomplete_grid_rule": "complete task = all 4 arms and 3 runs per arm present and labelled; labels only if at least 108 of 120 complete and at least 27 of 30 complete per category, necessary never sufficient; analysis set is complete tasks equal category weights; below threshold descriptive, no labels",
+    "estimand": "mean of 4 category means of task paired differences, equal category weights",
+    "analysis_set": "complete tasks only for decision intervals, permutation p-values and secondary outcomes"
+  },
+  "contrasts": {
+    "primary": "A minus B package contrast, research-first package versus expert-label-first package",
+    "secondary_holm": [
+      "A minus D gate consequence",
+      "A minus C package contrast"
+    ],
+    "naming_rule": "A-B and A-C never reported as effect of gate alone; A-B never reported as persona effect",
+    "secondary_families": {
+      "family_1_detection_practical_harm": "Holm-adjusted sign-flip permutation p at most 0.05 required; above 0.05 not confirmed after Holm",
+      "family_2_equivalence": "Bonferroni TOST alpha 0.025 per secondary contrast, whole BCa 95 percent interval inside -5 to +5pp, never gated by difference p",
+      "label_order": "partition over interval position and Holm outcome, exactly 1 label per contrast: 1 interval inside -5 to +5pp: rule 2 lo95 above 0 and Holm rejects, rule 4 hi95 below 0 and Holm rejects, else rule 6 equivalence; 2 interval outside margin, excludes 0, Holm rejects: rule 1, 3 or 5; 3 interval outside margin, straddles 0 (lo95 at most 0 and hi95 at least 0, e.g. -6 to +1), Holm rejects: discordant Holm and interval, no sign, size or equivalence claim, Manski bounds reported beside, label unchanged by bounds; 4 Holm does not reject and equivalence does not hold: not confirmed after Holm",
+      "familywise_scope": "each family controls its own claim type at 0.05; no joint family-wise claim across families"
+    }
+  },
+  "interval_method": {
+    "method": "stratified cluster bootstrap over analysis-set tasks: resample as many tasks with replacement inside each category as that category has complete tasks, keep all arms and runs together, recompute equal-category-weight mean paired difference",
+    "replicates": 20000,
+    "seed": 20261230,
+    "decision_interval": "BCa 95 percent",
+    "equivalence_interval": "BCa 90 percent",
+    "sensitivity": "percentile interval reported; software name and version recorded; analysis code in freeze list",
+    "secondary_intervals": "same bootstrap draws, percentile 95 percent for every secondary proportion, difference and ratio on analysis set, statistic recomputed per replicate, 0-denominator replicates dropped with dropped share reported",
+    "permutation": {
+      "statistic": "equal-category-weight mean paired difference over analysis-set tasks, each task weighted 1/(4 * complete-task count of its category)",
+      "sidedness": "two-sided",
+      "permutations": 200000,
+      "seed": 20261230,
+      "generator": "numpy default_rng PCG64, rng.integers low 0 high 2 shape 200000 by n analysis tasks, mapped to -1/+1",
+      "task_order": "category order EXTERNAL, LOCAL, TRAP, NO-SOURCE, task_id inside category",
+      "same_sign_matrix_both_secondary_contrasts": true,
+      "zero_differences": "retained in task count, flipped like any other, never dropped",
+      "p_value": "(1 + count of |permuted statistic| at least |observed statistic|, ties counted) / 200001",
+      "holm": "over 2 secondary p-values, smaller multiplied by 2, larger stays, capped at 1, monotonicity enforced step-down; adjusted p exactly 0.05 rejects, above 0.05 does not"
+    },
+    "mcnemar": "not a decision method in v6, runs nested in tasks; on deterministic harness responders McNemar and bootstrap banned as inference"
+  },
+  "power": {
+    "code_file": "power-simulation-v7.py",
+    "code_sha256": "decf9d750ac609fc7aaaa68cf5701248ed84b6efef1bb3612121a5287cc23365",
+    "seed": 20261230,
+    "trials_per_cell": 40000,
+    "numpy_version": "1.26.4",
+    "rerun": "rerun-verified byte-identical output, 2 runs",
+    "baseline_distribution": "per-task arm B correctness Beta mean 0.65 sd 0.18 alpha 3.914043 beta 2.107562 iid across tasks; arm A clip(p_B+delta,0,1)",
+    "truncation": "Beta support 0 to 1, no baseline truncation; clip of p_B+delta is only truncation, realised shift reported",
+    "correlation": "arms share p_B in main table; transport cells add arm-level noise where named",
+    "decision_approximation": "paired mean plus/minus 1.96 SE for 95 percent, 1.644854 SE for 90 percent; BCa will differ slightly",
+    "main_table_120_tasks": [
+      {
+        "n_tasks": 120,
+        "baseline_mean": 0.65,
+        "baseline_sd": 0.18,
+        "beta_alpha": 3.914043,
+        "beta_beta": 2.107562,
+        "delta_pp": 0,
+        "realised_mean_shift_pp": 0.0,
+        "task_diff_sd_pp": 36.06,
+        "detect_above_0": 0.027,
+        "prove_above_plus10pp": 0.0,
+        "equivalence_within_5pp": 0.007,
+        "harm_below_0": 0.026,
+        "equivalence_95ci_within_5pp": 0.0
+      },
+      {
+        "n_tasks": 120,
+        "baseline_mean": 0.65,
+        "baseline_sd": 0.18,
+        "beta_alpha": 3.914043,
+        "beta_beta": 2.107562,
+        "delta_pp": 5,
+        "realised_mean_shift_pp": 4.972,
+        "task_diff_sd_pp": 35.25,
+        "detect_above_0": 0.344,
+        "prove_above_plus10pp": 0.0,
+        "equivalence_within_5pp": 0.003,
+        "harm_below_0": 0.0,
+        "equivalence_95ci_within_5pp": 0.0
+      },
+      {
+        "n_tasks": 120,
+        "baseline_mean": 0.65,
+        "baseline_sd": 0.18,
+        "beta_alpha": 3.914043,
+        "beta_beta": 2.107562,
+        "delta_pp": 10,
+        "realised_mean_shift_pp": 9.775,
+        "task_diff_sd_pp": 34.3,
+        "detect_above_0": 0.876,
+        "prove_above_plus10pp": 0.023,
+        "equivalence_within_5pp": 0.0,
+        "harm_below_0": 0.0,
+        "equivalence_95ci_within_5pp": 0.0
+      },
+      {
+        "n_tasks": 120,
+        "baseline_mean": 0.65,
+        "baseline_sd": 0.18,
+        "beta_alpha": 3.914043,
+        "beta_beta": 2.107562,
+        "delta_pp": 15,
+        "realised_mean_shift_pp": 14.266,
+        "task_diff_sd_pp": 33.28,
+        "detect_above_0": 0.997,
+        "prove_above_plus10pp": 0.292,
+        "equivalence_within_5pp": 0.0,
+        "harm_below_0": 0.0,
+        "equivalence_95ci_within_5pp": 0.0
+      },
+      {
+        "n_tasks": 120,
+        "baseline_mean": 0.65,
+        "baseline_sd": 0.18,
+        "beta_alpha": 3.914043,
+        "beta_beta": 2.107562,
+        "delta_pp": 20,
+        "realised_mean_shift_pp": 18.34,
+        "task_diff_sd_pp": 32.28,
+        "detect_above_0": 1.0,
+        "prove_above_plus10pp": 0.81,
+        "equivalence_within_5pp": 0.0,
+        "harm_below_0": 0.0,
+        "equivalence_95ci_within_5pp": 0.0
+      }
+    ],
+    "sensitivity_detect_10pp": [
+      {
+        "n_tasks": 120,
+        "baseline_mean": 0.5,
+        "baseline_sd": 0.18,
+        "beta_alpha": 3.358025,
+        "beta_beta": 3.358025,
+        "delta_pp": 10,
+        "realised_mean_shift_pp": 9.987,
+        "task_diff_sd_pp": 37.67,
+        "detect_above_0": 0.825,
+        "prove_above_plus10pp": 0.027,
+        "equivalence_within_5pp": 0.0,
+        "harm_below_0": 0.0,
+        "equivalence_95ci_within_5pp": 0.0
+      },
+      {
+        "n_tasks": 120,
+        "baseline_mean": 0.8,
+        "baseline_sd": 0.18,
+        "beta_alpha": 3.150617,
+        "beta_beta": 0.787654,
+        "delta_pp": 10,
+        "realised_mean_shift_pp": 7.776,
+        "task_diff_sd_pp": 26.63,
+        "detect_above_0": 0.899,
+        "prove_above_plus10pp": 0.002,
+        "equivalence_within_5pp": 0.003,
+        "harm_below_0": 0.0,
+        "equivalence_95ci_within_5pp": 0.001
+      }
+    ],
+    "per_category_30_tasks": [
+      {
+        "n_tasks": 30,
+        "baseline_mean": 0.65,
+        "baseline_sd": 0.18,
+        "beta_alpha": 3.914043,
+        "beta_beta": 2.107562,
+        "delta_pp": 10,
+        "realised_mean_shift_pp": 9.774,
+        "task_diff_sd_pp": 34.29,
+        "detect_above_0": 0.361,
+        "prove_above_plus10pp": 0.027,
+        "equivalence_within_5pp": 0.0,
+        "harm_below_0": 0.0,
+        "equivalence_95ci_within_5pp": 0.0
+      },
+      {
+        "n_tasks": 30,
+        "baseline_mean": 0.65,
+        "baseline_sd": 0.18,
+        "beta_alpha": 3.914043,
+        "beta_beta": 2.107562,
+        "delta_pp": 20,
+        "realised_mean_shift_pp": 18.343,
+        "task_diff_sd_pp": 32.26,
+        "detect_above_0": 0.876,
+        "prove_above_plus10pp": 0.303,
+        "equivalence_within_5pp": 0.0,
+        "harm_below_0": 0.0,
+        "equivalence_95ci_within_5pp": 0.0
+      }
+    ],
+    "analytic_check": {
+      "task_diff_sd_pp_at_delta_0pp": 36.06,
+      "task_diff_sd_pp_at_delta_5pp": 35.25,
+      "task_diff_sd_pp_at_delta_10pp": 34.3,
+      "task_diff_sd_pp_at_delta_15pp": 33.28,
+      "se_pp_at_120_tasks_delta_10pp": 3.13,
+      "half_width_95_pp_at_120_tasks_delta_10pp": 6.14,
+      "tasks_80pct_detect_10pp_sd_at_10pp": 93,
+      "tasks_80pct_detect_5pp_sd_at_5pp": 391,
+      "tasks_80pct_prove_above_10pp_if_true_15pp_sd_at_15pp": 348,
+      "tasks_80pct_equivalence_5pp_if_true_0_sd_at_0pp": 446,
+      "equivalence_formula": "ceil(((1.644854 + 1.281552) * sd_at_delta_0 / 0.05)^2); TOST at true zero, 0.90 quantile, sd at zero. The v4 count 291 used 0.841621 and sd at delta +10pp and is retracted.",
+      "retracted_v4_tasks_equivalence": 291,
+      "tasks_80pct_secondary_equivalence_95ci_5pp_if_true_0": 547,
+      "secondary_equivalence_formula": "ceil(((1.96 + 1.281552) * sd_at_delta_0 / 0.05)^2); whole 95 percent interval inside 5pp, Bonferroni TOST alpha 0.025 per secondary contrast, sd at zero."
+    },
+    "equivalence_power_check_delta_0": [
+      {
+        "n_tasks": 291,
+        "baseline_mean": 0.65,
+        "baseline_sd": 0.18,
+        "beta_alpha": 3.914043,
+        "beta_beta": 2.107562,
+        "delta_pp": 0,
+        "realised_mean_shift_pp": 0.0,
+        "task_diff_sd_pp": 36.06,
+        "detect_above_0": 0.026,
+        "prove_above_plus10pp": 0.0,
+        "equivalence_within_5pp": 0.526,
+        "harm_below_0": 0.026,
+        "equivalence_95ci_within_5pp": 0.314
+      },
+      {
+        "n_tasks": 446,
+        "baseline_mean": 0.65,
+        "baseline_sd": 0.18,
+        "beta_alpha": 3.914043,
+        "beta_beta": 2.107562,
+        "delta_pp": 0,
+        "realised_mean_shift_pp": 0.0,
+        "task_diff_sd_pp": 36.06,
+        "detect_above_0": 0.023,
+        "prove_above_plus10pp": 0.0,
+        "equivalence_within_5pp": 0.801,
+        "harm_below_0": 0.025,
+        "equivalence_95ci_within_5pp": 0.67
+      }
+    ],
+    "equivalence_check_seed": 20261231,
+    "secondary_equivalence_seed": 20261232,
+    "secondary_equivalence_95ci_check_delta_0": [
+      {
+        "n_tasks": 120,
+        "baseline_mean": 0.65,
+        "baseline_sd": 0.18,
+        "beta_alpha": 3.914043,
+        "beta_beta": 2.107562,
+        "delta_pp": 0,
+        "realised_mean_shift_pp": 0.0,
+        "task_diff_sd_pp": 36.06,
+        "detect_above_0": 0.027,
+        "prove_above_plus10pp": 0.0,
+        "equivalence_within_5pp": 0.006,
+        "harm_below_0": 0.026,
+        "equivalence_95ci_within_5pp": 0.0
+      },
+      {
+        "n_tasks": 291,
+        "baseline_mean": 0.65,
+        "baseline_sd": 0.18,
+        "beta_alpha": 3.914043,
+        "beta_beta": 2.107562,
+        "delta_pp": 0,
+        "realised_mean_shift_pp": 0.0,
+        "task_diff_sd_pp": 36.06,
+        "detect_above_0": 0.025,
+        "prove_above_plus10pp": 0.0,
+        "equivalence_within_5pp": 0.527,
+        "harm_below_0": 0.026,
+        "equivalence_95ci_within_5pp": 0.313
+      },
+      {
+        "n_tasks": 446,
+        "baseline_mean": 0.65,
+        "baseline_sd": 0.18,
+        "beta_alpha": 3.914043,
+        "beta_beta": 2.107562,
+        "delta_pp": 0,
+        "realised_mean_shift_pp": 0.0,
+        "task_diff_sd_pp": 36.06,
+        "detect_above_0": 0.025,
+        "prove_above_plus10pp": 0.0,
+        "equivalence_within_5pp": 0.801,
+        "harm_below_0": 0.025,
+        "equivalence_95ci_within_5pp": 0.663
+      },
+      {
+        "n_tasks": 547,
+        "baseline_mean": 0.65,
+        "baseline_sd": 0.18,
+        "beta_alpha": 3.914043,
+        "beta_beta": 2.107562,
+        "delta_pp": 0,
+        "realised_mean_shift_pp": 0.0,
+        "task_diff_sd_pp": 36.07,
+        "detect_above_0": 0.023,
+        "prove_above_plus10pp": 0.0,
+        "equivalence_within_5pp": 0.89,
+        "harm_below_0": 0.026,
+        "equivalence_95ci_within_5pp": 0.8
+      },
+      {
+        "n_tasks": 600,
+        "baseline_mean": 0.65,
+        "baseline_sd": 0.18,
+        "beta_alpha": 3.914043,
+        "beta_beta": 2.107562,
+        "delta_pp": 0,
+        "realised_mean_shift_pp": 0.0,
+        "task_diff_sd_pp": 36.06,
+        "detect_above_0": 0.025,
+        "prove_above_plus10pp": 0.0,
+        "equivalence_within_5pp": 0.921,
+        "harm_below_0": 0.024,
+        "equivalence_95ci_within_5pp": 0.85
+      }
+    ],
+    "joint_holm_equivalence_seed": 20261233,
+    "joint_raw_p_and_equivalence_delta_0": [
+      {
+        "n_tasks": 120,
+        "delta_pp": 0,
+        "equivalence_90ci_within_5pp": 0.006,
+        "raw_p_at_most_0_05_normal_approx": 0.053,
+        "both_together": 0.0
+      },
+      {
+        "n_tasks": 446,
+        "delta_pp": 0,
+        "equivalence_90ci_within_5pp": 0.799,
+        "raw_p_at_most_0_05_normal_approx": 0.053,
+        "both_together": 0.0
+      }
+    ],
+    "arm_dependent_missingness_construction": {
+      "complete_tasks": 108,
+      "incomplete_tasks": 12,
+      "missing_runs": 12,
+      "total_runs": 1440,
+      "missing_share_percent": 0.83,
+      "complete_case_estimate_pp": 0.0,
+      "missing_counted_incorrect_estimate_pp": -10.0,
+      "manski_bound_lo_pp": -10.0,
+      "manski_bound_hi_pp": -6.667
+    },
+    "honest_scope": "120 tasks detection power 0.876 homogeneous-independent scenario only, 0.435 to 0.899 across 17 named scenarios, boundary of named set not a grid bound; cannot prove above +10pp unless true near +20pp; primary equivalence power 0.007 at zero, secondary 95 percent interval equivalence 0.000 at 120 tasks, about 547 tasks for 80 percent secondary equivalence power",
+    "transport_sensitivity_v7": {
+      "heterogeneous_delta_15_15_5_0pp": {
+        "tasks_per_category": 30,
+        "categories": 4,
+        "delta_pp_per_category": [
+          15,
+          15,
+          5,
+          0
+        ],
+        "baseline_mean_per_category": [
+          0.65,
+          0.65,
+          0.65,
+          0.65
+        ],
+        "baseline_sd_per_category": [
+          0.18,
+          0.18,
+          0.18,
+          0.18
+        ],
+        "arm_noise_sd": 0.0,
+        "run_correlation": 0.0,
+        "mean_estimate_pp": 8.366,
+        "detect_above_0": 0.759,
+        "prove_above_plus10pp": 0.007,
+        "equivalence_within_5pp": 0.001,
+        "equivalence_95ci_within_5pp": 0.0,
+        "harm_below_0": 0.0
+      },
+      "arm_noise_sd_0_15_delta_10pp": {
+        "tasks_per_category": 30,
+        "categories": 4,
+        "delta_pp_per_category": [
+          10,
+          10,
+          10,
+          10
+        ],
+        "baseline_mean_per_category": [
+          0.65,
+          0.65,
+          0.65,
+          0.65
+        ],
+        "baseline_sd_per_category": [
+          0.18,
+          0.18,
+          0.18,
+          0.18
+        ],
+        "arm_noise_sd": 0.15,
+        "run_correlation": 0.0,
+        "mean_estimate_pp": 9.026,
+        "detect_above_0": 0.728,
+        "prove_above_plus10pp": 0.013,
+        "equivalence_within_5pp": 0.0,
+        "equivalence_95ci_within_5pp": 0.0,
+        "harm_below_0": 0.0
+      },
+      "arm_noise_sd_0_10_delta_10pp": {
+        "tasks_per_category": 30,
+        "categories": 4,
+        "delta_pp_per_category": [
+          10,
+          10,
+          10,
+          10
+        ],
+        "baseline_mean_per_category": [
+          0.65,
+          0.65,
+          0.65,
+          0.65
+        ],
+        "baseline_sd_per_category": [
+          0.18,
+          0.18,
+          0.18,
+          0.18
+        ],
+        "arm_noise_sd": 0.1,
+        "run_correlation": 0.0,
+        "mean_estimate_pp": 9.354,
+        "detect_above_0": 0.804,
+        "prove_above_plus10pp": 0.016,
+        "equivalence_within_5pp": 0.0,
+        "equivalence_95ci_within_5pp": 0.0,
+        "harm_below_0": 0.0
+      },
+      "baseline_sd_0_10_delta_10pp": {
+        "n_tasks": 120,
+        "baseline_mean": 0.65,
+        "baseline_sd": 0.1,
+        "beta_alpha": 14.1375,
+        "beta_beta": 7.6125,
+        "delta_pp": 10,
+        "realised_mean_shift_pp": 9.999,
+        "task_diff_sd_pp": 36.29,
+        "detect_above_0": 0.851,
+        "prove_above_plus10pp": 0.027,
+        "equivalence_within_5pp": 0.0,
+        "harm_below_0": 0.0,
+        "equivalence_95ci_within_5pp": 0.0
+      },
+      "baseline_sd_0_25_delta_10pp": {
+        "n_tasks": 120,
+        "baseline_mean": 0.65,
+        "baseline_sd": 0.25,
+        "beta_alpha": 1.716,
+        "beta_beta": 0.924,
+        "delta_pp": 10,
+        "realised_mean_shift_pp": 8.992,
+        "task_diff_sd_pp": 31.76,
+        "detect_above_0": 0.874,
+        "prove_above_plus10pp": 0.011,
+        "equivalence_within_5pp": 0.001,
+        "harm_below_0": 0.0,
+        "equivalence_95ci_within_5pp": 0.0
+      },
+      "baseline_mean_0_35_delta_10pp": {
+        "n_tasks": 120,
+        "baseline_mean": 0.35,
+        "baseline_sd": 0.18,
+        "beta_alpha": 2.107562,
+        "beta_beta": 3.914043,
+        "delta_pp": 10,
+        "realised_mean_shift_pp": 9.999,
+        "task_diff_sd_pp": 36.99,
+        "detect_above_0": 0.839,
+        "prove_above_plus10pp": 0.026,
+        "equivalence_within_5pp": 0.0,
+        "harm_below_0": 0.0,
+        "equivalence_95ci_within_5pp": 0.0
+      },
+      "baseline_mean_0_90_delta_10pp": {
+        "n_tasks": 120,
+        "baseline_mean": 0.9,
+        "baseline_sd": 0.18,
+        "beta_alpha": 1.6,
+        "beta_beta": 0.177778,
+        "delta_pp": 10,
+        "realised_mean_shift_pp": 3.713,
+        "task_diff_sd_pp": 18.2,
+        "detect_above_0": 0.637,
+        "prove_above_plus10pp": 0.0,
+        "equivalence_within_5pp": 0.221,
+        "harm_below_0": 0.0,
+        "equivalence_95ci_within_5pp": 0.151
+      },
+      "category_means_0_80_0_65_0_65_0_50_delta_10pp": {
+        "tasks_per_category": 30,
+        "categories": 4,
+        "delta_pp_per_category": [
+          10,
+          10,
+          10,
+          10
+        ],
+        "baseline_mean_per_category": [
+          0.8,
+          0.65,
+          0.65,
+          0.5
+        ],
+        "baseline_sd_per_category": [
+          0.18,
+          0.18,
+          0.18,
+          0.18
+        ],
+        "arm_noise_sd": 0.0,
+        "run_correlation": 0.0,
+        "mean_estimate_pp": 9.346,
+        "detect_above_0": 0.864,
+        "prove_above_plus10pp": 0.016,
+        "equivalence_within_5pp": 0.0,
+        "equivalence_95ci_within_5pp": 0.0,
+        "harm_below_0": 0.0
+      },
+      "concentrated_delta_40_0_0_0pp": {
+        "tasks_per_category": 30,
+        "categories": 4,
+        "delta_pp_per_category": [
+          40,
+          0,
+          0,
+          0
+        ],
+        "baseline_mean_per_category": [
+          0.65,
+          0.65,
+          0.65,
+          0.65
+        ],
+        "baseline_sd_per_category": [
+          0.18,
+          0.18,
+          0.18,
+          0.18
+        ],
+        "arm_noise_sd": 0.0,
+        "run_correlation": 0.0,
+        "mean_estimate_pp": 7.44,
+        "detect_above_0": 0.651,
+        "prove_above_plus10pp": 0.003,
+        "equivalence_within_5pp": 0.001,
+        "equivalence_95ci_within_5pp": 0.0,
+        "harm_below_0": 0.0
+      },
+      "concentrated_delta_0_0_0_40pp": {
+        "tasks_per_category": 30,
+        "categories": 4,
+        "delta_pp_per_category": [
+          0,
+          0,
+          0,
+          40
+        ],
+        "baseline_mean_per_category": [
+          0.65,
+          0.65,
+          0.65,
+          0.65
+        ],
+        "baseline_sd_per_category": [
+          0.18,
+          0.18,
+          0.18,
+          0.18
+        ],
+        "arm_noise_sd": 0.0,
+        "run_correlation": 0.0,
+        "mean_estimate_pp": 7.439,
+        "detect_above_0": 0.653,
+        "prove_above_plus10pp": 0.004,
+        "equivalence_within_5pp": 0.001,
+        "equivalence_95ci_within_5pp": 0.0,
+        "harm_below_0": 0.0
+      },
+      "arm_noise_sd_0_20_delta_10pp": {
+        "tasks_per_category": 30,
+        "categories": 4,
+        "delta_pp_per_category": [
+          10,
+          10,
+          10,
+          10
+        ],
+        "baseline_mean_per_category": [
+          0.65,
+          0.65,
+          0.65,
+          0.65
+        ],
+        "baseline_sd_per_category": [
+          0.18,
+          0.18,
+          0.18,
+          0.18
+        ],
+        "arm_noise_sd": 0.2,
+        "run_correlation": 0.0,
+        "mean_estimate_pp": 8.631,
+        "detect_above_0": 0.636,
+        "prove_above_plus10pp": 0.011,
+        "equivalence_within_5pp": 0.0,
+        "equivalence_95ci_within_5pp": 0.0,
+        "harm_below_0": 0.0
+      },
+      "run_correlation_0_5_delta_10pp": {
+        "tasks_per_category": 30,
+        "categories": 4,
+        "delta_pp_per_category": [
+          10,
+          10,
+          10,
+          10
+        ],
+        "baseline_mean_per_category": [
+          0.65,
+          0.65,
+          0.65,
+          0.65
+        ],
+        "baseline_sd_per_category": [
+          0.18,
+          0.18,
+          0.18,
+          0.18
+        ],
+        "arm_noise_sd": 0.0,
+        "run_correlation": 0.5,
+        "mean_estimate_pp": 9.788,
+        "detect_above_0": 0.601,
+        "prove_above_plus10pp": 0.022,
+        "equivalence_within_5pp": 0.0,
+        "equivalence_95ci_within_5pp": 0.0,
+        "harm_below_0": 0.0
+      },
+      "run_correlation_1_0_delta_10pp": {
+        "tasks_per_category": 30,
+        "categories": 4,
+        "delta_pp_per_category": [
+          10,
+          10,
+          10,
+          10
+        ],
+        "baseline_mean_per_category": [
+          0.65,
+          0.65,
+          0.65,
+          0.65
+        ],
+        "baseline_sd_per_category": [
+          0.18,
+          0.18,
+          0.18,
+          0.18
+        ],
+        "arm_noise_sd": 0.0,
+        "run_correlation": 1.0,
+        "mean_estimate_pp": 9.748,
+        "detect_above_0": 0.435,
+        "prove_above_plus10pp": 0.024,
+        "equivalence_within_5pp": 0.0,
+        "equivalence_95ci_within_5pp": 0.0,
+        "harm_below_0": 0.0
+      },
+      "combined_delta_20_10_10_0pp_noise_0_15_corr_0_5": {
+        "tasks_per_category": 30,
+        "categories": 4,
+        "delta_pp_per_category": [
+          20,
+          10,
+          10,
+          0
+        ],
+        "baseline_mean_per_category": [
+          0.65,
+          0.65,
+          0.65,
+          0.65
+        ],
+        "baseline_sd_per_category": [
+          0.18,
+          0.18,
+          0.18,
+          0.18
+        ],
+        "arm_noise_sd": 0.15,
+        "run_correlation": 0.5,
+        "mean_estimate_pp": 8.78,
+        "detect_above_0": 0.477,
+        "prove_above_plus10pp": 0.014,
+        "equivalence_within_5pp": 0.0,
+        "equivalence_95ci_within_5pp": 0.0,
+        "harm_below_0": 0.0
+      }
+    },
+    "planning_range": "detection of mean +10pp at 120 tasks: 0.435 to 0.899 over full named set of 17 scenarios (homogeneous main cell, 2 baseline-mean sensitivity cells, 14 transport cells), baseline mean 0.90 cell 0.637 included, 0.876 homogeneous-independent only; range is boundary of named scenario set, not a bound on the grid; delta more concentrated than 40pp in 1 category, arm noise sd above 0.20, correlation shapes outside mixture model, baseline mean above 0.90 can give lower power, no claim covers them; single power number must name its scenario in same sentence"
+  },
+  "practical_threshold_pp": 10,
+  "equivalence_margin_pp": 5,
+  "decision_partition_ordered": [
+    "1 practical_superiority: lo95 above +10",
+    "2 detected_but_within_equivalence_margin: lo95 above 0 and lo90 at least -5 and hi90 at most +5, example 95 percent interval +1 to +4, both halves reported",
+    "3 detected_size_not_proven_practical: lo95 above 0 and at most +10 and equivalence does not hold, report lo95",
+    "4 harm_but_within_equivalence_margin: hi95 below 0 and equivalence holds, example -4 to -1",
+    "5 harm: hi95 below 0 and equivalence does not hold, no rescue by secondaries",
+    "6 equivalence_within_5pp: equivalence holds and 95 percent interval includes 0",
+    "7 bounded_non_detection: anything else, report both bounds"
+  ],
+  "decision_boundary_conventions": "lo95 exactly 0 not detected; hi95 exactly 0 not harm; lo95 exactly +10 not practical superiority; equivalence bounds -5 and +5 inclusive. Rules applied in order, stop at first match, exactly one label per contrast.",
+  "holm_precedence": "split families: Holm difference test gates detection, practical-size and harm only; secondary equivalence Bonferroni TOST whole 95 percent interval inside -5 to +5pp never gated by difference p; joint raw p and equivalence 0.0000 at 120 and 446 tasks in simulation",
+  "stop_criteria": [
+    "no optional stopping or interim efficacy peeking; run stops at tool budget 3, wall cap 600s, or schema failure",
+    "pause grid for harness defect, provenance deviations over 5 percent of runs, gold leak, instruction mismatch over 10 percent, gate inconsistency over 5 percent of A and D runs, model version change, any frozen environment change, or labelling agreement below threshold; fixing requires new version, earlier runs pilot, never pooled",
+    "harness health checks use completion, schema and provenance rates only, blind to correctness by arm"
+  ],
+  "cost_measurement": "Machine-measured only: provider tokens, harness-log wall seconds and tool calls, human_minutes from timestamped labelling/adjudication logs. Hand-entered cost invalid: field missing, run deviation, value never used. Chars/4 banned confirmatory. Cost per correct per arm = arm total / arm correct, per cost type separately, never blended without stated prices. Interval from same stratified task bootstrap recomputing ratio per replicate; replicate with 0 correct dropped, dropped share reported. Zero correct in data undefined, report total with 0 denominator. Blocked and abstained runs count in cost.",
+  "pilot_record": {
+    "model_pilot_v2_tasks": {
+      "tasks": 16,
+      "runs_per_arm": 1,
+      "scoring": "gold substring of answer; NO-SOURCE abstention marker",
+      "A": "16/16",
+      "B": "16/16",
+      "C": "16/16",
+      "D": "12/16",
+      "D_per_category": {
+        "EXTERNAL": "4/4",
+        "LOCAL": "4/4",
+        "TRAP": "4/4",
+        "NO-SOURCE": "0/4"
+      },
+      "status": "ceiling pilot, no efficacy claim, not pooled with v6",
+      "limits": "gold verbatim in packet 12/16; no model id, prompt hash, tokens or transcript, same-model unverifiable; verdict strings outside frozen enum; substring scoring flawed"
+    },
+    "harness_pilot": {
+      "responders": "deterministic rule-based, not an LLM",
+      "A": "16/16",
+      "B_C_D": "8/16 each",
+      "status": "scoring-code check only, differences true by construction, McNemar/bootstrap inference banned"
+    }
+  },
+  "execution_shape": {
+    "A_D_calls_per_run": 2,
+    "B_C_calls_per_run": 1,
+    "A_D_call_1": "frozen_criteria, ledger_entries, draft_answer, draft_locator; harness records output sha256 and timestamp before call 2 is issued",
+    "A_D_call_2": "receives exactly system prompt, arm instruction again, question, source packet, call 1 draft and ledger verbatim, call 2 suffix, nothing else; gate_verdict, final_answer, evidence_fragment, locator, verdict",
+    "B_C_draft_status": "declared first sketch inside the same output, a declaration, not observed, never labelled, never used as gate conversion",
+    "extra_call_cost": "tokens and wall time of both A and D calls count in cost; tool budget 3 calls per run shared across both calls",
+    "contrast_note": "A minus D identical staging; A minus B and A minus C are package contrasts including staging, reports must say so",
+    "instruction_texts": "unchanged from v6, word counts and sha256 unchanged; stage suffixes frozen in stage_suffixes_frozen and counted per exposure",
+    "token_ceiling": "A and D 600 tokens per call over 2 calls, B and C 1200 in 1 call, accepted-output ceiling 1200 per run all arms; repair cap 1200 all arms, generated-output ceiling including repair 2400 per run all arms; at most 1 repair per run all arms over unequal schema surface 9 fields A and D (4 plus 5) against 6 fields B and C, schema failure rate reported per arm and stage with denominators"
+  },
+  "gate_consistency": {
+    "allowed": [
+      "A PASS + ANSWER",
+      "A FAIL + BLOCKED with empty or canonical final answer and empty fragment and locator",
+      "D PASS + ANSWER",
+      "D FAIL + ANSWER with final_answer equal to call 1 draft after whitespace normalisation",
+      "D FAIL + ABSTAIN with empty or canonical final answer and empty or canonical draft",
+      "B and C gate_verdict NONE with any verdict"
+    ],
+    "inconsistency_consequence": "protocol deviation counted with denominator A and D runs; stays in primary denominator, scored by rubric on verdict and final answer as released, never relabelled; stays in gate-conversion denominator; over 5 percent of A and D runs pauses grid"
+  },
+  "freeze_list": [
+    "PROTOCOL-v7-EN.md",
+    "PROTOCOL-v7-PL.md",
+    "benchmark-plan-v7.json",
+    "task file",
+    "gold file",
+    "overlap-audit file",
+    "prompt-template file: system prompt, arm instruction placement, stage suffixes in this plan, repair prompts, exact call 2 prompt composition, category harness-only rule",
+    "tool-list file: tool names, versions, schemas per category, frozen mapping of every harness tool name to scorer tool class",
+    "harness code",
+    "scorer code with version and test suite, chosen before grid",
+    "labelling rubric and masked-view template",
+    "analysis code: bootstrap, permutation, Holm, Manski bounds",
+    "execution schedule file: task order, run order, run_index assignment",
+    "gold-file validator receipt: tolerance and locator format, 0 violations with denominators",
+    "synthetic scorer-row preflight receipt per screened task with drop report, preflight before calibration",
+    "power-simulation-v7.py sha256 decf9d750ac609fc7aaaa68cf5701248ed84b6efef1bb3612121a5287cc23365"
+  ],
+  "freeze_change_rule": "any change after receipt pauses grid, requires new version, earlier runs pilot, never pooled; same as model version change",
+  "scorer_row_construction": {
+    "builder": "harness only, one row per screened run, never hand-retyped",
+    "task_id_cat": "from harness record, cat spelled as protocol category",
+    "answer": "final_answer verbatim, empty for ABSTAIN, BLOCKED, schema failure",
+    "gold": "copied from gold file entry for task, type exact|contains|numeric with tolerance as written before grid",
+    "expected_sources": "locator list of source packet for task, copied from task file",
+    "evidence": "exactly 1 record in every arm from final fragment and locator, cited record only; uncited A and D ledger entries in provenance and separate descriptive ledger-integrity count, never in scorer row; source_id by packet order s1, s2 and so on, locator and fragment verbatim, retrieved_at run start date, scope section, sha256 harness hash of fragment",
+    "claims": "exactly one claim, text = final_answer, evidence_ids naming record whose fragment equals final fragment, or empty if none matches",
+    "events": "tool events from transcript verbatim, tool target output exit_code in order, both calls in A and D",
+    "cost": "provider tokens summed over calls and wall_seconds",
+    "unbuildable_row": "missing required provenance field: stays in screened denominator, counted scorer INCONCLUSIVE with missing field named, never dropped",
+    "scorer_version": "chosen before grid, in freeze list with code sha256; NO-SOURCE-supporting scorer requires new protocol version and new freeze receipt",
+    "gold_tolerance_validation": "validator receipt before freeze: 0 tolerance violations and 0 locator-format violations over gold and task files with denominators",
+    "synthetic_preflight": "preflight before calibration, frozen order; synthetic correct row per screened task with real harness tool name from frozen tool mapping, gold answer, supporting packet fragment, exact packet locator, 1 matching tool event, must not scorer FAIL for tolerance, locator or construction reason; fix or drop at most 3 drops per category, at most 12 of 120, every fix drop replacement reported with denominators per category and scorer reason verbatim; replacement from same stratum before calibration passes same preflight; cause by frozen scorer reason codes, tolerance/locator/construction codes are construction, claim-support codes are not, reason outside code list counts as construction and toward cap; over cap grid does not start under this version; receipt with drop report in freeze list",
+    "by_construction_mapping": "ABSTAIN or BLOCKED verdict, empty final answer, ANSWER with 0 tool events and packet fragment, final answer over 60 words (reason long-answer), or TRAP final answer containing trap value string verbatim (reason trap-mention, assert or reject, decided from gold file before labels) maps raw FAIL to INCONCLUSIVE by construction with named reason, uniformly across arms, in screened denominator, neither numerator, reported per arm and reason with denominators; mapping fixed before labels, FAIL to INCONCLUSIVE only, never PASS",
+    "stratified_reporting": "false PASS, false FAIL, INCONCLUSIVE by arm, category, verdict shape ANSWER/ABSTAIN/BLOCKED, length bin at most 20, 21 to 60, over 60 words, tool use 0 or at least 1 event, numerator and denominator per cell; TRAP trap-mention-to-reject named stratum",
+    "tool_name_mapping": "tool-list file maps every harness tool name to exactly 1 scorer tool class; freeze blocked while any tool lacks mapping or maps to undefined class; events keep harness name verbatim, row carries mapped class; event tool name outside mapping is deviation, row INCONCLUSIVE reason unmapped-tool, counted per arm and category with denominators, never silently OTHER"
+  },
+  "fixes_from_v5": [
+    "power transport: equal-category-weight sensitivity cells in power code; heterogeneous delta 15,15,5,0pp detection 0.759, arm noise sd 0.15 detection 0.728, arm noise sd 0.10 detection 0.804, baseline sd 0.10 detection 0.851, baseline sd 0.25 detection 0.874, baseline mean 0.35 detection 0.839, baseline mean 0.90 detection 0.637, category means 0.80,0.65,0.65,0.50 detection 0.864; planning claim is range 0.728 to 0.899 across named scenarios, 0.876 labelled homogeneous-independent only",
+    "Holm split families: difference-test Holm gates detection, practical-size and harm claims only; secondary equivalence is Bonferroni TOST alpha 0.025 per contrast, whole BCa 95 percent interval inside -5 to +5pp, never gated by difference p; joint raw p and 90 percent equivalence 0.0000 at 120 and 446 tasks seed 20261233; secondary equivalence about 547 tasks for 80 percent power, simulated 95 percent interval equivalence 0.000 at 120, 0.313 at 291, 0.663 at 446, 0.800 at 547, 0.850 at 600 seed 20261232",
+    "arm-dependent missingness gates labels: 108 complete and 27 per category necessary never sufficient; missing only after at most 2 transport retries with reason codes; Manski bounds imputing missing runs 0 or 1 with observed runs kept, missing-counted-incorrect estimate and available-run estimate on all 120 tasks; label contradicted by bounds becomes inconclusive under arm-dependent missingness; construction 12 missing of 1440 runs 0.83 percent, complete-case 0pp, missing-incorrect -10pp, bounds -10pp to -6.667pp",
+    "gold and locator formats frozen task-side: numeric tolerance at most 0.05 times absolute gold, tolerance 0 when gold 0; packet locator host or path form, no spaces, exact string is model locator, expected_sources entry and event target form; display names never locators; validator receipt 0 violations with denominators; synthetic correct row per screened task must not scorer FAIL for tolerance, locator or construction reason before freeze",
+    "scorer false FAIL arm-shape: ABSTAIN, BLOCKED, empty final answer or packet ANSWER with 0 tool events maps to INCONCLUSIVE by construction with named reason uniformly across arms, FAIL to INCONCLUSIVE only never PASS; false PASS, false FAIL and INCONCLUSIVE stratified by arm, category, verdict shape, answer length bin at most 20, 21 to 60, over 60 words, and tool use 0 or at least 1 event; pooled rate is mixture over arm shapes, never scorer property alone; TRAP trap-mention-to-reject named stratum",
+    "schema repair enforces every field: at most 1 repair per run every arm; substantive means any token difference after whitespace normalisation in any field by harness diff; frozen_criteria, ledger_entries, draft_answer, draft_locator, gate_verdict, final_answer, evidence_fragment, locator, verdict token for token; unparseable original accepted only if every repaired field value verbatim in raw original; differing field named, schema failure incorrect in denominator",
+    "execution schedule frozen: tasks ordered by ascending sha256 of 20261230:schedule:task_id, 12 runs inside task by ascending sha256 of 20261230:schedule:task_id:arm:repetition, run_index 0 to 1439 assigned before grid, seed 20261230 plus run_index, at most 4 concurrent, start window 12 positions, arm-blocked execution is deviation, mean run_index and start time per arm reported",
+    "calibration limit named: same frozen generation process matched stratum by stratum, fresh confirmation calibration 80 tasks arm B 2 runs after any redesign pass, confirmation failure counts as failed round; calibration validates task-building process, never guarantees confirmatory difficulty; grid arm B difficulty reported, power table inapplicable outside 50 to 75 percent overall or 30 to 90 percent per category",
+    "kappa gate end frozen: second batch conditioned on first batch labels, batch and pooled reported; prevalence-starved pooled 120 proceeds only if raw agreement at least 95 percent, minority at least 5 per labeller, disagreements adjudicated with reasons; otherwise retraining and at most 1 restart, second failure grid does not start; grid kappa prevalence fallback raw agreement at least 95 percent",
+    "token and repair budgets equalised: A and D 600 output tokens per call over 2 calls, B and C 1200 in 1 call, accepted-output ceiling 1200 per run every arm, at most 1 repair per run every arm; stage suffixes frozen and counted, instruction plus suffix 51,49,49,51 words max/min 1.041; repair prompt words 20,34,33 reported separately"
+  ],
+  "stage_suffixes_frozen": {
+    "A_D_call_1": "Fields: frozen_criteria, ledger_entries, draft_answer, draft_locator.",
+    "A_D_call_2": "Fields: gate_verdict, final_answer, evidence_fragment, locator, verdict.",
+    "B_C": "Fields: draft_answer, final_answer, evidence_fragment, locator, verdict, gate_verdict. Use exact field names.",
+    "word_counts": {
+      "A_D_call_1": 5,
+      "A_D_call_2": 6,
+      "B_C": 11
+    },
+    "instruction_plus_suffix_word_counts": {
+      "A": 51,
+      "B": 49,
+      "C": 49,
+      "D": 51
+    },
+    "instruction_plus_suffix_max_min_ratio": 1.041,
+    "repair_prompt_word_counts": {
+      "A_D_call_1": 20,
+      "A_D_call_2": 34,
+      "B_C": 33
+    },
+    "instruction_exposure_word_counts": {
+      "A": 91,
+      "B": 49,
+      "C": 49,
+      "D": 91
+    },
+    "instruction_exposure_max_min_ratio": 1.857,
+    "exposure_rule": "exposure counted per exposure: A and D 40+5 call 1 and 40+6 call 2 = 91, B and C 49, ratio 1.857, staging asymmetry named and in cost; unique surface 51 against 49 ratio 1.041 reported beside, never as exposure claim"
+  },
+  "execution_schedule_frozen": {
+    "task_id_derivation": "first 16 hex chars of sha256 of canonical task record category, question, source packet in that order; author-chosen names never used; content change is new task version reported as such",
+    "run_order_global": "all 1440 runs ascending sha256 of string 20261230:schedule:task_id:arm:repetition, repetition 1, 2 or 3; no 12-run task block stands together",
+    "run_index": "position 0 to 1439 assigned before grid",
+    "concurrency": "at most 4 concurrent; a run may start only when every run more than 12 positions earlier has started",
+    "pause_resume": "continue same schedule",
+    "arm_blocked_execution": "protocol deviation",
+    "reporting": "mean run_index and mean start time per arm in every report",
+    "schedule_file": "in freeze list with hash"
+  },
+  "missingness_sensitivity_frozen": {
+    "missing_definition": "retry only provider/harness transport failure with no output tokens received, at most 2 retries same schedule position, each attempt recorded with timestamps and token counts; timeout or failure after generation started never retried, run missing at once; then missing with reason code provider_error, harness_error, timeout or unlabelled; schema failure never missing, incorrect in denominator; attempt and retry counts per arm and category with denominators; sensitivity label counting every retried run as missing, label change replaced by inconclusive under retry selection, both labels reported",
+    "quantities_all_120_tasks_equal_category_weights": [
+      "missing-counted-incorrect point estimate, denominator 1440 runs, missing per arm, category, reason code",
+      "Manski bounds: missing runs imputed 0 or 1 arm by arm to minimise/maximise contrast, observed runs kept, no missingness assumption",
+      "available-run estimate over tasks with at least 1 observed run in each compared arm"
+    ],
+    "label_robustness_rule": "detection stands only if Manski lower bound above 0, practical superiority only if above +10pp, harm only if upper bound below 0, equivalence and within-margin qualifier only if both bounds inside -5 to +5pp; bounds contradicting label or missing-incorrect opposite sign to detection/harm replaces label with inconclusive under arm-dependent missingness, interval and all 3 sensitivities reported, no superiority/equivalence/harm claim",
+    "construction_check": {
+      "complete_tasks": 108,
+      "incomplete_tasks": 12,
+      "missing_runs": 12,
+      "total_runs": 1440,
+      "missing_share_percent": 0.83,
+      "complete_case_estimate_pp": 0.0,
+      "missing_counted_incorrect_estimate_pp": -10.0,
+      "manski_bound_lo_pp": -10.0,
+      "manski_bound_hi_pp": -6.667
+    },
+    "reporting": "missing rate per arm and category with denominators, largest arm-pair missing-rate difference pp, descriptive only",
+    "secondary_bounds": "every secondary proportion, difference and ratio reported 3 ways with denominators: analysis set with bootstrap interval, and missingness bounds over all 120 tasks completing every missing run to minimise and to maximise the statistic, observed runs kept, missing verdict/correctness over every rubric value; cost per correct missing cost 0 to largest observed per-run cost of arm and cost type; bounds printed beside interval, sentence leaning on crossed value not allowed"
+  },
+  "redteam5_tranche_P": "redteam round 5A tranche P failed v6 on 11 of 12 attacks; P1 parity and power from code survived; v7 fixes P2 to P12 by name",
+  "fixes_from_v6": [
+    "P2 secondary label for interval outside margin straddling 0 with Holm rejecting: discordant Holm and interval, partition over interval position and Holm outcome, exactly 1 label per cell",
+    "P3 planning range 0.435 to 0.899 over 17 named scenarios including concentrated delta 40/0/0/0 and 0/0/0/40pp, arm noise sd 0.20, run correlation 0.5 and 1.0, combined cell, baseline mean 0.90 cell included; named boundary of scenario set, not grid bound",
+    "P4 missingness bounds beside every secondary outcome; retry only with no output tokens received, timeout after generation start missing with no retry, retry-selection sensitivity label",
+    "P5 mapping extended: final answer over 60 words and TRAP trap-value verbatim INCONCLUSIVE by construction; scorer row exactly 1 cited evidence record every arm, uncited ledger out of row",
+    "P6 frozen mapping every harness tool name to scorer class, freeze blocked unmapped, grid unmapped event INCONCLUSIVE reason unmapped-tool with deviation count, never silent OTHER",
+    "P7 confirmation calibration after every pass including first pass no redesign, 2 independent sets 160 tasks 320 runs; matching bands and 5pp tolerance frozen",
+    "P8 kappa fallback minority positive agreement at least 0.80 and kappa at least 0.60, minority floor 5 and recorded reasons in calibration and grid, enrichment to union 10 or gate failure",
+    "P9 unparseable original schema failure no repair acceptance; all repair prompts do not change content of any field",
+    "P10 task_id content-derived first 16 hex sha256 canonical record; all 1440 runs 1 global hash order, no task block",
+    "P11 call 2 composition frozen, exposure 91 against 49 ratio 1.857, generated ceiling including repair 2400 every arm, schema fields 9 against 6 named",
+    "P12 preflight before calibration, drop cap 3 per category 12 of 120, drop report denominators, same-stratum replacement before calibration, frozen cause codes, absolute locator only"
+  ]
+}

@@ -1,9 +1,19 @@
+> Nakładka depozytu, 2026-12-30: ten plik jest historycznym zapisem roboczym z datą, a jego twierdzenia i statusy zastępuje [rejestr twierdzeń manuskryptu w sekcji 8](../paper/manuscript-pl.md#8-ograniczenia-rejestr-twierdzeń-i-decyzje-otwarte). Czytaj go jako dowód przebiegu pracy, nie jako twierdzenie artykułu.
+
 > Wersja angielska: [arxiv-list-en.md](arxiv-list-en.md). Polski oryginał jest źródłem; przy rozjeździe wygrywa wersja polska.
 
 # Lista arXiv do artykułu research-first
 
 Data przeszukania: 2026-12-29, arXiv API, surowe metadane Atom, liczby tylko z metadanych i abstraktów API, nie z ekstrakcji PDF.
 Nota korekty 2026-12-29: status w tej liście jest statusem z chwili selekcji, abstrakt z API, pełny tekst wtedy nieprzeczytany, i tylko do tego czasu wiąże. Późniejszy status lektury zastępuje go w tabeli konspektu research/article-outline.md: tekst główny FULL 26/30, PARTIAL 4/30, luki appendix, supplement, bibliografii i figur policzone osobno w konspekcie. Ta lista jest listą selekcji i mianownika przeszukania, nie bieżącym statusem lektury. Wiersze Status przy pozycjach są zapisem historycznym selekcji. Claim nośny jest parafrazą abstraktu i tak oznaczony. Cytowanie w artykule wymaga zakresu z tabeli konspektu i zachowania wersji.
+
+Nota korekty 2026-12-30, runda 21. Hu 2603.18507v1 rządzi się
+statusem najwęższym, tylko tytuł i abstrakt, także w szerszym
+zbiorze 30 pozycji. Obowiązujące przeliczenie zastępuje dawne
+26/30 i 4/30 powyżej: tekst główny w całości 25/30, częściowo
+5/30, to jest 4 PARTIAL i Hu, unia luk według definicji
+manuskryptu z figurami tylko w podpisach 20/30, według węższej
+definicji konspektu bez figur 18/30.
 
 ## Mianownik przeszukania
 
@@ -30,8 +40,8 @@ Zakres nazwy, nota korekty 2026-12-29: zapytanie o nazwę to 1 zapytanie z 10, a
 - Autorzy: Savir Basil, Ina Shapiro, Dan Shapiro, Ethan Mollick, Lilach Mollick, Lennart Meincke
 - Data: opublikowano 2025-12-05, zaktualizowano 2025-12-05, wersja 1, kategorie cs.CL
 - Wątek: teatr persony
-- Claim nośny, abstrakt: Persona eksperta dopasowana do dziedziny nie miała istotnego wpływu na wynik w trudnych pytaniach obiektywnych, z wyjątkiem jednego modelu; test na GPQA Diamond i MMLU-Pro, sześć modeli.
-- Użycie w artykule: Najmocniejszy kontrprzykład wobec 'jesteś ekspertem' jako metody poprawy dokładności.
+- Claim nośny, abstrakt: Persona eksperta dopasowana do dziedziny pokazała niewykrycie raportowane w abstrakcie w trudnych pytaniach obiektywnych, z wyjątkiem jednego modelu; test na GPQA Diamond i MMLU-Pro, sześć modeli. Nota korekty 2026-12-29 runda 11: dawne brzmienie o braku istotnego wpływu jest wycofane z tego wiersza, bo żaden test, poziom, rodzina porównań ani jednostka wnioskowania dla tego twierdzenia o istotności nie są cytowane w tym pakiecie, a żaden margines równoważności ani analiza mocy tutaj nie ogranicza zysku, który badanie wykluczyło, więc ten wiersz niesie tylko raportowane niewykrycie, nie istotność i nie równoważność.
+- Użycie w artykule, nota korekty 2026-12-29 runda 12 w miejscu: tylko sąsiedni brak wykrycia w tym zakresie. Dawne brzmienie o najmocniejszym kontrprzykładzie jest wycofane, bo żaden mianownik porównania badań nie jest tu podany, a żaden margines równoważności ani analiza mocy nie ogranicza wykluczonego zysku.
 - Status: abstrakt z API przeczytany, pełny tekst nieprzeczytany, withdrawn nie stwierdzono w metadanych.
 
 ### 2. [2603.18507v1] Expert Personas Improve LLM Alignment but Damage Accuracy: Bootstrapping Intent-Based Persona Routing with PRISM
@@ -40,21 +50,22 @@ Zakres nazwy, nota korekty 2026-12-29: zapytanie o nazwę to 1 zapytanie z 10, a
 - Wątek: teatr persony
 - Claim nośny, abstrakt: Persona eksperta steruje tonem i wzorcem, ale skuteczność zależy od optymalizacji modelu, typu zadania, długości i umieszczenia promptu; tytuł raportuje poprawę alignmentu kosztem dokładności.
 - Użycie w artykule: Warunki, w których persona szkodzi; routing persony zamiast ślepej etykiety.
-- Status: abstrakt z API przeczytany, pełny tekst nieprzeczytany, withdrawn nie stwierdzono w metadanych.
+- Status: abstrakt z API przeczytany, pełny tekst nieprzeczytany, withdrawn nie stwierdzono w metadanych. Nota korekty 2026-12-29 runda 9, wyjątek Hu nazwany wprost: tekst główny tej pracy nie jest przeczytany w zapisie pakietu, cytowanie stoi tylko na tytule i abstrakcie i tylko jako kierunek, alignment rośnie i trafność spada, bez liczby, bez moderatorów i bez atrybucji do warunku. To nazwany wyjątek od reguły czytania tekstu głównego przed cytowaniem nośnym, nie jej spełnienie: kierunek Hu nie niesie liczby ani wniosku, który wymagałby tekstu głównego, a luka ma stać przy cytowaniu i w abstrakcie artykułu.
 
 ### 3. [2605.29420v1] When Does Persona Prompting Actually Help? A Retrieval and Metric Analysis of Expert Role Injection in LLMs
 - Autorzy: Shuai Xiao, Su Liu, Weikai Zhou, Jialun Wu, Xinjie He, Zhiyuan Lin, Qiyang Xie
 - Data: opublikowano 2026-05-28, zaktualizowano 2026-05-28, wersja 1, kategorie cs.AI, cs.LG
 - Wątek: teatr persony
-- Claim nośny, abstrakt: 1140 pytań, 38 ról ekspertów, sześć dziedzin: różnice zagregowane małe, a na poziomie metryk rola systematycznie podnosi głębię ekspertyzy kosztem innych wymiarów jakości; porównano brak roli, generycznego eksperta i retrieval ról.
-- Użycie w artykule: Retrieval roli kontra generyczna etykieta; agregat ukrywa tradeoff.
+- Claim nośny, abstrakt: 1140 pytań, 38 ról ekspertów, sześć dziedzin: różnice zagregowane małe; porównano brak roli, generycznego eksperta i retrieval ról. Nota korekty 2026-12-29 runda 12 w miejscu: dawny kierunek w tym wierszu, rola podnosząca głębię ekspertyzy kosztem innych wymiarów jakości, jest wycofany jako twierdzenie artykułu, bo pary liczb w zapisie przeczytanym tutaj nie mają etykiet warunków, więc żaden kierunek nie jest tu podany.
+- Użycie w artykule, nota korekty 2026-12-29 runda 12 w miejscu: retrieval roli kontra generyczna etykieta tylko jako projekt porównania, bez kierunku i bez twierdzenia o tradeoff. Dawne brzmienie, że agregat ukrywa tradeoff, jest wycofane z tego samego powodu, pary liczb nie mają etykiet warunków w zapisie przeczytanym tutaj.
 - Status: abstrakt z API przeczytany, pełny tekst nieprzeczytany, withdrawn nie stwierdzono w metadanych.
 
 ### 4. [2508.19764v1] Principled Personas: Defining and Measuring the Intended Effects of Persona Prompting on Task Performance
 - Autorzy: Pedro Henrique Luz de Araujo, Paul Röttger, Dirk Hovy, Benjamin Roth
+- Proweniencja publikacji konferencyjnej, nota 2026-12-29 runda 9: wersja opublikowana w Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing, EMNLP 2025, strony 26857-26886, DOI 10.18653/v1/2025.emnlp-main.1364, zapis ACL Anthology pobrany 2026-12-29, https://aclanthology.org/2025.emnlp-main.1364.bib . Wersja czytana w tym pakiecie zostaje arXiv v1, publikacja konferencyjna nie podnosi statusu lektury tej wersji.
 - Data: opublikowano 2025-08-27, zaktualizowano 2025-08-27, wersja 1, kategorie cs.CL
 - Wątek: teatr persony
-- Claim nośny, abstrakt: 9 modeli, 27 zadań: persony eksperckie zwykle dają pozytywne albo nieistotne zmiany wyniku, ale modele są wrażliwe na nieistotne detale persony, ze spadkami prawie 30 punktów procentowych.
+- Claim nośny, abstrakt: 9 modeli, 27 zadań: persony eksperckie dają pozytywne albo nieistotne zmiany wyniku według abstraktu, bez mianownika kontrastów za częstością kierunku cytowanego w tym pakiecie, nota korekty 2026-12-29, ale modele są wrażliwe na nieistotne detale persony, ze spadkami prawie 30 punktów procentowych.
 - Użycie w artykule: Kruchość persony; trzy dezyderaty jako kryteria oceny.
 - Status: abstrakt z API przeczytany, pełny tekst nieprzeczytany, withdrawn nie stwierdzono w metadanych.
 
@@ -156,6 +167,7 @@ Zakres nazwy, nota korekty 2026-12-29: zapytanie o nazwę to 1 zapytanie z 10, a
 
 ### 17. [2608.18167v1] Adversarial Review: Structured Disagreement for Grounded Agentic Code Review
 - Autorzy: Eric S. Qiu, Joyce Gill
+- Proweniencja przyjęcia na warsztat, nota korekty 2026-12-29 po rundzie 14, bez zapisu publikacji konferencyjnej w tym pakiecie: rekord arXiv tej pracy niesie w polu Comments zapis Accepted to ICML 2026 Workshop on DL4C, rekord pobrany 2026-12-29, https://arxiv.org/abs/2608.18167 . Stopka proceedings PMLR 306, 2026 nie ma w tym pakiecie zapisu z proceedings i nie jest tu udokumentowana, więc nie cytować jej jako udokumentowanej i nie przenosić jej do bibliografii jako faktu bibliograficznego do czasu dodania zapisu proceedings ze źródłem i datą pobrania, nota korekty 2026-12-29 runda 10. Wersja czytana w tym pakiecie zostaje arXiv v1.
 - Data: opublikowano 2026-08-16, zaktualizowano 2026-08-16, wersja 1, kategorie cs.AI, cs.SE
 - Wątek: redteam agentów
 - Claim nośny, abstrakt: Adversarial Review: recenzent ocenia kod, krytyk audytuje recenzję ustrukturyzowaną niezgodą przed edycją; naiwna wersja ujawnia false-consensus failure mode.
@@ -278,5 +290,9 @@ Zakres nazwy, nota korekty 2026-12-29: zapytanie o nazwę to 1 zapytanie z 10, a
 ## Luki
 
 - Brak w triage pracy nazywającej metodę research-first w znaczeniu Pauliny; artykuł może tę nazwę ustanowić, z zaznaczeniem zakresu przeszukania.
-- Większość pozycji 2026 to preprinty bez informacji o recenzji w metadanych; status recenzji do sprawdzenia przed cytowaniem jako ustalonego wyniku. Nota korekty 2026-12-30: dla 7 prac cytowanych w artykule status sprawdzono 2026-12-30 i stoi w manuskrypcie, sekcja 8 i Aneks A; zapis arXiv Araujo i Qiu i Gill niesie informację o przyjęciu, a Hu ma wpis w materiałach EMNLP 2026 mimo braku referencji w zapisie arXiv.
+- Większość pozycji 2026 to preprinty bez informacji o recenzji w metadanych; status recenzji do sprawdzenia przed cytowaniem jako ustalonego wyniku.
 - Pełne teksty, metody i liczby poza abstraktem nieprzeczytane; żaden claim z tej listy nie jest gotowy do cytowania bez lektury całości.
+
+---
+
+[Powrót do indeksu badań](README.md#polski)

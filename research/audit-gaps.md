@@ -1,3 +1,5 @@
+> Nakładka depozytu, 2026-12-30: ten plik jest historycznym zapisem roboczym z datą, a jego twierdzenia i statusy zastępuje [rejestr twierdzeń manuskryptu w sekcji 8](../paper/manuscript-pl.md#8-ograniczenia-rejestr-twierdzeń-i-decyzje-otwarte). Czytaj go jako dowód przebiegu pracy, nie jako twierdzenie artykułu.
+
 > Wersja angielska: [audit-gaps-en.md](audit-gaps-en.md). Polski oryginał jest źródłem; przy rozjeździe wygrywa wersja polska.
 
 # F8: luki z realnych audytów naprawione w skillach
@@ -103,3 +105,7 @@ Limit wprost: harness jest leksykalny, PASS dowodzi obecności reguły
 w tekście, nie zachowania przy następnym depozycie. Pierwszy realny
 test to ponowny atak bramki na poprawione born i Ramsey oraz
 przeliczenie priming z danych surowych, czego ta faza nie robiła.
+
+---
+
+[Powrót do indeksu badań](README.md#polski)

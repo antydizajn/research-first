@@ -1,3 +1,5 @@
+> Nakładka depozytu, 2026-12-30: ten plik jest historycznym zapisem roboczym z datą, a jego twierdzenia i statusy zastępuje [rejestr twierdzeń manuskryptu w sekcji 8](../paper/manuscript-pl.md#8-ograniczenia-rejestr-twierdzeń-i-decyzje-otwarte). Czytaj go jako dowód przebiegu pracy, nie jako twierdzenie artykułu.
+
 > Wersja angielska: [article-research-continuation-en.md](article-research-continuation-en.md). Polski oryginał jest źródłem; przy rozjeździe wygrywa wersja polska.
 
 # Article research continuation
@@ -30,7 +32,7 @@ z proweniencją, nie jako zgoda ani rozkaz:
 1. Rozdzielenie osi persony. Hermes: nazwa roli nie dostarcza
    faktów, ale zawęża rozkład tokenów, rejestr i strukturę.
    Persona wygrywa na zadaniach stylistycznych, przegrywa na
-   faktograficznych, nota korekty 2026-12-29: to slogan i hipoteza robocza nietestowana jako całość, bez bezpośredniego testu sloganu i bez zakresu zadań jako wyniku. W cytowanych badaniach obiektywnych zmiany bywają zwykle pozytywne albo nieistotne. Research-first nie znosi persony, rozdziela formę od treści jako hipoteza. To zawęża C2 do formy mocnej odrzuconej:
+   faktograficznych, nota korekty 2026-12-29: to slogan i hipoteza robocza nietestowana jako całość, bez bezpośredniego testu sloganu i bez zakresu zadań jako wyniku. W cytowanych badaniach obiektywnych kierunek zmian bywa dodatni albo nieistotny, bez mianownika częstości kierunku cytowanego w tym pakiecie, więc częstości kierunku nie twierdzimy, nota korekty 2026-12-29. Research-first nie znosi persony, rozdziela formę od treści jako hipoteza. To zawęża C2 do formy silnej wycofanej jako twierdzenie, które stawiamy, nie odrzuconej ani obalonej kierunkiem, nota korekty 2026-12-29:
    teatr jest odwzorowaniem wyobrażenia roli, czasem użytecznym
    jako heurystyka formy i przeszukiwania, nie jako kompetencja.
    Zgodne z PersonaTeaming i kierunkiem z tytułu i abstraktu PRISM, bez etykiet warunków w zapisie pakietu i bez liczby PRISM, nota korekty 2026-12-29.
@@ -49,7 +51,7 @@ z proweniencją, nie jako zgoda ani rozkaz:
 5. Rejestr przed, nie przegląd po. Mianownik okazji do
    wpadnięcia po fakcie nie istnieje, bo bramka, która
    zadziałała, jest niewidoczna. Uczciwy jest rejestr przed
-   zdarzeniem. To zmienia plan pomiaru C5 i warunek osłabienia Q3.
+   zdarzeniem. To zmienia plan pomiaru C5 i pytanie Q3, nota korekty 2026-12-29: kompletnego falsyfikatora z progami dla niego w tym pakiecie nie ma, a plan badań trzyma trzy datowane zdania falsyfikatorów o 3 z Q0 do Q6, 0 reguł decyzyjnych wśród trzech, żadne tam dla Q0, Q5 ani Q6.
 6. Inwokacja. Przypadek HSDB: komentarz w kodzie zamiast
    dokumentacji, liczba fikcyjna, 1 próba i 1 błąd, przyczyna
    nieużycie research-first, nie brak źródła. Bramka bez
@@ -76,11 +78,10 @@ z proweniencją, nie jako zgoda ani rozkaz:
     decyzją Pauliny o zakresie crona kontra depozyt, artykuł
     raportuje napięcie, nie rozstrzyga go milcząco.
 
-Model Hermesa: runtime był darmowym modelem, konfiguracja
-nazywała inny model, rozjazd meldowany w każdej odpowiedzi
-merytorycznej. Nazwy dostawców i modeli usunięto z powierzchni
-pakietu. Wkład jest więc wkładem sesji na darmowym modelu
-runtime, nie modelu z konfiguracji, i tak ma być cytowany.
+Model Hermesa: runtime deepseek-v4.1-flash:free, config
+nvidia/nemotron-3-ultra-550b-a55b, rozjazd meldowany w każdej
+odpowiedzi merytorycznej. Wkład jest więc wkładem sesji na
+darmowym modelu, nie nemotrona, i tak ma być cytowany.
 
 ## Lektura arXiv: mianownik 30, status per pozycja
 
@@ -138,9 +139,18 @@ Najważniejsze nowe ustalenia z lektury pozostałych 24:
   ataków, szkodzi wiedzy i uzasadnieniom w zakresach zadań
   cytowanych badań, nota korekty 2026-12-29. PRISM, Principled
   Personas, PersonaTeaming, survey Chen. PersonaTeaming to persona
-  narzędziowa, nie pusta etykieta ekspercka, stoi poza zakresem
-  twierdzenia o pustej etykiecie. Forma mocna C2 upada, forma
-  warunkowa stoi jako hipoteza nietestowana jako całość.
+  narzędziowa, nota korekty 2026-12-29: żadna klasa
+  promptów nie wychodzi z zakresu pustej etykiety przez
+  intencję, która za nią stoi, persona narzędziowa nie
+  jest poza tym zakresem przez intencję, a jeśli takie
+  prompty będą testowane, zakres definiują tekst promptu
+  i zadanie. Wyniki bezpieczeństwa, wyrównania
+  i przeszukiwania liczą się jako treść, gdy są mierzone
+  wobec kryterium zadania, przy niestwierdzonych
+  marginesach dziedzin. Forma silna C2 jest wycofana jako
+  twierdzenie, które stawiamy, nie odrzucona ani obalona,
+  a forma warunkowa stoi jako hipoteza nietestowana jako
+  całość.
 - Ugruntowanie w literaturze bije ewolucję w ablacji alf,
   2612.25399, koszt 9,18 wobec 77,28 dolara, ale debata LLM
   przed dowodem pogarszała wynik. Analogia, nie test persony.
@@ -159,9 +169,9 @@ Najważniejsze nowe ustalenia z lektury pozostałych 24:
 | ID | Status po fazie | Zmiana i podstawa |
 |----|-----------------|-------------------|
 | C1 | ASSUMED | Bez zmiany, definicja. Hermes i lektura zawężają zakres |
-| C2 | mieszany, forma warunkowa nieporównawcza, nota korekty 2026-12-29, dawny status PARTIAL w zapisie datowanym | Forma mocna odrzucona. Hipoteza robocza nietestowana jako całość: persona daje formę, badania dają treść. Heurystyka bez kompetencji to hipoteza mechanizmu. Hermes, PRISM, PersonaTeaming jako persona narzędziowa poza zakresem pustej etykiety, survey, nota korekty 2026-12-29 |
+| C2 | mieszany, forma warunkowa nieporównawcza, nota korekty 2026-12-29, dawny status PARTIAL w zapisie datowanym | Forma silna wycofana jako twierdzenie, które stawiamy, nie odrzucona ani obalona, bez twierdzonego zmierzonego kontrprzykładu, nota korekty 2026-12-29. Hipoteza robocza nietestowana jako całość: persona daje formę, badania dają treść. Heurystyka bez kompetencji to hipoteza mechanizmu. Hermes, PRISM i PersonaTeaming nie wychodzą z zakresu pustej etykiety przez intencję jako persona narzędziowa, zakres definiują tekst promptu i zadanie, survey, nota korekty 2026-12-29 |
 | C3 | tylko eksploracyjny dowód pilota, ugruntowanie nierozstrzygnięte, nota korekty 2026-12-29, dawny zapis MEASURED obniżony do ledgera manuskryptu | Bez podniesienia. Wsparcie analogiczne: mimeo, GAR persona historyczna, ablacja literatury. Brak kontrastu osoba wobec generycznej konkretności poza priming |
-| C4 | CONTRADICTED mocna, PARTIAL słaba | Bez zmiany. Analogie metoda niesie zysk, kontrastu brak |
+| C4 | nierozdzielone w pilotażu, każde twierdzenie o udziale w zysku wycofane, w tym udział słabszy, nota korekty 2026-12-29, dawny zapis CONTRADICTED i PARTIAL zastąpiony | Żaden status udziału nie przetrwał. Analogie o metodzie niosącej zysk były wycofanym twierdzeniem o udziale, kontrastu brak |
 | C5 | trzymane po raportowanym FAIL w 3 przypadkach, żaden jako recorded verdict pod obecnym kanonem, skuteczność niezmierzona, nota korekty 2026-12-29, dawny zapis MEASURED obniżony do ledgera manuskryptu | Zasada wzmocniona zewnętrznie, pomiar bramki Pauliny bez zmiany. Rejestr przed, nie przegląd po |
 | C6 | ryzyko projektowe, bez twierdzonego własnego przypadku bramki słów kluczowych, nota korekty 2026-12-29, dawny zapis MEASURED obniżony do ledgera manuskryptu | Dekoracją jest harness bez semantyki, konsekwencji i receiptu. Checklisty wykonywalne działają, NOMOS i JevAct |
 | C7 | pokazane jako słabe w symulowanym testbedzie, transfer analogią i hipotezą, nota korekty 2026-12-29, dawny zapis MEASURED obniżony do ledgera manuskryptu | Zgodność, preferencja i ten sam model sędziego we wszystkich układach bramkowych |
@@ -184,3 +194,7 @@ zaktualizowany i wyrenderowany w tej samej zmianie.
 3. Rejestr bramki przed zdarzeniem jako mechanizm pomiaru C5,
    nie przegląd po fakcie.
 4. Bramka na planie badań i konspekcie kanonem 1.1.0 przed prozą.
+
+---
+
+[Powrót do indeksu badań](README.md#polski)

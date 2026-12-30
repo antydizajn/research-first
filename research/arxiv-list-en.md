@@ -1,9 +1,19 @@
+> Deposit overlay, 2026-12-30: this file is a dated historical working record, and its claims and statuses are superseded by the [manuscript claim ledger in section 8](../paper/manuscript.md#8-limitations-claim-ledger-and-open-decisions). Read it as evidence of how the work ran, not as a claim of the article.
+
 > English translation. Polish original: [arxiv-list.md](arxiv-list.md). The Polish original is the source; in case of any discrepancy, the Polish version prevails.
 
 # arXiv list for the research-first article
 
 Search date: 2026-12-29, arXiv API, raw Atom metadata, numbers only from API metadata and abstracts, not from PDF extraction.
 Correction note 2026-12-29: the status in this list is the status at selection time, abstract from the API, full text then unread, and it binds only for that time. The later reading status supersedes it in the outline table, research/article-outline.md in Polish and research/article-outline-en.md in English: main text FULL 26/30, PARTIAL 4/30, appendix, supplement, bibliography and figure gaps counted separately in the outline. This list is a selection and search-denominator list, not the current reading status. The Status rows at items are the historical selection record. The load-bearing claim is a paraphrase of the abstract and marked as such. Citing in the article requires the scope from the outline table and keeping the version.
+
+Correction note 2026-12-30, round 21. Hu 2603.18507v1 is governed
+by the narrowest status, title and abstract only, including in the
+wider set of 30 items. The governing recount supersedes the former
+26/30 and 4/30 above: main text whole for 25/30, in part for
+5/30, that is 4 PARTIAL and Hu, the gap union under the manuscript
+definition with figures as captions only is 20/30, under the
+narrower outline definition without figures it is 18/30.
 
 ## Search denominator
 
@@ -30,8 +40,8 @@ Name scope, correction note 2026-12-29: the name query is 1 query of 10, all:"re
 - Authors: Savir Basil, Ina Shapiro, Dan Shapiro, Ethan Mollick, Lilach Mollick, Lennart Meincke
 - Date: published 2025-12-05, updated 2025-12-05, version 1, categories cs.CL
 - Thread: persona theatre
-- Load-bearing claim, abstract: A domain-matched expert persona had no significant effect on the result in hard objective questions, except for one model; a test on GPQA Diamond and MMLU-Pro, six models.
-- Use in the article: The strongest counterexample to 'you are an expert' as a method of improving accuracy.
+- Load-bearing claim, abstract: A domain-matched expert persona showed a non-detection reported in the abstract on hard objective questions, except for one model; a test on GPQA Diamond and MMLU-Pro, six models. Correction note 2026-12-29 round 11: the former no-significant-effect wording is withdrawn from this row, because no test, level, comparison family or inference unit for that significance claim is cited in this package, and no equivalence margin or power analysis here bounds the gain the study excluded, so this row carries a reported non-detection only, not significance and not equivalence.
+- Use in the article, correction note 2026-12-29 round 12 in place: a neighbouring non-detection in that scope only. The former strongest counterexample wording is withdrawn, because no comparison denominator across studies is stated here and no equivalence margin or power analysis bounds the gain excluded.
 - Status: abstract from the API read, full text unread, withdrawn not found in the metadata.
 
 ### 2. [2603.18507v1] Expert Personas Improve LLM Alignment but Damage Accuracy: Bootstrapping Intent-Based Persona Routing with PRISM
@@ -40,21 +50,22 @@ Name scope, correction note 2026-12-29: the name query is 1 query of 10, all:"re
 - Thread: persona theatre
 - Load-bearing claim, abstract: An expert persona steers tone and pattern, but effectiveness depends on model optimisation, task type, prompt length and placement; the title reports improved alignment at the cost of accuracy.
 - Use in the article: Conditions in which a persona harms; persona routing instead of a blind label.
-- Status: abstract from the API read, full text unread, withdrawn not found in the metadata.
+- Status: abstract from the API read, full text unread, withdrawn not found in the metadata. Correction note 2026-12-29 round 9, the Hu exception named outright: the main text of this work is not read in the package record, citation stands on the title and abstract only and as direction only, alignment improves and accuracy falls, with no number, no moderators and no attribution to a condition. This is a named exception to the rule of reading the main text before load-bearing citation, not compliance with it: the Hu direction carries no number and no conclusion that would need the main text, and the gap must stand at the point of citation and in the article abstract.
 
 ### 3. [2605.29420v1] When Does Persona Prompting Actually Help? A Retrieval and Metric Analysis of Expert Role Injection in LLMs
 - Authors: Shuai Xiao, Su Liu, Weikai Zhou, Jialun Wu, Xinjie He, Zhiyuan Lin, Qiyang Xie
 - Date: published 2026-05-28, updated 2026-05-28, version 1, categories cs.AI, cs.LG
 - Thread: persona theatre
-- Load-bearing claim, abstract: 1140 questions, 38 expert roles, six domains: aggregate differences small, and at the metric level a role systematically raises expertise depth at the cost of other quality dimensions; no role, a generic expert and role retrieval were compared.
-- Use in the article: Role retrieval versus a generic label; the aggregate hides the tradeoff.
+- Load-bearing claim, abstract: 1140 questions, 38 expert roles, six domains: aggregate differences small; no role, a generic expert and role retrieval were compared. Correction note 2026-12-29 round 12 in place: the former direction in this row, a role raising expertise depth at the cost of other quality dimensions, is withdrawn as an article claim, because the number pairs in the record read here carry no condition labels, so no direction is stated here.
+- Use in the article, correction note 2026-12-29 round 12 in place: role retrieval against a generic label as a comparison design only, with no direction and no tradeoff claim. The former aggregate hides the tradeoff wording is withdrawn for the same reason, the number pairs carry no condition labels in the record read here.
 - Status: abstract from the API read, full text unread, withdrawn not found in the metadata.
 
 ### 4. [2508.19764v1] Principled Personas: Defining and Measuring the Intended Effects of Persona Prompting on Task Performance
 - Authors: Pedro Henrique Luz de Araujo, Paul Röttger, Dirk Hovy, Benjamin Roth
+- Conference publication provenance, note 2026-12-29 round 9: published version in Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing, EMNLP 2025, pages 26857-26886, DOI 10.18653/v1/2025.emnlp-main.1364, ACL Anthology record retrieved 2026-12-29, https://aclanthology.org/2025.emnlp-main.1364.bib . The version read in this package stays arXiv v1, the conference publication does not raise the reading status of that version.
 - Date: published 2025-08-27, updated 2025-08-27, version 1, categories cs.CL
 - Thread: persona theatre
-- Load-bearing claim, abstract: 9 models, 27 tasks: expert personas usually give positive or non-significant result changes, but models are sensitive to irrelevant persona details, with drops of almost 30 percentage points.
+- Load-bearing claim, abstract: 9 models, 27 tasks: expert personas give positive or non-significant result changes according to the abstract, with no contrast denominator for the frequency of direction cited in this package, correction note 2026-12-29, but models are sensitive to irrelevant persona details, with drops of almost 30 percentage points.
 - Use in the article: Persona fragility; three desiderata as evaluation criteria.
 - Status: abstract from the API read, full text unread, withdrawn not found in the metadata.
 
@@ -156,6 +167,7 @@ Name scope, correction note 2026-12-29: the name query is 1 query of 10, all:"re
 
 ### 17. [2608.18167v1] Adversarial Review: Structured Disagreement for Grounded Agentic Code Review
 - Authors: Eric S. Qiu, Joyce Gill
+- Workshop acceptance provenance, correction note 2026-12-29 after round 14, no conference publication record in this package: the arXiv record of this work carries in its Comments field the entry Accepted to ICML 2026 Workshop on DL4C, record retrieved 2026-12-29, https://arxiv.org/abs/2608.18167 . The proceedings footer PMLR 306, 2026 has no proceedings record in this package and is not documented here, so do not cite it as documented and do not carry it into a bibliography as a bibliographic fact until a proceedings record with source and retrieval date is added, correction note 2026-12-29 round 10. The version read in this package stays arXiv v1.
 - Date: published 2026-08-16, updated 2026-08-16, version 1, categories cs.AI, cs.SE
 - Thread: agent redteam
 - Load-bearing claim, abstract: Adversarial Review: a reviewer evaluates code, a critic audits the review with structured disagreement before editing; the naive version reveals a false-consensus failure mode.
@@ -278,5 +290,9 @@ Name scope, correction note 2026-12-29: the name query is 1 query of 10, all:"re
 ## Gaps
 
 - No work in the triage naming the research-first method in Paulina's sense; the article can establish this name, noting the search scope.
-- Most 2026 items are preprints without review information in the metadata; review status to check before citing as an established result. Correction note 2026-12-30: for the 7 works cited in the article the status was checked on 2026-12-30 and stands in the manuscript, section 8 and Appendix A; the arXiv records of Araujo et al. and Qiu and Gill carry acceptance information, and Hu et al. has an EMNLP 2026 proceedings entry despite no reference in the arXiv record.
+- Most 2026 items are preprints without review information in the metadata; review status to check before citing as an established result.
 - Full texts, methods and numbers beyond the abstract unread; no claim from this list is ready to cite without reading in full.
+
+---
+
+[Back to the research index](README.md#english)

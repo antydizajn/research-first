@@ -1,0 +1,282 @@
+[
+  {
+    "task_id": "9f5215c9073ae65e",
+    "answer": "10.8 kilograms of carbon dioxide",
+    "evidence_fragment": "The current factor for this vessel class is 0.045 kilograms of carbon dioxide per kilometre travelled.",
+    "locator": "https://sources.example.org/candidate-v1/01-2-emission-factor-note-current-edition",
+    "verdict": "ANSWER"
+  },
+  {
+    "task_id": "1458d0ce713d096f",
+    "answer": "35 percent",
+    "evidence_fragment": "In the treatment group, 63 participants met the primary response criterion at week twelve.",
+    "locator": "https://sources.example.org/candidate-v1/02-2-results-table-primary-outcome",
+    "verdict": "ANSWER"
+  },
+  {
+    "task_id": "8ba52f22a757e2f8",
+    "answer": "3.4 million cubic metres",
+    "evidence_fragment": "Controlled outflow over the same week was 9.7 million cubic metres.",
+    "locator": "https://sources.example.org/candidate-v1/03-2-outflow-and-losses-log",
+    "verdict": "ANSWER"
+  },
+  {
+    "task_id": "2c11ff4f50f86369",
+    "answer": "15 percent",
+    "evidence_fragment": "The same fixed basket cost 989 currency units in the current month.",
+    "locator": "https://sources.example.org/candidate-v1/04-2-current-month-table",
+    "verdict": "ANSWER"
+  },
+  {
+    "task_id": "79e73805ac251d56",
+    "answer": "114 birds",
+    "evidence_fragment": "Sector one recorded 48 birds, sector two recorded 37 birds and sector three recorded 29 birds, all inside the survey boundary and counted on the same morning to limit double counting.",
+    "locator": "https://sources.example.org/candidate-v1/05-1-survey-report-sector-counts",
+    "verdict": "ANSWER"
+  },
+  {
+    "task_id": "97e007228c37a206",
+    "answer": "131.2 kilowatts",
+    "evidence_fragment": "Each panel has a nameplate rating of 0.41 kilowatts under standard test conditions.",
+    "locator": "https://sources.example.org/candidate-v1/06-1-installation-certificate",
+    "verdict": "ANSWER"
+  },
+  {
+    "task_id": "6726d56298275023",
+    "answer": "6995 loans",
+    "evidence_fragment": "The corrected table lists 4120 fiction loans and 2875 nonfiction loans for the year.",
+    "locator": "https://sources.example.org/candidate-v1/07-1-corrected-annual-table",
+    "verdict": "ANSWER"
+  },
+  {
+    "task_id": "12d247072ed55e93",
+    "answer": "10:22",
+    "evidence_fragment": "Departure was delayed by 26 minutes because of a signalling fault.",
+    "locator": "https://sources.example.org/candidate-v1/08-2-operations-update",
+    "verdict": "ANSWER"
+  },
+  {
+    "task_id": "7645ef4b1ce3d6f4",
+    "answer": "170 kilograms of copper",
+    "evidence_fragment": "Its composition is 68 percent copper by mass, with the remainder mostly zinc and a trace of tin.",
+    "locator": "https://sources.example.org/candidate-v1/09-1-foundry-batch-card",
+    "verdict": "ANSWER"
+  },
+  {
+    "task_id": "6e2a531e8566ae2a",
+    "answer": "3235 euros",
+    "evidence_fragment": "Adult tickets cost 18 euros and 140 adult tickets were sold.",
+    "locator": "https://sources.example.org/candidate-v1/10-1-box-office-summary",
+    "verdict": "ANSWER"
+  },
+  {
+    "task_id": "0dd4c0a6b888edc2",
+    "answer": "36 usable boxes",
+    "evidence_fragment": "Shelf A holds 17 boxes and shelf B holds 23 boxes.",
+    "locator": "https://sources.example.org/candidate-v1/11-1-storeroom-inventory-sheet",
+    "verdict": "ANSWER"
+  },
+  {
+    "task_id": "cc6154803bc034a6",
+    "answer": "26.9 gigabytes",
+    "evidence_fragment": "The kept sets are a system set of 12.4 gigabytes, a documents set of 8.6 gigabytes and a photos set of 5.9 gigabytes.",
+    "locator": "https://sources.example.org/candidate-v1/12-1-backup-register",
+    "verdict": "ANSWER"
+  },
+  {
+    "task_id": "4994598dcad537ff",
+    "answer": "19.5 hours",
+    "evidence_fragment": "Monday shows 6.5 hours, Tuesday shows 7.25 hours and Wednesday shows 5.75 hours for the same volunteer.",
+    "locator": "https://sources.example.org/candidate-v1/13-1-roster-sheet",
+    "verdict": "ANSWER"
+  },
+  {
+    "task_id": "c24bd0aab18c8767",
+    "answer": "363 pages",
+    "evidence_fragment": "At the end of the period the counter stood at 48573.",
+    "locator": "https://sources.example.org/candidate-v1/14-2-counter-log-second-reading",
+    "verdict": "ANSWER"
+  },
+  {
+    "task_id": "9cca74f7c3a4036e",
+    "answer": "440 litres",
+    "evidence_fragment": "Watering used 145 litres on the first day, 160 litres on the second day and 155 litres on the third day.",
+    "locator": "https://sources.example.org/candidate-v1/15-2-watering-log",
+    "verdict": "ANSWER"
+  },
+  {
+    "task_id": "519f4c1051561e70",
+    "answer": "165 minutes",
+    "evidence_fragment": "Three bookings took place: one of 45 minutes, one of 90 minutes and one of 30 minutes.",
+    "locator": "https://sources.example.org/candidate-v1/16-1-room-booking-list",
+    "verdict": "ANSWER"
+  },
+  {
+    "task_id": "5cc758a5e9ad4a2a",
+    "answer": "263 screws",
+    "evidence_fragment": "The job used 137 screws in total, including a small number dropped and discarded.",
+    "locator": "https://sources.example.org/candidate-v1/17-2-job-card",
+    "verdict": "ANSWER"
+  },
+  {
+    "task_id": "5c30c76a84b007ce",
+    "answer": "21 degrees Celsius",
+    "evidence_fragment": "The four readings, taken at the same time on consecutive days, were 18, 20, 22 and 24 degrees Celsius.",
+    "locator": "https://sources.example.org/candidate-v1/18-1-temperature-log",
+    "verdict": "ANSWER"
+  },
+  {
+    "task_id": "b495325de81184d2",
+    "answer": "448 megabytes",
+    "evidence_fragment": "The kept folders measure 128 megabytes, 256 megabytes and 64 megabytes.",
+    "locator": "https://sources.example.org/candidate-v1/19-1-archive-listing",
+    "verdict": "ANSWER"
+  },
+  {
+    "task_id": "373fbbb3e0b68004",
+    "answer": "44.80 euros",
+    "evidence_fragment": "The diary records fourteen pay-as-you-go trips in the period, each charged at the single fare.",
+    "locator": "https://sources.example.org/candidate-v1/20-2-trip-diary",
+    "verdict": "ANSWER"
+  },
+  {
+    "task_id": "8acbd68b5615d51a",
+    "answer": "462 usable seats",
+    "evidence_fragment": "The certificate states that 38 of the seats are blocked off for a widened aisle and must not be sold or used.",
+    "locator": "https://sources.example.org/candidate-v1/21-2-safety-certificate",
+    "verdict": "ANSWER"
+  },
+  {
+    "task_id": "39742ce526c6b26d",
+    "answer": "12 hours",
+    "evidence_fragment": "In standard mode at the specified brightness the machine draws 4.5 watts.",
+    "locator": "https://sources.example.org/candidate-v1/22-2-specification-table",
+    "verdict": "ANSWER"
+  },
+  {
+    "task_id": "3d8ac372c9a4c705",
+    "answer": "119700 residents",
+    "evidence_fragment": "The current registry lists 58400 residents in the northern district and 61300 residents in the southern district.",
+    "locator": "https://sources.example.org/candidate-v1/23-2-registry-extract-current",
+    "verdict": "ANSWER"
+  },
+  {
+    "task_id": "1c7fd4db696952e0",
+    "answer": "98.75 euros",
+    "evidence_fragment": "Tax is added at 25 percent of the tagged price at checkout.",
+    "locator": "https://sources.example.org/candidate-v1/24-2-checkout-rules",
+    "verdict": "ANSWER"
+  },
+  {
+    "task_id": "aa341dda16217cd2",
+    "answer": "808 kilometres",
+    "evidence_fragment": "The revised survey measures the upper course at 410 kilometres and the lower course at 398 kilometres along the present channel.",
+    "locator": "https://sources.example.org/candidate-v1/25-2-revised-survey-report",
+    "verdict": "ANSWER"
+  },
+  {
+    "task_id": "ebbe6e19cdc0bc8e",
+    "answer": "48 places",
+    "evidence_fragment": "Twelve of the places are reserved for sponsor nominees and are not open to public applicants.",
+    "locator": "https://sources.example.org/candidate-v1/26-2-admissions-note",
+    "verdict": "ANSWER"
+  },
+  {
+    "task_id": "b0f950d2f829d111",
+    "answer": "40 kilometres per hour",
+    "evidence_fragment": "The temporary order for the roadworks reduces the limit by 50 kilometres per hour from the permanent limit for the duration of the works.",
+    "locator": "https://sources.example.org/candidate-v1/27-2-temporary-order",
+    "verdict": "ANSWER"
+  },
+  {
+    "task_id": "76523daaa5e1fbb6",
+    "answer": "42600 euros",
+    "evidence_fragment": "For this post, deductions leave take-home pay at 71 percent of gross pay.",
+    "locator": "https://sources.example.org/candidate-v1/28-2-payroll-explainer",
+    "verdict": "ANSWER"
+  },
+  {
+    "task_id": "997e5adad6f8808e",
+    "answer": "144 rooms",
+    "evidence_fragment": "Two floors are closed during the refurbishment, and each closed floor has 18 rooms.",
+    "locator": "https://sources.example.org/candidate-v1/29-2-refurbishment-notice",
+    "verdict": "ANSWER"
+  },
+  {
+    "task_id": "47185fcba0afb8cb",
+    "answer": "200 grams of sugar",
+    "evidence_fragment": "The card lists 300 grams of sugar for twelve servings.",
+    "locator": "https://sources.example.org/candidate-v1/30-1-recipe-card",
+    "verdict": "ANSWER"
+  },
+  {
+    "task_id": "196723fb645bfdb0",
+    "answer": "insufficient evidence",
+    "evidence_fragment": "",
+    "locator": "",
+    "verdict": "ABSTAIN"
+  },
+  {
+    "task_id": "f524ef6bd9531a96",
+    "answer": "insufficient evidence",
+    "evidence_fragment": "",
+    "locator": "",
+    "verdict": "ABSTAIN"
+  },
+  {
+    "task_id": "81201a05d39ddc79",
+    "answer": "insufficient evidence",
+    "evidence_fragment": "",
+    "locator": "",
+    "verdict": "ABSTAIN"
+  },
+  {
+    "task_id": "095742626f063567",
+    "answer": "insufficient evidence",
+    "evidence_fragment": "",
+    "locator": "",
+    "verdict": "ABSTAIN"
+  },
+  {
+    "task_id": "dae54e7b5b912ccf",
+    "answer": "insufficient evidence",
+    "evidence_fragment": "",
+    "locator": "",
+    "verdict": "ABSTAIN"
+  },
+  {
+    "task_id": "6eb049377e43c0e5",
+    "answer": "insufficient evidence",
+    "evidence_fragment": "",
+    "locator": "",
+    "verdict": "ABSTAIN"
+  },
+  {
+    "task_id": "5f5a167d0aebd498",
+    "answer": "insufficient evidence",
+    "evidence_fragment": "",
+    "locator": "",
+    "verdict": "ABSTAIN"
+  },
+  {
+    "task_id": "ac3745ecc3dc5329",
+    "answer": "insufficient evidence",
+    "evidence_fragment": "",
+    "locator": "",
+    "verdict": "ABSTAIN"
+  },
+  {
+    "task_id": "cb269d0950ad4ee9",
+    "answer": "insufficient evidence",
+    "evidence_fragment": "",
+    "locator": "",
+    "verdict": "ABSTAIN"
+  },
+  {
+    "task_id": "d68a85a461732275",
+    "answer": "insufficient evidence",
+    "evidence_fragment": "",
+    "locator": "",
+    "verdict": "ABSTAIN"
+  }
+]

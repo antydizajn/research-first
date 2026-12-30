@@ -1,8 +1,18 @@
+> Nakładka depozytu, 2026-12-30: ten plik jest historycznym zapisem roboczym z datą, a jego twierdzenia i statusy zastępuje [rejestr twierdzeń manuskryptu w sekcji 8](../paper/manuscript-pl.md#8-ograniczenia-rejestr-twierdzeń-i-decyzje-otwarte). Czytaj go jako dowód przebiegu pracy, nie jako twierdzenie artykułu.
+
 > Wersja angielska: [tranche-d-polish-deposit-en.md](tranche-d-polish-deposit-en.md). Polski oryginał jest źródłem; przy rozjeździe wygrywa wersja polska.
 
 # Tranża D: wersja polska i pakiet depozytu bez depozytu
 
 Data: 2026-12-29 19:07 CET. Zero depozytu, zero zgłoszenia, zero publikacji.
+
+Nota korekty 2026-12-30, runda 20. Linie placeholderów
+autorstwa i licencji poniżej są datowaną migawką tego zapisu.
+Nie rządzą teraz. Paulina Janowska ustaliła autorstwo
+artykułu 2026-12-29 o 19:06 CET, słowami „Paulina i Gniewka
+razem”, tylko dla artykułu. Licencja pakietu to wszystkie
+prawa zastrzeżone, bez udzielonej otwartej licencji, jak
+podaje ../LICENSE.md.
 
 ## Wynik
 
@@ -79,3 +89,7 @@ Data: 2026-12-29 19:07 CET. Zero depozytu, zero zgłoszenia, zero publikacji.
 Decyzja Pauliny per dzieło o autorstwie i ujawnieniu, decyzja o licencji,
 potem bramka redteam na dokładnym hashu pakietu i dopiero wtedy ewentualny
 depozyt. Do tego czasu BLOCKED.
+
+---
+
+[Powrót do indeksu badań](README.md#polski)

@@ -1,3 +1,5 @@
+> Nakładka depozytu, 2026-12-30: ten plik jest historycznym zapisem roboczym z datą, a jego twierdzenia i statusy zastępuje [rejestr twierdzeń manuskryptu w sekcji 8](../paper/manuscript-pl.md#8-ograniczenia-rejestr-twierdzeń-i-decyzje-otwarte). Czytaj go jako dowód przebiegu pracy, nie jako twierdzenie artykułu.
+
 > Wersja angielska: [mission-final-report-en.md](mission-final-report-en.md). Polski oryginał jest źródłem; przy rozjeździe wygrywa wersja polska.
 
 # Raport finałowy misji ulepszania skilli
@@ -56,7 +58,7 @@ persony. Nazwy nowych tworów po angielsku, na polecenie Pauliny.
   cytowanego dowodu per atak, kompletność tego zapisu PASS
   i promocji jest BLOCKED, zapis stoi jako raport misji, nie jako
   zapis bramki przy artefakcie. Promocji twierdzenia
-  o efekcie dalej 0, audit warunków osłabienia zaplanowany
+  o efekcie dalej 0, audit falsyfikatora zaplanowany
   na 2027-01-05.
 - Hermes: inwentarz 24/24 skilli istnieje, 11/24 w archiwum,
   13/24 aktywnych. Konsument skrzynki dodany na drugiej maszynie na
@@ -64,10 +66,9 @@ persony. Nazwy nowych tworów po angielsku, na polecenie Pauliny.
   5 minut, konsumpcja 13 nowych na 0 o 13:59 CET. Odpowiedź
   wróciła: status 15:40 CET skrzynka wejściowa razem 16, nowe 13
   z 14:10-14:11 CET, skrzynka zwrotna razem 22, nowe 0. W odpowiedziach
-  redteam zmian i konspektu oraz podział skilli. Model
-  z konfiguracji nie odpowiadał na poziomie dostawcy, więc job
-  działał na darmowym modelu runtime. Nazwy dostawców i modeli
-  usunięto z powierzchni pakietu.
+  redteam zmian i konspektu oraz podział skilli. Model domyślny
+  nemotron nie odpowiada na poziomie providera, job stoi na
+  deepseek-v4.1-flash:free.
 - Badania artykułu research-first: definicja Pauliny z teatrem
   persony zapisana, plan z pytaniami Q0-Q6 i claim ledgerem
   C1-C12, lista arXiv całe przeszukanie 10 zapytań, 136 rekordów triage, zapytanie o nazwę 1 zapytanie, 104 wyniki, 15 triage, nota korekty 2026-12-29,
@@ -96,9 +97,7 @@ persony. Nazwy nowych tworów po angielsku, na polecenie Pauliny.
 - W audytach prac nie przeliczano kodu, DRAT ani świadków.
   Ledgery redteam przy manuskryptach priming, born i Ramsey
   jeszcze nie istnieją jako pliki przy artefaktach.
-- Hermes: wkład cytuje się jako sesję na darmowym modelu
-  runtime, nie inny model z konfiguracji, przy nazwach
-  dostawców i modeli usuniętych z powierzchni pakietu;
+- Hermes: provider i model konsumenta na stałe nierozstrzygnięte,
   archiwum 11/24 skilli i synchronizacja ulepszonych skilli
   na drugą maszynę otwarte.
 - Błąd zakresu F8 przy markerach martwych ścieżek cofnięty
@@ -114,7 +113,7 @@ persony. Nazwy nowych tworów po angielsku, na polecenie Pauliny.
 1. Naprawy priming, born i Ramsey po audytach FAIL i kolejność.
    Pakiet napraw priming gotowy jako propozycja, bez edycji repo.
 2. Autorstwo AI i disclosure per dzieło przed depozytem.
-3. Kredyt Hermesa, archiwum 11/24, synchronizacja
+3. Provider i kredyt Hermesa, archiwum 11/24, synchronizacja
    skilli na drugą maszynę.
 4. Pełne czyszczenie historycznych emdashów i references
    w głębi: tak albo nie.
@@ -137,3 +136,7 @@ zwrócił 54 wyniki, pozycja 1 zwraca wpis o PASS 9/9 runda 15
 hash 77903b46 i 24 skillach po 3 redteamach. Nazwa banku,
 marker i identyfikatory rekordów celowo poza pakietem
 publicznym. Sam zapis bez odczytu nie jest tu twierdzony.
+
+---
+
+[Powrót do indeksu badań](README.md#polski)

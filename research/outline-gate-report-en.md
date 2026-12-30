@@ -1,3 +1,5 @@
+> Deposit overlay, 2026-12-30: this file is a dated historical working record, and its claims and statuses are superseded by the [manuscript claim ledger in section 8](../paper/manuscript.md#8-limitations-claim-ledger-and-open-decisions). Read it as evidence of how the work ran, not as a claim of the article.
+
 > English translation. Polish original: [outline-gate-report.md](outline-gate-report.md). The Polish original is the source; in case of any discrepancy, the Polish version prevails.
 
 # Gate of the research-first article outline, verdict
@@ -21,8 +23,22 @@ verdict. The ledger in this package sits as
 gate/outline-gate-ledger.jsonl and now holds 9 entries, the chain
 head changed with corrective entries 8 and 9. Artefact hash
 178bbb46 is not the hash of the current outline after the
-cross-link header, as ledger entry 9 names. The historical
+cross-link header, as ledger entry 9 names. Correction note
+2026-12-29 round 12: the outline hash at this note,
+2026-12-29 23:08 CET, is
+db5d6a0a34727e598b14041bd9d17e129d9862ca40b1d437c2408637a7308966,
+neither the round 7 PASS hash 178bbb46 nor the entry 9
+correction hash
+e1c187a983c9a368a599afbf2a98a0162ca33615ffae985511db98bbd2774e5d,
+because the outline also changed after entry 9 in later
+repairs. A later outline change invalidates this number and
+it must be recomputed before any new package hash is frozen. The historical
 verdict was not rewritten.
+Correction note 2026-12-30, round 5: the outline ledger now
+holds 10 entries, and the three ledgers hold 68 entries in
+all, English 45, Polish 13 and outline 10, by the gate index.
+The 9 entries above were the state on 2026-12-29 before
+correction entry 10. The historical verdict was not rewritten.
 Zero manuscript prose. The outline gate PASS does not open prose:
 Paulina's decisions 1-3 with a receipt, further reading of PARTIAL and gaps,
 execution of the priming path and verification of the identity of market people
@@ -78,3 +94,7 @@ counted as the article's account, C9 still INCONCLUSIVE in the dated record, cor
 3. Priming path: recalculation and replication with execution or
    the pilot as a pilot with a FAIL verdict in the text.
 4. Hermes archive outside the article, does not block prose.
+
+---
+
+[Back to the research index](README.md#english)

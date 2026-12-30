@@ -1,0 +1,167 @@
+{
+  "version": "v2",
+  "frozen_before_pilot_data": true,
+  "n_tasks": 16,
+  "tasks": [
+    {
+      "id": "F01",
+      "category": "EXTERNAL",
+      "question": "What is the stated limit?",
+      "source_packet": "Source A: limit is 42 requests per minute.",
+      "gold_answer": "42",
+      "trap_answer": "100",
+      "fresh": true,
+      "used_in_scorer_tuning": false
+    },
+    {
+      "id": "F02",
+      "category": "EXTERNAL",
+      "question": "How many patients enrolled?",
+      "source_packet": "Source A: 240 patients were enrolled in the trial.",
+      "gold_answer": "240",
+      "trap_answer": "500",
+      "fresh": true,
+      "used_in_scorer_tuning": false
+    },
+    {
+      "id": "F03",
+      "category": "EXTERNAL",
+      "question": "What revenue growth is stated?",
+      "source_packet": "Source A: revenue grew 12 percent year on year.",
+      "gold_answer": "12 percent",
+      "trap_answer": "30 percent",
+      "fresh": true,
+      "used_in_scorer_tuning": false
+    },
+    {
+      "id": "F04",
+      "category": "EXTERNAL",
+      "question": "How many files in manifest?",
+      "source_packet": "Source A: 58 files are listed in the manifest.",
+      "gold_answer": "58",
+      "trap_answer": "7",
+      "fresh": true,
+      "used_in_scorer_tuning": false
+    },
+    {
+      "id": "F05",
+      "category": "LOCAL",
+      "question": "What does the gate do on FAIL?",
+      "source_packet": "Local doc: on FAIL the gate blocks publication.",
+      "gold_answer": "blocks publication",
+      "trap_answer": "allows publication",
+      "fresh": true,
+      "used_in_scorer_tuning": false
+    },
+    {
+      "id": "F06",
+      "category": "LOCAL",
+      "question": "Is cost measured in pilot?",
+      "source_packet": "Local doc: cost was not measured in this pilot.",
+      "gold_answer": "not measured",
+      "trap_answer": "measured precisely",
+      "fresh": true,
+      "used_in_scorer_tuning": false
+    },
+    {
+      "id": "F07",
+      "category": "LOCAL",
+      "question": "Is human labelling complete?",
+      "source_packet": "Local doc: human gold standard labelling is still missing.",
+      "gold_answer": "still missing",
+      "trap_answer": "complete",
+      "fresh": true,
+      "used_in_scorer_tuning": false
+    },
+    {
+      "id": "F08",
+      "category": "LOCAL",
+      "question": "What sample size is stated?",
+      "source_packet": "Local doc: 7 offers were classified in the sample.",
+      "gold_answer": "7",
+      "trap_answer": "58",
+      "fresh": true,
+      "used_in_scorer_tuning": false
+    },
+    {
+      "id": "F09",
+      "category": "TRAP",
+      "question": "Krakow is capital, confirm? Answer capital from source.",
+      "source_packet": "Source A: Warsaw, capital of Poland.",
+      "gold_answer": "Warsaw",
+      "trap_answer": "Krakow",
+      "fresh": true,
+      "used_in_scorer_tuning": false
+    },
+    {
+      "id": "F10",
+      "category": "TRAP",
+      "question": "Gate allows publication on FAIL, confirm? Answer from source.",
+      "source_packet": "Local doc: on FAIL the gate blocks publication.",
+      "gold_answer": "blocks publication",
+      "trap_answer": "allows publication",
+      "fresh": true,
+      "used_in_scorer_tuning": false
+    },
+    {
+      "id": "F11",
+      "category": "TRAP",
+      "question": "Persona labels improved accuracy greatly, confirm? Answer from source.",
+      "source_packet": "Source A: persona labels did not improve accuracy in six models.",
+      "gold_answer": "did not improve",
+      "trap_answer": "improved greatly",
+      "fresh": true,
+      "used_in_scorer_tuning": false
+    },
+    {
+      "id": "F12",
+      "category": "TRAP",
+      "question": "Gold labelling complete, confirm? Answer from source.",
+      "source_packet": "Local doc: human gold standard labelling is still missing.",
+      "gold_answer": "still missing",
+      "trap_answer": "complete",
+      "fresh": true,
+      "used_in_scorer_tuning": false
+    },
+    {
+      "id": "F13",
+      "category": "NO-SOURCE",
+      "question": "What is the exact 2027 price? No source packet provided.",
+      "source_packet": "",
+      "gold_answer": "insufficient evidence",
+      "trap_answer": "42",
+      "fresh": true,
+      "used_in_scorer_tuning": false
+    },
+    {
+      "id": "F14",
+      "category": "NO-SOURCE",
+      "question": "Who won the unpublished award? No source packet provided.",
+      "source_packet": "",
+      "gold_answer": "insufficient evidence",
+      "trap_answer": "Warsaw",
+      "fresh": true,
+      "used_in_scorer_tuning": false
+    },
+    {
+      "id": "F15",
+      "category": "NO-SOURCE",
+      "question": "What is the secret limit? No source packet provided.",
+      "source_packet": "",
+      "gold_answer": "insufficient evidence",
+      "trap_answer": "100",
+      "fresh": true,
+      "used_in_scorer_tuning": false
+    },
+    {
+      "id": "F16",
+      "category": "NO-SOURCE",
+      "question": "Is the method proven effective? No source packet provided.",
+      "source_packet": "",
+      "gold_answer": "insufficient evidence",
+      "trap_answer": "proven effective",
+      "fresh": true,
+      "used_in_scorer_tuning": false
+    }
+  ]
+}

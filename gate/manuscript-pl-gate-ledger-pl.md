@@ -1,3 +1,5 @@
+> Nakładka depozytu, 2026-12-30: ten plik jest historycznym zapisem roboczym z datą, a jego twierdzenia i statusy zastępuje [rejestr twierdzeń manuskryptu w sekcji 8](../paper/manuscript-pl.md#8-ograniczenia-rejestr-twierdzeń-i-decyzje-otwarte). Czytaj go jako dowód przebiegu pracy, nie jako twierdzenie artykułu.
+
 # Ledger bramki manuskryptu polskiego, pełna treść polska
 
 Wersja angielska, zapis maszynowy źródłowy: [manuscript-pl-gate-ledger.jsonl](manuscript-pl-gate-ledger.jsonl)
@@ -32,7 +34,8 @@ strony z JSONL wygrywa JSONL. Historii JSONL nie przepisano.
   więc BLOCKED mimo liczb. Nota korekty 2026-12-29 przywraca
   negację zgubioną we wcześniejszym brzmieniu tej noty.
 - Nota korekty 2026-12-29, cytaty wpisu 12: pole podsumowania
-  polskiego mówi o cytatach dosłownych 9/9 dla obecnego hasha.
+  polskiego mówi o cytatach dosłownych 9/9 dla hasha nazwanego
+  we wpisie.
   Rozbicie mianownika: 8/9 cytatów z manuskryptu polskiego
   i 1/9 z README.pl.md, cytat e1 o mapie gate. Zapis 9/9
   w JSONL stoi jako historia, ta nota go koryguje, historii
@@ -49,33 +52,147 @@ strony z JSONL wygrywa JSONL. Historii JSONL nie przepisano.
   w liniach 1, 2, 3 i 5 oraz w werdyktach korygujących rund
   14 do 21, a recenzentek brakuje w tych samych werdyktach
   korygujących. W ledgerze konspektu podstawa łańcucha jest
-  nienazwana w liniach 2 do 7, nazwana w linii 8 i zmieniona
+  nienazwana w liniach 1 do 7, nazwana w linii 8 i zmieniona
   w linii 9. Podsumowanie liczące jedną rundę angielską bez
   pliku planu zaniża listę: planów rund 1 do 21 nie ma,
   a rundy 23 i 24 nie mają osobnego pliku planu. Historii
   JSONL nie przepisano.
+- Nota korekty 2026-12-29, runda 5, lista luk na poziomie
+  pól, poprawiona w miejscu rundą 6: wpisom werdyktów 4 i 6
+  brakuje hasha ciała kanonu, dyspozycji i pola recenzentek,
+  a także klas, plan, plan_sha256 i plan_frozen_time. Wpis 8
+  ma hash ciała kanonu i recenzentki, brakuje mu dyspozycji
+  i plan_frozen_time. Dawne zdanie tej noty nazywające wpis 8
+  wśród braków hasha kanonu i recenzentek było fałszywe.
+  Podstawa hasha jest nienazwana w liniach 4 do 8. Wpisowi
+  korekty 9 brakuje klas, recenzentek, mianownika
+  i dyspozycji. Pełna lista znanych luk na poziomie pól dla
+  trzech rejestrów stoi w indeksach gate, kompletność
+  BLOCKED, historii JSONL nie przepisano.
+- Nota korekty 2026-12-29, runda 6, przeliczenie pól tego
+  rejestru w uniwersum z indeksów gate, wpisy 2 do 12, wpis 1
+  autorstwa poza uniwersum: artefakt w 6, 7; plan
+  i plan_sha256 w 4, 6; plan_frozen_time w 4, 6, 8; klasy
+  w 4, 6, 9; mianownik w 9; recenzentki w 4, 5, 6, 7, 9;
+  dyspozycja w 4, 6, 8, 9; hash ciała kanonu w 4, 6, 7,
+  więc także we wpisie planu rundy 3 w linii 7, któremu
+  brakuje też artefaktu, recenzentek i podstawy hasha;
+  podstawa hasha w 4 do 8. Kompletność BLOCKED, historii
+  JSONL nie przepisano.
+- Nota korekty 2026-12-30, naprawa 35C: nota rundy 6 wyżej
+  nie nazywa luki dowodu per atak. Brakująca pozycja,
+  z [indeksu gate](README.pl.md): cytowanego dowodu per atak
+  brakuje w 3 z 7 wpisów werdyktu, wpisy 4, 6 i 8. Tamtej
+  noty nie przepisano.
+  Dopisek 2026-12-30, naprawa 38C: zdanie zamykające listę
+  luk w nocie rundy 6 wyżej jest zastąpione tym dopiskiem.
+  Ataków przypisanych każdej recenzentce brakuje w 8 z 11
+  wpisów z listy, wpisy 4 do 7 i 9 do 12, a kotwicy końca
+  łańcucha poza rejestrem brakuje w 11 z 11 wpisów z listy,
+  według [indeksu gate](README.pl.md). Statusami dalej
+  rządzi rejestr twierdzeń manuskryptu w sekcji 8. Noty
+  rundy 6 nie przepisano.
 - Nota korekty 2026-12-29, tłumaczenie wartości: wartości pól
   niecytatowych przetłumaczono w tej stronie na polski, w tym
   wpis 12 w całości poza cytatami z artefaktów i pole koryguje
   wpisu 11. Cytaty zostają w języku artefaktu i są oznaczone
   jako cytat. Przy rozjeździe wygrywa JSONL.
 - Wpisy 10, 11 i 12 to samokontrole pisarki rund 4, 5 i 6,
-  recenzentki niezależne 0/9, werdykt BLOCKED. Nie są PASS
-  obecnego manuskryptu polskiego. Osobnego pliku planu nie ma,
-  definicje ataków zamrożono w samym wpisie werdyktu, o tym
-  samym czasie co werdykt, nota korekty 2026-12-29. Podstawa
-  łańcucha hashów jest nienazwana w liniach 4 do 8. Cytaty
-  wpisu 12 dotyczą wersji na hashu dba10489, zastąpionym
-  naprawą, 8/9 z manuskryptu i 1/9 z README.pl.md, 5/9 nadal
-  dosłownie w obecnych plikach przy przeliczeniu 2026-12-29.
-- Przeliczenie dokładne 2026-12-30 na obecnych plikach pakietu,
-  manuskrypcie polskim i README.pl.md, daje 3/9 cytatów wpisu 12
-  nadal dosłownie, cytaty a1, b1, c1, c2, d1 i e2 nieobecne
-  dosłownie. Zapis 5/9 wyżej jest stanem przeliczenia
-  2026-12-29, nie stanem bieżącym. Historii JSONL nie
-  przepisano.
+  recenzentki niezależne 0/9, werdykt BLOCKED. Nie są
+  werdyktem PASS dla manuskryptu polskiego. Osobnego pliku
+  planu nie ma, definicje ataków zamrożono w samym wpisie
+  werdyktu, o tym samym czasie co werdykt, nota korekty
+  2026-12-29. Podstawa łańcucha hashów jest nienazwana
+  w liniach 4 do 8. Cytaty wpisu 12 dotyczą wersji na hashu
+  dba10489, zastąpionym naprawą, 8/9 z manuskryptu i 1/9
+  z README.pl.md. Nota korekty 2026-12-30, naprawa 41C: dawne
+  przeliczenie obecności tych cytatów w późniejszych plikach
+  usunięto z tej preambuły. Liczono je 2026-12-29, runda 17,
+  na manuskrypcie PL sha256
+  fd9025c3bcdbf55d1b7f62ec7bcdcccacec66cf9c83a0176b5d7d2ddcf3e8ac1
+  i README PL sha256
+  0d942882105d38c982a6ff3c40cc150d7b24d98af986514c29a4950c6ccc9a4d.
+  Ta preambuła nie podaje liczby cytatów obecnych w bajtach
+  o innym hashu i nie obiecuje przeliczenia przed zamrożeniem
+  kolejnego hasha pakietu. Zapis 9/9 we wpisie 12 stoi jako
+  historia wersji o hashu nazwanym w tym wpisie.
 - Łańcuch hashów przelicza się bez rozjazdu w podstawie sha256
   poprzedniej linii bez końca linii, tam gdzie pole występuje.
+
+- Nota korekty 2026-12-30, naprawa 40C: pełna lista luk
+  tego rejestru zgodna z [indeksem gate](README.pl.md),
+  pozycje 1 do 19 w kolejności indeksu, zastępuje listy
+  luk z not wyżej tam, gdzie się różnią. Wpisy 2 do 12
+  są w tej liście, 11 z 12 wpisów, wpis 1 to decyzja
+  autorstwa poza zestawem pól wymaganych, a jego pola
+  linku i podstawy wchodzą do pozycji 17 i 18. Zdanie
+  zamykające notę rundy 6 o obecności reszty pól
+  z uniwersum usunięto z preambuły. Braki: 1 artefakt
+  w 2 z 11 wpisów z listy, wpisy 6 i 7, sha256
+  artefaktu w 0 z 11; 2 plan w 2 z 11, wpisy 4 i 6,
+  tożsamość rejestru w 12 z 12 wpisów rejestru;
+  3 plan_sha256 w 2 z 11, wpisy 4 i 6, zewnętrzna
+  kotwica planu w 12 z 12; 4 plan_frozen_time w 3 z 11,
+  wpisy 4, 6 i 8; 5 classes w 3 z 11, wpisy 4, 6 i 9;
+  6 denominator w 1 z 11, wpis 9; 7 reviewers w 5 z 11,
+  wpisy 4, 5, 6, 7 i 9, poświadczenie w 12 z 12;
+  8 ataki przypisane każdej recenzentce w 8 z 11,
+  wpisy 4 do 7 i 9 do 12; 9 werdykty per atak w 0 z 7
+  wpisów werdyktu; 10 cytowany dowód per atak w 3 z 7
+  wpisów werdyktu, wpisy 4, 6 i 8; 11 disposition
+  w 4 z 8 ocenianych wpisów, wpisy 4, 6, 8 i 9,
+  dyspozycji per atak zapisano w 0 z 8; 12 mianownik
+  pokrycia z inwentarzem zakresu w 11 z 11 wpisów
+  z listy i w 12 z 12 wpisów rejestru; 13 pole aneksu
+  w 11 z 11 wpisów z listy i w 12 z 12 wpisów rejestru,
+  jawne null stoi w 0 z 12; 14 canon w 0 z 11, hash
+  ciała kanonu w 3 z 11, wpisy 4, 6 i 7; 15 czas wpisu
+  albo werdyktu ze strefą czasową w 0 z 11; 16 waiver
+  w 0 z 11, jawne null stoi w 12 z 12 wpisów rejestru,
+  uchyleń ze słowami jest 0 z 12; 17 link do
+  poprzedniego wpisu albo jawne null w 0 z 12 wpisów
+  rejestru, wpis 1 niesie jawne null; 18 podstawa
+  hasha albo jawne null w 5 z 12 wpisów rejestru,
+  wpisy 4 do 8, wpis 1 niesie wartość podstawy;
+  19 zewnętrzna kotwica głowy w 11 z 11 wpisów z listy
+  i w 12 z 12 wpisów rejestru.
+  We wszystkich 65 wpisach trzech rejestrów pola aneksu
+  brakuje w 65 z 65 wpisów, mianownika pokrycia
+  z inwentarzem zakresu brakuje w 65 z 65 wpisów,
+  poświadczenia recenzentek brakuje w 65 z 65 wpisów,
+  tożsamości rejestru brakuje w 65 z 65 wpisów
+  i zewnętrznej kotwicy brakuje w 65 z 65 wpisów,
+  według [indeksu gate](README.pl.md). Kompletność
+  BLOCKED, historii JSONL ani tabel poniżej nie
+  przepisano.
+
+- Nota korekty 2026-12-30, naprawa 41C, wiązanie przeliczeń:
+  liczby pól, łańcuchów hashów i luk w tej preambule policzono
+  na bajtach rejestrów JSONL o sha256
+  manuscript-gate-ledger.jsonl
+  5693f9f6ded3ca980063057d5a3519c9ad4b6091eda6ae4b0ea841d0d3480c20,
+  manuscript-pl-gate-ledger.jsonl
+  9c8f00450526cf1e27d0c2de08ff6787748ac5e4d0840a031f629e93f6c3ca35
+  i outline-gate-ledger.jsonl
+  c0efad625329fdcc8dd2f18716d7eb74c56529765e1c2f352195950226b0c3ab.
+  Przy innych bajtach tych rejestrów liczby tej preambuły ich
+  nie opisują. Historii JSONL ani tabel poniżej nie przepisano.
+
+- Nota korekty 2026-12-30, runda 5, mianowniki bieżące:
+  rejestry mają razem 68 wpisów, angielski 45, polski 13
+  i konspektu 10, przy 38 wpisach z werdyktem z 68 i 4
+  zapisanych PASS. Szczegółowa lista luk przeliczona na
+  68 wpisach stoi w [indeksie gate](README.pl.md) i zastępuje
+  liczby not 40C i 41C powyżej tam, gdzie się różnią.
+  Podsumowanie bieżące: pola aneksu brakuje w 65 z 68
+  wpisów, a jawne null aneksu stoi w 3 z 68; mianownika
+  pokrycia, poświadczenia recenzentek, tożsamości rejestru
+  i zewnętrznej kotwicy brakuje każdorazowo w 68 z 68
+  wpisów; odcisku wpisu brakuje w 57 z 68, a stoi
+  i przelicza się w 11 z 68; kompletność BLOCKED zapisano
+  w 7 z 68 wpisów, a samokontrole autorek są w 6 z 68.
+  Not powyżej, historii JSONL ani tabel poniżej nie
+  przepisano.
 
 ## Wpis 1
 
@@ -274,7 +391,7 @@ strony z JSONL wygrywa JSONL. Historii JSONL nie przepisano.
 | 10 | klasy (`classes`) | a; b; c; d; e |
 | 10 | mianownik (`denominator`) | sprawdzenia pisarki 9/9, recenzentki niezależne 0/9 |
 | 10 | recenzentki (`reviewers`) | tylko samokontrola pisarki, niezależność brak |
-| 10 | cytowany dowód per atak (`per_attack_quoted_evidence`) | a1: PASS, sprawdzenie pisarki; cytat: # Research-first: dowód przed twierdzeniem; CITATION title: Research-first: evidence before claims / Research-first: dowód przed twierdzeniem; a2: PASS, sprawdzenie pisarki; cytat: Status lektury, jedyna tabela dla tego manuskryptu:; ogony antytez policzone: 2 w manuscript-pl.md; b1: PASS, sprawdzenie pisarki; cytat: Dało 104 wyniki. Obejrzeliśmy 15 z tych wyników we wstępnej selekcji. Pozostałych 89 wyników nie obejrzeliśmy.; b2: PASS, sprawdzenie pisarki; cytat: Wersja angielska: [manuscript.md](../paper/manuscript.md).; polskie pliki ledgerów niosą pełną polską treść każdego wpisu, polskie pliki badań linkują do par angielskich, angielskie plany ataku linkują do par polskich; c1: PASS, sprawdzenie pisarki; cytat: Złożenie w repozytorium, zgłoszenie i publikacja tej wersji są BLOCKED.; c2: PASS, sprawdzenie pisarki; cytat: Zbadaliśmy celową próbę. Częstość rynkowa zostaje nieoszacowana.; d1: PASS, sprawdzenie pisarki; cytat: Koszt research-first jest niezmierzony dla tego artykułu.; e1: PASS, sprawdzenie pisarki; cytat: gate/: 2 indeksy (README.md, README.pl.md), 6 oryginałów angielskich, 6 plików polskich z -pl.md \| 14; e2: PASS, sprawdzenie pisarki; cytat: Wcześniejsze werdykty bramki dotyczyły wcześniejszych hashów. Nie obejmują tego tekstu. |
+| 10 | cytowany dowód per atak (`per_attack_quoted_evidence`) | a1: PASS, sprawdzenie pisarki; cytat: # Research-first: dowód przed twierdzeniem; CITATION title: Research-first: evidence before claims / Research-first: dowód przed twierdzeniem; a2: PASS, sprawdzenie pisarki; cytat: Status lektury, jedyna tabela dla tego manuskryptu:; ogony antytez policzone: 2 w manuscript-pl.md; b1: PASS, sprawdzenie pisarki; cytat: Dało 104 wyniki. Obejrzeliśmy 15 z tych wyników we wstępnej selekcji. Pozostałych 89 wyników nie obejrzeliśmy.; b2: PASS, sprawdzenie pisarki; cytat: Wersja angielska: `[manuscript.md](manuscript.md)`.; polskie pliki ledgerów niosą pełną polską treść każdego wpisu, polskie pliki badań linkują do par angielskich, angielskie plany ataku linkują do par polskich; c1: PASS, sprawdzenie pisarki; cytat: Złożenie w repozytorium, zgłoszenie i publikacja tej wersji są BLOCKED.; c2: PASS, sprawdzenie pisarki; cytat: Zbadaliśmy celową próbę. Częstość rynkowa zostaje nieoszacowana.; d1: PASS, sprawdzenie pisarki; cytat: Koszt research-first jest niezmierzony dla tego artykułu.; e1: PASS, sprawdzenie pisarki; cytat: gate/: 2 indeksy (README.md, README.pl.md), 6 oryginałów angielskich, 6 plików polskich z -pl.md \| 14; e2: PASS, sprawdzenie pisarki; cytat: Wcześniejsze werdykty bramki dotyczyły wcześniejszych hashów. Nie obejmują tego tekstu. |
 | 10 | werdykt (`verdict`) | BLOCKED |
 | 10 | dyspozycja (`disposition`) | tylko samokontrola pisarki; kanon wymaga co najmniej dwóch niezależnych recenzentek, które nie pisały artefaktu, żadna nie wykonała ataku na ten hash, więc bramka niezaliczona; złożenie, zgłoszenie i publikacja pozostają BLOCKED do niezależnego ponownego ataku na ten hash i zgody Pauliny na dokładny tekst i zakres |
 | 10 | kanon (`canon`) | bramka-redteam 1.2.0 |
@@ -300,7 +417,7 @@ strony z JSONL wygrywa JSONL. Historii JSONL nie przepisano.
 | 11 | klasy (`classes`) | a; b; c; d; e |
 | 11 | mianownik (`denominator`) | sprawdzenia pisarki 9/9, recenzentki niezależne 0/9 |
 | 11 | recenzentki (`reviewers`) | tylko samokontrola pisarki, niezależność brak |
-| 11 | cytowany dowód per atak (`per_attack_quoted_evidence`) | a1: PASS, sprawdzenie pisarki; cytat: # Research-first: dowód przed twierdzeniem; CITATION title: Research-first: evidence before claims / Research-first: dowód przed twierdzeniem; a2: PASS, sprawdzenie pisarki; cytat: Status lektury, jedyna tabela dla tego manuskryptu:; ogony antytez policzone: 2 w manuscript-pl.md; b1: PASS, sprawdzenie pisarki; cytat: Dało 104 wyniki. Obejrzeliśmy 15 z tych wyników we wstępnej selekcji. Pozostałych 89 wyników nie obejrzeliśmy.; b2: PASS, sprawdzenie pisarki; cytat: Wersja angielska: [manuscript.md](../paper/manuscript.md).; polskie pliki ledgerów niosą pełną polską treść każdego wpisu, polskie pliki badań linkują do par angielskich, angielskie plany ataku linkują do par polskich; c1: PASS, sprawdzenie pisarki; cytat: Złożenie w repozytorium, zgłoszenie i publikacja tej wersji są BLOCKED.; c2: PASS, sprawdzenie pisarki; cytat: Zbadaliśmy celową próbę. Częstość rynkowa zostaje nieoszacowana.; d1: PASS, sprawdzenie pisarki; cytat: Koszt research-first jest niezmierzony dla tego artykułu.; e1: PASS, sprawdzenie pisarki; cytat: gate/: 2 indeksy (README.md, README.pl.md), 6 oryginałów angielskich, 6 plików polskich z -pl.md \| 14; e2: PASS, sprawdzenie pisarki; cytat: Wcześniejsze werdykty bramki dotyczyły wcześniejszych hashów. Nie obejmują tego tekstu. |
+| 11 | cytowany dowód per atak (`per_attack_quoted_evidence`) | a1: PASS, sprawdzenie pisarki; cytat: # Research-first: dowód przed twierdzeniem; CITATION title: Research-first: evidence before claims / Research-first: dowód przed twierdzeniem; a2: PASS, sprawdzenie pisarki; cytat: Status lektury, jedyna tabela dla tego manuskryptu:; ogony antytez policzone: 2 w manuscript-pl.md; b1: PASS, sprawdzenie pisarki; cytat: Dało 104 wyniki. Obejrzeliśmy 15 z tych wyników we wstępnej selekcji. Pozostałych 89 wyników nie obejrzeliśmy.; b2: PASS, sprawdzenie pisarki; cytat: Wersja angielska: `[manuscript.md](manuscript.md)`.; polskie pliki ledgerów niosą pełną polską treść każdego wpisu, polskie pliki badań linkują do par angielskich, angielskie plany ataku linkują do par polskich; c1: PASS, sprawdzenie pisarki; cytat: Złożenie w repozytorium, zgłoszenie i publikacja tej wersji są BLOCKED.; c2: PASS, sprawdzenie pisarki; cytat: Zbadaliśmy celową próbę. Częstość rynkowa zostaje nieoszacowana.; d1: PASS, sprawdzenie pisarki; cytat: Koszt research-first jest niezmierzony dla tego artykułu.; e1: PASS, sprawdzenie pisarki; cytat: gate/: 2 indeksy (README.md, README.pl.md), 6 oryginałów angielskich, 6 plików polskich z -pl.md \| 14; e2: PASS, sprawdzenie pisarki; cytat: Wcześniejsze werdykty bramki dotyczyły wcześniejszych hashów. Nie obejmują tego tekstu. |
 | 11 | werdykt (`verdict`) | BLOCKED |
 | 11 | dyspozycja (`disposition`) | tylko samokontrola pisarki; kanon wymaga co najmniej dwóch niezależnych recenzentek, które nie pisały artefaktu, żadna nie wykonała ataku na ten hash, więc bramka niezaliczona; złożenie, zgłoszenie i publikacja pozostają BLOCKED do niezależnego ponownego ataku na ten hash i zgody Pauliny na dokładny tekst i zakres |
 | 11 | kanon (`canon`) | bramka-redteam 1.2.0 |
@@ -328,7 +445,7 @@ strony z JSONL wygrywa JSONL. Historii JSONL nie przepisano.
 | 12 | klasy (`classes`) | a; b; c; d; e |
 | 12 | mianownik (`denominator`) | sprawdzenia pisarki 9/9, recenzentki niezależne 0/9 |
 | 12 | recenzentki (`reviewers`) | tylko samokontrola pisarki, niezależność brak |
-| 12 | cytowany dowód per atak (`per_attack_quoted_evidence`) | a1: PASS, sprawdzenie pisarki; cytat dosłowny: # Research-first: dowód przed twierdzeniem; a2: PASS, sprawdzenie pisarki; cytat dosłowny: \| Szerszy wybrany zbiór, luki \| Luki w dodatku albo suplemencie dla 12, częściowa bibliografia dla 2, figury jako podpisy dla 3 \|; b1: PASS, sprawdzenie pisarki; cytat dosłowny: 104 wyniki, z których obejrzeliśmy 15 we wstępnej selekcji; b2: PASS, sprawdzenie pisarki; cytat dosłowny: Wersja angielska: `[manuscript.md](../paper/manuscript.md)`.; c1: PASS, sprawdzenie pisarki; cytat dosłowny: Status: BLOCKED. Ta wersja robocza nie ma PASS bramki dla dokładnego; c2: PASS, sprawdzenie pisarki; cytat dosłowny: istnieją w tej próbie, przy ofertach płatnych co najmniej 6 z 12 stron; d1: PASS, sprawdzenie pisarki; cytat dosłowny: Koszt research-first jest niezmierzony dla tego artykułu, a rozliczenie; e1: PASS, sprawdzenie pisarki; cytat dosłowny: \| `gate/`: 2 indeksy (`README.md`, `README.pl.md`), 6 oryginałów angielskich, 6 plików polskich z `-pl.md` \| 14 \| oryginał EN, para PL \|; e2: PASS, sprawdzenie pisarki; cytat dosłowny: bramki dotyczyły wcześniejszych hashów, nie brzmienia poniżej. |
+| 12 | cytowany dowód per atak (`per_attack_quoted_evidence`) | a1: PASS, sprawdzenie pisarki; cytat dosłowny: # Research-first: dowód przed twierdzeniem; a2: PASS, sprawdzenie pisarki; cytat dosłowny: \| Szerszy wybrany zbiór, luki \| Luki w dodatku albo suplemencie dla 12, częściowa bibliografia dla 2, figury jako podpisy dla 3 \|; b1: PASS, sprawdzenie pisarki; cytat dosłowny: 104 wyniki, z których obejrzeliśmy 15 we wstępnej selekcji; b2: PASS, sprawdzenie pisarki; cytat dosłowny: Wersja angielska: `[manuscript.md](manuscript.md)`.; c1: PASS, sprawdzenie pisarki; cytat dosłowny: Status: BLOCKED. Ta wersja robocza nie ma PASS bramki dla dokładnego; c2: PASS, sprawdzenie pisarki; cytat dosłowny: istnieją w tej próbie, przy ofertach płatnych co najmniej 6 z 12 stron; d1: PASS, sprawdzenie pisarki; cytat dosłowny: Koszt research-first jest niezmierzony dla tego artykułu, a rozliczenie; e1: PASS, sprawdzenie pisarki; cytat dosłowny: \| `gate/`: 2 indeksy (`README.md`, `README.pl.md`), 6 oryginałów angielskich, 6 plików polskich z `-pl.md` \| 14 \| oryginał EN, para PL \|; e2: PASS, sprawdzenie pisarki; cytat dosłowny: bramki dotyczyły wcześniejszych hashów, nie brzmienia poniżej. |
 | 12 | werdykt (`verdict`) | BLOCKED |
 | 12 | dyspozycja (`disposition`) | tylko samokontrola pisarki; kanon wymaga co najmniej dwóch niezależnych recenzentek, które nie pisały artefaktu, żadna nie wykonała ataku na ten hash, więc bramka niezaliczona; złożenie, zgłoszenie i publikacja pozostają BLOCKED do niezależnego ponownego ataku na ten hash i zgody Pauliny na dokładny tekst i zakres |
 | 12 | kanon (`canon`) | bramka-redteam 1.2.0 |
@@ -339,3 +456,43 @@ strony z JSONL wygrywa JSONL. Historii JSONL nie przepisano.
 | 12 | koryguje (`corrects`) | wpis samokontroli pisarki rundy 5: cytaty b1 c1 c2 e2 były parafrazami, nie cytatami dosłownymi, a hash artefaktu zastąpiła naprawa; ten wpis zastępuje tamtą samokontrolę cytatami dosłownymi na obecnym hashu, historii nie przepisano |
 | 12 | sha256 poprzedniego wpisu (`prev_entry_sha256`) | 213328d3a7f123ad2f93ef3cb0a3b26544664364e48e722485c53d47d4a52f86 |
 | 12 | podstawa hasha poprzedniego wpisu (`prev_hash_basis`) | sha256 bajtów poprzedniej linii ledgera bez znaku nowej linii |
+
+---
+
+[Powrót do indeksu bramki](README.pl.md)
+
+
+## Wpis 13, korekta append-only 2026-12-30
+
+Ten dodatek dopisano na końcu pliku 2026-12-30. Historii powyżej
+nie przepisano i starych werdyktów nie zmieniono. Hash pliku
+źródłowego na górze tej strony jest hashem sprzed tej korekty:
+`9c8f00450526cf1e27d0c2de08ff6787748ac5e4d0840a031f629e93f6c3ca35`. Po dopisaniu wpisu 13 hash JSONL to
+`db642beacfd71456e95db0fa5f858e634faf60c0575538de37267b391caec5ad`. Przy rozjeździe wygrywa JSONL.
+Kompletność: BLOCKED. W tym wpisie nie twierdzimy PASS.
+
+| Linia JSONL | Pole | Treść |
+|---:|---|---|
+| 13 | `type` | correction_inventory_append_only |
+| 13 | `recorded_at` | 2026-12-30T15:20:05+01:00 |
+| 13 | `correction_date` | 2026-12-30 |
+| 13 | `tranche` | A, five-hour research-first mission 2026-12-30 15:17-20:17 CET, gate registers only |
+| 13 | `artefact` | manuscript-pl.md |
+| 13 | `completeness` | BLOCKED |
+| 13 | `verdict_claim` | none; no PASS claimed in this entry |
+| 13 | `old_verdicts_changed` | 0 |
+| 13 | `history_rewritten` | false |
+| 13 | `inventory_scope` | gate/ files only; manuscripts, the main README, q0-experiment and scorer-v2 were not edited in this tranche and artefact currency was not checked here |
+| 13 | `quoted_evidence_definition` | a per-attack value contains a quote with quoted text; quote unavailable and quoted evidence unavailable count as 0; a summary without quoted text counts as 0 |
+| 13 | `inventory_before_this_entry` | {"entries_before_this_entry": "12", "verdict_entries_before_this_entry": "7/12", "verdict_counts_before_this_entry": "BLOCKED 4, FAIL 2, PASS 1, no verdict field 5", "plan_files_in_gate_english_originals": "2: manuscript-pl-attack-plan-round1.md, manuscript-pl-attack-plan-round3.md", "plan_files_in_gate_polish_pairs": "2: manuscript-pl-attack-plan-round1-pl.md, manuscript-pl-attack-plan-round3-pl.md", "rounds_named_in_ledger": "1-6, entry 1 is an authorship decision", "plan_sha256": "9/12 entries, 5/7 verdict entries, 5 distinct values", "quoted_evidence_in_verdict_entries": "36/63 attacks by quote form, full 9/9 in 4/7 verdict entries (3, 10, 11, 12, all writer self-checks), 0/9 in 3/7 verdict entries (4, 6, 8); entries 10 and 11 had paraphrases corrected by entry 12, so quote form is not verbatim proof", "last_recorded_pass": "entry 8, round 3, quoted evidence 0/9", "independent_labelled_verdicts": "entries 4, 6, 8, quoted evidence 0/9 in each", "field_coverage_verdict_entries": "plan 5/7, plan_sha256 5/7, plan_frozen_time 4/7, classes 5/7, denominator 7/7, reviewers 4/7, per_attack 4/7, per_attack_quoted_evidence 3/7, disposition 4/7, canon 7/7, canon_body_sha256 5/7, waiver 7/7, prev_entry_sha256 7/7, entry_sha256 0/7", "hash_chain": "prev_entry_sha256 present 12/12 with explicit null in entry 1, links 11/11 to sha256 of the previous line without newline; prev_hash_basis present 7/12, missing in entries 4-8; entry_sha256 present 0/12 before this entry", "independent_reviewers": "reviewers field in 4/7 verdict entries, writer self-check verdicts 4/7 (entries 3, 10, 11, 12), independent reviewers 0/9 attacks in entries 10, 11, 12 and entry 3 reviewers_executed says writer self-check, not independent; attestation 0/12 entries, session identifiers 0/12"} |
+| 13 | `gaps_still_true` | ["recorded PASS entry 8 round 3 quoted evidence 0/9, still true", "round 2 plan file is not in gate/, rounds 4-6 self-checks have no separate plan file in gate/, 0/3", "completeness BLOCKED, no register completeness claimed", "independent reviewers executed 0/9 attacks in each of entries 10, 11, 12"] |
+| 13 | `disposition` | completeness stays BLOCKED; a future PASS needs a frozen plan in gate/, at least two independent reviewers, quoted evidence 9/9 on the exact artefact hash, and Paulina approval where the canon requires it |
+| 13 | `canon_reference` | bramka-redteam 1.2.0 |
+| 13 | `canon_body_sha256` | e7b28fa77af9fd377cf454bf4fb97d6d00e05341180c55491f6e6dfb1b7f6b96 |
+| 13 | `waiver` | null |
+| 13 | `annex` | null |
+| 13 | `summary_pl` | Korekta append-only 2026-12-30: inwentaryzacja mianownikow rejestru polskiego, PASS wpis 8 runda 3 cytowany dowod 0/9, kompletnosc BLOCKED, stare werdykty bez zmian, PASS w tym wpisie nie twierdzony. |
+| 13 | `prev_entry_sha256` | e66f332c5a81e4f6f9f879112341827d039f1e26ae1ba751015362d9c3bf7f86 |
+| 13 | `prev_hash_basis` | sha256 of previous ledger line bytes without newline |
+| 13 | `entry_hash_basis` | sha256 of canonical JSON of the other fields with sorted keys, ensure_ascii false, default separators |
+| 13 | `entry_sha256` | 6b5cb31c39fac54ff5579d6944a8fe30a98fe18dd1ed4285a9f39f2660950995 |

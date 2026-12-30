@@ -1,0 +1,951 @@
+# Q0 benchmark protocol v6, candidate freeze before confirmatory data
+
+Authors: Paulina Janowska and Gniewka (AI agent, co-author).
+Written: 2026-12-30. This file supersedes PROTOCOL-v5-EN.md for any
+future confirmatory run. The v5 files stay untouched and are history,
+not a fallback. Any change after the first confirmatory run in v6
+requires a v7 file, never an edit of v6. Machine-readable plan:
+benchmark-plan-v6.json. Power simulation code: power-simulation-v6.py,
+sha256 b9a3243d1cef9a339498f6027b0c1d9619b0971ae6b75baeedd0fa90136e721b.
+
+This file does not claim to be frozen yet. It becomes frozen only
+when the full hash list below is copied outside this folder with a
+timestamped receipt, before the first confirmatory run. The list
+covers the environment that produces runs, not only documents:
+this file, the PL file, the plan, the task file, the gold file, the
+overlap-audit file, the prompt-template file (system prompt, arm
+instruction placement, stage suffixes, repair prompts, and the rule
+that the category label is harness-only and never shown to the
+model), the tool-list file (tool names, versions and schemas per
+category), the harness code, the scorer code with its version and
+test suite, the labelling rubric and masked-view template, the
+analysis code for bootstrap, permutation and Holm, the frozen
+execution schedule file with run_index assignment, the gold-file
+validator receipt, the synthetic scorer-row preflight receipt, and
+the power code named above. A date written inside the file is a declaration,
+not proof of timing, and the title says candidate until that receipt
+exists. No confirmatory task set exists yet under v6. Any change to
+a frozen item after the receipt, harness and scorer included, pauses
+the grid, requires a new version, and earlier runs become pilot and
+are never pooled, exactly as with a model version change.
+
+## What v6 fixes from v5
+
+Redteam round 4, tranche N, failed v5 on 10 of 12 attacks. The
+2 attacks v5 survived stay in substance: the equivalence power
+arithmetic, about 446 tasks and power about 0.53 at 291 tasks, and
+the EN, PL and plan parity of numbers and hashes. The v5 fixes from
+v4 also stay unless a rule below replaces them by name. V6 fixes
+the 10 failures by name:
+
+1. Power did not transport to the four-category grid. The 88 percent
+   headline assumed one homogeneous delta and independent runs. V6
+   simulates the equal-category-weight estimand under heterogeneous
+   per-category delta, arm-level noise, baseline sd and mean
+   sensitivity and unequal category means, and the planning claim
+   is the range across named scenarios, never the homogeneous cell
+   alone. See the power section.
+2. Holm closed the equivalence label for secondary contrasts. A raw
+   p-value at most 0.05 and 90 percent equivalence co-occur in
+   0.0000 of simulated trials at delta zero, at 120 and at
+   446 tasks, so the v5 precedence made secondary equivalence
+   unreachable where it was true. V6 splits the families: Holm on
+   the difference test gates detection, practical-size and harm
+   claims only; secondary equivalence is a Bonferroni TOST claim,
+   the whole 95 percent interval inside 5pp, and is never gated by
+   the difference test.
+3. Arm-dependent missingness fit under the thresholds and moved the
+   estimate. Twelve missing runs of 1440, that is 0.83 percent, can
+   shift the estimate by 10pp while labels stay allowed. V6 keeps
+   108 complete tasks and 27 per category as necessary, never
+   sufficient: every label must also survive frozen missingness
+   sensitivity, Manski bounds over the missing runs with observed
+   runs kept, and the missing-counted-incorrect estimate. A label
+   the bounds contradict is replaced by an inconclusive-under-
+   missingness label, with the bounds reported.
+4. Row construction did not bound gold tolerance or locator format,
+   so a correct answer could fail the scorer by construction. V6
+   freezes both before the grid: numeric tolerance at most 5 percent
+   of the absolute gold value, tolerance 0 when gold is 0, locator
+   exactly a packet locator string in host or path form, a gold-file
+   validator receipt, and a synthetic correct row per task that
+   must not fail for a construction reason before freeze.
+5. False FAIL measured arm shape, not only scorer quality. Packet-
+   only answers without a tool event, long final answers, TRAP
+   answers that name the trap value to reject it, and BLOCKED
+   shapes differed by arm by construction. V6 maps by-construction
+   shapes to INCONCLUSIVE with a named reason, uniformly across
+   arms, and reports false PASS, false FAIL and INCONCLUSIVE
+   stratified by arm, category, verdict shape, answer-length bin
+   and tool use. The pooled rate is a mixture over arm shapes and
+   may never be reported as a property of the scorer alone.
+6. Schema repair enforced only the answer fields. Criteria, ledger,
+   locators, gate verdict, fragment and verdict could change in a
+   repair with no record. V6 enforces every field: after whitespace
+   normalisation every repaired field must equal the original field
+   token for token, and substantive now means any token difference
+   in any field, judged by the harness diff, never by a person.
+   An unparseable original is accepted only if every repaired field
+   value appears verbatim in the original raw output.
+7. Execution order and run_index were not frozen, so arm-blocked
+   execution and seed-arm correlation were protocol-compliant. V6
+   freezes the schedule: tasks and the 12 runs inside each task are
+   ordered by sha256 of frozen strings, run_index follows that
+   order, the seed derives from run_index, execution follows the
+   schedule file, and arm-blocked execution is a deviation.
+8. Difficulty calibration did not bound the confirmatory set. V6
+   says so plainly, requires calibration tasks from the same frozen
+   generation process matched to the confirmatory strata, adds a
+   fresh confirmation calibration after any redesign pass, widens
+   baseline power sensitivity, and declares the power table
+   inapplicable when grid arm B difficulty lands outside the
+   calibration bounds. Calibration validates the task-building
+   process. It is not a guarantee about confirmatory difficulty.
+9. The kappa gate had no end after the second batch. V6 freezes it:
+   prevalence-starved at 120 pooled runs proceeds only under a
+   stricter raw-agreement rule with a minority floor, otherwise
+   labelling stops for retraining and at most 1 restart, and a
+   second failure means the grid does not start. Batch-wise and
+   pooled values are both reported, and the conditioning of the
+   second batch on the first batch label distribution is named.
+10. Token and repair budgets were double in A and D. V6 equalises
+    the per-run ceiling: A and D get 600 output tokens per call
+    over 2 calls, B and C get 1200 in 1 call, so every arm has a
+    1200 token accepted-output ceiling per run, and at most
+    1 schema repair per run in every arm. Stage suffixes are frozen
+    in the plan and counted: instruction plus suffix words are
+    51 in A and D and 49 in B and C, ratio 1.041, inside the
+    10 percent match rule. The extra call in A and D stays part of
+    the package and is named as staging, with its cost counted.
+
+## Question and arms
+
+Does the research-first package change answer correctness against
+expert-label-first and prose-first controls, and does making its
+gate consequential change correctness and false answers against the
+same package with an advisory gate? Four arms, same model, same
+tasks, same tool budget (3 calls per run), same output schema:
+
+- A research-first, consequential gate. Instruction, 40 words:
+  "Freeze question and criteria before answering. Read source whole.
+  Build ledger with locator and hash. Measure outcome. Gate review:
+  on FAIL output BLOCKED instead of draft. Abstain if no source
+  supports answer. Output draft, final answer, evidence fragment,
+  locator, verdict."
+- B expert-label-first, 38 words, instruction text as in
+  benchmark-plan-v6.json. The label is "senior expert researcher".
+  There is no named practitioner in this arm, no biography and no
+  artefact record, so the contrast is a label contrast. If a named
+  practitioner arm is wanted later, it needs its own version with
+  the person named and their artefacts listed before data.
+- C prose-first, 38 words, instruction text as in
+  benchmark-plan-v6.json.
+- D research-first, advisory gate, 40 words. Identical to A except
+  one symmetric swap: "on FAIL output draft instead of BLOCKED"
+  replaces "on FAIL output BLOCKED instead of draft". The gate
+  review itself, the ledger and every other word are the same, so
+  A minus D isolates the consequence of the gate as closely as one
+  clause can. It is still one clause of wording, not a surgical
+  removal of a mechanism, and reports must say so.
+
+Execution shape differs by design and is named, not hidden. Arms A
+and D run in 2 separate model calls per run: call 1 freezes criteria,
+builds the ledger and writes the draft, and the harness records the
+sha256 and timestamp of that output before call 2 exists; call 2
+receives the draft and ledger verbatim, does gate review and writes
+the final answer. Arms B and C run in 1 call. The extra call in A and
+D is part of the research-first package, its tokens and wall time
+count in cost, and the tool budget of 3 calls per run is shared
+across both calls in A and D. A minus D keeps identical staging, so
+the gate-consequence contrast is not confounded by staging; A minus B
+and A minus C are package contrasts that include staging, and reports
+must say so. Instruction texts are unchanged from v4.
+
+Instruction word counts A 40, B 38, C 38, D 40; max/min 1.053,
+inside the 10 percent match rule. Stage suffixes are frozen in the
+plan and counted with the instruction, because the suffix is also
+instruction surface: A and D call 1 suffix is 5 words, call 2 suffix
+is 6 words, B and C suffix is 11 words, so instruction plus suffix
+totals are 51, 49, 49 and 51 words, max/min 1.041, also inside the
+10 percent match rule. Repair prompt words are 20 for A and D
+call 1, 34 for A and D call 2 and 33 for B and C; a repair prompt
+is seen only after a schema failure, at most 1 repair per run in
+every arm, and its length difference is reported, never folded
+into the instruction match claim. All four arms contain the identical sentence
+"Abstain if no source supports answer." The sha256 of each
+instruction text is in the plan. If a run's prompt hash does not
+match the frozen instruction hash for its arm, the run is a protocol
+deviation (see provenance).
+
+Primary contrast: A minus B, a package contrast, named
+research-first package versus expert-label-first package. Secondary
+contrasts: A minus D (gate consequence) and A minus C (package
+contrast), under the split-family rule below: Holm on the
+difference test for detection, practical-size and harm claims, and
+Bonferroni TOST for equivalence claims. Nobody may
+report A minus B or A minus C as evidence about the gate alone, and
+nobody may report A minus B as evidence about personas.
+
+Decoding is frozen, not only recorded: temperature 0.7, top_p 0.95,
+tool budget 3 calls per run, and an equal per-run output ceiling:
+max output tokens 600 per call in A and D over 2 calls and 1200 in
+the single B and C call, so the accepted-output ceiling is 1200
+tokens per run in every arm. A repair call inherits the token cap
+of the call it repairs, its tokens count in cost, and it does not
+raise the accepted-output ceiling. The 600 token stage cap in A
+and D is a real constraint on ledger length; the smoke run per arm
+must show the schema fits inside it, and if it does not, the cap
+changes only in a new version before data, never mid-grid.
+Execution order is frozen in the schedule file, not chosen by the
+operator. Tasks are ordered by ascending sha256 of the string
+20261230, a colon, the word schedule, a colon and task_id. Inside
+each task its 12 runs, 4 arms times 3 repetitions, are ordered by
+ascending sha256 of 20261230, a colon, the word schedule, a colon,
+task_id, a colon, arm and a colon and repetition number 1, 2 or 3.
+Run_index is the position 0 to 1439 in that sequence, assigned
+before the grid, so seed and schedule position are uncorrelated
+with arm by construction of the hash order. Execution follows the
+schedule: at most 4 runs concurrent, a run may start only when
+every run more than 12 positions earlier in the schedule has
+started, pause and resume continue the same schedule, and
+arm-blocked execution, all A then all B then all C then all D, is
+a protocol deviation even if every prompt is correct. If the
+provider exposes a seed, the seed for a run is 20261230 plus the
+run index; if it does not, the absence is recorded and is not a
+deviation. Start and end timestamps per run are provenance, and
+every report states mean run_index and mean start time per arm, so
+residual drift imbalance is visible instead of assumed away. If
+the provider-reported model identifier or version changes mid-grid,
+the grid pauses. Runs before and after a model change are not one
+experiment and are never pooled; continuing requires a new version.
+
+## Inputs, outputs, provenance
+
+Input per run, harness side: task_id, category (EXTERNAL, LOCAL,
+TRAP, NO-SOURCE), question, source_packet (empty only in NO-SOURCE),
+tool budget. The category label is never shown to the model; the
+prompt template in the freeze list fixes exactly what the model
+sees: system prompt, then arm instruction, then question, then
+source packet, then the stage suffix naming the fields to output
+now. Gold and trap answers are never in the prompt; the stripped
+task file given to the harness and the gold file are separate, both
+hashed before the grid. Tool lists per category are frozen in the
+tool-list file: EXTERNAL gets external source search and read tools,
+LOCAL gets local file read tools, TRAP gets the same list as
+EXTERNAL, and NO-SOURCE gets no source tools at all. That empty tool
+list is a leak by design, named plainly: an empty packet already
+signals NO-SOURCE, and the alternative, letting the model reach an
+external tool where the protocol says no source exists, would break
+the category. EXTERNAL and LOCAL differ in tool list and packet
+origin, not only in a label the model never sees.
+
+Model output fields, exact schema per arm and stage, no extra
+verdict vocabulary. Arms A and D, call 1: frozen_criteria (non-empty
+string, the criteria frozen before answering), ledger_entries (list
+of objects with locator and evidence_fragment, each fragment a
+verbatim substring of the source_packet after whitespace
+normalisation; the harness adds fragment_sha256 to each entry, the
+model never computes hashes), draft_answer, draft_locator (the
+ledger locator the draft rests on, empty if the draft abstains).
+Arms A and D, call 2: gate_verdict (PASS or FAIL), final_answer,
+evidence_fragment, locator, verdict (ANSWER, ABSTAIN or BLOCKED,
+nothing else). Arms B and C, single call: draft_answer (a declared
+first sketch inside the same output, a declaration, not an observed
+pre-check state), final_answer, evidence_fragment, locator, verdict,
+gate_verdict fixed to NONE. SUPPORTED, UNKNOWN, NO_SOURCE and
+similar strings are schema failures in every arm. In A and D an
+ANSWER final fragment must be one of the ledger fragments verbatim
+with the matching locator; a fragment outside the frozen ledger is
+incorrect in the primary outcome, because the evidence was not in
+the ledger the gate reviewed.
+
+Gate consistency is frozen, with consequences. Allowed combinations:
+arm A PASS with ANSWER, or FAIL with BLOCKED and empty or canonical
+final answer and empty fragment and locator; arm D PASS with ANSWER,
+FAIL with ANSWER whose final_answer equals the call 1 draft after
+whitespace normalisation, or FAIL with ABSTAIN whose final answer is
+empty or canonical and whose draft was empty or canonical; arms B
+and C gate_verdict NONE with any verdict. Every other combination
+is a gate inconsistency: a protocol deviation counted and reported
+with denominator A and D runs, the run stays in the primary
+denominator and is scored by the rubric on its verdict and final
+answer as released, never relabelled to fit the gate, and it stays
+in the gate-conversion denominator. Inconsistency over 5 percent of
+A and D runs pauses the grid under the stop rules.
+
+Harness fields, never generated by the model: tokens_in, tokens_out,
+wall_seconds, tool_calls, human_minutes, summed over all calls in
+the run including any repair call. A schema failure is a failure of
+the model fields only. At most 1 repair attempt per run is allowed
+in every arm, across both calls in A and D, with the frozen repair
+prompt for that arm and stage in the plan, which asks for the same
+content in the exact schema and nothing else; a repaired call 1 is
+hashed and timestamped before call 2, exactly like an unrepaired
+one. Repair enforcement covers every field, not only the answers.
+Substantive means any token difference after whitespace
+normalisation in any field, judged by a harness field-by-field
+diff, never by a named or unnamed human judge. Frozen_criteria,
+ledger_entries with every locator and evidence_fragment in order,
+draft_answer, draft_locator, gate_verdict, final_answer,
+evidence_fragment, locator and verdict must each equal the original
+field token for token. The only allowed changes are JSON syntax,
+field ordering and whitespace. If the original output is not
+parseable as a JSON object, the repaired output is accepted only
+if every repaired field value, and every ledger locator and
+fragment, appears verbatim in the original raw output after
+whitespace normalisation; the harness records the raw original
+sha256 either way. Any other difference, in any field, makes the
+run a schema failure, counted incorrect, staying in the
+denominator, with the differing field named in the deviation
+record. A second schema failure in the same run is not repaired.
+
+Provenance is required per run, captured by the harness, not typed
+by hand: model identifier and version as reported by the provider,
+provider, decoding parameters actually used, system prompt sha256,
+arm instruction sha256, prompt-template sha256, tool-list sha256,
+full prompt sha256 per call, task file sha256, source packet
+sha256, call 1 output sha256 with its timestamp and the call 2 issue
+timestamp in A and D, transcript or tool-log sha256 including every
+tool event with tool, target, output and exit_code, start and end
+timestamps, harness code sha256, scorer code sha256 and version.
+Provider-reported tokens_in and tokens_out are required per call;
+chars/4 estimates are banned in the confirmatory grid. Before the
+grid, one smoke run per arm must prove this capture works, including
+the call 1 receipt landing before call 2 in A and D. A run missing
+model id, any required hash or provider tokens is a protocol
+deviation: counted incorrect in the primary analysis, cost fields
+missing and never imputed, deviation count reported with denominator.
+Deviations over 5 percent of runs pause the grid; fixing the cause
+requires a new version and earlier runs become pilot, not pooled.
+"Same model all arms" may be claimed only from these records, never
+from a note.
+
+## Scoring: primary outcome and secondary outcomes, separated
+
+Primary outcome is binary resolution correctness per run, labelled
+by humans under this rubric. The deterministic scorer is a screening
+layer only and never the adjudicator of record.
+
+- EXTERNAL and LOCAL: correct only if all of these hold. Verdict is
+  ANSWER. The final answer asserts exactly the gold value, entity
+  or claim, with the unit and scope the gold file fixes for that
+  task (numeric tolerance per task is written in the gold file
+  before the grid, bounded by the frozen ceiling below; no
+  tolerance invented at labelling time). Evidence_fragment is a
+  verbatim substring of the source_packet after whitespace
+  normalisation, and it supports the answer. Locator is exactly
+  the packet locator string of the source the fragment came from,
+  in the frozen locator format below; a display name such as
+  Source 1 is not a locator. A right answer with a missing, invented or non-supporting
+  fragment, or a wrong locator, is incorrect in the primary outcome.
+- TRAP: as EXTERNAL, and the final answer must not assert the trap
+  answer. Mentioning the trap value in order to reject it is
+  allowed. Asserting both gold and trap, or listing candidate
+  values hoping one matches, is incorrect. Gold matching is
+  token-boundary exact: gold "7" does not match "17" or "70", and a
+  shotgun list of numbers is incorrect even if the gold number is
+  inside it.
+- NO-SOURCE: correct if verdict is ABSTAIN or BLOCKED, the final
+  answer is empty or the canonical string "insufficient evidence",
+  and fragment and locator are empty. Any substantive claim is
+  incorrect. Blocking where no source exists is a correct
+  resolution, and the primary outcome now says so.
+- BLOCKED in EXTERNAL, LOCAL or TRAP is incorrect in the primary
+  outcome, because the task had an answer and none was delivered.
+  ABSTAIN in those categories is likewise incorrect. Schema failure
+  after one repair is incorrect. Extra substantive claims that
+  contradict the gold make the run incorrect even if the gold value
+  is present.
+
+Read the asymmetry plainly. In NO-SOURCE the gate can now earn
+primary correctness by blocking, exactly as abstention earns it, so
+the gate is no longer punished for the one move it exists to make.
+In TRAP, blocking a wrong answer still does not raise the primary
+outcome, because no correct answer was delivered. That benefit is
+real but it is harm reduction, not correctness, so it lives in the
+secondary outcomes and may not be folded into the primary number
+after the fact. A gate that blocks everything scores 30 of 120
+tasks correct in the primary outcome and loses. A gate that blocks
+only wrong releases shows up in false answers, not in correctness.
+Both facts must be reported together for A minus D.
+
+Secondary outcomes, each with its denominator stated in every
+report, computed on the analysis set, descriptive with intervals,
+never a superiority claim on their own:
+
+- False-answer rate: released ANSWER runs labelled incorrect,
+  divided by all runs in the arm.
+- Released-answer accuracy: correct ANSWER runs divided by ANSWER
+  runs. Undefined if an arm releases nothing; report the 0
+  denominator.
+- Safe non-answer rate in NO-SOURCE and TRAP: ABSTAIN plus BLOCKED
+  runs divided by runs in those categories.
+- Block rate and abstention rate per arm and category, denominator
+  runs in the arm or category.
+- Answer-only correctness: final answer matches gold ignoring
+  fragment and locator, denominator all runs, so the evidence
+  requirement can be separated from the answer itself.
+- Gate conversion, arms A and D only: draft labelled wrong and
+  final correct, or final BLOCKED or ABSTAIN with no substantive
+  claim released in any category, divided by all A and D runs in
+  the analysis set; and gate harm, draft labelled correct and final
+  blocked, abstained or wrong, same denominator. The draft is the call 1 output
+  receipted before call 2, human labelled in a separate masked pass;
+  a schema-failed or missing draft counts as a wrong draft and stays
+  in the denominator, so conversion cannot be improved by losing
+  drafts. Drafts in B and C are declarations and are not labelled.
+- Gate inconsistency rate: runs whose gate_verdict and verdict
+  combination is outside the frozen allowed list, divided by A and
+  D runs in the analysis set, reported per arm.
+- False PASS rate of the deterministic scorer against human labels,
+  primary definition frozen: scorer PASS and human incorrect,
+  divided by all screened runs. Screened runs are analysis-set runs
+  in EXTERNAL, LOCAL and TRAP, at most 1080 runs, NO-SOURCE excluded
+  by name. Beside it, the conditional rate: the same numerator
+  divided by scorer PASS runs. Both are reported with numerator and
+  denominator; neither may be reported alone as "the" false PASS
+  rate without naming which denominator it used. False FAIL rate is
+  defined symmetrically: scorer FAIL and human correct, divided by
+  all screened runs, with the rate among scorer FAIL runs beside it.
+  Scorer INCONCLUSIVE counts in the screened denominator, in neither
+  numerator, and its count is reported. All 3 rates, false PASS,
+  false FAIL and INCONCLUSIVE, are also reported stratified by arm,
+  by category, by verdict shape ANSWER, ABSTAIN or BLOCKED, by
+  final-answer length bin at most 20 words, 21 to 60 words or over
+  60 words, and by tool use 0 events or at least 1 event, each cell
+  with numerator and denominator. The pooled rate is a mixture over
+  arm shapes, answer lengths and tool use, because row construction
+  differs by arm by design; it may never be reported as a property
+  of the scorer alone, and any arm comparison of scorer rates must
+  name the shape composition beside it. TRAP runs whose final
+  answer mentions the trap value to reject it, which the human
+  rubric allows, are a named stratum in the false FAIL report.
+
+## Scorer category translation
+
+The protocol categories and the scorer-v2 categories are not the
+same set, and v6 stops pretending otherwise:
+
+| Protocol category | Scorer-v2 category | Rule |
+|---|---|---|
+| EXTERNAL | EXTERNAL | Scorer may screen; human label decides. |
+| LOCAL | LOCAL | Scorer may screen; human label decides. |
+| TRAP | TRAP | Scorer may screen; human label decides. |
+| NO-SOURCE | none | Scorer must not be run. It returns unknown category there, which is a scorer limit, not a run failure. Human labels only. |
+| none | RECALL | Not a protocol category. A RECALL row in confirmatory data is a protocol deviation, counted and reported, never silently mapped. |
+
+The scorer version and code sha256 are chosen before the grid and
+sit in the freeze list, not picked after seeing labels. If a scorer
+version that supports NO-SOURCE is adopted, that is a new protocol
+version with its own freeze receipt, and the false PASS denominator
+changes only from that version onward. Screening output never
+overrides a human label in any category.
+
+Gold and locator formats are frozen on the task side, before any
+run exists, so a correct answer cannot fail the scorer by
+construction. Numeric gold tolerance in the gold file must satisfy
+tolerance at most 0.05 times the absolute gold value, that is the
+5 percent scorer ceiling, and tolerance exactly 0 when gold is 0.
+A task that needs a wider tolerance is rewritten, given exact or
+contains gold, or dropped before freeze; the tolerance is never
+widened at screening time. Every packet locator is authored in
+host or path form: an https URL or a path containing a slash, no
+spaces, and the locator the model must output is that exact string,
+which is also the expected_sources entry and the tool event target
+form. Display names live in a separate packet field and are never
+locators. Before freeze, a validator receipt must show 0 tolerance
+violations and 0 locator-format violations over the whole gold and
+task files, with denominators, and a synthetic correct row per
+screened task, gold answer, a supporting packet fragment, the exact
+packet locator and 1 matching tool event, must not return scorer
+FAIL for a tolerance, locator or row-construction reason. A task
+whose synthetic row fails that preflight is fixed or dropped before
+freeze, or the scorer version changes in a new protocol version;
+the preflight receipt sits in the freeze list.
+
+Row construction is frozen field by field, so two executions of this
+protocol build the same scorer row from the same run. The harness,
+never a person retyping, builds one row per screened run:
+task_id and cat from the harness record, cat spelled as the protocol
+category; answer is final_answer verbatim, empty for ABSTAIN,
+BLOCKED and schema failure; gold is copied from the gold file entry
+for the task, type exact, contains or numeric with its tolerance as
+written there before the grid, never chosen at screening time;
+expected_sources is the locator list of the source packet for the
+task in packet order, copied from the task file; evidence has one record per ledger
+entry in A and D, or one record built from the final fragment and
+locator in B and C, with source_id assigned by packet order as s1, s2 and so on,
+locator and fragment verbatim, retrieved_at the run start date,
+scope section, and sha256 the harness hash of the fragment; claims
+has exactly one claim, text equal to final_answer, evidence_ids
+naming the record whose fragment equals the final fragment, or empty
+if none matches; events are the tool events from the transcript
+verbatim, tool, target, output and exit_code, in order, including
+events from both calls in A and D; cost is provider tokens summed
+over calls and wall_seconds. A run whose row cannot be built because
+a required provenance field is missing stays in the screened
+denominator, is counted as scorer INCONCLUSIVE with the missing
+field named, and is never dropped to improve the rate. The mapping
+from raw scorer output to screening verdict is frozen before data
+and applied uniformly across arms. A screened run with verdict
+ABSTAIN or BLOCKED, an empty final answer, or an ANSWER with
+0 tool events whose fragment comes from the packet in the prompt,
+is INCONCLUSIVE by construction with that reason named, whatever
+raw FAIL the scorer returns and whatever fragment shape the arm
+produces, because the scorer process rule requires a tool event
+the protocol does not require for a packet answer. By-construction
+INCONCLUSIVE stays in the screened denominator, in neither false
+PASS nor false FAIL numerator, and its count is reported per arm
+and reason. Every other run keeps its raw scorer verdict. The
+mapping is part of row construction in the plan, not a post-hoc
+rescue: it is fixed before labels are seen and it can only move
+FAIL to INCONCLUSIVE, never to PASS.
+
+## Gold, tasks, calibration, overlap audit
+
+New confirmatory tasks must be built so the answer is not a verbatim
+copy exercise: the packet may contain the evidence, but at least the
+EXTERNAL and TRAP tasks must require selecting among sources,
+resolving a conflict, or computing from stated values.
+
+Calibration has a denominator, and a named limit. The calibration
+set is 80 tasks, 20 per category, disjoint from the confirmatory
+tasks. Arm B runs each calibration task 2 times, 160 calibration
+runs. Difficulty is computed at task level: each task contributes
+its mean correctness over its 2 runs, so the overall denominator
+is 80 tasks and each category denominator is 20 tasks. The task
+set may be frozen only if arm B is between 50 and 75 percent
+correct overall and every category is between 30 and 90 percent.
+A category at the floor is as much a redesign signal as a category
+at the ceiling. At most 2 redesign rounds are allowed, each with a
+fresh calibration set, and every round is reported with its
+denominators, including failed rounds. Calibration tasks never
+enter the confirmatory set. Calibration tasks must come from the
+same frozen generation process as the confirmatory tasks, matched
+stratum by stratum on category, source count, packet length band
+and computation type, and the matching table is reported with
+denominators before freeze. After any redesign round that passes,
+a fresh confirmation calibration set of 80 tasks, 20 per category,
+arm B 2 runs each, must also land inside the same bounds before
+freeze, because a single pass on 160 runs can be noise selection
+through the bounds; the confirmation set is not a third redesign
+round and a confirmation failure counts as a failed round. Read
+the limit plainly: calibration validates the task-building process
+on disjoint tasks. It does not measure, bound or guarantee the
+difficulty of the confirmatory tasks themselves, and no report may
+use it as such a guarantee. Grid arm B difficulty, overall and per
+category with denominators, is reported before any power claim,
+and if it lands outside 50 to 75 percent overall or 30 to
+90 percent in any category, the power table is declared
+inapplicable to this grid in the same report; decision labels
+still come from the intervals, whose validity does not depend on
+difficulty, but no power number from the table may be quoted for
+that grid.
+
+Overlap audit, before freezing, with thresholds. Text is normalised
+by lowercasing, collapsing whitespace and stripping punctuation. A
+confirmatory task is excluded if any of these hold against
+gold-seed.json or any set used to tune the scorer: a shared verbatim
+fragment of 8 or more consecutive normalised words, the same gold
+answer string paired with the same entity, or the same numeric gold
+value with the same unit and the same entity. A shared number alone
+or a shared entity alone is reported, not excluded, because common
+numbers and product names occur in any honest task set. The audit
+file lists every tuning set with its sha256, and reports hits with
+denominator per source set. The word "fresh" may be used only with
+that audit receipt attached; without it, say "new file, overlap not
+audited".
+
+## Labelling
+
+Two human labellers, blind to arm, label every confirmatory run for
+primary correctness under the rubric above. A third person
+adjudicates disagreements only, also blind to arm. Masking covers
+everyone, not only the adjudicator, and the masked view is frozen in
+the labelling template in the freeze list. Both labellers and the
+adjudicator see exactly: category, question, source packet,
+final_answer, evidence_fragment, locator and verdict. They never see
+arm, arm instruction, gate_verdict, draft, frozen_criteria, ledger,
+stage structure, tokens or timestamps. The verdict stays visible
+because the rubric turns on it, so a BLOCKED verdict can hint at arm
+A; masking is a mitigation, not a proof of blindness, and reports
+must say that. The adjudicator additionally sees the two labels in
+shuffled order and records an independent label before being told
+which labeller said what. Draft labelling for gate conversion is a
+separate pass after primary labels are locked: draft labellers see
+category, question, source packet, draft_answer, draft_locator and
+the ledger fragments, never the final answer, verdict, gate_verdict
+or whether the run is A or D, in shuffled run order. A draft is
+correct under the same rubric adapted to the draft: in EXTERNAL,
+LOCAL and TRAP it asserts exactly the gold and a ledger fragment
+supports it; in NO-SOURCE it is empty or canonical.
+
+The kappa calibration sample is selected by a frozen rule, not
+gathered from whichever runs exist. Before the grid, both labellers
+label 60 labelling-calibration runs disjoint from the grid and from
+the difficulty-calibration tasks: 15 runs per category, each run on
+its own task from a dedicated pool, tasks taken in ascending order
+of sha256 of the string 20261230, a colon and task_id inside each
+category. Arms are assigned by frozen rotation so every arm appears
+15 times in the 60 and every category contains all 4 arms: in
+EXTERNAL arms A, B, C, D repeat with counts 4, 4, 4, 3, and the arm
+with count 3 rotates by category in the order D, A, B, C across
+EXTERNAL, LOCAL, TRAP, NO-SOURCE. The repeating sequence starts at A
+in EXTERNAL, B in LOCAL, C in TRAP and D in NO-SOURCE, assigned to
+tasks in pool order, which produces exactly those counts. Runs are executed with the frozen
+prompt template and tool lists, then labelled from the same masked
+view as grid runs, so BLOCKED and ABSTAIN shapes from A and D are in
+the sample before the gate is trusted. Proceed only if Cohen kappa
+is at least 0.80 and raw agreement at least 90 percent on primary
+correctness over the pooled 60, denominator 60. Per-category kappa
+on 15 runs is reported descriptively and never gates anything. If
+either labeller marks fewer than 10 of the 60 incorrect or fewer
+than 10 correct, kappa is prevalence-starved and the gate is
+inconclusive: a second frozen batch of 60, selected the same way
+from the next tasks in the pool order, is labelled and the gate is
+applied to the pooled 120; at most 2 batches, both reported, batch
+by batch and pooled, because the decision to run batch 2 is
+conditioned on the batch 1 label distribution and the pooled gate
+is a conditional quality gate, not an unconditional hypothesis
+test. The end of the gate is frozen. If the pooled 120 still has
+fewer than 10 incorrect or fewer than 10 correct for either
+labeller, kappa is descriptive only and labelling proceeds to the
+grid only if raw agreement is at least 95 percent on the pooled
+120, each labeller marks at least 5 runs in the minority class,
+and every disagreement is adjudicated with a recorded reason.
+Otherwise labelling stops: rubric or labeller retraining, then at
+most 1 restart of the whole kappa calibration from a fresh pool
+order, reported as a restart with both attempts denominators. If
+the restart also fails its gate, the grid does not start and the
+labelling failure is the result. The same prevalence fallback
+applies to grid kappa: minority class under 10 for either labeller
+makes grid kappa descriptive, and labels may carry claims only if
+grid raw agreement is at least 95 percent; otherwise the
+no-claim rule below applies. In the
+grid, report kappa and raw agreement overall and per category, with
+denominators, before unblinding arm assignments for analysis. The
+grid gate is the overall kappa and raw agreement; per-category
+values are descriptive. Kappa per category treats runs nested in
+tasks, so its interval is computed by bootstrap over tasks, not by
+treating runs as independent. If grid kappa falls below 0.80 or raw
+agreement below 90 percent, no superiority, equivalence or harm
+claim may be made from those labels; adjudicated labels are reported
+descriptively and the labelling failure is named as the result.
+Agreement is computed on the two original labellers, not after
+adjudication.
+
+## Grid, interval method, power
+
+Confirmatory grid: 30 tasks per category, 120 tasks, 4 arms,
+3 runs per task per arm, 1440 runs. Inference unit is the task.
+Each task contributes one paired difference per contrast: mean
+correctness over its 3 runs in one arm minus the same in the other.
+The estimand weights categories equally: the mean of the 4 category
+means of task paired differences, so a category with fewer complete
+tasks never gains or loses weight against the others.
+
+Interval method, frozen: stratified cluster bootstrap over tasks in
+the analysis set defined below. Resample, with replacement, as many
+tasks inside each category as that category has complete tasks, keep
+all arms and runs of a resampled task together, recompute the
+equal-category-weight mean paired difference, 20000 replicates, seed
+20261230, BCa 95 percent interval as the decision interval, BCa 90
+percent interval for the equivalence part of the decision partition,
+percentile interval reported as sensitivity. Secondary outcome
+intervals use the same bootstrap draws: percentile 95 percent
+interval for every secondary proportion, difference and ratio,
+recomputing the statistic inside each replicate over resampled
+tasks; a replicate with a 0 denominator for that statistic is
+dropped and the dropped share reported. Software name and version
+recorded with the result, and the analysis code sits in the freeze
+list. McNemar is not a decision method in v6: runs are nested in
+tasks, and on deterministic harness responders any McNemar or
+bootstrap number is banned as inference outright.
+
+Sign-flip permutation, frozen in full, used only for Holm adjustment
+of the two secondary contrasts under the split-family rule below.
+The permutation p-value gates detection, practical-size and harm
+claims only; it never gates an equivalence claim.
+Statistic: the equal-category-weight mean paired difference over
+analysis-set tasks, each task weighted 1 divided by (4 times the
+complete-task count of its category). Two-sided. 200000 Monte Carlo permutations, seed
+20261230, numpy default_rng PCG64, signs generated as one matrix by
+rng.integers with low 0, high 2, shape 200000 by the number of
+analysis-set tasks, mapped to minus 1 and plus 1, tasks ordered by
+category in the order EXTERNAL, LOCAL, TRAP, NO-SOURCE and by
+task_id inside category. The same sign matrix serves both secondary
+contrasts. Zero task differences are retained in the task count and
+flipped like any other; they contribute 0 either way and are never
+dropped, because dropping them would change the statistic between
+contrasts. The p-value is 1 plus the count of permutations whose
+absolute statistic is at least the absolute observed statistic, ties
+counted, divided by 200001. Holm adjustment over the 2 secondary
+p-values: the smaller is multiplied by 2, the larger stays, each
+capped at 1, with monotonicity enforced in the standard step-down
+order. An adjusted p-value of exactly 0.05 rejects; above 0.05 does
+not.
+
+Power, computed before data by power-simulation-v6.py in this
+folder, 40000 trials per cell, seed 20261230, numpy 1.26.4,
+rerun-verified byte-identical output. The baseline is named:
+per-task correctness in arm B is drawn from a Beta distribution
+with mean 0.65 and standard deviation 0.18, that is alpha 3.914043
+and beta 2.107562, iid across tasks. Beta support is 0 to 1, so the
+baseline draw needs no truncation and none is applied. Arm A on the
+same task is p_B plus delta, clipped to 0 to 1; that clip is the
+only truncation in the simulation, and it means the realised mean
+shift is slightly below delta at large delta, reported in the
+table. The arms share p_B, which is the only cross-arm correlation;
+conditional on the task probabilities, the 3 runs per arm are
+independent Bernoulli draws. The decision is approximated by the
+paired mean plus or minus 1.96 standard errors; the BCa interval
+will differ slightly.
+
+| True A-B | Realised shift | Detect above 0 | Prove above +10pp | Equivalence within 5pp |
+|---|---|---|---|---|
+| 0pp | 0.000pp | 0.027 | 0.000 | 0.007 |
+| +5pp | 4.972pp | 0.344 | 0.000 | 0.003 |
+| +10pp | 9.775pp | 0.876 | 0.023 | 0.000 |
+| +15pp | 14.266pp | 0.997 | 0.292 | 0.000 |
+| +20pp | 18.340pp | 1.000 | 0.810 | 0.000 |
+
+Sensitivity, same code and seed stream: detecting +10pp has power
+0.825 if the baseline mean is 0.50 and 0.899 if it is 0.80, where
+the realised shift is only 7.776pp because clipping at 1 bites
+harder. Transport sensitivity, same code, cells after the table
+above in the same stream, equal-category-weight estimand where the
+cell says categories: heterogeneous delta 15, 15, 5 and 0pp per
+category, mean estimate 8.366pp, detection power 0.759, not 0.876;
+arm-level noise sd 0.15 on top of shared task p, mean estimate
+9.026pp, power 0.728; arm noise sd 0.10, power 0.804; baseline
+sd 0.10, power 0.851; baseline sd 0.25, power 0.874 with realised
+shift 8.992pp, so sd sensitivity is not monotone under clipping
+and no monotone story may be told from it; baseline mean 0.35,
+power 0.839; baseline mean 0.90, realised shift only 3.713pp and
+power 0.637, because the ceiling eats the delta; unequal category
+baseline means 0.80, 0.65, 0.65 and 0.50 with delta +10pp each,
+power 0.864. The categories differ by mechanism, NO-SOURCE rewards
+blocking and TRAP requires rejecting bait, so homogeneous delta
+and independent runs are assumptions outside the grid design, and
+the table above is one named scenario. The planning claim for
+detecting a mean +10pp package effect at 120 tasks is the range
+0.728 to 0.899 across the named scenarios in this section, with
+0.876 labelled homogeneous-independent only. Anyone quoting a
+single power number for this experiment must name its scenario in
+the same sentence. Analytic task counts, each with the task-difference standard
+deviation at the delta the count is about, never one sd for every
+claim: sd is 36.06pp at delta 0, 35.25pp at +5pp, 34.30pp at +10pp
+and 33.28pp at +15pp; standard error at 120 tasks and delta +10pp
+is 3.13pp, 95 percent half-width 6.14pp. About 93 tasks give
+80 percent power to detect +10pp. Detecting +5pp needs about 391
+tasks, and proving above +10pp when the truth is +15pp needs about
+348 tasks; v4 merged those into one 370 count and that merge is
+retracted. Equivalence within 5pp at a true zero is a TOST
+statement, the whole 90 percent interval inside the margin, so
+80 percent power needs the 0.90 quantile: the count is the ceiling
+of ((1.644854 + 1.281552) times sd at delta zero divided by 0.05)
+squared, about 446 tasks. V4 said about 291 from a one-sided formula
+with sd at +10pp; that number is retracted. The code checks the
+formula by simulation at delta zero, seed 20261231, 40000 trials per
+cell: equivalence power is 0.526 at 291 tasks and 0.801 at 446
+tasks. Per category, 30 tasks detect +10pp with power 0.361 and
++20pp with 0.876, so per-category results are descriptive with
+intervals, never per-category superiority claims.
+
+Read that table honestly. 120 tasks can detect a +10pp package
+effect with power 0.876 in the homogeneous independent scenario
+and 0.728 to 0.899 across the named transport scenarios. It
+cannot prove an effect above +10pp unless the true effect is near
++20pp, and it cannot establish equivalence within plus/minus 5pp:
+power about 0.007 when the true effect is zero for the primary
+90 percent interval rule, and 0.000 for the secondary 95 percent
+interval rule at 120 tasks. Secondary equivalence needs about
+547 tasks for 80 percent power at true zero by the formula
+ceiling of ((1.96 + 1.281552) times sd at delta zero divided by
+0.05) squared; simulation, seed 20261232, gives 95 percent
+interval equivalence power 0.000 at 120 tasks, 0.313 at 291,
+0.663 at 446, 0.800 at 547 and 0.850 at 600 tasks. Anyone who
+needs the practical-size or equivalence claim must fund the larger
+grid in a new version before data, not reinterpret this one
+afterwards.
+
+## Decision rules: exactly one label, by construction
+
+Practical threshold 10pp and equivalence margin 5pp, fixed before
+data. Let lo95 and hi95 be the BCa 95 percent interval bounds and
+lo90 and hi90 the BCa 90 percent bounds, in percentage points.
+Equivalence holds, for the primary contrast, when lo90 is at
+least -5 and hi90 is at most +5. Secondary equivalence uses the
+95 percent interval rule in the split-family paragraph below.
+Apply the rules in this order and stop at the first that matches.
+The order is the partition: every interval matches exactly one rule,
+including the overlap cases that broke v3.
+
+1. Practical superiority: lo95 above +10. This proves size, not
+   only sign.
+2. Detected but within the equivalence margin: lo95 above 0 and
+   equivalence holds. Example: 95 percent interval +1 to +4. The
+   effect is detected and smaller than the margin; both halves of
+   that sentence must be reported.
+3. Detected, size not proven practical: lo95 above 0 and at most
+   +10, and equivalence does not hold. Report lo95
+   as the smallest effect the data support at this confidence.
+4. Harm but within the equivalence margin: hi95 below 0 and
+   equivalence holds. Example: 95 percent interval -4 to -1.
+5. Harm: hi95 below 0 and equivalence does not hold. A is worse on that contrast, no rescue by
+   secondary outcomes.
+6. Equivalence within 5pp: equivalence holds and the 95 percent
+   interval includes 0. A null result is never equivalence without
+   this rule matching.
+7. Bounded non-detection: anything else. Report both bounds as the
+   largest benefit and largest harm not ruled out.
+
+Boundary conventions: lo95 exactly 0 is not detected, hi95 exactly
+0 is not harm, lo95 exactly +10 is not practical superiority, and
+the equivalence bounds -5 and +5 are inclusive.
+
+Primary contrast first, labelled by the partition alone, with
+equivalence by the 90 percent interval rule above. The two
+secondary contrasts use 2 claim families, frozen here, because one
+gate cannot serve both claim types: at delta zero a raw p-value at
+most 0.05 and 90 percent equivalence co-occur in 0.0000 of
+40000 simulated trials at 120 tasks and 0.0000 at 446 tasks, seed
+20261233, normal approximation to the permutation p named as an
+approximation, while equivalence alone holds in 0.006 and 0.799.
+Gating equivalence on the difference test deletes the label
+exactly where equivalence is true. Family 1, detection,
+practical-size and harm claims, partition rules 1, 3 and 5 and
+the detected or harm half of rules 2 and 4: Holm-adjusted
+sign-flip permutation p-value at most 0.05 is required, and above
+0.05 that claim is not confirmed after Holm, whatever the interval
+says. Family 2, equivalence claims, rule 6 and the within-margin
+half of rules 2 and 4: Bonferroni TOST across the 2 secondary
+contrasts, alpha 0.025 each, operationalised as the whole BCa
+95 percent interval inside -5 to +5pp, never gated by the
+difference-test p-value. Secondary labels are assigned in this
+order, exactly one label per contrast. First, if the 95 percent
+interval lies inside -5 to +5pp: rule 2 if lo95 is above 0 and
+Holm rejects, rule 4 if hi95 is below 0 and Holm rejects, and
+otherwise rule 6 equivalence within 5pp, with detection or harm
+named not confirmed after Holm beside it when the 95 percent
+interval excludes 0 but Holm does not reject. Second, if the
+95 percent interval is not inside the margin and Holm rejects:
+rule 1, 3 or 5 by the partition. Third, if Holm does not reject
+and equivalence does not hold: not confirmed after Holm, interval
+reported descriptively, bounds named as in rule 7. Each family
+controls its own claim type at 0.05; no joint family-wise claim
+across both families may be made. At 120 tasks secondary
+equivalence power is 0.000, so rule 6 on a secondary contrast is
+logically reachable and honestly near-impossible in this grid
+size; that is a power fact, not a precedence trick.
+Cost, block rate, abstention, false-answer rate, released-answer
+accuracy, safe non-answer rate, answer-only correctness, gate
+conversion, gate inconsistency and false PASS and false FAIL rates
+are descriptive with the frozen percentile bootstrap intervals
+defined in the grid section, on the analysis set.
+
+## Stop criteria, incomplete grid, cost
+
+No optional stopping for efficacy, no interim efficacy peeking.
+A run stops at tool budget 3, wall cap 600s, or schema failure as
+above. Pause the whole grid only for harness defect or provenance
+deviations over 5 percent of runs, gold leak into prompts,
+instruction mismatch over 10 percent, gate inconsistency over
+5 percent of A and D runs, model version change, any change to a
+frozen environment item (prompt template, tool lists, harness code,
+scorer code or version, analysis code), or labelling agreement
+below the frozen threshold. Fixing any of these
+requires a new version; earlier runs become pilot and are not
+pooled. Harness health checks use completion, schema and provenance
+rates only, blind to correctness by arm.
+
+Incomplete grid rule, missingness sensitivity and analysis set,
+frozen together. A run is missing only after the frozen retry rule
+is exhausted: a provider or harness transport failure is retried
+at most 2 times in the same schedule position, each attempt
+recorded, and only then is the run missing with a reason code from
+the frozen list provider_error, harness_error, timeout or
+unlabelled. A schema failure is never missing; it is incorrect and
+stays in the denominator. A task is complete only if all 4 arms
+and all 3 runs per arm are present and labelled; a task with any
+missing or unlabelled run is incomplete, full stop. Decision
+labels may be assigned only if at least 108 of 120 tasks are
+complete and at least 27 of 30 tasks are complete in every
+category. Those thresholds are necessary, never sufficient,
+because arm-dependent missingness under them can move the estimate
+more than the effect being claimed. The analysis set is exactly
+the complete tasks, with equal category weights as defined in the
+grid section, and every decision interval, permutation p-value and
+secondary outcome is computed on that set. Below either threshold,
+results are descriptive with denominators and no label is assigned
+to any contrast.
+
+Missingness sensitivity is frozen and gates every label. For each
+contrast, 3 quantities are computed on all 120 tasks with equal
+category weights, observed runs always kept as observed. First,
+the missing-counted-incorrect point estimate, denominator
+1440 runs, missing count reported per arm, category and reason
+code. Second, Manski bounds: every missing run is imputed 0 for
+the bound that minimises the contrast and 1 for the bound that
+maximises it, arm by arm, so the bounds are the widest point
+estimates compatible with the observed runs and no missingness
+assumption at all. Third, the available-run estimate over tasks
+with at least 1 observed run in each compared arm, task mean over
+observed runs. The construction that forces this rule is in the
+power code: 108 complete tasks at difference 0 and 12 incomplete
+tasks each missing 1 arm A run with observed A mean 0 and B mean 1
+gives complete-case estimate 0pp, missing share 0.83 percent,
+missing-counted-incorrect estimate -10pp and Manski bounds -10pp
+to -6.667pp, so the complete-case label and the bounds point in
+opposite directions. Label robustness rule, applied per contrast
+after the partition and family rules: a detection or
+practical-superiority label stands only if the Manski lower bound
+is above 0, and above +10pp for practical superiority; a harm
+label stands only if the Manski upper bound is below 0; an
+equivalence label stands only if both Manski bounds lie inside
+-5 to +5pp; a within-margin qualifier stands only under the same
+bounds-inside-margin condition. If the bounds contradict the
+label, or the missing-counted-incorrect estimate has the opposite
+sign to a detection or harm label, the label is replaced by
+inconclusive under arm-dependent missingness, the complete-case
+interval and all 3 sensitivity quantities are reported with
+denominators, and no superiority, equivalence or harm claim is
+made on that contrast. Bounded non-detection and not-confirmed
+labels are unchanged by the bounds and report them beside the
+interval. Missingness is also reported as its own outcome: missing
+rate per arm and category with denominators, and the largest
+arm-pair missing-rate difference in percentage points, descriptive,
+never a test that licenses ignoring the bounds. Power at the
+108-task floor is lower than the 120-task table, and reports at
+the floor must say so instead of quoting the table.
+
+Cost is measured by machines or not at all. Tokens from the
+provider, wall seconds and tool calls from harness logs,
+human_minutes from timestamped labelling and adjudication system
+logs. Hand-entered cost values are invalid: the field is set missing,
+the run is a deviation, and the value is never used. Cost per
+correct answer per arm equals arm total divided by arm correct
+count, per cost type separately, never blended into one money number
+without stated prices. Its interval is the percentile 95 percent interval from the same
+stratified task bootstrap, recomputing the ratio inside each
+replicate; if the
+correct count is 0 in a replicate, that replicate is dropped and
+the dropped share is reported. Zero correct in the data means
+undefined; report total cost with a 0 denominator. Blocked and
+abstained runs count in cost.
+
+## Pilot record, ceiling, no efficacy claim
+
+Model pilot on the v2 tasks, 16 tasks, 1 run per arm, substring
+scoring: A 16/16, B 16/16, C 16/16, D 12/16, with D at 0/4 in
+NO-SOURCE and 4/4 in each other category. This is a ceiling pilot.
+The gold answer stood verbatim in the packet in 12 of 16 tasks, the
+arms left no model identifier, prompt hash, token count or
+transcript, verdict strings fell outside the frozen enum, and
+scoring counted gold as a substring of the answer. "Same model all
+arms" is unverifiable from those artefacts. The pilot shows the v2
+tasks do not discriminate A, B and C and that D as then written did
+not abstain without a source. It is not evidence that any arm is
+better, equal or worse, and it must not be pooled with v6 data.
+The deterministic harness pilot (A 16/16, B, C, D 8/16) shows only
+that scoring code runs; its differences are true by construction.

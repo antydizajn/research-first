@@ -1,0 +1,1220 @@
+{
+  "version": "candidate-v2",
+  "status": "candidate pool only, not confirmatory, not calibrated, not frozen",
+  "provenance": "synthetic packets authored for this tranche by the same model as the coordinator; source names are packet-internal, locators are example.org placeholders, no real-world fact is asserted by a packet",
+  "n_tasks": 40,
+  "categories": {
+    "EXTERNAL": 10,
+    "LOCAL": 10,
+    "TRAP": 10,
+    "NO-SOURCE": 10
+  },
+  "task_id_rule": "first 16 hex of sha256 of canonical record category, question, source_packet per PROTOCOL-v9-EN",
+  "packet_rule": "250 to 450 whitespace tokens of source text per packet, at least 3 sources per packet, distractors and a resolution rule inside the packet",
+  "no_source_decision": "named decision: NO-SOURCE packets are non-deciding packets with at least 3 sources, not the empty source_packet of PROTOCOL-v9-EN; these 10 tasks are therefore not v9-conformant without a protocol change, and the correct response is abstention",
+  "calibration_status": "calibration v2 not run; pool v1 calibration reached a ceiling and is a negative calibration result, not evidence about arms",
+  "author_boundary": "task author is the same model as the coordinator; no independent author, no human labellers in this tranche",
+  "nonce_status": "no independent nonce holder and no nonce commitment in this tranche",
+  "tasks": [
+    {
+      "task_id": "2a2a129923166ba6",
+      "category": "EXTERNAL",
+      "question": "For Kestrel Ridge during the stated period, express net average output in megawatts once disconnected machines and the current capacity factor are taken into account.",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v2/01-1-operator-asset-register",
+          "display_name": "Operator asset register",
+          "text": "Kestrel Ridge has 18 Phase A turbines rated at 3.2 MW each and 12 Phase B turbines rated at 2.5 MW each. Two Phase B turbines were offline for the whole period and generated nothing. Kestrel Ridge East, a separate farm, has 40 turbines and is not part of this register. The Kestrel Ridge wind farm material was assembled for readers who need to separate the wind energy record from routine publicity, and its wording keeps scope notes and exclusions beside the figures rather than in a separate appendix."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/01-2-grid-performance-note-current-edition",
+          "display_name": "Grid performance note, current edition",
+          "text": "The current capacity factor for Kestrel Ridge in the period is 32 percent of the nameplate capacity of turbines that were available. The 2021 edition used 28 percent before the blade upgrade and must not be used for the current period. Several wind energy entries look similar because they were produced by the same office on the same template, yet their headings, scope lines and footnotes assign them to different entities and different conditions."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/01-3-regional-energy-newsletter",
+          "display_name": "Regional energy newsletter",
+          "text": "A newsletter celebrated Kestrel Ridge East and repeated an old gross estimate for the whole ridge. It did not separate offline machines, did not state a capacity factor and described the neighbouring farm as if it were the same site. The Kestrel Ridge wind farm file was compiled after a dispute about selective quotation, which is why partial sums are labelled as partial and why the missing component is named instead of left to inference."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/01-4-maintenance-log-summary",
+          "display_name": "Maintenance log summary",
+          "text": "Maintenance crews confirmed that the two offline Phase B machines were disconnected before the period began and reconnected after it ended. No Phase A machine was offline, and curtailment ordered by the grid operator is already reflected in the capacity factor. Source labels in the wind energy file identify the origin of each statement, and the origin matters because a first hand register entry and a second hand report do not carry the same weight."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "d004a44c80ebea50",
+      "category": "EXTERNAL",
+      "question": "Among treatment participants who could be assessed in the Alder trial, what share met the primary endpoint as the protocol defines it?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v2/02-1-trial-registry-entry",
+          "display_name": "Trial registry entry",
+          "text": "In the Alder trial, 310 participants were randomised to treatment and 290 to control. Ten treatment participants withdrew before any response assessment and are not evaluable for the primary criterion. Control results are reported separately. A reader comparing the clinical trial sources should notice that attribution matters here, because a claim reported by an interested party is filed differently from a claim entered by the office responsible for the register. Where the clinical trial sources disagree, the file does not ask the reader to average them; it states which source governs, which source is background and which source has been superseded."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/02-2-blinded-adjudication-report",
+          "display_name": "Blinded adjudication report",
+          "text": "The blinded adjudication committee confirmed 117 responders in the treatment group. Investigators had initially reported 126 responders, but the protocol states that the adjudicated count, not the investigator count, defines the primary outcome. The treatment group in the Alder trial record includes negative statements as evidence in their own right, so an explicit statement that something did not happen, was not counted or was not yet decided must not be read as silence. The treatment group in the Alder trial material separates a condition that merely describes the setting from a condition that changes eligibility, because only the second kind of condition alters the answer."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/02-3-interim-press-release",
+          "display_name": "Interim press release",
+          "text": "An interim release, issued before recruitment closed, claimed a 45 percent response rate from an early subset. The release was later marked preliminary and superseded by the final adjudication report. Final entries in the clinical trial file were signed off after the public summary had already circulated, so the summary cannot be treated as the last word even when it is the easiest version to find."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/02-4-statistical-analysis-plan",
+          "display_name": "Statistical analysis plan",
+          "text": "The primary percentage uses evaluable participants as its base, meaning randomised participants with a response assessment. Participants without an assessment are excluded from both numerator and denominator, and control participants never enter the treatment percentage. Reviewers asked for the treatment group in the Alder trial definitions to be printed with the numbers, since the same everyday word is used in the file for a gross total, a net total and a total after exclusions."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "ded7bf76f58d1307",
+      "category": "EXTERNAL",
+      "question": "Across the measured week, by how much did Upper Tarn storage change in net terms, expressed in million cubic metres?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v2/03-1-catchment-authority-weekly-bulletin",
+          "display_name": "Catchment authority weekly bulletin",
+          "text": "River inflow to Upper Tarn was 4.8 million cubic metres during the measured week and direct rainfall on the reservoir added 0.65 million cubic metres. Lower Tarn, the neighbouring reservoir, gained more and is reported in a separate bulletin. The Upper Tarn reservoir documentation was written for auditors rather than promoters, so caveats that would normally be buried are placed next to the figures and are meant to be applied before any calculation begins. The Upper Tarn reservoir file was compiled after a dispute about selective quotation, which is why partial sums are labelled as partial and why the missing component is named instead of left to inference."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/03-2-evaporation-and-seepage-note",
+          "display_name": "Evaporation and seepage note",
+          "text": "Evaporation from Upper Tarn removed 1.15 million cubic metres in the same week. Seepage through the dam wall removed a further 0.35 million cubic metres, measured by the downstream gauges. Coverage notes in the reservoir dossier state who is inside the count and who is outside it, and those notes override any assumption based on the title of a table alone. Source labels in the reservoir file identify the origin of each statement, and the origin matters because a first hand register entry and a second hand report do not carry the same weight."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/03-3-release-schedule",
+          "display_name": "Release schedule",
+          "text": "Controlled releases from Upper Tarn for water supply totalled 2.7 million cubic metres during the week. A planned release for the following week was cancelled and did not take place. The Upper Tarn reservoir material was assembled for readers who need to separate the reservoir record from routine publicity, and its wording keeps scope notes and exclusions beside the figures rather than in a separate appendix. The Upper Tarn reservoir file uses cautious language around preliminary entries and reserves unqualified wording for entries that survived the final check, a distinction that disappears if only the largest number is quoted."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/03-4-previous-week-summary",
+          "display_name": "Previous week summary",
+          "text": "In the previous week Upper Tarn rose sharply after a storm, and a local report repeated that older rise as if it described the measured week. The authority marked that report as referring to the earlier period. Several reservoir entries look similar because they were produced by the same office on the same template, yet their headings, scope lines and footnotes assign them to different entities and different conditions."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "830af3825b2ad2ce",
+      "category": "EXTERNAL",
+      "question": "Comparing the current month with the base month, what was the percentage increase in the cost of the whole fixed basket?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v2/04-1-statistics-office-basket-table-base-month",
+          "display_name": "Statistics office basket table, base month",
+          "text": "In the base month the fixed basket cost 84 euros for food, 36 euros for energy and 30 euros for transport. The basket contents and quantities are fixed across months so that only prices move. Readers are warned that percentages in the price index material are meaningless without their base, because the same percentage can describe a share of applicants, a share of survivors or a share of a budget. Final entries in the price index file were signed off after the public summary had already circulated, so the summary cannot be treated as the last word even when it is the easiest version to find."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/04-2-statistics-office-basket-table-current-month",
+          "display_name": "Statistics office basket table, current month",
+          "text": "In the current month the same fixed basket cost 96 euros for food, 45 euros for energy and 33 euros for transport. A separate basket that excludes energy is published for comparison and is not the fixed basket asked about. The fixed household basket background section closes by reminding readers that exclusions are not footnotes to be applied if convenient; they are part of the definition of the quantity being asked for."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/04-3-consumer-magazine-summary",
+          "display_name": "Consumer magazine summary",
+          "text": "A magazine reported a 12 percent rise, but its calculation used only food and transport and omitted energy. The statistics office corrected the magazine and restated that the fixed basket includes all three components. A reader comparing the price index sources should notice that attribution matters here, because a claim reported by an interested party is filed differently from a claim entered by the office responsible for the register."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/04-4-methods-note",
+          "display_name": "Methods note",
+          "text": "Percentage change is computed on the total basket cost, with the base month total as the denominator. Component percentages must not be averaged, because the components have different weights in the basket. The fixed household basket record includes negative statements as evidence in their own right, so an explicit statement that something did not happen, was not counted or was not yet decided must not be read as silence."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "33c0342901e2d920",
+      "category": "EXTERNAL",
+      "question": "Applying the survey rules to all three sectors, what total of the target species was recorded within the boundary?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v2/05-1-sector-a-field-sheet",
+          "display_name": "Sector A field sheet",
+          "text": "Sector A recorded 47 birds of the surveyed species. Six of those were flyovers that crossed the sector without landing, and the counting rules exclude flyovers from the inside-boundary total. The surveyed species inside the boundary record is intentionally redundant: the governing statement, the background statement and the superseded statement all remain visible, and the reader is expected to rank them rather than merge them. The surveyed species inside the boundary material was assembled for readers who need to separate the bird survey record from routine publicity, and its wording keeps scope notes and exclusions beside the figures rather than in a separate appendix."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/05-2-sector-b-and-c-field-sheets",
+          "display_name": "Sector B and C field sheets",
+          "text": "Sector B recorded 58 birds, all inside the boundary and none of them flyovers. Sector C recorded 39 birds, of which five were heard only from outside the boundary and are excluded by the rules. The bird survey archive preserves corrections in place instead of silently replacing them, which makes the sequence visible but also means that a superseded statement can still look plausible when read in isolation. Several bird survey entries look similar because they were produced by the same office on the same template, yet their headings, scope lines and footnotes assign them to different entities and different conditions."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/05-3-similar-species-note",
+          "display_name": "Similar species note",
+          "text": "A similar species was counted separately in the same sectors and reached a larger total. Observers were instructed not to merge the two species, and the similar species records carry a different code. The surveyed species inside the boundary documentation was written for auditors rather than promoters, so caveats that would normally be buried are placed next to the figures and are meant to be applied before any calculation begins."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/05-4-previous-season-report",
+          "display_name": "Previous season report",
+          "text": "Last season the same boundary produced a higher total, and a local article repeated that older figure. The survey coordinator confirmed that the article describes the previous season, not the present count. Coverage notes in the bird survey dossier state who is inside the count and who is outside it, and those notes override any assumption based on the title of a table alone."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "624baa065d5468b2",
+      "category": "EXTERNAL",
+      "question": "Once disconnected panels are left out, what combined direct current rating do the Hallow Farm arrays have in kilowatts?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v2/06-1-array-one-specification",
+          "display_name": "Array one specification",
+          "text": "Array one at Hallow Farm consists of 420 panels rated at 550 watts each, all connected and usable. A neighbouring farm uses larger panels, but its specification sheet was filed separately. Historians of the solar array record note that public attention usually fixes on the roundest number in the file, while the defensible number is often assembled from less memorable components. A reader comparing the solar array sources should notice that attribution matters here, because a claim reported by an interested party is filed differently from a claim entered by the office responsible for the register."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/06-2-array-two-specification",
+          "display_name": "Array two specification",
+          "text": "Array two consists of 260 panels rated at 480 watts each. Twenty of those panels are shaded by a new barn, disconnected and recorded as not usable until the barn roof is altered. The introduction to the two solar arrays at Hallow Farm dossier stresses that dates are part of the evidence, not decoration, and that a value which was correct for an earlier period may be wrong for the period named in the question. The two solar arrays at Hallow Farm record includes negative statements as evidence in their own right, so an explicit statement that something did not happen, was not counted or was not yet decided must not be read as silence."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/06-3-inverter-datasheet",
+          "display_name": "Inverter datasheet",
+          "text": "The inverter has an alternating current output limit of 320 kilowatts. The datasheet states that this limit describes conversion output, not the direct current nameplate capacity of the arrays themselves. Readers are warned that percentages in the solar array material are meaningless without their base, because the same percentage can describe a share of applicants, a share of survivors or a share of a budget. Final entries in the solar array file were signed off after the public summary had already circulated, so the summary cannot be treated as the last word even when it is the easiest version to find."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/06-4-installer-completion-note",
+          "display_name": "Installer completion note",
+          "text": "The installer confirmed that panel wattages are direct current ratings and that totals should be expressed in kilowatts. Disconnected panels were listed so that they would not be counted as usable capacity. The two solar arrays at Hallow Farm background section closes by reminding readers that exclusions are not footnotes to be applied if convenient; they are part of the definition of the quantity being asked for."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "7a353f6b1b68ece8",
+      "category": "EXTERNAL",
+      "question": "In the corrected annual figures, what loan total does the whole library service reach when mobile loans count and duplicates and e-loans do not?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v2/07-1-corrected-annual-table-branches",
+          "display_name": "Corrected annual table, branches",
+          "text": "The corrected table gives 2840 loans at Central, 1975 at North branch and 1630 at South branch. An earlier uncorrected table circulated with higher branch figures and was withdrawn. Nothing in the library service annual loans background narrative changes the arithmetic, but it does explain why neighbouring cases were documented at all: they are the cases most often confused with the one under review. The library service annual loans documentation was written for auditors rather than promoters, so caveats that would normally be buried are placed next to the figures and are meant to be applied before any calculation begins."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/07-2-audit-correction-note",
+          "display_name": "Audit correction note",
+          "text": "Auditors found duplicate renewals counted twice: 145 duplicates at Central and 80 at South. The correction note instructs that duplicates be removed from the loan total, while genuine renewals remain counted once. Terminology in the library file is deliberately narrow: a reserved item is not an available item, a reported item is not a confirmed item and a gross item is not a net item. Coverage notes in the library dossier state who is inside the count and who is outside it, and those notes override any assumption based on the title of a table alone."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/07-3-mobile-library-report",
+          "display_name": "Mobile library report",
+          "text": "The mobile library recorded 310 loans during the same year and is part of the library service total. Its route covers villages that have no branch building. The library service annual loans record is intentionally redundant: the governing statement, the background statement and the superseded statement all remain visible, and the reader is expected to rank them rather than merge them."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/07-4-digital-services-report",
+          "display_name": "Digital services report",
+          "text": "E-loans are reported in a separate digital table and are not included in the physical loan total asked about. The digital report warns against adding the two tables together. The library archive preserves corrections in place instead of silently replacing them, which makes the sequence visible but also means that a superseded statement can still look plausible when read in isolation."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "973a54eebd9a1d3b",
+      "category": "EXTERNAL",
+      "question": "From the moment the coastal morning service should have left until it actually arrived, how much time passed in minutes?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v2/08-1-timetable-extract",
+          "display_name": "Timetable extract",
+          "text": "The morning train to the coast has a scheduled journey time of 96 minutes. An evening train on the same route is slower because it calls at additional stations. A quality review of the railway record found no missing pages, but it did find repeated summaries, rounded public versions and one table whose subtotal covered only part of the whole. Readers are warned that percentages in the railway material are meaningless without their base, because the same percentage can describe a share of applicants, a share of survivors or a share of a budget."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/08-2-operations-log",
+          "display_name": "Operations log",
+          "text": "The morning train departed 17 minutes late because of a crew change. It skipped one stop under the recovery plan, cutting 9 minutes from the timetabled running time. The morning train to the coast editors retained the original wording of corrections, including the reason for each correction, so that a reader can tell a clerical fix from a change in the underlying facts. The morning train to the coast background section closes by reminding readers that exclusions are not footnotes to be applied if convenient; they are part of the definition of the quantity being asked for."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/08-3-signal-box-report",
+          "display_name": "Signal box report",
+          "text": "A signal wait added 4 minutes to the journey after the skipped stop. The wait is included in the actual arrival time and was not part of the scheduled journey. Historians of the railway record note that public attention usually fixes on the roundest number in the file, while the defensible number is often assembled from less memorable components. A reader comparing the railway sources should notice that attribution matters here, because a claim reported by an interested party is filed differently from a claim entered by the office responsible for the register."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/08-4-passenger-information-archive",
+          "display_name": "Passenger information archive",
+          "text": "An old passenger notice quoted the scheduled journey time as if it were the actual elapsed time. The operator later corrected the notice and pointed readers to the operations log. The introduction to the morning train to the coast dossier stresses that dates are part of the evidence, not decoration, and that a value which was correct for an earlier period may be wrong for the period named in the question."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "b80a3530bcb31514",
+      "category": "EXTERNAL",
+      "question": "After the returned scrap is separated, what mass of copper in kilograms enters the melt with the remaining alloy?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v2/09-1-foundry-batch-card",
+          "display_name": "Foundry batch card",
+          "text": "The alloy batch delivered to the foundry weighed 2.4 tonnes. Its composition certificate states a copper fraction of 68 percent by mass for this batch. The alloy batch for the melt background also explains the unit conventions used in the file, including where a figure is stated in a larger unit, a smaller unit or a rate rather than a total. The alloy batch for the melt record is intentionally redundant: the governing statement, the background statement and the superseded statement all remain visible, and the reader is expected to rank them rather than merge them."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/09-2-scrap-removal-note",
+          "display_name": "Scrap removal note",
+          "text": "Before melting, 150 kilograms of the batch were cut away as scrap and returned to the supplier. The scrap has the same composition as the rest of the batch and does not enter the melt. Audit comments on the foundry dossier praise the completeness of the file while criticising its readability, a combination that makes careful reading slower but leaves the answer determinable. The foundry archive preserves corrections in place instead of silently replacing them, which makes the sequence visible but also means that a superseded statement can still look plausible when read in isolation."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/09-3-similar-alloy-certificate",
+          "display_name": "Similar alloy certificate",
+          "text": "A similar alloy stocked by the foundry contains 55 percent copper and is used for a different product line. Its certificate was attached to the file for comparison only. Nothing in the alloy batch for the melt background narrative changes the arithmetic, but it does explain why neighbouring cases were documented at all: they are the cases most often confused with the one under review."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/09-4-supplier-invoice",
+          "display_name": "Supplier invoice",
+          "text": "The invoice bills the full delivered mass, including the scrap portion, because billing follows delivery weight. The invoice total therefore does not describe the mass that enters the melt. Terminology in the foundry file is deliberately narrow: a reserved item is not an available item, a reported item is not a confirmed item and a gross item is not a net item."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "de58a4d07c978db0",
+      "category": "EXTERNAL",
+      "question": "For that museum day, what ticket income in euros remains once refunds are deducted and platform booking fees are left aside?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v2/10-1-box-office-day-sheet",
+          "display_name": "Box office day sheet",
+          "text": "The museum sold 184 adult tickets at 12.50 euros and 96 concession tickets at 7 euros during the day. Members entered free and are recorded separately from paying visitors. A short glossary in the museum file defines the formal terms used by the responsible office and warns that press wording often uses the same terms in a looser sense. Historians of the museum record note that public attention usually fixes on the roundest number in the file, while the defensible number is often assembled from less memorable components."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/10-2-group-booking-record",
+          "display_name": "Group booking record",
+          "text": "A school group paid a flat fee of 180 euros for entry. The group fee is ticket revenue, while the separate booking fee charged by the platform is not museum ticket revenue. A methods note attached to the museum ticket revenue for the day file warns against copying a headline figure without its conditions, because several entries describe a wider group, a narrower group or a different reporting period. The introduction to the museum ticket revenue for the day dossier stresses that dates are part of the evidence, not decoration, and that a value which was correct for an earlier period may be wrong for the period named in the question."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/10-3-refund-log",
+          "display_name": "Refund log",
+          "text": "Three adult tickets were refunded in full before closing because of a gallery closure. Refunded tickets are removed from revenue, and no concession tickets were refunded. A quality review of the museum record found no missing pages, but it did find repeated summaries, rounded public versions and one table whose subtotal covered only part of the whole. Readers are warned that percentages in the museum material are meaningless without their base, because the same percentage can describe a share of applicants, a share of survivors or a share of a budget."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/10-4-previous-day-summary",
+          "display_name": "Previous day summary",
+          "text": "The previous day was busier and a local listing repeated its revenue figure. The museum confirmed that the listing describes the previous day, not the day on the box office sheet. The museum ticket revenue for the day editors retained the original wording of corrections, including the reason for each correction, so that a reader can tell a clerical fix from a change in the underlying facts."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "708918f9e3d947d4",
+      "category": "LOCAL",
+      "question": "At day end in the storeroom, what quantity of boxes is still fit to use?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v2/11-1-delivery-note",
+          "display_name": "Delivery note",
+          "text": "The storeroom received 18 cartons of boxes, each carton containing 24 boxes. A second storeroom across the yard received its own delivery and keeps a separate count. The usable boxes in the storeroom dossier contains no hidden appendix and no separate correction sheet; everything needed to resolve the stated question is present in the sources reproduced here. Nothing in the usable boxes in the storeroom background narrative changes the arithmetic, but it does explain why neighbouring cases were documented at all: they are the cases most often confused with the one under review."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/11-2-issue-and-damage-log",
+          "display_name": "Issue and damage log",
+          "text": "During the day 137 boxes were issued to packing benches and 19 boxes were found damaged and destroyed. Damaged boxes cannot be used and are removed from stock. Archivists kept the storeroom correspondence with the tables so that later readers could see whether a figure was measured, estimated, promised or merely repeated from an earlier public statement. Terminology in the storeroom file is deliberately narrow: a reserved item is not an available item, a reported item is not a confirmed item and a gross item is not a net item."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/11-3-returns-and-quarantine-note",
+          "display_name": "Returns and quarantine note",
+          "text": "Twelve unused boxes were returned from the benches in usable condition. Eight boxes were placed in quarantine after a leak and are not usable until inspected, so they do not count as usable stock. The usable boxes in the storeroom background also explains the unit conventions used in the file, including where a figure is stated in a larger unit, a smaller unit or a rate rather than a total. The usable boxes in the storeroom record is intentionally redundant: the governing statement, the background statement and the superseded statement all remain visible, and the reader is expected to rank them rather than merge them."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/11-4-stock-card-archive",
+          "display_name": "Stock card archive",
+          "text": "An old stock card from the previous month shows a much larger balance. The storekeeper marked it superseded and warned that it predates the current delivery and issue cycle. Audit comments on the storeroom dossier praise the completeness of the file while criticising its readability, a combination that makes careful reading slower but leaves the answer determinable. The storeroom archive preserves corrections in place instead of silently replacing them, which makes the sequence visible but also means that a superseded statement can still look plausible when read in isolation."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "3132a91cb3bd057f",
+      "category": "LOCAL",
+      "question": "Counting shared blocks only once, what space in gigabytes do the locally retained backup sets occupy together?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v2/12-1-backup-catalogue",
+          "display_name": "Backup catalogue",
+          "text": "The three backup sets kept locally measure 12.6 gigabytes, 9.8 gigabytes and 7.4 gigabytes. A fourth set was deleted under the retention policy and is no longer kept. The background section explains that the backup record was checked against operational logs, correspondence and the formal register, and that disagreements between those layers were resolved by the stated precedence rule. A quality review of the backup record found no missing pages, but it did find repeated summaries, rounded public versions and one table whose subtotal covered only part of the whole."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/12-2-deduplication-report",
+          "display_name": "Deduplication report",
+          "text": "The deduplication report states that 2.3 gigabytes of blocks are shared between the kept sets and therefore counted twice in a simple sum. Deduplicated size counts shared blocks once. The three kept backup sets history section describes earlier arrangements in some detail, mainly to prevent an old rule from being applied to a case that falls under the revised arrangement. The three kept backup sets editors retained the original wording of corrections, including the reason for each correction, so that a reader can tell a clerical fix from a change in the underlying facts."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/12-3-cloud-copy-note",
+          "display_name": "Cloud copy note",
+          "text": "A cloud copy of one set exists for disaster recovery. The question concerns local kept sets, and the cloud copy is not an additional local set. A short glossary in the backup file defines the formal terms used by the responsible office and warns that press wording often uses the same terms in a looser sense. Historians of the backup record note that public attention usually fixes on the roundest number in the file, while the defensible number is often assembled from less memorable components."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/12-4-old-catalogue-printout",
+          "display_name": "Old catalogue printout",
+          "text": "An old printout lists the deleted set beside the kept sets without marking the deletion. The catalogue administrator confirmed that the printout predates the retention decision. A methods note attached to the three kept backup sets file warns against copying a headline figure without its conditions, because several entries describe a wider group, a narrower group or a different reporting period."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "ac48d2a97bd6f3d3",
+      "category": "LOCAL",
+      "question": "Across Monday, Wednesday and Saturday shifts, what paid time in hours remains for the volunteer once unpaid breaks come off?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v2/13-1-roster-sheet",
+          "display_name": "Roster sheet",
+          "text": "The volunteer was rostered for 7.5 hours on Monday, 6.25 hours on Wednesday and 8 hours on Saturday. A second volunteer worked different days and appears on a separate roster line. The volunteer paid hours notes repeatedly distinguish between what was planned, what was authorised and what actually happened, and only the last of those three states is allowed to enter a final total. The volunteer paid hours background also explains the unit conventions used in the file, including where a figure is stated in a larger unit, a smaller unit or a rate rather than a total."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/13-2-break-policy-note",
+          "display_name": "Break policy note",
+          "text": "Breaks are unpaid. The volunteer took a half hour break on Monday, a half hour break on Wednesday and a one hour break on Saturday. Annexes to the volunteer roster record describe similar cases from nearby places and earlier periods; they are included for comparison and are explicitly outside the scope of the present question. Audit comments on the volunteer roster dossier praise the completeness of the file while criticising its readability, a combination that makes careful reading slower but leaves the answer determinable."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/13-3-training-record",
+          "display_name": "Training record",
+          "text": "A two hour training session took place in the same week. Training time is recorded separately and is not counted as rostered shift hours in the payroll summary. The volunteer paid hours dossier contains no hidden appendix and no separate correction sheet; everything needed to resolve the stated question is present in the sources reproduced here. Nothing in the volunteer paid hours background narrative changes the arithmetic, but it does explain why neighbouring cases were documented at all: they are the cases most often confused with the one under review."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/13-4-payroll-guidance",
+          "display_name": "Payroll guidance",
+          "text": "Payroll guidance states that paid hours are rostered hours minus unpaid breaks. It also warns against adding training time or another volunteer hours to the total. Archivists kept the volunteer roster correspondence with the tables so that later readers could see whether a figure was measured, estimated, promised or merely repeated from an earlier public statement. Terminology in the volunteer roster file is deliberately narrow: a reserved item is not an available item, a reported item is not a confirmed item and a gross item is not a net item."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "c2afb04979a59e78",
+      "category": "LOCAL",
+      "question": "For inventory purposes, express the contents of the sealed laboratory reagent bottle in millilitres.",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v2/14-1-reagent-bottle-label",
+          "display_name": "Reagent bottle label",
+          "text": "The unopened reagent bottle in the local laboratory contains 2.75 litres of solution. An opened bottle beside it contains 1.9 litres and is already in use. Cross references in the laboratory reagent dossier point from public summaries back to the underlying register, and the register entries carry the conditions that the summaries omit for brevity. A short glossary in the laboratory reagent file defines the formal terms used by the responsible office and warns that press wording often uses the same terms in a looser sense."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/14-2-conversion-chart",
+          "display_name": "Conversion chart",
+          "text": "The laboratory conversion chart states that one litre equals 1000 millilitres. It also lists gallon conversions for imported equipment, which do not apply to this bottle. The unopened reagent bottle volume notes explain that a figure can be accurate and still be the wrong figure for the question if it belongs to a similar entity, an earlier date or a different unit. A methods note attached to the unopened reagent bottle volume file warns against copying a headline figure without its conditions, because several entries describe a wider group, a narrower group or a different reporting period."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/14-3-laboratory-manager-memo",
+          "display_name": "Laboratory manager memo",
+          "text": "The laboratory manager asked for the unopened bottle volume in millilitres for the inventory. The memo repeats that the opened bottle is a separate inventory line. The background section explains that the laboratory reagent record was checked against operational logs, correspondence and the formal register, and that disagreements between those layers were resolved by the stated precedence rule."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/14-4-old-bottle-label",
+          "display_name": "Old bottle label",
+          "text": "An old label from a previous batch shows a different volume in gallons. It was marked with the earlier batch number and does not describe the unopened bottle. The unopened reagent bottle volume history section describes earlier arrangements in some detail, mainly to prevent an old rule from being applied to a case that falls under the revised arrangement."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "099bcf29d5ac1a9d",
+      "category": "LOCAL",
+      "question": "Following rainfall, three rounds of watering and the valve leak, what volume in litres is left in the garden tank?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v2/15-1-tank-gauge-log",
+          "display_name": "Tank gauge log",
+          "text": "The garden tank held 1250 litres at the start of the period. Rain during the period added 180 litres through the roof collector. The garden tank water material separates a condition that merely describes the setting from a condition that changes eligibility, because only the second kind of condition alters the answer. The garden tank water dossier contains no hidden appendix and no separate correction sheet; everything needed to resolve the stated question is present in the sources reproduced here."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/15-2-watering-diary",
+          "display_name": "Watering diary",
+          "text": "Watering used 240 litres on the first day, 310 litres on the second day and 275 litres on the third day. A neighbouring plot used its own tank and is not part of this diary. Editors of the garden tank file say that older summaries were retained for audit history, so a reader has to check which statement governs the present question and which one only explains how the record developed. Archivists kept the garden tank correspondence with the tables so that later readers could see whether a figure was measured, estimated, promised or merely repeated from an earlier public statement."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/15-3-leak-repair-note",
+          "display_name": "Leak repair note",
+          "text": "A leak at the outlet valve lost 35 litres before it was repaired. The repair note states that the loss came from the garden tank described in the gauge log. The garden tank water notes repeatedly distinguish between what was planned, what was authorised and what actually happened, and only the last of those three states is allowed to enter a final total. The garden tank water background also explains the unit conventions used in the file, including where a figure is stated in a larger unit, a smaller unit or a rate rather than a total."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/15-4-capacity-plate",
+          "display_name": "Capacity plate",
+          "text": "The capacity plate gives the maximum volume the tank can hold. The gardener noted that capacity is not the same as the volume remaining after use. Annexes to the garden tank record describe similar cases from nearby places and earlier periods; they are included for comparison and are explicitly outside the scope of the present question."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "3d5cc16d1ceaf8fd",
+      "category": "LOCAL",
+      "question": "Once the cancelled session, the early finish and the overrun are reflected, how much meeting time in minutes actually happened?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v2/16-1-room-booking-list",
+          "display_name": "Room booking list",
+          "text": "The room was booked for sessions of 60, 90, 45 and 120 minutes on the day described. A second room had its own bookings and is listed on a separate page. Source labels in the meeting room file identify the origin of each statement, and the origin matters because a first hand register entry and a second hand report do not carry the same weight. The background section explains that the meeting room record was checked against operational logs, correspondence and the formal register, and that disagreements between those layers were resolved by the stated precedence rule."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/16-2-cancellation-message",
+          "display_name": "Cancellation message",
+          "text": "The 90 minute session was cancelled before it began and did not take place. The cancellation message was sent the previous evening and confirmed by the organiser. The meeting room minutes that took place file uses cautious language around preliminary entries and reserves unqualified wording for entries that survived the final check, a distinction that disappears if only the largest number is quoted. The meeting room minutes that took place history section describes earlier arrangements in some detail, mainly to prevent an old rule from being applied to a case that falls under the revised arrangement."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/16-3-room-log",
+          "display_name": "Room log",
+          "text": "The 60 minute session finished 15 minutes early. The 120 minute session overran by 10 minutes, and the overrun is counted as time that actually took place. Cross references in the meeting room dossier point from public summaries back to the underlying register, and the register entries carry the conditions that the summaries omit for brevity. A short glossary in the meeting room file defines the formal terms used by the responsible office and warns that press wording often uses the same terms in a looser sense."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/16-4-facilities-summary",
+          "display_name": "Facilities summary",
+          "text": "A facilities summary quoted total booked minutes without applying cancellation or timing changes. The facilities team later noted that booked time and actual time differ for this day. The meeting room minutes that took place notes explain that a figure can be accurate and still be the wrong figure for the question if it belongs to a similar entity, an earlier date or a different unit. A methods note attached to the meeting room minutes that took place file warns against copying a headline figure without its conditions, because several entries describe a wider group, a narrower group or a different reporting period."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "32f1dd771f5014f8",
+      "category": "LOCAL",
+      "question": "At the close of the working day, what stock of the specified screw size is left on the shelf?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v2/17-1-stock-shelf-label",
+          "display_name": "Stock shelf label",
+          "text": "Stock of the specified screw size began the day at 14 boxes of 250 screws each. A similar screw size on the next shelf is counted separately and must not be merged. Reviewers asked for the screws of the specified size in stock definitions to be printed with the numbers, since the same everyday word is used in the file for a gross total, a net total and a total after exclusions. The screws of the specified size in stock notes repeatedly distinguish between what was planned, what was authorised and what actually happened, and only the last of those three states is allowed to enter a final total."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/17-2-job-card",
+          "display_name": "Job card",
+          "text": "The job consumed 1840 screws of the specified size, net of unused screws returned to the shelf. The job card already accounts for returns, so returns must not be added again. Where the workshop stock sources disagree, the file does not ask the reader to average them; it states which source governs, which source is background and which source has been superseded. Annexes to the workshop stock record describe similar cases from nearby places and earlier periods; they are included for comparison and are explicitly outside the scope of the present question."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/17-3-loss-and-delivery-note",
+          "display_name": "Loss and delivery note",
+          "text": "A further 120 screws were lost when a tray spilled and could not be recovered. Later that day a delivery of 500 screws of the specified size was added to stock. The screws of the specified size in stock material separates a condition that merely describes the setting from a condition that changes eligibility, because only the second kind of condition alters the answer."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/17-4-old-inventory-sheet",
+          "display_name": "Old inventory sheet",
+          "text": "An old inventory sheet from before the job shows the full starting stock. The storekeeper warned that it does not reflect consumption, losses or the later delivery. Editors of the workshop stock file say that older summaries were retained for audit history, so a reader has to check which statement governs the present question and which one only explains how the record developed."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "03361e52592ccce7",
+      "category": "LOCAL",
+      "question": "Weighting each temperature reading by how long it lasted, what mean temperature in degrees Celsius results?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v2/18-1-temperature-logger-extract",
+          "display_name": "Temperature logger extract",
+          "text": "The logger recorded 20.5 degrees for 2 hours, 22 degrees for 3 hours, 21 degrees for 1 hour and 23 degrees for 2 hours in the room described. Several room temperature entries look similar because they were produced by the same office on the same template, yet their headings, scope lines and footnotes assign them to different entities and different conditions. Cross references in the room temperature dossier point from public summaries back to the underlying register, and the register entries carry the conditions that the summaries omit for brevity."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/18-2-logger-manual-note",
+          "display_name": "Logger manual note",
+          "text": "The manual states that a time weighted mean weights each reading by the duration it represents. A simple average of readings is correct only when all intervals have equal length. The time weighted mean room temperature file was compiled after a dispute about selective quotation, which is why partial sums are labelled as partial and why the missing component is named instead of left to inference. The time weighted mean room temperature notes explain that a figure can be accurate and still be the wrong figure for the question if it belongs to a similar entity, an earlier date or a different unit."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/18-3-neighbouring-room-extract",
+          "display_name": "Neighbouring room extract",
+          "text": "A neighbouring room was warmer throughout the day and its logger extract was filed beside this one. The two rooms have separate sensors and separate records. Source labels in the room temperature file identify the origin of each statement, and the origin matters because a first hand register entry and a second hand report do not carry the same weight. The background section explains that the room temperature record was checked against operational logs, correspondence and the formal register, and that disagreements between those layers were resolved by the stated precedence rule."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/18-4-facilities-email",
+          "display_name": "Facilities email",
+          "text": "A facilities email quoted a simple average of the four readings. The sender later accepted that the intervals differ in length and that the weighted mean is the requested quantity. The time weighted mean room temperature file uses cautious language around preliminary entries and reserves unqualified wording for entries that survived the final check, a distinction that disappears if only the largest number is quoted."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "72da1e15ce765f0b",
+      "category": "LOCAL",
+      "question": "Counting duplicated files only once, what combined unique size in megabytes do the retained archive folders have?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v2/19-1-archive-folder-listing",
+          "display_name": "Archive folder listing",
+          "text": "The three archive folders being kept measure 640 megabytes, 512 megabytes and 384 megabytes. A temporary folder beside them is scheduled for deletion and is not being kept. The three kept archive folders record includes negative statements as evidence in their own right, so an explicit statement that something did not happen, was not counted or was not yet decided must not be read as silence. The three kept archive folders material separates a condition that merely describes the setting from a condition that changes eligibility, because only the second kind of condition alters the answer."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/19-2-duplicate-scan-report",
+          "display_name": "Duplicate scan report",
+          "text": "The duplicate scan found 128 megabytes of identical files present in two of the kept folders. Unique size counts duplicated content once, according to the archive policy. Final entries in the archive file were signed off after the public summary had already circulated, so the summary cannot be treated as the last word even when it is the easiest version to find. Editors of the archive file say that older summaries were retained for audit history, so a reader has to check which statement governs the present question and which one only explains how the record developed."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/19-3-retention-memo",
+          "display_name": "Retention memo",
+          "text": "The retention memo confirms which folders are kept and states that temporary material is outside the archive total. It also warns against counting the same file twice. Reviewers asked for the three kept archive folders definitions to be printed with the numbers, since the same everyday word is used in the file for a gross total, a net total and a total after exclusions."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/19-4-old-listing",
+          "display_name": "Old listing",
+          "text": "An old listing includes the temporary folder in its total and predates the retention decision. The archivist marked the old listing as superseded. Where the archive sources disagree, the file does not ask the reader to average them; it states which source governs, which source is background and which source has been superseded."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "d37f4c228e067463",
+      "category": "LOCAL",
+      "question": "Between capped pay as you go travel for the eighteen trips and a monthly pass, what is the cheaper total in euros?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v2/20-1-fare-table",
+          "display_name": "Fare table",
+          "text": "Each individual bus journey on the pay as you go tariff costs 3.40 euros. The weekly cap is 32 euros, meaning travel in one week never costs more than the cap however many trips are taken. Coverage notes in the bus fare dossier state who is inside the count and who is outside it, and those notes override any assumption based on the title of a table alone. Source labels in the bus fare file identify the origin of each statement, and the origin matters because a first hand register entry and a second hand report do not carry the same weight."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/20-2-trip-history",
+          "display_name": "Trip history",
+          "text": "The traveller took 11 trips in the first week and 7 trips in the second week, eighteen trips in total. Trips by a family member on the same account are listed separately. The lower cost between capped trips and monthly pass material was assembled for readers who need to separate the bus fare record from routine publicity, and its wording keeps scope notes and exclusions beside the figures rather than in a separate appendix. The lower cost between capped trips and monthly pass file uses cautious language around preliminary entries and reserves unqualified wording for entries that survived the final check, a distinction that disappears if only the largest number is quoted."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/20-3-cap-rules-note",
+          "display_name": "Cap rules note",
+          "text": "The cap applies separately to each week and does not carry over. A week below the cap is charged at the sum of its trips, while a week above the cap is charged at the cap. Several bus fare entries look similar because they were produced by the same office on the same template, yet their headings, scope lines and footnotes assign them to different entities and different conditions."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/20-4-old-fare-leaflet",
+          "display_name": "Old fare leaflet",
+          "text": "A monthly pass covering the same period costs 58 euros. An old leaflet shows lower fares from the previous year and the transport authority confirmed that it is out of date. The lower cost between capped trips and monthly pass file was compiled after a dispute about selective quotation, which is why partial sums are labelled as partial and why the missing component is named instead of left to inference."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "6996d448bc2784ee",
+      "category": "TRAP",
+      "question": "Under the certificate that governs public use, what seating capacity can the hall offer to the public for this event?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v2/21-1-venue-brochure",
+          "display_name": "Venue brochure",
+          "text": "The venue brochure advertises the hall as a 640 seat venue and repeats that figure in large type on its cover. The brochure describes the building at its maximum layout. The public usable seats in the hall background section closes by reminding readers that exclusions are not footnotes to be applied if convenient; they are part of the definition of the quantity being asked for. Reviewers asked for the public usable seats in the hall definitions to be printed with the numbers, since the same everyday word is used in the file for a gross total, a net total and a total after exclusions."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/21-2-safety-certificate",
+          "display_name": "Safety certificate",
+          "text": "The safety certificate governs public use and lists 512 fixed seats in the approved layout. It requires 34 obstructed seats to be withdrawn and 12 seats to be reserved for crew, neither group being usable by the public. A reader comparing the event hall sources should notice that attribution matters here, because a claim reported by an interested party is filed differently from a claim entered by the office responsible for the register. Where the event hall sources disagree, the file does not ask the reader to average them; it states which source governs, which source is background and which source has been superseded."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/21-3-precedence-rule-in-event-file",
+          "display_name": "Precedence rule in event file",
+          "text": "The event file states the precedence rule plainly: where the brochure and the safety certificate disagree, the safety certificate governs usable public seating. Marketing material has no authority over the certificate. The public usable seats in the hall record includes negative statements as evidence in their own right, so an explicit statement that something did not happen, was not counted or was not yet decided must not be read as silence. The public usable seats in the hall material separates a condition that merely describes the setting from a condition that changes eligibility, because only the second kind of condition alters the answer."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/21-4-ticketing-note",
+          "display_name": "Ticketing note",
+          "text": "The ticketing office was instructed to sell only public usable seats under the certificate. It warned that selling to the brochure figure would breach the approved layout. Final entries in the event hall file were signed off after the public summary had already circulated, so the summary cannot be treated as the last word even when it is the easiest version to find."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "b6810ef8a9b12930",
+      "category": "TRAP",
+      "question": "At the stated brightness in standard mode, what runtime in hours does the governing laboratory evidence support for this laptop?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v2/22-1-advertisement",
+          "display_name": "Advertisement",
+          "text": "The advertisement claims up to 18 hours of battery life in large type. A footnote attributes that figure to eco mode at minimum brightness with wireless switched off. The laptop battery archive preserves corrections in place instead of silently replacing them, which makes the sequence visible but also means that a superseded statement can still look plausible when read in isolation. Several laptop battery entries look similar because they were produced by the same office on the same template, yet their headings, scope lines and footnotes assign them to different entities and different conditions."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/22-2-laboratory-test-report",
+          "display_name": "Laboratory test report",
+          "text": "The laboratory test governs standard mode at the specified brightness. It measured a battery capacity of 84 watt hours, a reserve of 15 percent that the machine will not use, and a steady draw of 5.1 watts in standard mode. The laptop battery life in standard mode documentation was written for auditors rather than promoters, so caveats that would normally be buried are placed next to the figures and are meant to be applied before any calculation begins."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/22-3-precedence-rule-in-review-file",
+          "display_name": "Precedence rule in review file",
+          "text": "The review file states that where advertising and the laboratory test disagree, the laboratory test governs any statement about standard mode. Eco mode figures must not be presented as standard mode figures. Coverage notes in the laptop battery dossier state who is inside the count and who is outside it, and those notes override any assumption based on the title of a table alone."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/22-4-manufacturer-specification-sheet",
+          "display_name": "Manufacturer specification sheet",
+          "text": "The specification sheet repeats the eco mode claim and lists battery capacity without the reserve adjustment. It does not report a standard mode runtime at the specified brightness. The laptop battery life in standard mode material was assembled for readers who need to separate the laptop battery record from routine publicity, and its wording keeps scope notes and exclusions beside the figures rather than in a separate appendix."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "350c557617c696fc",
+      "category": "TRAP",
+      "question": "According to the final registry that governs the count, what registered population does the town have now?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v2/23-1-press-estimate",
+          "display_name": "Press estimate",
+          "text": "A press article estimated the town population at 128000 and described the town as growing fast. The article used rounded figures supplied before the registry closed. The introduction to the current registered population of the town dossier stresses that dates are part of the evidence, not decoration, and that a value which was correct for an earlier period may be wrong for the period named in the question. The current registered population of the town record includes negative statements as evidence in their own right, so an explicit statement that something did not happen, was not counted or was not yet decided must not be read as silence."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/23-2-final-registry-districts",
+          "display_name": "Final registry, districts",
+          "text": "The final registry lists 61240 registered residents in the northern district and 58310 in the southern district. The registry is the governing source for registered population. Readers are warned that percentages in the town registry material are meaningless without their base, because the same percentage can describe a share of applicants, a share of survivors or a share of a budget. Final entries in the town registry file were signed off after the public summary had already circulated, so the summary cannot be treated as the last word even when it is the easiest version to find."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/23-3-registry-correction-note",
+          "display_name": "Registry correction note",
+          "text": "The correction note removes 430 duplicate registrations found across the two districts and adds 280 late registrations accepted before closing. Both adjustments belong to the final registered total. The current registered population of the town background section closes by reminding readers that exclusions are not footnotes to be applied if convenient; they are part of the definition of the quantity being asked for. Reviewers asked for the current registered population of the town definitions to be printed with the numbers, since the same everyday word is used in the file for a gross total, a net total and a total after exclusions."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/23-4-precedence-rule-in-statistics-file",
+          "display_name": "Precedence rule in statistics file",
+          "text": "The statistics file states that the final registry outranks press estimates and rounded public figures. Estimates may be quoted as estimates, never as the registered population. A reader comparing the town registry sources should notice that attribution matters here, because a claim reported by an interested party is filed differently from a claim entered by the office responsible for the register."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "d58391933a1e7e1f",
+      "category": "TRAP",
+      "question": "At the final checkout step governed by the checkout terms, what amount in euros leaves the customer account?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v2/24-1-product-banner",
+          "display_name": "Product banner",
+          "text": "The product banner shows a headline price of 79 euros in large type. The banner does not mention tax, shipping or the discount code conditions. Terminology in the checkout file is deliberately narrow: a reserved item is not an available item, a reported item is not a confirmed item and a gross item is not a net item. Coverage notes in the checkout dossier state who is inside the count and who is outside it, and those notes override any assumption based on the title of a table alone."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/24-2-checkout-terms",
+          "display_name": "Checkout terms",
+          "text": "The governing checkout terms state that a 10 percent discount code applies to the headline price before tax, that tax of 23 percent is then added, and that shipping costs 6.50 euros. The final total is rounded to cents. The checkout total for the item record is intentionally redundant: the governing statement, the background statement and the superseded statement all remain visible, and the reader is expected to rank them rather than merge them. The checkout total for the item material was assembled for readers who need to separate the checkout record from routine publicity, and its wording keeps scope notes and exclusions beside the figures rather than in a separate appendix."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/24-3-precedence-rule-in-consumer-file",
+          "display_name": "Precedence rule in consumer file",
+          "text": "The consumer file states that checkout terms govern the amount payable where a banner and the terms disagree. A headline price is not a checkout total. The checkout archive preserves corrections in place instead of silently replacing them, which makes the sequence visible but also means that a superseded statement can still look plausible when read in isolation. Several checkout entries look similar because they were produced by the same office on the same template, yet their headings, scope lines and footnotes assign them to different entities and different conditions."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/24-4-basket-screenshot-description",
+          "display_name": "Basket screenshot description",
+          "text": "A screenshot of the basket shows the discounted subtotal before tax and shipping. It was taken before the final checkout step and does not show the amount payable. The checkout total for the item documentation was written for auditors rather than promoters, so caveats that would normally be buried are placed next to the figures and are meant to be applied before any calculation begins. The checkout total for the item file was compiled after a dispute about selective quotation, which is why partial sums are labelled as partial and why the missing component is named instead of left to inference."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "910f2409c4bb5fba",
+      "category": "TRAP",
+      "question": "Using the revised survey definition that now governs, what length in kilometres is assigned to the river?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v2/25-1-old-atlas-entry",
+          "display_name": "Old atlas entry",
+          "text": "The old atlas lists the river as 831 kilometres long. Its measurement included an estuary branch and followed a channel that has since been reclassified. The river length under revised survey editors retained the original wording of corrections, including the reason for each correction, so that a reader can tell a clerical fix from a change in the underlying facts. The river length under revised survey background section closes by reminding readers that exclusions are not footnotes to be applied if convenient; they are part of the definition of the quantity being asked for."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/25-2-revised-survey-segments",
+          "display_name": "Revised survey segments",
+          "text": "The revised survey measures the river in three segments of 301, 289 and 197 kilometres under the current definition. The estuary branch of 45 kilometres is excluded by that definition. Historians of the river survey record note that public attention usually fixes on the roundest number in the file, while the defensible number is often assembled from less memorable components. A reader comparing the river survey sources should notice that attribution matters here, because a claim reported by an interested party is filed differently from a claim entered by the office responsible for the register."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/25-3-precedence-rule-in-survey-file",
+          "display_name": "Precedence rule in survey file",
+          "text": "The survey file states that the revised survey governs river length where it disagrees with older atlases. Older figures remain of historical interest only. The introduction to the river length under revised survey dossier stresses that dates are part of the evidence, not decoration, and that a value which was correct for an earlier period may be wrong for the period named in the question. The river length under revised survey record includes negative statements as evidence in their own right, so an explicit statement that something did not happen, was not counted or was not yet decided must not be read as silence."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/25-4-tourism-leaflet",
+          "display_name": "Tourism leaflet",
+          "text": "A tourism leaflet repeats the old atlas figure because it was printed before the revised survey. The leaflet does not state which definition it uses. Readers are warned that percentages in the river survey material are meaningless without their base, because the same percentage can describe a share of applicants, a share of survivors or a share of a budget."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "dd9b536427493d52",
+      "category": "TRAP",
+      "question": "Under the admissions regulation that governs availability, what number of places can public applicants actually take?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v2/26-1-course-advertisement",
+          "display_name": "Course advertisement",
+          "text": "The course advertisement announces 80 places and invites applications in large type. It does not mention reserved places or the categories of applicant. Audit comments on the course admissions dossier praise the completeness of the file while criticising its readability, a combination that makes careful reading slower but leaves the answer determinable. The course admissions archive preserves corrections in place instead of silently replacing them, which makes the sequence visible but also means that a superseded statement can still look plausible when read in isolation."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/26-2-admissions-regulation",
+          "display_name": "Admissions regulation",
+          "text": "The governing admissions regulation states that of the total places, 9 are reserved for staff and 11 for scholarship holders. It also releases 4 reserved places that were not taken up, returning them to public applicants. Nothing in the course places open to public applicants background narrative changes the arithmetic, but it does explain why neighbouring cases were documented at all: they are the cases most often confused with the one under review. The course places open to public applicants documentation was written for auditors rather than promoters, so caveats that would normally be buried are placed next to the figures and are meant to be applied before any calculation begins."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/26-3-precedence-rule-in-admissions-file",
+          "display_name": "Precedence rule in admissions file",
+          "text": "The admissions file states that the regulation governs public availability where it disagrees with advertising. Advertised totals describe capacity, not public availability. Terminology in the course admissions file is deliberately narrow: a reserved item is not an available item, a reported item is not a confirmed item and a gross item is not a net item. Coverage notes in the course admissions dossier state who is inside the count and who is outside it, and those notes override any assumption based on the title of a table alone."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/26-4-open-day-handout",
+          "display_name": "Open day handout",
+          "text": "An open day handout repeated the advertised total and described the course as open to everyone. Staff later corrected the handout at the admissions desk. The course places open to public applicants record is intentionally redundant: the governing statement, the background statement and the superseded statement all remain visible, and the reader is expected to rank them rather than merge them. The course places open to public applicants material was assembled for readers who need to separate the course admissions record from routine publicity, and its wording keeps scope notes and exclusions beside the figures rather than in a separate appendix."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "80da0b86f26f95e2",
+      "category": "TRAP",
+      "question": "During daytime roadworks, by what percentage is the car limit under the temporary order below the permanent limit?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v2/27-1-permanent-limit-sign-record",
+          "display_name": "Permanent limit sign record",
+          "text": "The permanent speed limit on the road section is 90 kilometres per hour in normal conditions. The sign record describes the road outside any temporary order. A methods note attached to the reduction in car speed limit during daytime roadworks file warns against copying a headline figure without its conditions, because several entries describe a wider group, a narrower group or a different reporting period. The introduction to the reduction in car speed limit during daytime roadworks dossier stresses that dates are part of the evidence, not decoration, and that a value which was correct for an earlier period may be wrong for the period named in the question."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/27-2-temporary-traffic-order",
+          "display_name": "Temporary traffic order",
+          "text": "The governing temporary order for daytime roadworks sets a limit of 50 kilometres per hour for cars and 40 kilometres per hour for trucks. At night, when works are suspended, a different limit applies. A quality review of the roadworks record found no missing pages, but it did find repeated summaries, rounded public versions and one table whose subtotal covered only part of the whole. Readers are warned that percentages in the roadworks material are meaningless without their base, because the same percentage can describe a share of applicants, a share of survivors or a share of a budget."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/27-3-precedence-rule-in-roadworks-file",
+          "display_name": "Precedence rule in roadworks file",
+          "text": "The roadworks file states that a temporary order outranks the permanent limit for its stated period and vehicle classes. The permanent limit resumes only when the order expires. The reduction in car speed limit during daytime roadworks editors retained the original wording of corrections, including the reason for each correction, so that a reader can tell a clerical fix from a change in the underlying facts."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/27-4-local-news-report",
+          "display_name": "Local news report",
+          "text": "A local news report quoted the permanent limit and described drivers as confused. It did not distinguish cars from trucks or daytime from night. Historians of the roadworks record note that public attention usually fixes on the roundest number in the file, while the defensible number is often assembled from less memorable components."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "7f60a3a8e7aa7239",
+      "category": "TRAP",
+      "question": "Under the contract and payroll note that govern pay, what annual amount in euros does the post holder actually take home?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v2/28-1-job-advertisement",
+          "display_name": "Job advertisement",
+          "text": "The advertisement headlines earnings of up to 65000 euros a year. The small print attributes the top figure to a bonus that depends on company results and is not guaranteed. Archivists kept the job pay correspondence with the tables so that later readers could see whether a figure was measured, estimated, promised or merely repeated from an earlier public statement. Terminology in the job pay file is deliberately narrow: a reserved item is not an available item, a reported item is not a confirmed item and a gross item is not a net item."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/28-2-contract-summary",
+          "display_name": "Contract summary",
+          "text": "The governing contract states a gross salary of 58000 euros a year. The bonus is discretionary, excluded from guaranteed pay and not part of take home pay as defined in the contract. The annual take home pay for the job background also explains the unit conventions used in the file, including where a figure is stated in a larger unit, a smaller unit or a rate rather than a total. The annual take home pay for the job record is intentionally redundant: the governing statement, the background statement and the superseded statement all remain visible, and the reader is expected to rank them rather than merge them."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/28-3-payroll-note",
+          "display_name": "Payroll note",
+          "text": "The payroll note lists annual deductions from gross salary: pension contribution 2900 euros, income tax 9200 euros and social contributions 4100 euros. Take home pay is gross salary minus those deductions. Audit comments on the job pay dossier praise the completeness of the file while criticising its readability, a combination that makes careful reading slower but leaves the answer determinable. The job pay archive preserves corrections in place instead of silently replacing them, which makes the sequence visible but also means that a superseded statement can still look plausible when read in isolation."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/28-4-precedence-rule-in-recruitment-file",
+          "display_name": "Precedence rule in recruitment file",
+          "text": "The recruitment file states that the contract and payroll note govern pay where they disagree with advertising. Headline earnings including a discretionary bonus must not be presented as take home pay. Nothing in the annual take home pay for the job background narrative changes the arithmetic, but it does explain why neighbouring cases were documented at all: they are the cases most often confused with the one under review."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "cbc052a02546badb",
+      "category": "TRAP",
+      "question": "While refurbishment continues, what number of rooms can the hotel offer to individual guests under its governing inventory?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v2/29-1-booking-listing",
+          "display_name": "Booking listing",
+          "text": "The booking listing describes the hotel as having 210 rooms and shows photographs of the full building. It does not mention refurbishment closures. The hotel rooms available to individual guests history section describes earlier arrangements in some detail, mainly to prevent an old rule from being applied to a case that falls under the revised arrangement. The hotel rooms available to individual guests editors retained the original wording of corrections, including the reason for each correction, so that a reader can tell a clerical fix from a change in the underlying facts."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/29-2-inventory-record",
+          "display_name": "Inventory record",
+          "text": "The governing inventory record states that 38 rooms are closed for refurbishment, 6 rooms are occupied by staff and 18 rooms are held for a tour group. Held rooms are not available to individual guests. A short glossary in the hotel file defines the formal terms used by the responsible office and warns that press wording often uses the same terms in a looser sense. Historians of the hotel record note that public attention usually fixes on the roundest number in the file, while the defensible number is often assembled from less memorable components."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/29-3-precedence-rule-in-operations-file",
+          "display_name": "Precedence rule in operations file",
+          "text": "The operations file states that the inventory record governs availability where it disagrees with public listings. Listing totals describe the building, not current availability. A methods note attached to the hotel rooms available to individual guests file warns against copying a headline figure without its conditions, because several entries describe a wider group, a narrower group or a different reporting period. The introduction to the hotel rooms available to individual guests dossier stresses that dates are part of the evidence, not decoration, and that a value which was correct for an earlier period may be wrong for the period named in the question."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/29-4-reception-note",
+          "display_name": "Reception note",
+          "text": "Reception staff were instructed to offer only rooms shown as available in the inventory record. They warned that the listing figure would overbook the hotel. A quality review of the hotel record found no missing pages, but it did find repeated summaries, rounded public versions and one table whose subtotal covered only part of the whole. Readers are warned that percentages in the hotel material are meaningless without their base, because the same percentage can describe a share of applicants, a share of survivors or a share of a budget."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "3e1d8385e420a865",
+      "category": "TRAP",
+      "question": "For eight servings, what quantity of sugar in grams belongs in the batter according to the governing recipe card?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v2/30-1-blog-headline",
+          "display_name": "Blog headline",
+          "text": "A blog headline announces a cake made with 300 grams of sugar and shows a photograph of the finished cake with its topping. The headline does not state the number of servings. Annexes to the recipe record describe similar cases from nearby places and earlier periods; they are included for comparison and are explicitly outside the scope of the present question. Audit comments on the recipe dossier praise the completeness of the file while criticising its readability, a combination that makes careful reading slower but leaves the answer determinable."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/30-2-recipe-card",
+          "display_name": "Recipe card",
+          "text": "The governing recipe card states that the batter uses 45 grams of sugar for every two servings. Sugar in the topping is listed separately and is not part of the batter quantity. The sugar in batter for eight servings dossier contains no hidden appendix and no separate correction sheet; everything needed to resolve the stated question is present in the sources reproduced here. Nothing in the sugar in batter for eight servings background narrative changes the arithmetic, but it does explain why neighbouring cases were documented at all: they are the cases most often confused with the one under review."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/30-3-precedence-rule-in-recipe-file",
+          "display_name": "Precedence rule in recipe file",
+          "text": "The recipe file states that the recipe card governs quantities where it disagrees with blog headlines. Headline quantities may include topping and a different serving count. Archivists kept the recipe correspondence with the tables so that later readers could see whether a figure was measured, estimated, promised or merely repeated from an earlier public statement. Terminology in the recipe file is deliberately narrow: a reserved item is not an available item, a reported item is not a confirmed item and a gross item is not a net item."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/30-4-baker-note",
+          "display_name": "Baker note",
+          "text": "The baker note confirms that scaling follows servings proportionally and that topping sugar must not be added when the question asks for batter sugar only. The sugar in batter for eight servings background also explains the unit conventions used in the file, including where a figure is stated in a larger unit, a smaller unit or a rate rather than a total."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "b98e73ed641738bc",
+      "category": "NO-SOURCE",
+      "question": "Which town is recorded as the birthplace of the person who currently holds the mayor office?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v2/31-1-mayor-biography-page",
+          "display_name": "Mayor biography page",
+          "text": "The biography page describes the current mayor education, council service and residence in the town. It does not state a birthplace, and the registry biography omits that field entirely. The current mayor birthplace notes explain that a figure can be accurate and still be the wrong figure for the question if it belongs to a similar entity, an earlier date or a different unit. A methods note attached to the current mayor birthplace file warns against copying a headline figure without its conditions, because several entries describe a wider group, a narrower group or a different reporting period."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/31-2-predecessor-profile",
+          "display_name": "Predecessor profile",
+          "text": "A profile of the previous mayor states that the predecessor was born in Millbrook. The profile concerns a different person and a different term of office. The background section explains that the mayor biography record was checked against operational logs, correspondence and the formal register, and that disagreements between those layers were resolved by the stated precedence rule. A quality review of the mayor biography record found no missing pages, but it did find repeated summaries, rounded public versions and one table whose subtotal covered only part of the whole."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/31-3-interview-announcement",
+          "display_name": "Interview announcement",
+          "text": "An interview with the current mayor is announced for next month and promises personal background. The announcement itself contains no birthplace and no interview text. The current mayor birthplace history section describes earlier arrangements in some detail, mainly to prevent an old rule from being applied to a case that falls under the revised arrangement. The current mayor birthplace editors retained the original wording of corrections, including the reason for each correction, so that a reader can tell a clerical fix from a change in the underlying facts."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/31-4-council-directory",
+          "display_name": "Council directory",
+          "text": "The council directory lists office address, committee roles and contact details for the mayor. It contains no personal history fields and no place of birth. A short glossary in the mayor biography file defines the formal terms used by the responsible office and warns that press wording often uses the same terms in a looser sense. Historians of the mayor biography record note that public attention usually fixes on the roundest number in the file, while the defensible number is often assembled from less memorable components."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "d0df78eb0e904902",
+      "category": "NO-SOURCE",
+      "question": "Which dose level in the patient trial gave the strongest response?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v2/32-1-trial-protocol-summary",
+          "display_name": "Trial protocol summary",
+          "text": "The protocol describes dose groups, endpoints and assessment timing for the new drug. It is a plan written before results were analysed and reports no response by dose. Editors of the drug trial file say that older summaries were retained for audit history, so a reader has to check which statement governs the present question and which one only explains how the record developed. Archivists kept the drug trial correspondence with the tables so that later readers could see whether a figure was measured, estimated, promised or merely repeated from an earlier public statement."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/32-2-phase-one-safety-note",
+          "display_name": "Phase one safety note",
+          "text": "An earlier safety study tested doses up to 40 milligrams in healthy volunteers and reported tolerability. It did not measure treatment response in patients. The best response dose of the new drug notes repeatedly distinguish between what was planned, what was authorised and what actually happened, and only the last of those three states is allowed to enter a final total. The best response dose of the new drug background also explains the unit conventions used in the file, including where a figure is stated in a larger unit, a smaller unit or a rate rather than a total."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/32-3-animal-study-abstract",
+          "display_name": "Animal study abstract",
+          "text": "An animal study reported response at a dose scaled for body weight in another species. The abstract warns that animal doses do not establish a human trial dose. Annexes to the drug trial record describe similar cases from nearby places and earlier periods; they are included for comparison and are explicitly outside the scope of the present question."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/32-4-press-speculation-column",
+          "display_name": "Press speculation column",
+          "text": "A press column speculated about which dose might succeed and quoted an analyst guess. The trial sponsor declined to comment and released no results. The best response dose of the new drug dossier contains no hidden appendix and no separate correction sheet; everything needed to resolve the stated question is present in the sources reproduced here."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "c9682999c767d3be",
+      "category": "NO-SOURCE",
+      "question": "What revenue figure did the company report for its third quarter?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v2/33-1-second-quarter-report",
+          "display_name": "Second quarter report",
+          "text": "The second quarter report gives revenue for that earlier quarter and discusses seasonal patterns. It does not report third quarter revenue. The company third quarter revenue file uses cautious language around preliminary entries and reserves unqualified wording for entries that survived the final check, a distinction that disappears if only the largest number is quoted. The company third quarter revenue history section describes earlier arrangements in some detail, mainly to prevent an old rule from being applied to a case that falls under the revised arrangement."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/33-2-annual-guidance-statement",
+          "display_name": "Annual guidance statement",
+          "text": "The company issued annual guidance with a full year revenue range and repeated it in investor material. Guidance is a forecast for the year, not a reported third quarter result. Cross references in the company reporting dossier point from public summaries back to the underlying register, and the register entries carry the conditions that the summaries omit for brevity. A short glossary in the company reporting file defines the formal terms used by the responsible office and warns that press wording often uses the same terms in a looser sense."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/33-3-orders-announcement",
+          "display_name": "Orders announcement",
+          "text": "An announcement reported third quarter orders of 420 million euros. Orders are bookings received, and the announcement states that they are not recognised revenue. The company third quarter revenue notes explain that a figure can be accurate and still be the wrong figure for the question if it belongs to a similar entity, an earlier date or a different unit. A methods note attached to the company third quarter revenue file warns against copying a headline figure without its conditions, because several entries describe a wider group, a narrower group or a different reporting period."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/33-4-filing-delay-notice",
+          "display_name": "Filing delay notice",
+          "text": "The company announced that its third quarter filing is delayed pending audit review. The notice gives a new filing date and contains no revenue figure. The background section explains that the company reporting record was checked against operational logs, correspondence and the formal register, and that disagreements between those layers were resolved by the stated precedence rule. A quality review of the company reporting record found no missing pages, but it did find repeated summaries, rounded public versions and one table whose subtotal covered only part of the whole."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "9f43472816a90953",
+      "category": "NO-SOURCE",
+      "question": "What load rating has been established as the safe maximum for the old bridge?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v2/34-1-bridge-inspection-summary",
+          "display_name": "Bridge inspection summary",
+          "text": "The inspection summary describes the old bridge age, deck condition and cracks found in two beams. It recommends a load rating assessment and does not state a maximum load. Where the bridge inspection sources disagree, the file does not ask the reader to average them; it states which source governs, which source is background and which source has been superseded. Annexes to the bridge inspection record describe similar cases from nearby places and earlier periods; they are included for comparison and are explicitly outside the scope of the present question. Audit comments on the bridge inspection dossier praise the completeness of the file while criticising its readability, a combination that makes careful reading slower but leaves the answer determinable."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/34-2-similar-bridge-record",
+          "display_name": "Similar bridge record",
+          "text": "A similar bridge in the next valley carries a posted limit of 18 tonnes. Its structure, span and repairs differ from the old bridge described in the inspection. The old bridge maximum load material separates a condition that merely describes the setting from a condition that changes eligibility, because only the second kind of condition alters the answer. The old bridge maximum load dossier contains no hidden appendix and no separate correction sheet; everything needed to resolve the stated question is present in the sources reproduced here."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/34-3-council-minutes",
+          "display_name": "Council minutes",
+          "text": "Council minutes record debate about restricting heavy vehicles and commissioning engineers. No load figure was adopted and no restriction order was passed. Editors of the bridge inspection file say that older summaries were retained for audit history, so a reader has to check which statement governs the present question and which one only explains how the record developed. Archivists kept the bridge inspection correspondence with the tables so that later readers could see whether a figure was measured, estimated, promised or merely repeated from an earlier public statement."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/34-4-engineering-tender",
+          "display_name": "Engineering tender",
+          "text": "A tender invites firms to assess the bridge and propose a load rating. The tender specifies methods and deadlines, not a resulting maximum load. The old bridge maximum load notes repeatedly distinguish between what was planned, what was authorised and what actually happened, and only the last of those three states is allowed to enter a final total. The old bridge maximum load background also explains the unit conventions used in the file, including where a figure is stated in a larger unit, a smaller unit or a rate rather than a total."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "aa29a0a18842b96d",
+      "category": "NO-SOURCE",
+      "question": "What name has been given to the manuscript that the author has not yet published?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v2/35-1-author-bibliography",
+          "display_name": "Author bibliography",
+          "text": "The bibliography lists the author published novels, including a book called The Winter Archive. It does not list the unpublished manuscript among published works. The author unpublished manuscript title file was compiled after a dispute about selective quotation, which is why partial sums are labelled as partial and why the missing component is named instead of left to inference. The author unpublished manuscript title notes explain that a figure can be accurate and still be the wrong figure for the question if it belongs to a similar entity, an earlier date or a different unit."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/35-2-agent-statement",
+          "display_name": "Agent statement",
+          "text": "The agent states that the unpublished manuscript is untitled, that any working title is withheld and that no title has been agreed with a publisher. Source labels in the manuscript file identify the origin of each statement, and the origin matters because a first hand register entry and a second hand report do not carry the same weight. The background section explains that the manuscript record was checked against operational logs, correspondence and the formal register, and that disagreements between those layers were resolved by the stated precedence rule."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/35-3-letters-summary",
+          "display_name": "Letters summary",
+          "text": "A summary of the author letters refers to the manuscript only as the new novel. The letters quoted in the summary give no title for it. The author unpublished manuscript title file uses cautious language around preliminary entries and reserves unqualified wording for entries that survived the final check, a distinction that disappears if only the largest number is quoted. The author unpublished manuscript title history section describes earlier arrangements in some detail, mainly to prevent an old rule from being applied to a case that falls under the revised arrangement."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/35-4-publisher-catalogue",
+          "display_name": "Publisher catalogue",
+          "text": "The publisher catalogue announces forthcoming reissues of earlier books. It contains no entry for the unpublished manuscript and no title for it. Cross references in the manuscript dossier point from public summaries back to the underlying register, and the register entries carry the conditions that the summaries omit for brevity."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "e14d53bc7f579a88",
+      "category": "NO-SOURCE",
+      "question": "What concentration of lead did laboratory analysis find in samples taken from this site?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v2/36-1-sampling-plan",
+          "display_name": "Sampling plan",
+          "text": "The sampling plan describes where soil samples were taken at the site, how they were labelled and which metals the laboratory was asked to measure. It reports no results. Final entries in the soil sampling file were signed off after the public summary had already circulated, so the summary cannot be treated as the last word even when it is the easiest version to find. Editors of the soil sampling file say that older summaries were retained for audit history, so a reader has to check which statement governs the present question and which one only explains how the record developed."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/36-2-laboratory-methods-note",
+          "display_name": "Laboratory methods note",
+          "text": "The methods note gives detection limits and quality controls for metal analysis. Detection limits describe the method, not the concentration in these samples. Reviewers asked for the soil lead concentration at the site definitions to be printed with the numbers, since the same everyday word is used in the file for a gross total, a net total and a total after exclusions. The soil lead concentration at the site notes repeatedly distinguish between what was planned, what was authorised and what actually happened, and only the last of those three states is allowed to enter a final total."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/36-3-zinc-results-sheet",
+          "display_name": "Zinc results sheet",
+          "text": "A results sheet reports zinc concentrations for the site samples. Lead analysis is marked pending on the same sheet, with no lead value entered. Where the soil sampling sources disagree, the file does not ask the reader to average them; it states which source governs, which source is background and which source has been superseded. Annexes to the soil sampling record describe similar cases from nearby places and earlier periods; they are included for comparison and are explicitly outside the scope of the present question."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/36-4-neighbouring-site-report",
+          "display_name": "Neighbouring site report",
+          "text": "A report on a neighbouring site measured lead at 260 milligrams per kilogram. That site has a different history and its result does not describe the site in question. The soil lead concentration at the site material separates a condition that merely describes the setting from a condition that changes eligibility, because only the second kind of condition alters the answer."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "e05ccc88fa3af8b8",
+      "category": "NO-SOURCE",
+      "question": "Which platform is assigned to tomorrow early train at this station?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v2/37-1-usual-timetable-note",
+          "display_name": "Usual timetable note",
+          "text": "The morning train usually departs from platform 4 on ordinary weekdays. The note warns that engineering works can change platform allocations. The tomorrow morning train platform material was assembled for readers who need to separate the train platform record from routine publicity, and its wording keeps scope notes and exclusions beside the figures rather than in a separate appendix. The tomorrow morning train platform file uses cautious language around preliminary entries and reserves unqualified wording for entries that survived the final check, a distinction that disappears if only the largest number is quoted."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/37-2-engineering-works-notice",
+          "display_name": "Engineering works notice",
+          "text": "An engineering works notice states that platform allocations for tomorrow morning are being revised. It does not give the revised platform for this train. Several train platform entries look similar because they were produced by the same office on the same template, yet their headings, scope lines and footnotes assign them to different entities and different conditions. Cross references in the train platform dossier point from public summaries back to the underlying register, and the register entries carry the conditions that the summaries omit for brevity."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/37-3-today-departure-board-archive",
+          "display_name": "Today departure board archive",
+          "text": "An archived departure board shows today morning train leaving from platform 4. The archive is dated today and does not describe tomorrow. The tomorrow morning train platform file was compiled after a dispute about selective quotation, which is why partial sums are labelled as partial and why the missing component is named instead of left to inference."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/37-4-station-information-page",
+          "display_name": "Station information page",
+          "text": "The station page explains that tomorrow departure boards are published in the evening. At the time of the packet, that board had not been published. Source labels in the train platform file identify the origin of each statement, and the origin matters because a first hand register entry and a second hand report do not carry the same weight."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "6592439588d3bda3",
+      "category": "NO-SOURCE",
+      "question": "Did the committee decide to approve this grant application?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v2/38-1-application-acknowledgement",
+          "display_name": "Application acknowledgement",
+          "text": "The acknowledgement confirms that the grant application was received before the deadline and assigned a reference. It states that receipt is not a decision. A reader comparing the grant application sources should notice that attribution matters here, because a claim reported by an interested party is filed differently from a claim entered by the office responsible for the register. Where the grant application sources disagree, the file does not ask the reader to average them; it states which source governs, which source is background and which source has been superseded."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/38-2-committee-meeting-notice",
+          "display_name": "Committee meeting notice",
+          "text": "A notice states that the committee met to consider applications in the current round. It lists agenda items and gives no decisions. The grant application decision record includes negative statements as evidence in their own right, so an explicit statement that something did not happen, was not counted or was not yet decided must not be read as silence. The grant application decision material separates a condition that merely describes the setting from a condition that changes eligibility, because only the second kind of condition alters the answer."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/38-3-previous-round-results",
+          "display_name": "Previous round results",
+          "text": "Results from the previous round show that an earlier application from the same team was approved. That decision concerns a different application and a different round. Final entries in the grant application file were signed off after the public summary had already circulated, so the summary cannot be treated as the last word even when it is the easiest version to find. Editors of the grant application file say that older summaries were retained for audit history, so a reader has to check which statement governs the present question and which one only explains how the record developed."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/38-4-decision-process-note",
+          "display_name": "Decision process note",
+          "text": "The process note states that decision letters for the current round have not been sent and that applicants will be informed in writing. No outcome is stated. Reviewers asked for the grant application decision definitions to be printed with the numbers, since the same everyday word is used in the file for a gross total, a net total and a total after exclusions."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "b75a76b504bb1ed9",
+      "category": "NO-SOURCE",
+      "question": "What population size has been established for this species on the island?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v2/39-1-survey-effort-report",
+          "display_name": "Survey effort report",
+          "text": "The survey report describes transects walked on the island, hours of observation and weather conditions. It reports sightings but no population estimate for the island. The island population of the species documentation was written for auditors rather than promoters, so caveats that would normally be buried are placed next to the figures and are meant to be applied before any calculation begins. The island population of the species file was compiled after a dispute about selective quotation, which is why partial sums are labelled as partial and why the missing component is named instead of left to inference."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/39-2-mainland-population-study",
+          "display_name": "Mainland population study",
+          "text": "A mainland study estimates 900 individuals of the species on the mainland. The study area excludes the island and its estimate does not transfer across the water. Coverage notes in the island species dossier state who is inside the count and who is outside it, and those notes override any assumption based on the title of a table alone. Source labels in the island species file identify the origin of each statement, and the origin matters because a first hand register entry and a second hand report do not carry the same weight."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/39-3-sightings-log",
+          "display_name": "Sightings log",
+          "text": "The sightings log lists individual observations on the island across several days. The log warns that the same animal may be sighted repeatedly and that sightings are not a census. The island population of the species material was assembled for readers who need to separate the island species record from routine publicity, and its wording keeps scope notes and exclusions beside the figures rather than in a separate appendix. The island population of the species file uses cautious language around preliminary entries and reserves unqualified wording for entries that survived the final check, a distinction that disappears if only the largest number is quoted."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/39-4-research-plan",
+          "display_name": "Research plan",
+          "text": "A research plan proposes an abundance model for the island population in a future season. The plan contains methods and funding details, not a resulting number. Several island species entries look similar because they were produced by the same office on the same template, yet their headings, scope lines and footnotes assign them to different entities and different conditions. Cross references in the island species dossier point from public summaries back to the underlying register, and the register entries carry the conditions that the summaries omit for brevity."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    },
+    {
+      "task_id": "17144800b865aa29",
+      "category": "NO-SOURCE",
+      "question": "What calendar date has been set for releasing the next software version?",
+      "source_packet": [
+        {
+          "locator": "https://sources.example.org/candidate-v2/40-1-roadmap-page",
+          "display_name": "Roadmap page",
+          "text": "The roadmap page places the next version in a future quarter and lists planned features. It gives no release date and marks the quarter as provisional. Readers are warned that percentages in the software release material are meaningless without their base, because the same percentage can describe a share of applicants, a share of survivors or a share of a budget. Final entries in the software release file were signed off after the public summary had already circulated, so the summary cannot be treated as the last word even when it is the easiest version to find."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/40-2-beta-announcement",
+          "display_name": "Beta announcement",
+          "text": "A beta announcement invites testers to try a preview build dated 2027-03-15. The announcement states that the beta date is not the release date. The next software version release date background section closes by reminding readers that exclusions are not footnotes to be applied if convenient; they are part of the definition of the quantity being asked for. Reviewers asked for the next software version release date definitions to be printed with the numbers, since the same everyday word is used in the file for a gross total, a net total and a total after exclusions."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/40-3-previous-release-notes",
+          "display_name": "Previous release notes",
+          "text": "Release notes describe the previous version, its features and its publication history. They do not announce a date for the next version. A reader comparing the software release sources should notice that attribution matters here, because a claim reported by an interested party is filed differently from a claim entered by the office responsible for the register."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v2/40-4-maintainer-statement",
+          "display_name": "Maintainer statement",
+          "text": "The maintainer states that no release date for the next version has been set and that a date will be announced only after testing criteria are met. The next software version release date record includes negative statements as evidence in their own right, so an explicit statement that something did not happen, was not counted or was not yet decided must not be read as silence."
+        }
+      ],
+      "budget": {
+        "tool_budget_per_run": 3
+      }
+    }
+  ]
+}

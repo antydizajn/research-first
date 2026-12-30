@@ -1,25 +1,126 @@
 cff-version: 1.2.0
-version: "2026-12-30"
-message: "Cite as below. Authors: Paulina Janowska and Gniewka, together. Cytuj jak poniżej. Autorki: Paulina Janowska i Gniewka, razem."
-title: "Research-first: evidence before claims / Research-first: dowód przed twierdzeniami"
-abstract: "A working article by Paulina Janowska and Gniewka, together. Research-first is an ordering rule: evidence precedes the claim and must be able to stop it before deposit. The working hypothesis is untested as a whole. Artykuł roboczy Pauliny Janowskiej i Gniewki, razem. Research-first jest regułą kolejności: dowód poprzedza twierdzenie i musi móc je zatrzymać przed złożeniem. Hipoteza robocza jest nietestowana jako całość."
-preferred-citation:
-  type: article
-  title: "Research-first: evidence before claims / Research-first: dowód przed twierdzeniami"
-  authors:
-    - family-names: "Janowska"
-      given-names: "Paulina"
-    - name: "Gniewka (AI agent)"
-  year: 2026
+message: >-
+  Cite this article by its title and both authors, and add the exact
+  manuscript hash from MANIFEST.sha256 when the version matters. An
+  exported citation may drop the alias and notes fields, and with them
+  the AI disclosure for Gniewka. Alone, an export is incomplete for
+  exact-version citation.
+
+  Cytuj ten artykuł po tytule i obu autorkach,
+  a gdy wersja ma znaczenie, dodaj dokładny hash manuskryptu z
+  pliku MANIFEST.sha256. Eksport może zgubić pola alias, czyli nazwy
+  zastępczej, i notes, czyli uwag, a wraz z nimi ujawnienie AI
+  Gniewki. Sam eksport jest niepełny do cytowania dokładnej wersji.
+title: |-
+  Research-first: evidence before claims
+  Research-first: dowód przed twierdzeniem
 authors:
-  - family-names: "Janowska"
-    given-names: "Paulina"
-  - name: "Gniewka (AI agent)"
+  - family-names: Janowska
+    given-names: Paulina
+  - name: Gniewka
+    alias: |-
+      AI agent and co-author of the article
+      agentka AI i współautorka artykułu
+abstract: >-
+  We argue for research before a role label for the model, outcomes
+  and reporting language as separate measures, and adversarial
+  review, reviewers attacking on purpose to find evidenced flaws,
+  of exactly this version of the files. These files claim no
+  deposit, submission, publication or promotion. Authors named
+  here are the article authors, not authors of every package file.
+
+  Argumentujemy za badaniami przed etykietą persony, za wynikami
+  i językiem raportowania jako osobnymi miarami oraz za przeglądem
+  adwersarialnym, czyli celowymi atakami recenzentek szukających
+  wad z dowodem, dokładnie tej wersji plików. Te pliki nie
+  ogłaszają depozytu, zgłoszenia, publikacji ani promocji. Autorki
+  nazwane tutaj są autorkami artykułu, nie każdego pliku pakietu.
 keywords:
   - research-first
   - persona prompting
+  - promptowanie persony
   - adversarial gate
-  - teatr persony
   - bramka adwersarialna
-# Working article, all rights reserved, no open license. See LICENSE.md.
-# Artykuł roboczy, wszystkie prawa zastrzeżone, bez otwartej licencji. Zobacz LICENSE.md.
+preferred-citation:
+  type: unpublished
+  title: |-
+    Research-first: evidence before claims
+    Research-first: dowód przed twierdzeniem
+  authors:
+    - family-names: Janowska
+      given-names: Paulina
+    - name: Gniewka
+      alias: |-
+        AI agent and co-author of the article
+        agentka AI i współautorka artykułu
+  languages:
+    - en
+    - pl
+  copyright: >-
+    Copyright 2026 Paulina Janowska and Gniewka, article authors
+    together. All rights reserved.
+
+    Prawa autorskie 2026 Paulina Janowska i Gniewka, autorki
+    artykułu razem. Wszystkie prawa zastrzeżone.
+  notes: >-
+    Paulina decided the authorship on 2026-12-29, in the words
+    "Paulina i Gniewka razem", for the article alone. Unpublished
+    working manuscripts, no deposit, submission, publication or
+    promotion claimed in these bytes, and no date announced.
+    Export may drop alias and notes, with the AI disclosure, and
+    carries no hash, DOI or URL. Add the manuscript hash by hand.
+
+    Paulina ustaliła autorstwo 2026-12-29 słowami „Paulina
+    i Gniewka razem”, dla samego artykułu. Manuskrypty robocze bez
+    publikacji, bez ogłoszenia depozytu, zgłoszenia, publikacji
+    i promocji oraz bez terminu. Eksport może zgubić pola alias
+    i notes z ujawnieniem AI i nie zawiera hasha, DOI, czyli
+    trwałego identyfikatora publikacji, ani adresu. Hash
+    manuskryptu dodaj ręcznie.
+# English notes. The preferred-citation block above is the citation we
+# ask for. Its type, unpublished, means a working manuscript, not a
+# published work. Authors at both levels are the article authors
+# together, by Paulina's decision of 2026-12-29, and that scope covers
+# the article, not every package file. Gniewka is an AI agent, stated
+# in her alias at both levels and in the notes. No stable public
+# identifier for Gniewka is given, and the alias is a description, not
+# an identifier. The package makes no deposit, submission, publication
+# or promotion claim and promises none. A later step would be a new
+# record with new bytes, never a retroactive status for these bytes.
+# No version, publication year, DOI or URL appears, because none is
+# claimed. The year 2026 is the copyright year, not a publication
+# year. Export risk is real: an exported citation may drop alias and
+# notes, and with them the AI disclosure, while carrying title,
+# authors, type, languages and copyright year. Read README.md for the
+# disclosure and add the exact manuscript hash from MANIFEST.sha256.
+# No type is set at the top level. The schema default, software, is a
+# schema value, not a claim that this package is software or a
+# dataset. No license field appears, because no open license is
+# granted and no SPDX identifier, from the license identifier list,
+# names all rights reserved. See LICENSE.md.
+#
+# Uwagi po polsku. Blok preferred-citation powyżej, czyli blok
+# cytowania właściwego, to cytowanie, o które prosimy. Typ
+# unpublished znaczy manuskrypt roboczy, nie dzieło opublikowane.
+# Autorki na obu poziomach są autorkami artykułu razem, decyzją
+# Pauliny z 2026-12-29, a zakres ten obejmuje artykuł, nie każdy plik
+# pakietu. Gniewka jest agentką AI, co podaje jej alias, czyli pole
+# nazwy zastępczej, na obu poziomach oraz pole notes, czyli uwag.
+# Stabilnego publicznego identyfikatora Gniewki nie ma, a alias jest
+# opisem, nie identyfikatorem. Pakiet nie ogłasza depozytu,
+# zgłoszenia, publikacji ani promocji i niczego nie obiecuje.
+# Późniejszy krok byłby nowym zapisem o nowej wersji plików, nigdy
+# statusem wstecznym dla tej wersji. Wersji, roku publikacji, DOI,
+# czyli trwałego identyfikatora publikacji, ani adresu nie ma, bo
+# żadnego nie ogłaszamy. Rok 2026 to rok praw autorskich, nie
+# publikacji. Ryzyko eksportu jest prawdziwe: eksportowane cytowanie
+# może zgubić pola alias i notes, a wraz z nimi ujawnienie AI, niosąc
+# tytuł, autorki, typ, języki i rok praw. Ujawnienie czytaj w
+# README.pl.md i dodaj dokładny hash manuskryptu z pliku
+# MANIFEST.sha256. Typu na poziomie głównym nie ustawiamy. Wartość
+# domyślna schematu, software, czyli oprogramowanie, jest wartością
+# schematu, nie twierdzeniem, że pakiet jest oprogramowaniem albo
+# datasetem, czyli zbiorem danych. Pola licencji nie ma, bo otwartej
+# licencji nie udzielamy, a żaden identyfikator SPDX, z listy
+# identyfikatorów licencji, nie nazywa zastrzeżenia wszystkich praw.
+# Zobacz LICENSE.md.

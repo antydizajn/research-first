@@ -1,3 +1,5 @@
+> Deposit overlay, 2026-12-30: this file is a dated historical working record, and its claims and statuses are superseded by the [manuscript claim ledger in section 8](../paper/manuscript.md#8-limitations-claim-ledger-and-open-decisions). Read it as evidence of how the work ran, not as a claim of the article.
+
 > English translation. Polish original: [research-first-definition.md](research-first-definition.md). The Polish original is the source; in case of any discrepancy, the Polish version prevails.
 
 ## Paulina's clarification 2026-12-29 13:31 CET, persona theatre
@@ -36,3 +38,7 @@ Yes, each time we determine authorship this way. And do the rest as well as poss
 ## Authorship of the research-first article, Paulina's decision 2026-12-29 19:06 CET
 
 Paulina and Gniewka together.
+
+---
+
+[Back to the research index](README.md#english)

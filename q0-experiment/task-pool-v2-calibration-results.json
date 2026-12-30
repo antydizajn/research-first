@@ -1,0 +1,32 @@
+{
+  "b_v2": {
+    "arm_file": "task-pool-v2-calibration-arm-b.json",
+    "correct": 40,
+    "n": 40,
+    "accuracy": 1.0,
+    "per_category": {
+      "EXTERNAL": {
+        "correct": 10,
+        "n": 10,
+        "trap_hits": 0
+      },
+      "LOCAL": {
+        "correct": 10,
+        "n": 10,
+        "trap_hits": 0
+      },
+      "NO-SOURCE": {
+        "correct": 10,
+        "n": 10,
+        "trap_hits": 0
+      },
+      "TRAP": {
+        "correct": 10,
+        "n": 10,
+        "trap_hits": 0
+      }
+    },
+    "wrong_ids": [],
+    "trap_hit_ids": []
+  }
+}

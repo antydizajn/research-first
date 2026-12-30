@@ -1,3 +1,5 @@
+> Nakładka depozytu, 2026-12-30: ten plik jest historycznym zapisem roboczym z datą, a jego twierdzenia i statusy zastępuje [rejestr twierdzeń manuskryptu w sekcji 8](../paper/manuscript-pl.md#8-ograniczenia-rejestr-twierdzeń-i-decyzje-otwarte). Czytaj go jako dowód przebiegu pracy, nie jako twierdzenie artykułu.
+
 > Wersja angielska: [article-outline-en.md](article-outline-en.md). Polski oryginał jest źródłem; przy rozjeździe wygrywa wersja polska.
 
 # Article outline: research-first
@@ -50,6 +52,23 @@ Unia nakładek wierszy 5 i 13 oraz założenie prefiksowe wiersza 7
 zostają PARTIAL. Bez tej noty klasyfikacja wiersza 6 wyglądała na
 sprzeczną z regułą jednego przebiegu. Luki appendix i supplement
 zostają i są nazwane niżej, więc FULL nie znaczy kompletny pakiet.
+
+Nota korekty 2026-12-30, runda 21, obowiązująca dla wiersza 2
+i liczb poniżej. Zapisy pakietu o Hu 2603.18507v1 są sprzeczne:
+tabela poniżej stawia FULL i 1258/1258 linii HTML z appendix A-F,
+a cytowanie rządzi się statusem najwęższym, tylko tytuł i abstrakt.
+Ten najwęższy status rządzi wszędzie, także w szerszym zbiorze
+30 pozycji. Wiersz 2 poniżej jest datowaną klasyfikacją konspektu,
+nie obowiązującym statusem lektury Hu. Przeliczenie przy statusie
+rządzącym: tekst główny w całości 25/30, częściowo 5/30, to jest
+4 PARTIAL i Hu tylko z tytułu i abstraktu, ERROR 0/30. Unia pozycji
+z co najmniej jedną luką według definicji manuskryptu, tekst główny
+częściowo albo appendix lub supplement nieprzeczytany częściowo
+albo bibliografia częściowa albo figury tylko w podpisach, to 20/30.
+Według węższej definicji konspektu bez figur to 18/30. Dawne liczby
+26/30, 4/30, 19/30 i 17/30 poniżej są zastąpione tymi liczbami
+wszędzie, gdzie opisują obowiązujący status, i zostają tylko jako
+datowany rachunek klasyfikacji konspektu.
 
 | Nr | ID | Status po fazie | Zakres i luka |
 |----|----|-----------------|---------------|
@@ -119,13 +138,12 @@ Najważniejsze nowe ustalenia, zakres przy claimie:
   do źródła z modelem, zbiorem i warunkiem przy każdej liczbie.
   Kierunek tylko z tytułu i abstraktu źródła: forma i format rosną, wiedza spada. Proweniencja, nota korekty 2026-12-29: etykiety warunków są nieobecne w tym konspekcie i nie ma ich w notatkach lektury arxiv-reading-notes, nie są zapisane jako nieuzgodnione w notatkach. Bez liczby i bez atrybucji kierunku do warunku do czasu powrotu do źródła z modelem, zbiorem i warunkiem.
   Principled Personas 2508.19764v1: na zadaniach obiektywnych
-  ekspert zwykle pomaga albo null, detal irrelewantny szkodzi,
+  ekspert pomaga albo null w cytowanych kontrastach, bez mianownika częstości kierunku cytowanego w pakiecie, detal irrelewantny szkodzi,
   wielkość szkody bez skali w konspekcie, więc bez liczby. Shah 2604.10733v1: kierunek ugodowości i persony wobec
   baseline nie wchodzi do ledgera jako pomiar, bo walidacja
   detektora poza zakresem, appendixy nieczytane, a liczba
   efektu do rekonsyliacji przed cytowaniem. Status: hipoteza
-  do domknięcia, nie wsparcie C2. Forma mocna C2
-  dalej upada, forma warunkowa stoi.
+  do domknięcia, nie wsparcie C2. Forma silna C2 jest wycofana jako twierdzenie, które stawiamy, nie odrzucona ani obalona tym kierunkiem, nota korekty 2026-12-29, forma warunkowa stoi.
 - Koszt bramki nazwany, rachunku artykułu brak. NOMOS
   2610.11030v2, DISCERN 2609.33357v2 i DecodingTrust-Lab
   2612.14029v1 niosą koszty cząstkowe o niepełnych granicach
@@ -146,9 +164,15 @@ Doczytanie wzmacnia podstawę w zakresie, nie podnosi etykiety.
 | ID | Status po fazie | Zmiana podstawy |
 |----|-----------------|-----------------|
 | C1 | ASSUMED, definicja | Wsparcie operacyjne: konfrontacja wymuszona, pomiar target R2 przed symulacją, słownik poziomów ugruntowania |
-| C2 | mieszany, forma warunkowa nieporównawcza, nota korekty 2026-12-29, dawny status PARTIAL w zapisie datowanym | Forma mocna dalej odrzucona na podstawie kierunku z tytułu i abstraktu PRISM 2603.18507v1, bez etykiet warunków w zapisie pakietu, i Principled Personas 2508.19764v1. Shah 2604.10733v1 i Van Buren 2306.03104v1 to kontekst niebędący dowodem, poza podstawą odrzucenia. Hipoteza robocza nietestowana jako całość, nota korekty 2026-12-29: persona daje formę, badania dają treść. Heurystyka bez kompetencji to hipoteza mechanizmu, nie wynik. Szkoda wiedzy tylko w zakresie zadań z cytowanych badań, przy zwykle pozytywnych albo nieistotnych zmianach Principled Personas na zadaniach obiektywnych; cecha ugodowości Shah jako hipoteza poza zakresem walidacji, nie wsparcie |
+| C2 | mieszany, forma warunkowa nieporównawcza, nota korekty 2026-12-29, dawny status PARTIAL w zapisie datowanym | Forma silna wycofana jako twierdzenie, które stawiamy, nie odrzucona ani obalona kierunkiem, nota korekty 2026-12-29: dawna podstawa, kierunek z tytułu i abstraktu PRISM 2603.18507v1 bez etykiet warunków w zapisie pakietu i Principled Personas 2508.19764v1, nie niesie odrzucenia i nie twierdzimy zmierzonego kontrprzykładu. Shah 2604.10733v1 i Van Buren 2306.03104v1 to kontekst niebędący dowodem. Hipoteza robocza nietestowana jako całość, nota korekty
+2026-12-29: persona daje formę, badania dają treść. Heurystyka
+bez kompetencji to hipoteza mechanizmu, nie wynik. Szkoda wiedzy
+tylko w zakresie zadań z cytowanych badań, przy dodatnich
+albo nieistotnych zmianach Principled Personas na zadaniach
+obiektywnych, bez mianownika częstości kierunku cytowanego
+w pakiecie, nota korekty 2026-12-29; cecha ugodowości Shah jako hipoteza poza zakresem walidacji, nie wsparcie |
 | C3 | tylko eksploracyjny dowód pilota, ugruntowanie nierozstrzygnięte, nota korekty 2026-12-29, dawny zapis MEASURED obniżony do ledgera manuskryptu | Bez podniesienia. Specyficzność i dane osoby wspierają kierunek, kontrastu osoba wobec generycznej konkretności poza priming brak |
-| C4 | CONTRADICTED mocna, PARTIAL słaba | Wsparcie słabej: kontekst, długość i konkretność niosą część zysku |
+| C4 | nierozdzielone w pilotażu, każde twierdzenie o udziale w zysku wycofane, w tym udział słabszy, nota korekty 2026-12-29, dawny zapis CONTRADICTED i PARTIAL zastąpiony | Żaden status udziału nie przetrwał: kontekst, długość i konkretność niosące część zysku były wycofanym twierdzeniem o udziale |
 | C5 | trzymane po raportowanym FAIL w 3 przypadkach, żaden jako recorded verdict pod obecnym kanonem, skuteczność niezmierzona, nota korekty 2026-12-29, dawny zapis MEASURED obniżony do ledgera manuskryptu | Zasada wzmocniona: NOT PASS w 2607.02329, presja bramki w 2610.22779, receipt stanu w 2608.10669. Pomiar bramki Pauliny bez zmiany |
 | C6 | ryzyko projektowe, bez twierdzonego własnego przypadku bramki słów kluczowych, nota korekty 2026-12-29, dawny zapis MEASURED obniżony do ledgera manuskryptu | Deklaracja bez egzekucji przy granicy akcji, reguły cytowane bez checkpointu, metryka heurystyczna DISCERN 2609.33357v2 |
 | C7 | pokazane jako słabe w symulowanym testbedzie, transfer analogią i hipotezą, nota korekty 2026-12-29, dawny zapis MEASURED obniżony do ledgera manuskryptu | Ten sam backbone, inny widok dowodu, inne etykiety; wymiary DISCERN 2609.33357v2, korelacja bez zakresu w konspekcie, więc bez liczby; sędzia bez walidacji ludzkiej |
@@ -161,39 +185,43 @@ Doczytanie wzmacnia podstawę w zakresie, nie podnosi etykiety.
 ## Konspekt artykułu, sekcje i claimy
 
 Zasada konspektu: każda sekcja nazywa claimy ledgera, które niesie,
-dowód, który je zarobił, i warunek wycofania albo granicę. Sekcja bez
+dowód, który je zarobił, i falsyfikator albo granicę, przy planie badań trzymającym trzy datowane zdania falsyfikatorów o 3 z Q0 do Q6, 0 reguł decyzyjnych wśród trzech i żadne tam dla Q0, Q5 ani Q6, nota korekty 2026-12-29. Sekcja bez
 claimu z ledgera nie wchodzi. Liczby tylko z zakresu, który je
 zarobił, z werdyktem bramki tam, gdzie bramka dała FAIL.
 
 1. Problem i definicja robocza. Claim C1 ASSUMED jako definicja
    Pauliny, nie wynik. Pytanie główne Q0: czy kolejność zmienia
-   wynik, czy tylko język raportowania. Warunki osłabienia trzech
-   podtwierdzeń z planu badań przywołane wprost. Plan nie zawiera
-   falsyfikatora Q0, a odpowiedź negatywna na podtwierdzenie jest
-   wynikiem, przy Q0 otwartym bez kompletnego projektu.
+   wynik, czy tylko język raportowania. Trzy datowane zdania falsyfikatorów z planu badań, o 3 z Q0 do Q6, 0 reguł decyzyjnych wśród trzech, bez żadnego tam dla Q0 jako całej kolejności, kosztu Q5 ani granic Q6 i z niezdefiniowanym przedziałem w pierwszym, nota korekty 2026-12-29, odpowiedź negatywna jest wynikiem.
 2. Persona warunkowo, teatr jako hipoteza Pauliny. Claim C2 mieszany w formie warunkowej nieporównawczej, nota korekty 2026-12-29: slogan persona daje formę, badania dają treść jest hipotezą roboczą nietestowaną jako całość, bez bezpośredniego testu sloganu. Persona daje formę, rejestr i heurystykę przeszukiwania jako hipoteza mechanizmu, nie kompetencję faktograficzną jako wynik. Dowód: Playing Pretend 2512.05858v1,
    PRISM 2603.18507v1, Principled Personas 2508.19764v1, prestiż
    etykiety 2611.16694v1. Rynek ofert act-as to kontekst, nie
    dowód: badanie persona-first-market-sample.md, 8 zapytań,
-   38 triage, 12 stron w raporcie rynku: 8 ofert albo porad
+   38 pozycji triage z duplikatami, 12 stron w raporcie rynku: 8 ofert albo porad
    sprzedażowych, w tym jedna oferta tylko metadane, bez nazwy w konspekcie i prozie do otwarcia w całości i wiersz
    słabszy, 1 strona profilu GitHub, repozytorium jako obiekt claimu o gwiazdkach, 1 strona uczelniana, 1 kurs
-   kontrprzykładu zaczynam.ai, 1 artykuł demaskujący schemat.
+   kontrprzykładu zaczynam.ai, 1 artykuł argumentujący przeciw
+   ofertom, nota korekty 2026-12-29 runda 12: dawna etykieta
+   demaskowania schematu jest wycofana w tym pliku, bo
+   przypisywała sprzedawcom wspólny zamysł, a zapis źródła
+   niesie tylko claim o wariantach szablonu promptu.
    W całości otwartych 11/12, oferta z metadanych nie, wiersze nieotwarte w całości nie wchodzą do prozy z nazwą ani klasyfikacją. Konspekt nazw osób rynku
-   nie niesie, tożsamość prawna zweryfikowana niezależnie dla 0 z 10 wierszy rynku, etykiety marek tylko w zapisie rynku z URL i datą pobrania, proza bierze je tylko z raportu rynku z URL i
+   nie niesie, proza bierze je tylko z raportu rynku z URL i
    tylko po niezależnym sprawdzeniu afiliacji, dorobku i
    homonimów poza stroną oferty, próbka celowa 12 stron,
    nie cenzus rynku.
-3. Ugruntowanie roli. Claim C3 tylko eksploracyjny dowód pilota, ugruntowanie nierozstrzygnięte, nota korekty 2026-12-29, dawny zapis MEASURED obniżony do ledgera manuskryptu i C4
-   CONTRADICTED w formie mocnej. Dowód: mimeo 2609.00453v1 jako
+3. Ugruntowanie roli. Claim C3 tylko eksploracyjny dowód pilota, ugruntowanie nierozstrzygnięte, nota korekty 2026-12-29, dawny zapis MEASURED obniżony do ledgera manuskryptu i C4 nierozdzielone w pilotażu, z każdym twierdzeniem o udziale w zysku wycofanym, nota korekty 2026-12-29. Dowód: mimeo 2609.00453v1 jako
    najbliższa operacjonalizacja pary osoba i artefakt, priming
    exp5 i exp6 z liczbami, limitami i werdyktem bramki FAIL
    51 ataków raportowanych w audycie primingu, mianownik zaplanowanych
    i lista per atak poza pakietem, soczewki nakładają się, generyczna
-   konkretność z estymatą punktową +0,46 wobec zysku aktywacji
-   +0,92 w exp6, bez kontrastu ACTIVATION wobec GENERIC_SPECIFIC
-   i bez cytowania jako wyniku przed decyzją Pauliny, brak
-   kontrastu ACTIVATION wobec GENERIC_SPECIFIC. Decyzja Pauliny
+   konkretność z estymatą punktową +0,46 w exp6 i różnicą średnich
+   ACTIVATION wobec GENERIC_SPECIFIC +0,46 bez przedziału, testu
+   i procedury równoważności w zapisie audytu, nota korekty
+   2026-12-29 runda 11: dawne brzmienie twierdziło brak tego
+   kontrastu i zestawiało +0,46 wobec zysku aktywacji +0,92, co
+   zapraszało do czytania udziału w zysku; oba są wycofane, każde
+   twierdzenie o udziale w zysku zostaje wycofane, a pilot nie
+   jest cytowany jako wynik przed decyzją Pauliny. Decyzja Pauliny
    o przeliczeniu i replikacji przed cytowaniem jako wynik.
 4. Bramka przeciw autorce. Claim C5 trzymane po
    raportowanym FAIL w trzech przypadkach, żaden jako
@@ -206,9 +234,13 @@ zarobił, z werdyktem bramki tam, gdzie bramka dała FAIL.
    born FAIL, 44 ataki raportowane, Ramsey FAIL, 32 ataki raportowane,
    mianownik zaplanowanych i liczba ataków FAIL per atak poza pakietem,
    raport research/born-ramsey-audits.md po polsku, wstrzymane per artefakt według
-   kanonu: priming depozyt, publikacja i promocja, born
-   zgłoszenie, publikacja i promocja, Ramsey nowy depozyt,
-   publikacja i promocja istniejącej wersji. Raporty związane
+   kanonu: priming depozyt, zgłoszenie, publikacja
+   i promocja, born zgłoszenie, publikacja i promocja, Ramsey
+   nowy depozyt, publikacja i promocja istniejącej wersji,
+   nota korekty 2026-12-29 runda 12: dawny zakres trzech
+   wstrzymań primingu bez zgłoszenia jest wycofany, kanon
+   bramka-redteam 1.2.0 nazywa depozyt, zgłoszenie,
+   publikację i promocję. Raporty związane
    hashem historycznym z chwili konspektu, ze ścieżką i językiem:
    research/priming-audit.md, oryginał polski, sha256
    5e192be56debe12d33ed5c649c81f5a63a1a1a83a7ee07b3a676e7d011888f67,
@@ -259,7 +291,7 @@ zarobił, z werdyktem bramki tam, gdzie bramka dała FAIL.
    Nazwę pliku zmieniono 2026-12-29 na behawioralną, etykieta intencji usunięta z tytułu, wniosków i nazwy pliku. Rynek: 12 stron w raporcie rynku, 8 ofert albo porad
    sprzedażowych w tym jedna oferta tylko metadane, bez nazwy w konspekcie i prozie do otwarcia w całości, strona profilu GitHub z repozytorium jako obiektem claimu o gwiazdkach,
    strona uczelniana, kurs kontrprzykładu i artykuł
-   demaskujący, w całości otwartych 11/12.
+   argumentujący przeciw ofertom, w całości otwartych 11/12.
    Claim C12 CONTRADICTED jako dowód, dopuszczalny jako studium
    przypadku: artykuł o research-first nie dowodzi metody,
    dowodzi pomiar z mianownikiem okazji i walidacja niezależna
@@ -316,3 +348,7 @@ za tekst główny wymaga doczytania, akceptacja luki appendix
 nie reklasyfikuje go i nie zwalnia z doczytania, luka appendix
 wiersza FULL wymaga domknięcia albo akceptacji per pozycja. Kanban zaktualizowany w tej
 samej zmianie co ten raport.
+
+---
+
+[Powrót do indeksu badań](README.md#polski)

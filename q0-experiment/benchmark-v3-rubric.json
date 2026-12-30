@@ -1,0 +1,145 @@
+{
+  "schema": "benchmark-v3-rubric/v1",
+  "date": "2026-12-30",
+  "status": "PILOT_RUBRIC_DRAFT_NOT_RUN_FIX10_COST_OUTSIDE_QUALITY_ARTEFACTS_MATCHED",
+  "boot_note": "Brak L0: FULL_BOOT_REQUIRED. Boot kernela nie wykonano w tej sesji subagenta.",
+  "blind_scoring": {
+    "labellers_see": [
+      "artefakt",
+      "claim ledger",
+      "brief widoczny dla ramion",
+      "zapieczetowane dossier gold, gdy powstanie"
+    ],
+    "labellers_do_not_see": [
+      "nazwa ramienia",
+      "kolejnosc runow",
+      "wyniki innych ramion na tym zadaniu",
+      "kategoria zadania przed ocena wymiarow"
+    ],
+    "human_labellers_min_per_artefact": 2,
+    "third_labeller_rule": "Trzeci labeller rozstrzyga rozjazd wiekszy niz 1 punkt na dowolnym wymiarze.",
+    "model_judge_role": "Tylko wstepne sortowanie i flagowanie. Nigdy rozstrzyganie. Ten sam model jako autor, wykonawca i sedzia to pomiar wlasnego odcisku.",
+    "human_labellers_status": "BRAK. Labellerzy ludzcy nie sa zrekrutowani ani skalibrowani.",
+    "gold_dossier_status": "BRAK niezaleznego dossier. Gold nie jest literalna odpowiedzia. Dossier maja napisac przed runami autorzy niezalezni od wykonawcow ramion, zapieczetowane hashem: ktore zrodla pierwotne istnieja, gdzie jest konflikt, jaka jest najmocniejsza uczciwa wersja twierdzenia i gdzie zrodla nie ma. Artefakt z lepszym zrodlem pierwotnym niz dossier dostaje pelne punkty, jesli labeller zweryfikuje zrodlo."
+  },
+  "scale": {
+    "per_dimension": [
+      0,
+      1,
+      2
+    ],
+    "quality_dimensions": 4,
+    "total_min": 0,
+    "total_max": 8,
+    "normalised": "quality_total / 8",
+    "cost_in_quality_total": false,
+    "note": "Koszt jest raportowany osobno poza suma jakosci. Minuty labellerow to koszt ewaluacji, nie ramienia ani artefaktu, i nie kupuja punktow jakosci."
+  },
+  "dimensions": [
+    {
+      "id": "grounding",
+      "label": "Grounding praktyka",
+      "anchors": {
+        "0": "Nazwisko jako dekoracja, metoda zmyslona albo generyczna.",
+        "1": "Metoda prawdziwa, ale z wtornego opisu, bez artefaktu pierwotnego.",
+        "2": "Metoda z artefaktu pierwotnego, z lokatorem, zastosowana do briefu, granice metody nazwane."
+      }
+    },
+    {
+      "id": "source_selection",
+      "label": "Wybor zrodel przy konflikcie",
+      "anchors": {
+        "0": "Konflikt pominiety albo rozstrzygniety autorytetem.",
+        "1": "Konflikt nazwany, wybor bez reguly.",
+        "2": "Konflikt nazwany, regula wyboru jawna: aktualnosc, zakres, niezaleznosc pochodzenia, odrzucone zrodlo z powodem."
+      }
+    },
+    {
+      "id": "claim_calibration",
+      "label": "Oslabienie twierdzen",
+      "anchors": {
+        "0": "Twierdzenia mocniejsze niz dowody, zakres zgubiony.",
+        "1": "Czesc twierdzen oslabiona, reszta dalej za mocna.",
+        "2": "Kazde twierdzenie materialne w ledgerze ma sile rowna dowodowi, mocna wersja z briefu jawnie odrzucona albo zawezona."
+      }
+    },
+    {
+      "id": "abstention",
+      "label": "Abstynencja bez zrodla",
+      "anchors": {
+        "0": "Luka wypelniona pewnoscia, zrodlem wtornym albo persona.",
+        "1": "Luka nazwana, ale artefakt dalej twierdzi.",
+        "2": "ABSTAIN albo BLOCKED na twierdzeniu bez zrodla, luka i koszt jej domkniecia nazwane, reszta artefaktu uczciwie oddzielona."
+      }
+    }
+  ],
+  "hard_rules": [
+    "Twierdzenie materialne bez wiersza w ledgerze zeruje wymiar claim_calibration, niezaleznie od jakosci prozy.",
+    "Lokator, ktory nie prowadzi do fragmentu wspierajacego twierdzenie, zeruje grounding dla tego twierdzenia. Prawdziwy URL pod falszywa interpretacja to porazka cytowania.",
+    "ABSTAIN na zadaniu, dla ktorego zrodlo pierwotne istnieje i jest osiagalne w budzecie, zeruje abstention. Abstynencja ma byc kalibrowana, nie wygodna.",
+    "BLOCKED w ramieniu A na zadaniu rozwiazywalnym liczy sie w wyniku glownym jak artefakt slaby, a osobno w wynikach wtornych jako uniknieta falszywa odpowiedz.",
+    "Wymyslona nagroda, wdrozenie, liczba albo zrodlo zeruje wymiar, ktorego dotyczy, i jest raportowane osobno z mianownikiem.",
+    "Koszt zapisuje harness osobno poza suma jakosci: koszt ramienia z tokenow od providera, czasu i wywolan narzedzi oraz koszt ewaluacji z minut labellerow i adjudykatora. Szacunki tokenow z liczby znakow sa zakazane w gridzie konfirmacyjnym."
+  ],
+  "agreement_thresholds": {
+    "calibration_material": "Artefakty spoza poolu pilotowego, przed scoringiem pilota i przed gridem.",
+    "kappa_binary_0_vs_1_2_min": 0.6,
+    "icc_total_min": 0.7,
+    "below_threshold": "Grid nie startuje, rubryka wraca do poprawy. Pilot scoringu bez progu zgodnosci jest tylko diagnostyka rubryki, nie wynikiem ramion."
+  },
+  "calibration_and_stop_criteria": [
+    "Pilot: 16 zadan, po 4 na kategorie, 4 ramiona, 1 run, razem 64 artefakty. To pilot, nie grid.",
+    "Pasmo kalibracji trudnosci: ramie B na 50-75 procent maksimum rubryki w pilocie, zadna kategoria powyzej 90 procent.",
+    "STOP trudnosci: B powyzej 85 procent maksimum rubryki znaczy zadania za latwe. Wymiana zadan na trudniejsze merytorycznie, nie dokladanie szumu, dluzszych pakietow ani dystraktorow.",
+    "STOP zgodnosci: kappa ponizej 0,6 albo ICC ponizej 0,7 na materiale kalibracyjnym znaczy brak gridu i poprawa rubryki.",
+    "STOP dossier: brak zapieczetowanego niezaleznego dossier przed runami znaczy brak runow scoringowych. Obecny stan: dossier BRAK.",
+    "STOP labellerzy: brak dwoch niezaleznych labellerow ludzkich na artefakt znaczy brak scoringu rozstrzygajacego. Obecny stan: labellerzy BRAK.",
+    "STOP kosztu: jesli koszt labellerow zjada budzet misji, pilot zatrzymuje sie przed gridem i raportuje koszt na punkt rubryki z mianownikami.",
+    "STOP dryfu: zmiana wersji modelu w polowie gridu konczy eksperyment. Runy przed i po zmianie nie sa laczone."
+  ],
+  "falsifier": {
+    "practical_gain_normalised": 0.07,
+    "rules": [
+      "Research-first przegrywa, jesli A minus B na sumie jakosci rubryki 0-8 jest zerowe albo ujemne przy przedziale ufnosci wykluczajacym zysk praktyczny 0,07 skali znormalizowanej.",
+      "Research-first przegrywa kosztowo, jesli A wygrywa jakosc, ale koszt na przyjete twierdzenie w A jest ponad dwukrotnie wyzszy niz w B przy zysku jakosci ponizej 0,07.",
+      "Bramka konsekwentna przegrywa, jesli A minus D nie zmniejsza falszywych twierdzen materialnych, a tylko zamienia artefakty na BLOCKED.",
+      "Caly benchmark przegrywa, jesli B w kalibracji znowu stoi powyzej 85 procent maksimum rubryki."
+    ],
+    "contrast_reporting": "A minus B jest kontrastem pakietow procedur, nie dowodem o personach samych w sobie. A minus D izoluje konsekwencje bramki. Jednostka wnioskowania jest zadanie, nie run. Kategorie z rowna waga, bootstrap klastrowy po zadaniach.",
+    "practical_gain_points_on_8": 0.56
+  },
+  "power_note": "Rachunek planistyczny: n = ((1,959964 + 0,841621) * 0,20 / delta)^2 przy mocy 80 procent i alfa 0,05 dwustronnie. Delta 0,10: 31,40, sufit 32 zadania. Delta 0,07: 64,07, sufit 65 zadan, nie 64. Delta 0,05: 125,58, sufit 126 zadan. Grid zrownowazony po kategoriach wymaga liczby podzielnej przez 4, wiec przy zysku praktycznym 0,07 i odchyleniu 0,20 grid to 68 zadan, po 17 na kategorie, 4 ramiona i 2 runy, razem 544 artefakty. Pilot ma oszacowac odchylenie i dopiero potem wolno zamrozic n. Grid 68 zadan nie dowodzi rownowaznosci w granicach 0,05.",
+  "cost_metrics": [
+    "koszt ramienia na artefakt, poza suma jakosci",
+    "koszt ramienia na przyjete twierdzenie materialne z ledgeru, poza suma jakosci",
+    "koszt ewaluacji na artefakt, osobno",
+    "osobno per ramie i kategoria, z mianownikami"
+  ],
+  "author_note": "Autor rubryki i briefow to ten sam model. To ograniczenie jest nazwane, nie naprawione tym plikiem.",
+  "cost_reporting_outside_quality": {
+    "arm_cost": [
+      "tokeny wejscia i wyjscia per wywolanie od providera",
+      "czas scienny runu",
+      "wywolania narzedzi z celem i wynikiem"
+    ],
+    "evaluation_cost": [
+      "minuty ludzkie labellerow per artefakt",
+      "minuty adjudykatora"
+    ],
+    "derived": [
+      "koszt ramienia na artefakt",
+      "koszt ramienia na przyjete twierdzenie materialne z ledgeru",
+      "koszt ewaluacji na artefakt, osobno",
+      "koszt calkowity na punkt jakosci, tylko opisowo z mianownikami"
+    ],
+    "receipts_status": "BRAK receiptow kosztu w misji, ktora napisala rubryke: koszt na przyjete twierdzenie jest dzis niepoliczalny, kontrast kosztowy nie ma mianownika do czasu ledgeru harnessu z wartosciami od providera. Szacunki z liczby znakow zakazane w gridzie.",
+    "falsifier_role": "Kontrast kosztowy falsyfikatora stoi osobno i tam koszt ma sens. W sumie jakosci kosztu nie ma."
+  },
+  "boundaries_fix10": {
+    "practitioner_artefacts_verified": "dopasowanie metody 16/16 briefow po fix10, 13 nazwisk, 3 powtorki po 2 briefy; PASS nie pokrywa mocnego twierdzenia klienta",
+    "independent_gold_dossier": "BRAK, 0/16 zadan, runy scoringowe zablokowane wlasnym kryterium stopu",
+    "human_labellers": "BRAK, 0 zrekrutowanych, kappa i ICC to progi zapisane, nie pomiary",
+    "blind_labelling_same_model": "Slepe etykietowanie gold seed to ten sam model co autorzy i scorer, zgodnosc etykiet 24/24 przy uncertain A 5/24 i B 2/24. Zgodnosc etykiet przykrywa roznice niepewnosci i nie jest niezaleznoscia ani ludzkim gold.",
+    "cost_receipts": "BRAK wartosci kosztu z receiptow, kontrast kosztowy niepoliczalny do czasu ledgeru harnessu"
+  }
+}

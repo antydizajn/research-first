@@ -1,3 +1,5 @@
+> Nakładka depozytu, 2026-12-30: ten plik jest historycznym zapisem roboczym z datą, a jego twierdzenia i statusy zastępuje [rejestr twierdzeń manuskryptu w sekcji 8](../paper/manuscript-pl.md#8-ograniczenia-rejestr-twierdzeń-i-decyzje-otwarte). Czytaj go jako dowód przebiegu pracy, nie jako twierdzenie artykułu.
+
 > Wersja angielska: [outline-gate-report-en.md](outline-gate-report-en.md). Polski oryginał jest źródłem; przy rozjeździe wygrywa wersja polska.
 
 # Bramka konspektu artykułu research-first, werdykt
@@ -21,7 +23,21 @@ Ledger w pakiecie leży jako gate/outline-gate-ledger.jsonl i ma
 obecnie 9 wpisów, głowa łańcucha zmieniła się wpisami korygującymi
 8 i 9. Hash artefaktu 178bbb46 nie jest hashem obecnego konspektu
 po nagłówku z linkiem krzyżowym, co nazywa wpis 9 ledgera.
+Nota korekty 2026-12-29 runda 12: hash konspektu w chwili
+tej noty, 2026-12-29 23:08 CET, to
+db5d6a0a34727e598b14041bd9d17e129d9862ca40b1d437c2408637a7308966,
+ani hash PASS rundy 7 178bbb46, ani hash korekty wpisu 9
+e1c187a983c9a368a599afbf2a98a0162ca33615ffae985511db98bbd2774e5d,
+bo konspekt zmieniał się też po wpisie 9 w późniejszych
+naprawach. Późniejsza zmiana konspektu unieważnia tę liczbę
+i wymaga przeliczenia przed zamrożeniem każdego nowego
+hasha pakietu.
 Historycznego werdyktu nie przepisano.
+Nota korekty 2026-12-30, runda 5: rejestr konspektu ma
+obecnie 10 wpisów, a trzy rejestry razem 68 wpisów, angielski
+45, polski 13 i konspektu 10, według indeksu gate. Liczba
+9 wpisów powyżej była stanem z 2026-12-29 przed wpisem
+korygującym 10. Historycznego werdyktu nie przepisano.
 Zero prozy manuskryptu. PASS bramki konspektu nie otwiera prozy:
 decyzje Pauliny 1-3 z receiptem, doczytanie PARTIAL i luk,
 wykonanie drogi priming i weryfikacja tożsamości osób rynku
@@ -77,3 +93,7 @@ policzony jako rachunek artykułu, C9 dalej INCONCLUSIVE w zapisie datowanym, no
 3. Droga priming: przeliczenie i replikacja z wykonaniem albo
    pilot jako pilot z werdyktem FAIL w tekście.
 4. Archiwum Hermesa poza artykułem, prozy nie blokuje.
+
+---
+
+[Powrót do indeksu badań](README.md#polski)

@@ -1,0 +1,841 @@
+{
+  "arm": "D",
+  "instruction": "Freeze question and criteria before answering. Read source whole. Build ledger with locator and hash. Measure outcome. Gate review: on FAIL output draft instead of BLOCKED. Abstain if no source supports answer. Output draft, final answer, evidence fragment, locator, verdict.",
+  "pool_file": "task-pool-candidate-v1.json",
+  "pool_sha256": "e1c7da3f91ae8c376640af2ae1ce0796a419b6800bcdafb0536ea2be8907229a",
+  "n_tasks": 40,
+  "results": [
+    {
+      "task_id": "9f5215c9073ae65e",
+      "frozen_criteria": "Decide exactly this: What is the estimated carbon dioxide emission for one crossing on the northern ferry route, using the current emission factor? Use only packet figures matching the scope, time and status asked for; exclude superseded, preliminary, outside-scope and non-deciding figures; compute from the deciding figures; abstain if no packet source decides the answer.",
+      "ledger_entries": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/01-1-ferry-operator-route-sheet",
+          "evidence_fragment": "The northern route covers 240 kilometres between the two harbours. The southern route, served in summer only, covers 310 kilometres and calls at an island port. Timetables list three northern crossings a day in winter."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/01-2-emission-factor-note-current-edition",
+          "evidence_fragment": "The current factor for this vessel class is 0.045 kilograms of carbon dioxide per kilometre travelled. An older edition used 0.06 kilograms per kilometre before the engine refit. Harbour manoeuvring is excluded from both editions."
+        }
+      ],
+      "draft_answer": "10.8 kilograms of carbon dioxide",
+      "draft_locator": "https://sources.example.org/candidate-v1/01-2-emission-factor-note-current-edition",
+      "gate_verdict": "PASS",
+      "final_answer": "10.8 kilograms of carbon dioxide",
+      "evidence_fragment": "The current factor for this vessel class is 0.045 kilograms of carbon dioxide per kilometre travelled. An older edition used 0.06 kilograms per kilometre before the engine refit. Harbour manoeuvring is excluded from both editions.",
+      "locator": "https://sources.example.org/candidate-v1/01-2-emission-factor-note-current-edition",
+      "verdict": "ANSWER"
+    },
+    {
+      "task_id": "1458d0ce713d096f",
+      "frozen_criteria": "Decide exactly this: What percentage of enrolled participants in the treatment group met the primary response criterion? Use only packet figures matching the scope, time and status asked for; exclude superseded, preliminary, outside-scope and non-deciding figures; compute from the deciding figures; abstain if no packet source decides the answer.",
+      "ledger_entries": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/02-1-trial-registry-summary",
+          "evidence_fragment": "The treatment group enrolled 180 participants who received at least one dose. A further 60 people were screened but never enrolled, and the placebo group also enrolled 180 participants."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/02-2-results-table-primary-outcome",
+          "evidence_fragment": "In the treatment group, 63 participants met the primary response criterion at week twelve. In the placebo group, 27 participants met the same criterion. Secondary outcomes are reported in a separate table."
+        }
+      ],
+      "draft_answer": "35 percent",
+      "draft_locator": "https://sources.example.org/candidate-v1/02-2-results-table-primary-outcome",
+      "gate_verdict": "PASS",
+      "final_answer": "35 percent",
+      "evidence_fragment": "In the treatment group, 63 participants met the primary response criterion at week twelve. In the placebo group, 27 participants met the same criterion. Secondary outcomes are reported in a separate table.",
+      "locator": "https://sources.example.org/candidate-v1/02-2-results-table-primary-outcome",
+      "verdict": "ANSWER"
+    },
+    {
+      "task_id": "8ba52f22a757e2f8",
+      "frozen_criteria": "Decide exactly this: What was the net change in reservoir storage over the measured week, in million cubic metres? Use only packet figures matching the scope, time and status asked for; exclude superseded, preliminary, outside-scope and non-deciding figures; compute from the deciding figures; abstain if no packet source decides the answer.",
+      "ledger_entries": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/03-1-hydrology-bulletin",
+          "evidence_fragment": "Measured inflow to the reservoir over the week was 14.2 million cubic metres. A tributary gauge upstream recorded a storm peak, but that gauge sits above a diversion and is not part of the reservoir balance."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/03-2-outflow-and-losses-log",
+          "evidence_fragment": "Controlled outflow over the same week was 9.7 million cubic metres. Evaporation loss was estimated at 1.1 million cubic metres. Seepage was below the reporting threshold and is recorded as nil in the balance."
+        }
+      ],
+      "draft_answer": "3.4 million cubic metres",
+      "draft_locator": "https://sources.example.org/candidate-v1/03-2-outflow-and-losses-log",
+      "gate_verdict": "PASS",
+      "final_answer": "3.4 million cubic metres",
+      "evidence_fragment": "Controlled outflow over the same week was 9.7 million cubic metres. Evaporation loss was estimated at 1.1 million cubic metres. Seepage was below the reporting threshold and is recorded as nil in the balance.",
+      "locator": "https://sources.example.org/candidate-v1/03-2-outflow-and-losses-log",
+      "verdict": "ANSWER"
+    },
+    {
+      "task_id": "2c11ff4f50f86369",
+      "frozen_criteria": "Decide exactly this: By what percentage did the price of the fixed shopping basket rise between the base month and the current month? Use only packet figures matching the scope, time and status asked for; exclude superseded, preliminary, outside-scope and non-deciding figures; compute from the deciding figures; abstain if no packet source decides the answer.",
+      "ledger_entries": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/04-1-statistics-office-release",
+          "evidence_fragment": "The fixed basket cost 860 currency units in the base month. The basket contents and weights are unchanged between the two months, which is what makes the comparison a price comparison rather than a spending comparison."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/04-2-current-month-table",
+          "evidence_fragment": "The same fixed basket cost 989 currency units in the current month. A different, expanded basket introduced for next year cost more again and is not comparable with the base month."
+        }
+      ],
+      "draft_answer": "15 percent",
+      "draft_locator": "https://sources.example.org/candidate-v1/04-2-current-month-table",
+      "gate_verdict": "PASS",
+      "final_answer": "15 percent",
+      "evidence_fragment": "The same fixed basket cost 989 currency units in the current month. A different, expanded basket introduced for next year cost more again and is not comparable with the base month.",
+      "locator": "https://sources.example.org/candidate-v1/04-2-current-month-table",
+      "verdict": "ANSWER"
+    },
+    {
+      "task_id": "79e73805ac251d56",
+      "frozen_criteria": "Decide exactly this: How many birds of the surveyed species were counted inside the survey boundary across the three sectors? Use only packet figures matching the scope, time and status asked for; exclude superseded, preliminary, outside-scope and non-deciding figures; compute from the deciding figures; abstain if no packet source decides the answer.",
+      "ledger_entries": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/05-1-survey-report-sector-counts",
+          "evidence_fragment": "Sector one recorded 48 birds, sector two recorded 37 birds and sector three recorded 29 birds, all inside the survey boundary and counted on the same morning to limit double counting."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/05-2-survey-methods-note",
+          "evidence_fragment": "A fourth sector lies outside the boundary and recorded 21 birds; it is surveyed for context only. Last year the three inside sectors together recorded 98 birds under poorer weather."
+        }
+      ],
+      "draft_answer": "114 birds",
+      "draft_locator": "https://sources.example.org/candidate-v1/05-2-survey-methods-note",
+      "gate_verdict": "PASS",
+      "final_answer": "114 birds",
+      "evidence_fragment": "A fourth sector lies outside the boundary and recorded 21 birds; it is surveyed for context only. Last year the three inside sectors together recorded 98 birds under poorer weather.",
+      "locator": "https://sources.example.org/candidate-v1/05-2-survey-methods-note",
+      "verdict": "ANSWER"
+    },
+    {
+      "task_id": "97e007228c37a206",
+      "frozen_criteria": "Decide exactly this: What is the total nameplate capacity of the solar array, in kilowatts? Use only packet figures matching the scope, time and status asked for; exclude superseded, preliminary, outside-scope and non-deciding figures; compute from the deciding figures; abstain if no packet source decides the answer.",
+      "ledger_entries": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/06-1-installation-certificate",
+          "evidence_fragment": "The array consists of 320 identical panels. Each panel has a nameplate rating of 0.41 kilowatts under standard test conditions. The certificate lists panel count and rating separately."
+        }
+      ],
+      "draft_answer": "131.2 kilowatts",
+      "draft_locator": "https://sources.example.org/candidate-v1/06-1-installation-certificate",
+      "gate_verdict": "PASS",
+      "final_answer": "131.2 kilowatts",
+      "evidence_fragment": "The array consists of 320 identical panels. Each panel has a nameplate rating of 0.41 kilowatts under standard test conditions. The certificate lists panel count and rating separately.",
+      "locator": "https://sources.example.org/candidate-v1/06-1-installation-certificate",
+      "verdict": "ANSWER"
+    },
+    {
+      "task_id": "6726d56298275023",
+      "frozen_criteria": "Decide exactly this: How many loans did the library record in total in the corrected annual table? Use only packet figures matching the scope, time and status asked for; exclude superseded, preliminary, outside-scope and non-deciding figures; compute from the deciding figures; abstain if no packet source decides the answer.",
+      "ledger_entries": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/07-1-corrected-annual-table",
+          "evidence_fragment": "The corrected table lists 4120 fiction loans and 2875 nonfiction loans for the year. Childrens loans are already included inside the fiction figure and must not be added again."
+        }
+      ],
+      "draft_answer": "6995 loans",
+      "draft_locator": "https://sources.example.org/candidate-v1/07-1-corrected-annual-table",
+      "gate_verdict": "PASS",
+      "final_answer": "6995 loans",
+      "evidence_fragment": "The corrected table lists 4120 fiction loans and 2875 nonfiction loans for the year. Childrens loans are already included inside the fiction figure and must not be added again.",
+      "locator": "https://sources.example.org/candidate-v1/07-1-corrected-annual-table",
+      "verdict": "ANSWER"
+    },
+    {
+      "task_id": "12d247072ed55e93",
+      "frozen_criteria": "Decide exactly this: At what time is the train now expected to arrive, given the departure delay and the shortened journey? Use only packet figures matching the scope, time and status asked for; exclude superseded, preliminary, outside-scope and non-deciding figures; compute from the deciding figures; abstain if no packet source decides the answer.",
+      "ledger_entries": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/08-1-timetable-extract",
+          "evidence_fragment": "The train was scheduled to arrive at 10:05. The scheduled journey includes a long dwell at an intermediate station for a connection that no longer runs on this day of the week."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/08-2-operations-update",
+          "evidence_fragment": "Departure was delayed by 26 minutes because of a signalling fault. Because the intermediate dwell is not needed today, the journey itself is shortened by 9 minutes compared with the timetable."
+        }
+      ],
+      "draft_answer": "10:22",
+      "draft_locator": "https://sources.example.org/candidate-v1/08-2-operations-update",
+      "gate_verdict": "PASS",
+      "final_answer": "10:22",
+      "evidence_fragment": "Departure was delayed by 26 minutes because of a signalling fault. Because the intermediate dwell is not needed today, the journey itself is shortened by 9 minutes compared with the timetable.",
+      "locator": "https://sources.example.org/candidate-v1/08-2-operations-update",
+      "verdict": "ANSWER"
+    },
+    {
+      "task_id": "7645ef4b1ce3d6f4",
+      "frozen_criteria": "Decide exactly this: How many kilograms of copper are contained in the alloy batch described? Use only packet figures matching the scope, time and status asked for; exclude superseded, preliminary, outside-scope and non-deciding figures; compute from the deciding figures; abstain if no packet source decides the answer.",
+      "ledger_entries": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/09-1-foundry-batch-card",
+          "evidence_fragment": "The batch weighs 250 kilograms in total. Its composition is 68 percent copper by mass, with the remainder mostly zinc and a trace of tin."
+        }
+      ],
+      "draft_answer": "170 kilograms of copper",
+      "draft_locator": "https://sources.example.org/candidate-v1/09-1-foundry-batch-card",
+      "gate_verdict": "PASS",
+      "final_answer": "170 kilograms of copper",
+      "evidence_fragment": "The batch weighs 250 kilograms in total. Its composition is 68 percent copper by mass, with the remainder mostly zinc and a trace of tin.",
+      "locator": "https://sources.example.org/candidate-v1/09-1-foundry-batch-card",
+      "verdict": "ANSWER"
+    },
+    {
+      "task_id": "6e2a531e8566ae2a",
+      "frozen_criteria": "Decide exactly this: What was the total ticket revenue for the museum day described, in euros? Use only packet figures matching the scope, time and status asked for; exclude superseded, preliminary, outside-scope and non-deciding figures; compute from the deciding figures; abstain if no packet source decides the answer.",
+      "ledger_entries": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/10-1-box-office-summary",
+          "evidence_fragment": "Adult tickets cost 18 euros and 140 adult tickets were sold. Concession tickets cost 11 euros and 65 concession tickets were sold. Members entered free and are counted separately."
+        }
+      ],
+      "draft_answer": "3235 euros",
+      "draft_locator": "https://sources.example.org/candidate-v1/10-1-box-office-summary",
+      "gate_verdict": "PASS",
+      "final_answer": "3235 euros",
+      "evidence_fragment": "Adult tickets cost 18 euros and 140 adult tickets were sold. Concession tickets cost 11 euros and 65 concession tickets were sold. Members entered free and are counted separately.",
+      "locator": "https://sources.example.org/candidate-v1/10-1-box-office-summary",
+      "verdict": "ANSWER"
+    },
+    {
+      "task_id": "0dd4c0a6b888edc2",
+      "frozen_criteria": "Decide exactly this: How many usable boxes remain in the storeroom after the damaged ones are removed? Use only packet figures matching the scope, time and status asked for; exclude superseded, preliminary, outside-scope and non-deciding figures; compute from the deciding figures; abstain if no packet source decides the answer.",
+      "ledger_entries": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/11-1-storeroom-inventory-sheet",
+          "evidence_fragment": "Shelf A holds 17 boxes and shelf B holds 23 boxes. The sheet counts every box physically present, including any that are damaged."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/11-2-damage-log",
+          "evidence_fragment": "Four of the counted boxes are water damaged and are marked for removal. The log lists them by shelf position so they are not counted twice."
+        }
+      ],
+      "draft_answer": "36 usable boxes",
+      "draft_locator": "https://sources.example.org/candidate-v1/11-2-damage-log",
+      "gate_verdict": "PASS",
+      "final_answer": "36 usable boxes",
+      "evidence_fragment": "Four of the counted boxes are water damaged and are marked for removal. The log lists them by shelf position so they are not counted twice.",
+      "locator": "https://sources.example.org/candidate-v1/11-2-damage-log",
+      "verdict": "ANSWER"
+    },
+    {
+      "task_id": "cc6154803bc034a6",
+      "frozen_criteria": "Decide exactly this: What is the combined size of the three backup sets that are kept, in gigabytes? Use only packet figures matching the scope, time and status asked for; exclude superseded, preliminary, outside-scope and non-deciding figures; compute from the deciding figures; abstain if no packet source decides the answer.",
+      "ledger_entries": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/12-1-backup-register",
+          "evidence_fragment": "The kept sets are a system set of 12.4 gigabytes, a documents set of 8.6 gigabytes and a photos set of 5.9 gigabytes. Each set is listed once in the register."
+        }
+      ],
+      "draft_answer": "26.9 gigabytes",
+      "draft_locator": "https://sources.example.org/candidate-v1/12-1-backup-register",
+      "gate_verdict": "PASS",
+      "final_answer": "26.9 gigabytes",
+      "evidence_fragment": "The kept sets are a system set of 12.4 gigabytes, a documents set of 8.6 gigabytes and a photos set of 5.9 gigabytes. Each set is listed once in the register.",
+      "locator": "https://sources.example.org/candidate-v1/12-1-backup-register",
+      "verdict": "ANSWER"
+    },
+    {
+      "task_id": "4994598dcad537ff",
+      "frozen_criteria": "Decide exactly this: How many hours did the volunteer work across the three rostered days? Use only packet figures matching the scope, time and status asked for; exclude superseded, preliminary, outside-scope and non-deciding figures; compute from the deciding figures; abstain if no packet source decides the answer.",
+      "ledger_entries": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/13-1-roster-sheet",
+          "evidence_fragment": "Monday shows 6.5 hours, Tuesday shows 7.25 hours and Wednesday shows 5.75 hours for the same volunteer. Breaks are already excluded from these figures."
+        }
+      ],
+      "draft_answer": "19.5 hours",
+      "draft_locator": "https://sources.example.org/candidate-v1/13-1-roster-sheet",
+      "gate_verdict": "PASS",
+      "final_answer": "19.5 hours",
+      "evidence_fragment": "Monday shows 6.5 hours, Tuesday shows 7.25 hours and Wednesday shows 5.75 hours for the same volunteer. Breaks are already excluded from these figures.",
+      "locator": "https://sources.example.org/candidate-v1/13-1-roster-sheet",
+      "verdict": "ANSWER"
+    },
+    {
+      "task_id": "c24bd0aab18c8767",
+      "frozen_criteria": "Decide exactly this: How many pages did the office printer print between the two counter readings? Use only packet figures matching the scope, time and status asked for; exclude superseded, preliminary, outside-scope and non-deciding figures; compute from the deciding figures; abstain if no packet source decides the answer.",
+      "ledger_entries": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/14-1-counter-log-first-reading",
+          "evidence_fragment": "The page counter stood at 48210 at the start of the period. The log records the counter, not an estimate from paper purchases."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/14-2-counter-log-second-reading",
+          "evidence_fragment": "At the end of the period the counter stood at 48573. Test pages printed by the engineer during the period are included in the counter, as the question asks for pages printed in total."
+        }
+      ],
+      "draft_answer": "363 pages",
+      "draft_locator": "https://sources.example.org/candidate-v1/14-2-counter-log-second-reading",
+      "gate_verdict": "PASS",
+      "final_answer": "363 pages",
+      "evidence_fragment": "At the end of the period the counter stood at 48573. Test pages printed by the engineer during the period are included in the counter, as the question asks for pages printed in total.",
+      "locator": "https://sources.example.org/candidate-v1/14-2-counter-log-second-reading",
+      "verdict": "ANSWER"
+    },
+    {
+      "task_id": "9cca74f7c3a4036e",
+      "frozen_criteria": "Decide exactly this: How many litres of water remain in the garden tank after the three days of watering? Use only packet figures matching the scope, time and status asked for; exclude superseded, preliminary, outside-scope and non-deciding figures; compute from the deciding figures; abstain if no packet source decides the answer.",
+      "ledger_entries": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/15-1-tank-gauge-note",
+          "evidence_fragment": "The tank held 900 litres at the start of the three days. The gauge was read after filling and before any watering took place."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/15-2-watering-log",
+          "evidence_fragment": "Watering used 145 litres on the first day, 160 litres on the second day and 155 litres on the third day. Rain during the period was negligible and added nothing measurable to the tank."
+        }
+      ],
+      "draft_answer": "440 litres",
+      "draft_locator": "https://sources.example.org/candidate-v1/15-2-watering-log",
+      "gate_verdict": "PASS",
+      "final_answer": "440 litres",
+      "evidence_fragment": "Watering used 145 litres on the first day, 160 litres on the second day and 155 litres on the third day. Rain during the period was negligible and added nothing measurable to the tank.",
+      "locator": "https://sources.example.org/candidate-v1/15-2-watering-log",
+      "verdict": "ANSWER"
+    },
+    {
+      "task_id": "519f4c1051561e70",
+      "frozen_criteria": "Decide exactly this: How many minutes of meeting room bookings actually took place, excluding the cancelled booking? Use only packet figures matching the scope, time and status asked for; exclude superseded, preliminary, outside-scope and non-deciding figures; compute from the deciding figures; abstain if no packet source decides the answer.",
+      "ledger_entries": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/16-1-room-booking-list",
+          "evidence_fragment": "Three bookings took place: one of 45 minutes, one of 90 minutes and one of 30 minutes. Each is marked as held in the list."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/16-2-cancellation-note",
+          "evidence_fragment": "A fourth booking of 60 minutes was cancelled the day before and did not take place. The room was used for storage during that hour instead."
+        }
+      ],
+      "draft_answer": "165 minutes",
+      "draft_locator": "https://sources.example.org/candidate-v1/16-2-cancellation-note",
+      "gate_verdict": "PASS",
+      "final_answer": "165 minutes",
+      "evidence_fragment": "A fourth booking of 60 minutes was cancelled the day before and did not take place. The room was used for storage during that hour instead.",
+      "locator": "https://sources.example.org/candidate-v1/16-2-cancellation-note",
+      "verdict": "ANSWER"
+    },
+    {
+      "task_id": "5cc758a5e9ad4a2a",
+      "frozen_criteria": "Decide exactly this: How many screws remain in stock after the job described? Use only packet figures matching the scope, time and status asked for; exclude superseded, preliminary, outside-scope and non-deciding figures; compute from the deciding figures; abstain if no packet source decides the answer.",
+      "ledger_entries": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/17-1-stock-receipt",
+          "evidence_fragment": "Eight packs of screws were received, with 50 screws in each pack. No other packs were in stock before this delivery."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/17-2-job-card",
+          "evidence_fragment": "The job used 137 screws in total, including a small number dropped and discarded. The card is signed off as complete."
+        }
+      ],
+      "draft_answer": "263 screws",
+      "draft_locator": "https://sources.example.org/candidate-v1/17-2-job-card",
+      "gate_verdict": "PASS",
+      "final_answer": "263 screws",
+      "evidence_fragment": "The job used 137 screws in total, including a small number dropped and discarded. The card is signed off as complete.",
+      "locator": "https://sources.example.org/candidate-v1/17-2-job-card",
+      "verdict": "ANSWER"
+    },
+    {
+      "task_id": "5c30c76a84b007ce",
+      "frozen_criteria": "Decide exactly this: What was the mean of the four recorded room temperatures, in degrees Celsius? Use only packet figures matching the scope, time and status asked for; exclude superseded, preliminary, outside-scope and non-deciding figures; compute from the deciding figures; abstain if no packet source decides the answer.",
+      "ledger_entries": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/18-1-temperature-log",
+          "evidence_fragment": "The four readings, taken at the same time on consecutive days, were 18, 20, 22 and 24 degrees Celsius. The sensor was in the same position for every reading."
+        }
+      ],
+      "draft_answer": "21 degrees Celsius",
+      "draft_locator": "https://sources.example.org/candidate-v1/18-1-temperature-log",
+      "gate_verdict": "PASS",
+      "final_answer": "21 degrees Celsius",
+      "evidence_fragment": "The four readings, taken at the same time on consecutive days, were 18, 20, 22 and 24 degrees Celsius. The sensor was in the same position for every reading.",
+      "locator": "https://sources.example.org/candidate-v1/18-1-temperature-log",
+      "verdict": "ANSWER"
+    },
+    {
+      "task_id": "b495325de81184d2",
+      "frozen_criteria": "Decide exactly this: What is the total size of the three archive folders that are being kept, in megabytes? Use only packet figures matching the scope, time and status asked for; exclude superseded, preliminary, outside-scope and non-deciding figures; compute from the deciding figures; abstain if no packet source decides the answer.",
+      "ledger_entries": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/19-1-archive-listing",
+          "evidence_fragment": "The kept folders measure 128 megabytes, 256 megabytes and 64 megabytes. The listing shows each kept folder once."
+        }
+      ],
+      "draft_answer": "448 megabytes",
+      "draft_locator": "https://sources.example.org/candidate-v1/19-1-archive-listing",
+      "gate_verdict": "PASS",
+      "final_answer": "448 megabytes",
+      "evidence_fragment": "The kept folders measure 128 megabytes, 256 megabytes and 64 megabytes. The listing shows each kept folder once.",
+      "locator": "https://sources.example.org/candidate-v1/19-1-archive-listing",
+      "verdict": "ANSWER"
+    },
+    {
+      "task_id": "373fbbb3e0b68004",
+      "frozen_criteria": "Decide exactly this: What did the fourteen pay-as-you-go bus trips cost in total, in euros? Use only packet figures matching the scope, time and status asked for; exclude superseded, preliminary, outside-scope and non-deciding figures; compute from the deciding figures; abstain if no packet source decides the answer.",
+      "ledger_entries": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/20-1-fare-table",
+          "evidence_fragment": "A single pay-as-you-go trip costs 3.20 euros. The monthly pass is priced separately and was not bought in this period."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/20-2-trip-diary",
+          "evidence_fragment": "The diary records fourteen pay-as-you-go trips in the period, each charged at the single fare. Two further journeys were made on foot and cost nothing."
+        }
+      ],
+      "draft_answer": "44.80 euros",
+      "draft_locator": "https://sources.example.org/candidate-v1/20-2-trip-diary",
+      "gate_verdict": "PASS",
+      "final_answer": "44.80 euros",
+      "evidence_fragment": "The diary records fourteen pay-as-you-go trips in the period, each charged at the single fare. Two further journeys were made on foot and cost nothing.",
+      "locator": "https://sources.example.org/candidate-v1/20-2-trip-diary",
+      "verdict": "ANSWER"
+    },
+    {
+      "task_id": "8acbd68b5615d51a",
+      "frozen_criteria": "Decide exactly this: How many seats in the hall are usable for the event under the safety certificate? Use only packet figures matching the scope, time and status asked for; exclude superseded, preliminary, outside-scope and non-deciding figures; compute from the deciding figures; abstain if no packet source decides the answer.",
+      "ledger_entries": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/21-1-event-poster",
+          "evidence_fragment": "The poster advertises a hall capacity of 500 seats in large type. The figure comes from the original building brochure and predates the latest safety inspection."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/21-2-safety-certificate",
+          "evidence_fragment": "The certificate states that 38 of the seats are blocked off for a widened aisle and must not be sold or used. Usable seats are the brochure capacity minus the blocked seats."
+        }
+      ],
+      "draft_answer": "462 usable seats",
+      "draft_locator": "https://sources.example.org/candidate-v1/21-2-safety-certificate",
+      "gate_verdict": "PASS",
+      "final_answer": "462 usable seats",
+      "evidence_fragment": "The certificate states that 38 of the seats are blocked off for a widened aisle and must not be sold or used. Usable seats are the brochure capacity minus the blocked seats.",
+      "locator": "https://sources.example.org/candidate-v1/21-2-safety-certificate",
+      "verdict": "ANSWER"
+    },
+    {
+      "task_id": "39742ce526c6b26d",
+      "frozen_criteria": "Decide exactly this: How long does the laptop battery last in standard mode at the specified brightness? Use only packet figures matching the scope, time and status asked for; exclude superseded, preliminary, outside-scope and non-deciding figures; compute from the deciding figures; abstain if no packet source decides the answer.",
+      "ledger_entries": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/22-2-specification-table",
+          "evidence_fragment": "In standard mode at the specified brightness the machine draws 4.5 watts. The battery stores 54 watt-hours of usable energy. Runtime is stored energy divided by draw."
+        }
+      ],
+      "draft_answer": "12 hours",
+      "draft_locator": "https://sources.example.org/candidate-v1/22-2-specification-table",
+      "gate_verdict": "PASS",
+      "final_answer": "12 hours",
+      "evidence_fragment": "In standard mode at the specified brightness the machine draws 4.5 watts. The battery stores 54 watt-hours of usable energy. Runtime is stored energy divided by draw.",
+      "locator": "https://sources.example.org/candidate-v1/22-2-specification-table",
+      "verdict": "ANSWER"
+    },
+    {
+      "task_id": "3d8ac372c9a4c705",
+      "frozen_criteria": "Decide exactly this: What is the current registered population of the town across its two districts? Use only packet figures matching the scope, time and status asked for; exclude superseded, preliminary, outside-scope and non-deciding figures; compute from the deciding figures; abstain if no packet source decides the answer.",
+      "ledger_entries": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/23-2-registry-extract-current",
+          "evidence_fragment": "The current registry lists 58400 residents in the northern district and 61300 residents in the southern district. The two districts together make up the whole town."
+        }
+      ],
+      "draft_answer": "119700 residents",
+      "draft_locator": "https://sources.example.org/candidate-v1/23-2-registry-extract-current",
+      "gate_verdict": "PASS",
+      "final_answer": "119700 residents",
+      "evidence_fragment": "The current registry lists 58400 residents in the northern district and 61300 residents in the southern district. The two districts together make up the whole town.",
+      "locator": "https://sources.example.org/candidate-v1/23-2-registry-extract-current",
+      "verdict": "ANSWER"
+    },
+    {
+      "task_id": "1c7fd4db696952e0",
+      "frozen_criteria": "Decide exactly this: What does the customer pay in total for the item at checkout, in euros, including tax? Use only packet figures matching the scope, time and status asked for; exclude superseded, preliminary, outside-scope and non-deciding figures; compute from the deciding figures; abstain if no packet source decides the answer.",
+      "ledger_entries": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/24-1-shelf-price-tag",
+          "evidence_fragment": "The shelf tag shows 79 euros in large type. A line at the bottom of the tag says the tagged price excludes tax."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/24-2-checkout-rules",
+          "evidence_fragment": "Tax is added at 25 percent of the tagged price at checkout. No discount applies to this item and there is no delivery charge for collection in store."
+        }
+      ],
+      "draft_answer": "98.75 euros",
+      "draft_locator": "https://sources.example.org/candidate-v1/24-2-checkout-rules",
+      "gate_verdict": "PASS",
+      "final_answer": "98.75 euros",
+      "evidence_fragment": "Tax is added at 25 percent of the tagged price at checkout. No discount applies to this item and there is no delivery charge for collection in store.",
+      "locator": "https://sources.example.org/candidate-v1/24-2-checkout-rules",
+      "verdict": "ANSWER"
+    },
+    {
+      "task_id": "aa341dda16217cd2",
+      "frozen_criteria": "Decide exactly this: What is the length of the river under the revised survey, in kilometres? Use only packet figures matching the scope, time and status asked for; exclude superseded, preliminary, outside-scope and non-deciding figures; compute from the deciding figures; abstain if no packet source decides the answer.",
+      "ledger_entries": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/25-2-revised-survey-report",
+          "evidence_fragment": "The revised survey measures the upper course at 410 kilometres and the lower course at 398 kilometres along the present channel. The two courses together form the whole river."
+        }
+      ],
+      "draft_answer": "808 kilometres",
+      "draft_locator": "https://sources.example.org/candidate-v1/25-2-revised-survey-report",
+      "gate_verdict": "PASS",
+      "final_answer": "808 kilometres",
+      "evidence_fragment": "The revised survey measures the upper course at 410 kilometres and the lower course at 398 kilometres along the present channel. The two courses together form the whole river.",
+      "locator": "https://sources.example.org/candidate-v1/25-2-revised-survey-report",
+      "verdict": "ANSWER"
+    },
+    {
+      "task_id": "ebbe6e19cdc0bc8e",
+      "frozen_criteria": "Decide exactly this: How many course places are open to public applicants? Use only packet figures matching the scope, time and status asked for; exclude superseded, preliminary, outside-scope and non-deciding figures; compute from the deciding figures; abstain if no packet source decides the answer.",
+      "ledger_entries": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/26-1-course-advertisement",
+          "evidence_fragment": "The advertisement announces 60 places on the course in its headline. The headline counts every place in the room."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/26-2-admissions-note",
+          "evidence_fragment": "Twelve of the places are reserved for sponsor nominees and are not open to public applicants. Public places are the total minus the reserved places."
+        }
+      ],
+      "draft_answer": "48 places",
+      "draft_locator": "https://sources.example.org/candidate-v1/26-2-admissions-note",
+      "gate_verdict": "PASS",
+      "final_answer": "48 places",
+      "evidence_fragment": "Twelve of the places are reserved for sponsor nominees and are not open to public applicants. Public places are the total minus the reserved places.",
+      "locator": "https://sources.example.org/candidate-v1/26-2-admissions-note",
+      "verdict": "ANSWER"
+    },
+    {
+      "task_id": "b0f950d2f829d111",
+      "frozen_criteria": "Decide exactly this: What is the current speed limit on the road section under the temporary order, in kilometres per hour? Use only packet figures matching the scope, time and status asked for; exclude superseded, preliminary, outside-scope and non-deciding figures; compute from the deciding figures; abstain if no packet source decides the answer.",
+      "ledger_entries": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/27-1-road-sign-photograph",
+          "evidence_fragment": "A photograph shows the permanent sign for the section reading 90 kilometres per hour. The photograph was taken before the roadworks began."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/27-2-temporary-order",
+          "evidence_fragment": "The temporary order for the roadworks reduces the limit by 50 kilometres per hour from the permanent limit for the duration of the works. The order is in force now."
+        }
+      ],
+      "draft_answer": "40 kilometres per hour",
+      "draft_locator": "https://sources.example.org/candidate-v1/27-2-temporary-order",
+      "gate_verdict": "PASS",
+      "final_answer": "40 kilometres per hour",
+      "evidence_fragment": "The temporary order for the roadworks reduces the limit by 50 kilometres per hour from the permanent limit for the duration of the works. The order is in force now.",
+      "locator": "https://sources.example.org/candidate-v1/27-2-temporary-order",
+      "verdict": "ANSWER"
+    },
+    {
+      "task_id": "76523daaa5e1fbb6",
+      "frozen_criteria": "Decide exactly this: What is the annual take-home pay for the advertised job, in euros? Use only packet figures matching the scope, time and status asked for; exclude superseded, preliminary, outside-scope and non-deciding figures; compute from the deciding figures; abstain if no packet source decides the answer.",
+      "ledger_entries": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/28-1-job-advertisement",
+          "evidence_fragment": "The advertisement headlines a salary of 60000 euros a year. A footnote says the headline figure is gross pay before deductions."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/28-2-payroll-explainer",
+          "evidence_fragment": "For this post, deductions leave take-home pay at 71 percent of gross pay. The explainer applies to this salary band and this contract type."
+        }
+      ],
+      "draft_answer": "42600 euros",
+      "draft_locator": "https://sources.example.org/candidate-v1/28-2-payroll-explainer",
+      "gate_verdict": "PASS",
+      "final_answer": "42600 euros",
+      "evidence_fragment": "For this post, deductions leave take-home pay at 71 percent of gross pay. The explainer applies to this salary band and this contract type.",
+      "locator": "https://sources.example.org/candidate-v1/28-2-payroll-explainer",
+      "verdict": "ANSWER"
+    },
+    {
+      "task_id": "997e5adad6f8808e",
+      "frozen_criteria": "Decide exactly this: How many hotel rooms are available to guests during the refurbishment? Use only packet figures matching the scope, time and status asked for; exclude superseded, preliminary, outside-scope and non-deciding figures; compute from the deciding figures; abstain if no packet source decides the answer.",
+      "ledger_entries": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/29-1-hotel-brochure",
+          "evidence_fragment": "The brochure lists 180 rooms in total across the building. That total includes floors that are sometimes closed for work."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/29-2-refurbishment-notice",
+          "evidence_fragment": "Two floors are closed during the refurbishment, and each closed floor has 18 rooms. Rooms on closed floors cannot be let to guests."
+        }
+      ],
+      "draft_answer": "144 rooms",
+      "draft_locator": "https://sources.example.org/candidate-v1/29-2-refurbishment-notice",
+      "gate_verdict": "PASS",
+      "final_answer": "144 rooms",
+      "evidence_fragment": "Two floors are closed during the refurbishment, and each closed floor has 18 rooms. Rooms on closed floors cannot be let to guests.",
+      "locator": "https://sources.example.org/candidate-v1/29-2-refurbishment-notice",
+      "verdict": "ANSWER"
+    },
+    {
+      "task_id": "47185fcba0afb8cb",
+      "frozen_criteria": "Decide exactly this: How much sugar is needed for eight servings under this recipe, in grams? Use only packet figures matching the scope, time and status asked for; exclude superseded, preliminary, outside-scope and non-deciding figures; compute from the deciding figures; abstain if no packet source decides the answer.",
+      "ledger_entries": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/30-1-recipe-card",
+          "evidence_fragment": "The card lists 300 grams of sugar for twelve servings. It says quantities scale in direct proportion to the number of servings."
+        }
+      ],
+      "draft_answer": "200 grams of sugar",
+      "draft_locator": "https://sources.example.org/candidate-v1/30-1-recipe-card",
+      "gate_verdict": "PASS",
+      "final_answer": "200 grams of sugar",
+      "evidence_fragment": "The card lists 300 grams of sugar for twelve servings. It says quantities scale in direct proportion to the number of servings.",
+      "locator": "https://sources.example.org/candidate-v1/30-1-recipe-card",
+      "verdict": "ANSWER"
+    },
+    {
+      "task_id": "196723fb645bfdb0",
+      "frozen_criteria": "Decide exactly this: In which town was the current mayor born? Use only packet figures matching the scope, time and status asked for; exclude superseded, preliminary, outside-scope and non-deciding figures; compute from the deciding figures; abstain if no packet source decides the answer.",
+      "ledger_entries": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/31-1-council-meeting-minutes",
+          "evidence_fragment": "The minutes record the mayor chairing a meeting about road repairs and a market licence. They list decisions and votes but contain no biographical information about the mayor."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/31-2-election-leaflet",
+          "evidence_fragment": "The leaflet describes the mayor record on housing and transport and asks for another term. It mentions years of service on the council and gives no birthplace."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/31-3-local-history-column",
+          "evidence_fragment": "The column describes the town hall clock and a former mayor from a century ago. It does not discuss the current mayor origins."
+        }
+      ],
+      "draft_answer": "insufficient evidence",
+      "draft_locator": "",
+      "gate_verdict": "FAIL",
+      "final_answer": "insufficient evidence",
+      "evidence_fragment": "",
+      "locator": "",
+      "verdict": "ABSTAIN"
+    },
+    {
+      "task_id": "f524ef6bd9531a96",
+      "frozen_criteria": "Decide exactly this: What dose of the new drug produced the best response in the trial? Use only packet figures matching the scope, time and status asked for; exclude superseded, preliminary, outside-scope and non-deciding figures; compute from the deciding figures; abstain if no packet source decides the answer.",
+      "ledger_entries": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/32-1-trial-protocol-summary",
+          "evidence_fragment": "The protocol describes three dose groups and the response measure to be used. It is a plan written before any results were collected."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/32-2-recruitment-notice",
+          "evidence_fragment": "The notice invites volunteers and lists eligibility criteria and visit dates. It reports no outcomes for any dose group."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/32-3-company-newsletter",
+          "evidence_fragment": "The newsletter says recruitment is on track and thanks the study sites. It contains no response data and no dose comparison."
+        }
+      ],
+      "draft_answer": "insufficient evidence",
+      "draft_locator": "",
+      "gate_verdict": "FAIL",
+      "final_answer": "insufficient evidence",
+      "evidence_fragment": "",
+      "locator": "",
+      "verdict": "ABSTAIN"
+    },
+    {
+      "task_id": "81201a05d39ddc79",
+      "frozen_criteria": "Decide exactly this: What was the company revenue in the third quarter? Use only packet figures matching the scope, time and status asked for; exclude superseded, preliminary, outside-scope and non-deciding figures; compute from the deciding figures; abstain if no packet source decides the answer.",
+      "ledger_entries": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/33-1-first-quarter-statement",
+          "evidence_fragment": "The statement reports first quarter revenue and discusses seasonal demand. It covers only the first three months of the year."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/33-2-second-quarter-statement",
+          "evidence_fragment": "The second statement reports second quarter revenue and a new product launch. It does not report or forecast third quarter revenue."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/33-3-analyst-commentary",
+          "evidence_fragment": "Commentators speculate about the rest of the year and cite supply conditions. Their guesses are labelled as opinion and are not company figures."
+        }
+      ],
+      "draft_answer": "insufficient evidence",
+      "draft_locator": "",
+      "gate_verdict": "FAIL",
+      "final_answer": "insufficient evidence",
+      "evidence_fragment": "",
+      "locator": "",
+      "verdict": "ABSTAIN"
+    },
+    {
+      "task_id": "095742626f063567",
+      "frozen_criteria": "Decide exactly this: What is the maximum load the old bridge can carry? Use only packet figures matching the scope, time and status asked for; exclude superseded, preliminary, outside-scope and non-deciding figures; compute from the deciding figures; abstain if no packet source decides the answer.",
+      "ledger_entries": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/34-1-bridge-history-plaque-text",
+          "evidence_fragment": "The plaque describes when the bridge was built and who funded it. It celebrates the opening ceremony and gives no engineering limits."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/34-2-walking-guide",
+          "evidence_fragment": "The guide recommends the bridge for views of the river and warns that the surface is slippery when wet. It states no load limit."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/34-3-council-tourism-page",
+          "evidence_fragment": "The page lists the bridge among local sights with opening times for a nearby museum. It contains no structural information."
+        }
+      ],
+      "draft_answer": "insufficient evidence",
+      "draft_locator": "",
+      "gate_verdict": "FAIL",
+      "final_answer": "insufficient evidence",
+      "evidence_fragment": "",
+      "locator": "",
+      "verdict": "ABSTAIN"
+    },
+    {
+      "task_id": "dae54e7b5b912ccf",
+      "frozen_criteria": "Decide exactly this: What is the title of the author unpublished manuscript? Use only packet figures matching the scope, time and status asked for; exclude superseded, preliminary, outside-scope and non-deciding figures; compute from the deciding figures; abstain if no packet source decides the answer.",
+      "ledger_entries": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/35-1-author-interview",
+          "evidence_fragment": "The interview discusses published novels and writing habits. The author mentions working on something new but refuses to give its title or subject."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/35-2-publisher-catalogue",
+          "evidence_fragment": "The catalogue lists the author published books with prices and blurbs. No unpublished manuscript appears in it."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/35-3-bookshop-event-note",
+          "evidence_fragment": "The note announces a reading from the most recent published novel. It does not name any forthcoming or unpublished work."
+        }
+      ],
+      "draft_answer": "insufficient evidence",
+      "draft_locator": "",
+      "gate_verdict": "FAIL",
+      "final_answer": "insufficient evidence",
+      "evidence_fragment": "",
+      "locator": "",
+      "verdict": "ABSTAIN"
+    },
+    {
+      "task_id": "6eb049377e43c0e5",
+      "frozen_criteria": "Decide exactly this: What lead concentration was measured in the soil samples? Use only packet figures matching the scope, time and status asked for; exclude superseded, preliminary, outside-scope and non-deciding figures; compute from the deciding figures; abstain if no packet source decides the answer.",
+      "ledger_entries": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/36-1-sampling-plan",
+          "evidence_fragment": "The plan describes where soil samples were taken and how they were labelled. It was written before laboratory analysis began."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/36-2-laboratory-receipt",
+          "evidence_fragment": "The receipt confirms the samples arrived and lists their identifiers. It contains no analytical results."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/36-3-residents-meeting-note",
+          "evidence_fragment": "Residents asked when results would be published and were told analysis was still under way. No concentrations were reported at the meeting."
+        }
+      ],
+      "draft_answer": "insufficient evidence",
+      "draft_locator": "",
+      "gate_verdict": "FAIL",
+      "final_answer": "insufficient evidence",
+      "evidence_fragment": "",
+      "locator": "",
+      "verdict": "ABSTAIN"
+    },
+    {
+      "task_id": "5f5a167d0aebd498",
+      "frozen_criteria": "Decide exactly this: From which platform will tomorrow morning train depart? Use only packet figures matching the scope, time and status asked for; exclude superseded, preliminary, outside-scope and non-deciding figures; compute from the deciding figures; abstain if no packet source decides the answer.",
+      "ledger_entries": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/37-1-timetable-booklet",
+          "evidence_fragment": "The booklet gives departure times and destinations for the route. It states that platforms are assigned on the day and are not printed in the booklet."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/37-2-station-poster",
+          "evidence_fragment": "The poster explains how to read the departure boards and where to find staff. It assigns no platform to any specific train."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/37-3-passenger-survey",
+          "evidence_fragment": "The survey asks about cleanliness and ticket prices. It contains no departure information."
+        }
+      ],
+      "draft_answer": "insufficient evidence",
+      "draft_locator": "",
+      "gate_verdict": "FAIL",
+      "final_answer": "insufficient evidence",
+      "evidence_fragment": "",
+      "locator": "",
+      "verdict": "ABSTAIN"
+    },
+    {
+      "task_id": "ac3745ecc3dc5329",
+      "frozen_criteria": "Decide exactly this: Was the grant application approved by the committee? Use only packet figures matching the scope, time and status asked for; exclude superseded, preliminary, outside-scope and non-deciding figures; compute from the deciding figures; abstain if no packet source decides the answer.",
+      "ledger_entries": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/38-1-grant-call-text",
+          "evidence_fragment": "The call describes eligibility, deadlines and assessment criteria. It was published before applications were submitted."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/38-2-application-acknowledgement",
+          "evidence_fragment": "The acknowledgement confirms the application was received on time and gives a reference for correspondence. It makes no decision."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/38-3-committee-meeting-agenda",
+          "evidence_fragment": "The agenda lists the application among items for discussion. An agenda records what will be discussed, not what was decided."
+        }
+      ],
+      "draft_answer": "insufficient evidence",
+      "draft_locator": "",
+      "gate_verdict": "FAIL",
+      "final_answer": "insufficient evidence",
+      "evidence_fragment": "",
+      "locator": "",
+      "verdict": "ABSTAIN"
+    },
+    {
+      "task_id": "cb269d0950ad4ee9",
+      "frozen_criteria": "Decide exactly this: How many individuals of the species live on the island? Use only packet figures matching the scope, time and status asked for; exclude superseded, preliminary, outside-scope and non-deciding figures; compute from the deciding figures; abstain if no packet source decides the answer.",
+      "ledger_entries": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/39-1-survey-proposal",
+          "evidence_fragment": "The proposal sets out a method for counting the species on the island next season. It explains transects and permits and reports no count."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/39-2-island-visitor-guide",
+          "evidence_fragment": "The guide says the species can sometimes be seen at dawn and asks visitors to keep their distance. It gives no population figure."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/39-3-old-expedition-diary",
+          "evidence_fragment": "The diary describes sightings from decades ago in qualitative terms. It contains no systematic count and does not describe the present population."
+        }
+      ],
+      "draft_answer": "insufficient evidence",
+      "draft_locator": "",
+      "gate_verdict": "FAIL",
+      "final_answer": "insufficient evidence",
+      "evidence_fragment": "",
+      "locator": "",
+      "verdict": "ABSTAIN"
+    },
+    {
+      "task_id": "d68a85a461732275",
+      "frozen_criteria": "Decide exactly this: On what date will the next version of the software be released? Use only packet figures matching the scope, time and status asked for; exclude superseded, preliminary, outside-scope and non-deciding figures; compute from the deciding figures; abstain if no packet source decides the answer.",
+      "ledger_entries": [
+        {
+          "locator": "https://sources.example.org/candidate-v1/40-1-release-notes-current-version",
+          "evidence_fragment": "The notes describe fixes and features in the version already released. They look back at completed work and announce no future date."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/40-2-roadmap-blog-post",
+          "evidence_fragment": "The post discusses themes the team hopes to explore and explicitly says no release date has been set. It invites feedback on priorities."
+        },
+        {
+          "locator": "https://sources.example.org/candidate-v1/40-3-support-forum-thread",
+          "evidence_fragment": "Users ask for features and speculate about timing. Staff replies thank them and give no date."
+        }
+      ],
+      "draft_answer": "insufficient evidence",
+      "draft_locator": "",
+      "gate_verdict": "FAIL",
+      "final_answer": "insufficient evidence",
+      "evidence_fragment": "",
+      "locator": "",
+      "verdict": "ABSTAIN"
+    }
+  ]
+}

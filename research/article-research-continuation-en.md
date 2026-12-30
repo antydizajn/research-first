@@ -1,3 +1,5 @@
+> Deposit overlay, 2026-12-30: this file is a dated historical working record, and its claims and statuses are superseded by the [manuscript claim ledger in section 8](../paper/manuscript.md#8-limitations-claim-ledger-and-open-decisions). Read it as evidence of how the work ran, not as a claim of the article.
+
 > English translation. Polish original: [article-research-continuation.md](article-research-continuation.md). The Polish original is the source; in case of any discrepancy, the Polish version prevails.
 
 # Article research continuation
@@ -30,7 +32,7 @@ with provenance, not as consent or an order:
 1. Separation of persona axes. Hermes: a role name does not supply
    facts, but narrows the token distribution, register and structure.
    Persona wins on stylistic tasks, loses on
-   factual ones, correction note 2026-12-29: this is the slogan and a working hypothesis untested as a whole, with no direct test of the slogan and no task scope as a result. In the cited objective studies, changes are usually positive or non-significant. Research-first does not abolish persona, it separates form from content as a hypothesis. This narrows C2 to the strong form rejected:
+   factual ones, correction note 2026-12-29: this is the slogan and a working hypothesis untested as a whole, with no direct test of the slogan and no task scope as a result. In the cited objective studies, the direction of change is at times positive or non-significant, with no denominator for the frequency of direction cited in this package, so no frequency of direction is claimed, correction note 2026-12-29. Research-first does not abolish persona, it separates form from content as a hypothesis. This narrows C2 to the strong form retired as a claim we make, not rejected or disproved by direction, correction note 2026-12-29:
    theatre is a portrayal of an imagined role, sometimes useful
    as a heuristic of form and search, not as competence.
    Consistent with PersonaTeaming and the direction from the title and abstract of PRISM, with no condition labels in the package record and no PRISM number, correction note 2026-12-29.
@@ -49,8 +51,7 @@ with provenance, not as consent or an order:
 5. A register before, not a review after. The denominator of opportunities to
    fail after the fact does not exist, because a gate that
    worked is invisible. Honest is a register before
-   the event. This changes the C5 measurement plan and the Q3 weakening
-   condition.
+   the event. This changes the C5 measurement plan and the Q3 question, correction note 2026-12-29: no complete falsifier with thresholds exists for it in this package, and the research plan holds three dated falsifier sentences about 3 of Q0 to Q6, 0 decision rules among the three, none there for Q0, Q5 or Q6.
 6. Invocation. The HSDB case: a comment in code instead of
    documentation, a fictitious number, 1 attempt and 1 error, the cause
    non-use of research-first, not lack of a source. A gate without
@@ -77,12 +78,10 @@ with provenance, not as consent or an order:
     Paulina's decision on the cron scope against deposit, the article
     reports the tension, does not settle it silently.
 
-Hermes model: the runtime was a free model while the config
-named a different model, the divergence reported in every
-substantive reply. Provider and model names are removed from
-this package surface. The contribution is therefore a
-contribution of a session on the free runtime model, not of
-the configured model, and is to be cited that way.
+Hermes model: runtime deepseek-v4.1-flash:free, config
+nvidia/nemotron-3-ultra-550b-a55b, the divergence reported in every
+substantive reply. The contribution is therefore a contribution of a session on
+a free model, not of nemotron, and is to be cited that way.
 
 ## arXiv reading: denominator 30, status per item
 
@@ -140,9 +139,16 @@ Most important new findings from reading the remaining 24:
   search, harms knowledge and justifications within the task
   scopes of the cited studies, correction note 2026-12-29. PRISM, Principled
   Personas, PersonaTeaming, Chen survey. PersonaTeaming is a tool
-  persona, not an empty expert label, and stands outside the
-  empty-label claim scope. The strong form of C2 falls, the
-  conditional form stands as a hypothesis untested as a whole.
+  persona, correction note 2026-12-29: no prompt class is
+  excluded from the empty-label scope by the intention
+  behind it, a tool persona is not outside that scope by
+  intention, and prompt text and task define the scope if
+  such prompts are tested. Safety, alignment and search
+  outcomes count as content when measured against a task
+  criterion, with domain margins unstated. The strong form
+  of C2 is retired as a claim we make, not rejected or
+  disproved, and the conditional form stands as a
+  hypothesis untested as a whole.
 - Grounding in literature beats evolution in the alpha ablation,
   2612.25399, cost 9.18 against 77.28 dollars, but an LLM debate
   before evidence worsened the result. An analogy, not a persona test.
@@ -161,9 +167,9 @@ Most important new findings from reading the remaining 24:
 | ID | Status after the phase | Change and basis |
 |----|-----------------|-------------------|
 | C1 | ASSUMED | No change, definition. Hermes and reading narrow the scope |
-| C2 | mixed, non-comparative conditional form, correction note 2026-12-29, former PARTIAL status in the dated record | Strong form rejected. Working hypothesis untested as a whole: persona gives form, research gives content. A heuristic without competence is a mechanism hypothesis. Hermes, PRISM, PersonaTeaming as a tool persona outside the empty-label scope, survey, correction note 2026-12-29 |
+| C2 | mixed, non-comparative conditional form, correction note 2026-12-29, former PARTIAL status in the dated record | Strong form retired as a claim we make, not rejected or disproved, no measured counterexample claimed, correction note 2026-12-29. Working hypothesis untested as a whole: persona gives form, research gives content. A heuristic without competence is a mechanism hypothesis. Hermes, PRISM and PersonaTeaming are not excluded from the empty-label scope by intention as a tool persona, prompt text and task define the scope, survey, correction note 2026-12-29 |
 | C3 | exploratory pilot evidence only, grounding inconclusive, correction note 2026-12-29, former MEASURED record downgraded to the manuscript ledger | No raise. Analogical support: mimeo, GAR historical persona, literature ablation. No person against generic specificity contrast outside priming |
-| C4 | CONTRADICTED strong, PARTIAL weak | No change. Analogies method carries the gain, no contrast |
+| C4 | unseparated in the pilot, every share-of-gain claim withdrawn including a weaker share, correction note 2026-12-29, former CONTRADICTED and PARTIAL record superseded | No surviving share status. Analogies about method carrying the gain were the withdrawn share claim, no contrast |
 | C5 | held after reported FAIL audits in 3 cases, none a recorded verdict under the current canon, effectiveness unmeasured, correction note 2026-12-29, former MEASURED record downgraded to the manuscript ledger | Principle strengthened externally, measurement of Paulina's gate unchanged. Register before, not review after |
 | C6 | design risk, no own keyword-gate case claimed, correction note 2026-12-29, former MEASURED record downgraded to the manuscript ledger | Decoration is a harness without semantics, consequence and receipt. Executable checklists work, NOMOS and JevAct |
 | C7 | shown wanting in a simulated testbed, transfer an analogy and a hypothesis, correction note 2026-12-29, former MEASURED record downgraded to the manuscript ledger | Agreement, preference and the same judge model in all gate arrangements |
@@ -186,3 +192,7 @@ updated and rendered in the same change.
 3. Gate register before the event as the C5 measurement mechanism,
    not a review after the fact.
 4. Gate on the research plan and outline with canon 1.1.0 before prose.
+
+---
+
+[Back to the research index](README.md#english)

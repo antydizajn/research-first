@@ -1,3 +1,5 @@
+> Deposit overlay, 2026-12-30: this file is a dated historical working record, and its claims and statuses are superseded by the [manuscript claim ledger in section 8](../paper/manuscript.md#8-limitations-claim-ledger-and-open-decisions). Read it as evidence of how the work ran, not as a claim of the article. Label warning: C3 and C4 name different contrasts in three spaces, so a direct link to this side ledger does not settle either label. In this side ledger, C3 is role grounding against the label alone and C4 is method against generic specificity. In the priming audit, C3 is the activation package against method-only and C4 is NAME_ONLY against LABEL. In manuscript section 8, C3 is the activation package claim and C4 is method against generic specificity. A bare C3 or C4 label from this package is ambiguous and needs the file name.
+
 > English translation. Polish original: [research-plan-and-claim-ledger.md](research-plan-and-claim-ledger.md). The Polish original is the source; in case of any discrepancy, the Polish version prevails.
 
 # Research plan: article on research-first
@@ -67,7 +69,20 @@ Detailed questions:
   from the anti-hallucination protocol do not need ceremony. The article
   is to name the scope in which the method does not apply.
 
-Weakening conditions, written before research:
+Falsifiers, written before research, correction note
+2026-12-29 on their scope and quality: three dated
+sentences stand here, about 3 of the questions Q0 to Q6,
+role grounding, the literature on the label and the gate,
+and none of the three states a decision rule. Three
+sentences, 0 decision rules. The first invokes an
+interval this plan does not define, so it states no
+threshold, margin, sample size or decision zone. The
+second states no size of improvement, task set or
+stereotype-cost measure. The third states no time window
+or opportunity denominator, so stopping nothing does not
+differ there from having no opportunity. No sentence here
+concerns Q0 as a whole ordering, Q5 cost or Q6 limits. Q0a to Q0d in the manuscript are
+incomplete proposals, not falsifiers ready to run.
 - If role grounding does not differ from generic specificity
   within the interval, the persona theatre claim remains
   weakened to a claim about language, not about quality.
@@ -92,11 +107,11 @@ not from the manuscript.
 | C1 | Definition: research-first is evidence before a claim, with the right to stop, and the expert role reconstructed from research on real people | ASSUMED, Paulina's definition | definicja-research-first-paulina.md, research-first repo | A definition is not proven, its consistency and usefulness in Q0-Q6 are checked |
 | C2 | Persona theatre: the prompt "you are a specialist in X" without grounding gives a portrayal of an imagined role, not practice | ASSUMED, Paulina's thesis | Literature on persona prompting, priming-pilot, act-as offer examples from primary sources, intention label removed by correction note 2026-12-29 | A measurement of the difference against grounding and generic specificity, or a counterexample from the literature |
 | C3 | Grounding a role in a specific person and method improves output against the role label alone | exploratory pilot evidence only, grounding inconclusive, correction note 2026-12-29, former MEASURED record downgraded to the manuscript ledger | priming-pilot exp5 and exp6 | Recalculation from data, replication, or narrowing the scope to briefs and LLM judges |
-| C4 | Method without a person gives most of the gain, the person adds the rest | CONTRADICTED in the "essentially all" form, PARTIAL in a weaker form | priming-pilot, F6 audit | The ACTIVATION against GENERIC_SPECIFIC contrast with an interval, missing in the paper |
+| C4 | Method against generic specificity, unseparated in the pilot, correction note 2026-12-29: the former share claim, most of the gain with the person adding the rest, is withdrawn in every form, including a weaker share | every share-of-gain claim withdrawn, former CONTRADICTED and PARTIAL record superseded, correction note 2026-12-29 | priming-pilot, F6 audit | The ACTIVATION against GENERIC_SPECIFIC contrast with an interval, missing in the paper |
 | C5 | Deposits or promotions held after reported FAIL audits in three cases, effectiveness unmeasured | held after reported FAIL audits in 3 cases, none a recorded verdict under the current canon, effectiveness unmeasured, correction note 2026-12-29, former MEASURED record downgraded to the manuscript ledger | F6 and F7 audits, priming 51 attacks reported, born 44 reported, Ramsey 32 reported, FAIL attack counts per attack outside the package, correction note 2026-12-29 | An audit in use after the fact with an opportunity denominator, not only three mission cases |
 | C6 | Decoration without enforcement: a harness and checklists without semantics as a design risk | design risk, no own keyword-gate case claimed, correction note 2026-12-29, former MEASURED record downgraded to the manuscript ledger | Third redteam F9, a synthetic cheating skill | The hardened F10 harness and its negative tests, scope named |
 | C7 | Agreement of personas and subagents of the same model is transcript independence, not evidence | shown wanting in a simulated testbed, transfer an analogy and a hypothesis, correction note 2026-12-29, former MEASURED record downgraded to the manuscript ledger | F4, F5, F7, multi-agent scoring | Literature on judge correlation and ensemble, calibration on a fixture |
-| C8 | A null reported as equivalence is a recurring error, correct language is bounded non-detection | an error with named instances, correction note 2026-12-29, former MEASURED record downgraded to the manuscript ledger | priming-pilot, statistics canon | Literature on TOST and margins before data |
+| C8 | A null reported as equivalence is a recurring error, correct language is bounded non-detection only with a named bound and an interval inside it, correction note 2026-12-29 round 9, with no bound plain non-detection with the interval | an error with named instances, correction note 2026-12-29, former MEASURED record downgraded to the manuscript ledger | priming-pilot, statistics canon | Literature on TOST and margins before data |
 | C9 | Ordering worth its cost, the manuscript normative content. The former ledger content, more before deposit and less after an error, is two empirical components with no decision rule, correction note 2026-12-29 | UNMEASURED, no cost test | Mission cost account, audit repair lists | Counted cost of three FAILs and repairs against the cost of a flawed deposit, without guessing |
 | C10 | For low-risk tasks ceremony is excess | ASSUMED | Anti-hallucination protocol, levels T0-T3 | Boundary examples and a level choice rule |
 | C11 | Act-as offers sell persona-first as an expert method, page behaviour, not intention | NOT_FOUND_WITHIN_SCOPE until research | Primary sources: courses, posts, public prompts, with date and search scope | Specific quotes with provenance, homonyms and context checked, without generalising to all |
@@ -165,7 +180,8 @@ never as absence in the world.
 6. LLM judges: calibration, generator family bias,
    agreement as a measure, blinding and pair order.
 7. Equivalence and null: TOST, margins before data, bounded
-   non-detection in reporting practice.
+   non-detection only with a named bound and an interval inside
+   it, correction note 2026-12-29 round 9, in reporting practice.
 8. The AI act-as offer market: primary sources of persona-first prompts
    sold as a method, with provenance and date. Without surnames
    from memory, without generalising from one example to the market.
@@ -174,33 +190,55 @@ never as absence in the world.
 
 Inclusion criterion: a primary source, method and numbers in the text,
 scope named. Rejection criterion: someone else's summary, marketing
-without measurement, circular citation, an unverified homonym.
+without measurement, circular citation, a homonym that was not verified.
 
 ## 5. Internal measurement: priming as evidence with limits
 
-The priming pilot is exploratory, and the F6 audit gave it a FAIL
-verdict before the numbers below. The article cites it as a pilot:
+Priming-pilot values are reported exploratory pilot values
+only, correction note 2026-12-29 round 11: the former licence
+to cite this pilot as a result and the scope-it-earned wording
+are withdrawn, because the authoritative data version stays
+unresolved and this package contains neither its data nor its
+code, so citation as a confirmatory result would misstate its
+status. The reported scope, from the F6 audit, with limits:
 - Exp5: 5 conditions, 24 briefs, 360 calls. Exp6: an added generic
   specificity control, 432 calls. Unit of inference
-  brief, N=24, LLM judges, zero human raters.
+  brief, N=24 in three domains of 8 briefs each, LLM judges, zero
+  human raters. Limit at the unit, correction note 2026-12-29
+  round 8: the named-person component has three realisations, one
+  per domain, so intervals over 24 briefs do not generalise across
+  named persons; the effective sample for the person is 3, not 24.
 - ACTIVATION against LABEL: +1.19 exp5, +0.92 exp6. METHOD_ONLY against
   LABEL: +0.98 and +0.75. METHOD_ONLY against GENERIC_SPECIFIC: +0.29,
-  interval from -0.19 to +0.75, interval level unstated in this
-  package, bounded non-detection, not equivalence.
-- Generic specificity has a point estimate of 0.46 beside 0.92 for
-  activation. Any share-of-gain claim, half included, is withdrawn.
-  The ACTIVATION against GENERIC_SPECIFIC contrast is missing.
+  95% interval from -0.19 to +0.75, not equivalence at the 0.5
+  margin, because the interval reaches +0.75. Correction note
+  2026-12-29 round 9 in place: the former bounded non-detection
+  status at this contrast is withdrawn, bounded with no definition
+  or bound is not earned here.
+- GENERIC_SPECIFIC against LABEL: +0.46 pointwise. The ACTIVATION
+  against GENERIC_SPECIFIC mean difference is also +0.46, with no
+  interval in this package, so with no inferential claim from that
+  contrast and no claim about any share of a gain in any form,
+  correction note 2026-12-29. The former half of the gain wording
+  in this section is withdrawn. We do not state "essentially all".
 
 Limits the article must report together with the numbers:
 - One generator, model aliases, one expert
-  fused per domain, the same briefs in exp5 and exp6.
-- No power analysis before data, power only for large effects, MDE
-  about 0.67 from the F9 proposal recalculation, marked as
-  an approximation.
+  fused per domain, three realisations of the named-person
+  component in all, the same briefs in exp5 and exp6.
+- No power analysis before data, with no power-bound number.
+  The former MDE value of about 0.67 in this section is
+  withdrawn by correction note 2026-12-29: with no alpha
+  level, target power, variability measure or formula it
+  cannot be checked in this package, so it is not a result
+  or a power bound and must not be cited as one.
 - Possible judge bias from the generator family, no
   calibration on humans.
 - Holm family six in the paper and eight in STATISTICS.md, numbers
-  contradictory in the package, gate FAIL, deposit held.
+  contradictory in the package, gate FAIL, deposit, submission,
+  publication and promotion held, correction note 2026-12-29,
+  round 16: the former deposit-only scope here is withdrawn,
+  canon bramka-redteam 1.2.0 names all four.
 - TOST without evidence of margins before data, post hoc status until
   a dated document.
 
@@ -290,6 +328,10 @@ against deposit for Paulina's decision.
 
 arXiv reading 30: FULL 14/30, PARTIAL 14/30, ERROR 2/30 after 429.
 Statuses C1-C12 after the phase in the continuation report. C2 mixed, non-comparative conditional form, correction note 2026-12-29, former PARTIAL status in the dated record, conditional
-form, strong form rejected. C6 narrowed form. C9 still
+form, strong form retired as a claim we make, not rejected or disproved, correction note 2026-12-29. C6 narrowed form. C9 still
 unmeasured, with no cost test, partial data are not a measurement. Prose does not start before
 finishing reading ERROR and PARTIAL and Paulina's decisions.
+
+---
+
+[Back to the research index](README.md#english)
