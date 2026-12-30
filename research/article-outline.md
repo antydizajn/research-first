@@ -146,12 +146,7 @@ Doczytanie wzmacnia podstawę w zakresie, nie podnosi etykiety.
 | ID | Status po fazie | Zmiana podstawy |
 |----|-----------------|-----------------|
 | C1 | ASSUMED, definicja | Wsparcie operacyjne: konfrontacja wymuszona, pomiar target R2 przed symulacją, słownik poziomów ugruntowania |
-| C2 | mieszany, forma warunkowa nieporównawcza, nota korekty 2026-12-29, dawny status PARTIAL w zapisie datowanym | Forma mocna dalej odrzucona na podstawie kierunku z tytułu i abstraktu PRISM 2603.18507v1, bez etykiet warunków w zapisie pakietu, i Principled Personas 2508.19764v1. Shah 2604.10733v1 i Van Buren 2306.03104v1 to kontekst niebędący dowodem, poza podstawą odrzucenia. Hipoteza robocza nietestowana jako całość, nota korekty
-2026-12-29: persona daje formę, badania dają treść. Heurystyka
-bez kompetencji to hipoteza mechanizmu, nie wynik. Szkoda wiedzy
-tylko w zakresie zadań z cytowanych badań, przy zwykle
-pozytywnych albo nieistotnych zmianach Principled Personas na
-zadaniach obiektywnych; cecha ugodowości Shah jako hipoteza poza zakresem walidacji, nie wsparcie |
+| C2 | mieszany, forma warunkowa nieporównawcza, nota korekty 2026-12-29, dawny status PARTIAL w zapisie datowanym | Forma mocna dalej odrzucona na podstawie kierunku z tytułu i abstraktu PRISM 2603.18507v1, bez etykiet warunków w zapisie pakietu, i Principled Personas 2508.19764v1. Shah 2604.10733v1 i Van Buren 2306.03104v1 to kontekst niebędący dowodem, poza podstawą odrzucenia. Hipoteza robocza nietestowana jako całość, nota korekty 2026-12-29: persona daje formę, badania dają treść. Heurystyka bez kompetencji to hipoteza mechanizmu, nie wynik. Szkoda wiedzy tylko w zakresie zadań z cytowanych badań, przy zwykle pozytywnych albo nieistotnych zmianach Principled Personas na zadaniach obiektywnych; cecha ugodowości Shah jako hipoteza poza zakresem walidacji, nie wsparcie |
 | C3 | tylko eksploracyjny dowód pilota, ugruntowanie nierozstrzygnięte, nota korekty 2026-12-29, dawny zapis MEASURED obniżony do ledgera manuskryptu | Bez podniesienia. Specyficzność i dane osoby wspierają kierunek, kontrastu osoba wobec generycznej konkretności poza priming brak |
 | C4 | CONTRADICTED mocna, PARTIAL słaba | Wsparcie słabej: kontekst, długość i konkretność niosą część zysku |
 | C5 | trzymane po raportowanym FAIL w 3 przypadkach, żaden jako recorded verdict pod obecnym kanonem, skuteczność niezmierzona, nota korekty 2026-12-29, dawny zapis MEASURED obniżony do ledgera manuskryptu | Zasada wzmocniona: NOT PASS w 2607.02329, presja bramki w 2610.22779, receipt stanu w 2608.10669. Pomiar bramki Pauliny bez zmiany |

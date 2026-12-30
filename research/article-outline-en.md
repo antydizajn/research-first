@@ -147,12 +147,7 @@ Finishing reading strengthens the basis within scope, does not raise the label.
 | ID | Status after the phase | Basis change |
 |----|-----------------|-----------------|
 | C1 | ASSUMED, definition | Operational support: forced confrontation, target R2 measurement before simulation, a grounding level dictionary |
-| C2 | mixed, non-comparative conditional form, correction note 2026-12-29, former PARTIAL status in the dated record | Strong form still rejected on the basis of the direction from the title and abstract of PRISM 2603.18507v1, with no condition labels in the package record, and Principled Personas 2508.19764v1. Shah 2604.10733v1 and Van Buren 2306.03104v1 are context that is not evidence, outside the rejection basis. Working hypothesis untested as a whole, correction note
-2026-12-29: persona gives form, research gives content. A
-heuristic without competence is a mechanism hypothesis, not a
-result. Knowledge harm only within the task scope of the cited
-studies, with Principled Personas usually positive or
-non-significant changes on objective tasks; Shah's agreeableness trait as a hypothesis outside validation scope, not support |
+| C2 | mixed, non-comparative conditional form, correction note 2026-12-29, former PARTIAL status in the dated record | Strong form still rejected on the basis of the direction from the title and abstract of PRISM 2603.18507v1, with no condition labels in the package record, and Principled Personas 2508.19764v1. Shah 2604.10733v1 and Van Buren 2306.03104v1 are context that is not evidence, outside the rejection basis. Working hypothesis untested as a whole, correction note 2026-12-29: persona gives form, research gives content. A heuristic without competence is a mechanism hypothesis, not a result. Knowledge harm only within the task scope of the cited studies, with Principled Personas usually positive or non-significant changes on objective tasks; Shah's agreeableness trait as a hypothesis outside validation scope, not support |
 | C3 | exploratory pilot evidence only, grounding inconclusive, correction note 2026-12-29, former MEASURED record downgraded to the manuscript ledger | No raise. Specificity and person data support the direction, no person against generic specificity contrast outside priming |
 | C4 | CONTRADICTED strong, PARTIAL weak | Weak support: context, length and specificity carry part of the gain |
 | C5 | held after reported FAIL audits in 3 cases, none a recorded verdict under the current canon, effectiveness unmeasured, correction note 2026-12-29, former MEASURED record downgraded to the manuscript ledger | Principle strengthened: NOT PASS in 2607.02329, gate pressure in 2610.22779, state receipt in 2608.10669. Measurement of Paulina's gate unchanged |

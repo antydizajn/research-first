@@ -40,10 +40,10 @@ generator i jeden model oceniający bez kalibracji. Osadzenie roli w korpusie
 nazwanej osoby dało nierozstrzygający kontrast
 w badaniu mimeo. Pilotaż primingu jest
 eksploracyjny, a audyt dał mu FAIL. Tożsamość jego
-raportowanych wartości jest nierozstrzygnięta.
+wartości z audytu jest nierozstrzygnięta.
 Dane i kod stoją poza tym pakietem. W trzech naszych
 przypadkach złożenie albo promocję wstrzymano po
-raportowanym audycie z werdyktem FAIL. Każde wstrzymanie
+audycie z werdyktem FAIL, który podaje zapis. Każde wstrzymanie
 jest zdarzeniem w zapisie. Co wstrzymania
 udowadniają, zostaje otwarte. Koszt jest
 niezmierzony (sekcja 6). Pytania pomiarowe zostają otwarte (sekcja 1).
@@ -84,12 +84,12 @@ Kolejność ma pięć kroków.
    twierdzenie w zakresie faktycznie przeczytanym.
 3. Spisz każde twierdzenie, na którym stoi wniosek, przed prozą:
    status, dowód, kontrdowód.
-4. Raportuj jednostkę wnioskowania, przedziały i rodzinę porównań.
+4. Podaj jednostkę wnioskowania. Przedziały podaj z rodziną porównań.
    Wynik zerowy nazywaj brakiem wykrycia
    w podanym zakresie.
 5. Atakuj dokładny artefakt przed złożeniem albo publikacją,
    recenzentkami, które go nie pisały, planem zamrożonym przed
-   atakami. Raportuj ataki wykonane wobec zaplanowanych. Werdykt FAIL
+   atakami. Podawaj ataki wykonane na tle zaplanowanych. Werdykt FAIL
    wstrzymuje złożenie do naprawy i świeżego ataku na nowy hash.
 
 Trzy porażki rozróżniamy w artykule osobno, bo każda wymaga innej
@@ -106,8 +106,8 @@ kolumnach. Dla drugiej porażki metoda proponuje rozróżnienie stwierdzone prze
 ### Q0 i pytania otwarte
 
 Główne pytanie, Q0, porównuje całe kolejności. Czy research-first,
-z bramką mającą konsekwencję, zmienia wyniki pracy wobec kolejności
-persona-first i proza-first? Czy zmienia tylko język raportowania?
+z bramką mającą konsekwencję, zmienia wyniki pracy w porównaniu z kolejnością
+persona-first i proza-first? Czy zmienia tylko język sprawozdania?
 Kompletny projekt dla Q0 jest jeszcze do zbudowania.
 Cztery pytania poniżej są propozycjami niekompletnymi. Progi i
 marginesy zostają w nich otwarte, z liczebnościami prób i strefami.
@@ -122,29 +122,29 @@ instrukcje bez nazwanej osoby, artefaktu ani metody; aktywacja
 znaczy pełny warunek osadzony razem; sama metoda znaczy
 instrukcje metody osobno, poza osobą
 i artefaktów. Otwarte punkty obejmują pulę briefów i przydział. Kalibracja
-oceniających wewnątrz każdego warunku, rodzina porównań i moc też są otwarte.
+oceniających wewnątrz każdego warunku zostaje otwarta. Rodzina porównań zostaje otwarta. Moc zostaje otwarta też.
 Margines zysku ważnego dla decyzji też zostaje otwarty.
 
 Q0b pyta, czy bramka dokłada wartość ponad jej autorki. Otwarte
-punkty obejmują jednostkę, artefakt albo wersję oraz zakres spisu okazji.
+punkty obejmują jednostkę. Artefakt albo wersja zostaje otwarta. Zakres spisu okazji zostaje otwarty też.
 Przewidywania autorek dałoby się ograć niedoflagowaniem wad.
 Zaślepienie audytorek na werdykt i przewidywanie jest
 dopiero do zaprojektowania. Mianowniki artefaktów przepuszczonych
 i zatrzymanych zostają otwarte.
 
-Q0c pyta o koszt i raportowanie. Otwarte punkty obejmują zakres misji,
-przydział i to, co liczy się jako jeden przyjęty wynik. Pola kosztu
+Q0c pyta o koszt i sprawozdanie. Otwarte punkty obejmują zakres misji.
+Przydział zostaje otwarty. To, co liczy się jako jeden przyjęty wynik, zostaje otwarte. Pola kosztu
 muszą być rozłączne, zanim jakakolwiek suma cokolwiek znaczy. Ceny
 przeliczenia i okno obserwacji błędów wypuszczonych są dopiero do
 zaprojektowania. Klasyfikacja wagi też jest dopiero do zaprojektowania. Agregacja treści na misję
-i porównanie odniesienia dla raportowania też zostają otwarte.
+i porównanie odniesienia dla sprawozdania też zostają otwarte.
 
 Q0d pyta o całą kolejność w porównaniu z pracą persona-first i proza-first.
 Sam zabieg czeka tu na definicję. Pętla naprawy po werdykcie
-FAIL bramki, liczba recenzentek i jednostka budżetu zmieniają
-kontrast. Jak punktować zatrzymane briefy, które porównanie
-raportowania się liczy i jak koszt łączy się z rozstrzygnięciem, pozostaje
-otwarte.
+FAIL bramki zmienia kontrast. Liczba recenzentek zmienia go.
+Jednostka budżetu zmienia go też. Jak punktować zatrzymane briefy,
+zostaje otwarte. Które porównanie sprawozdania się liczy, zostaje otwarte.
+Jak koszt łączy się z rozstrzygnięciem, zostaje otwarte.
 
 Warunki wycofania da się na tym etapie stwierdzić tylko jakościowo.
 Twierdzenie zostałoby wycofane, gdyby przyszły kompletny projekt,
@@ -172,17 +172,17 @@ czekając na swój test.
 
 Operacyjna granica pustej etykiety jest w tym artykule dopiero
 do ustalenia. Gdzie kończy się tytuł, a zaczyna detal, jest pytaniem
-otwartym. Których brzmień etykiety, umieszczeń i kontroli test
-powinien użyć, też jest otwarte. Marginesy dziedzinowe dla wyników
+otwartym. Których brzmień etykiety test powinien użyć, też jest
+otwarte. Umieszczenia zostają otwarte. Kontrole zostają otwarte też. Marginesy dziedzinowe dla wyników
 dopasowania, bezpieczeństwa albo przeszukiwania zostają otwarte. To
 propozycje niekompletne, dalekie od falsyfikatora gotowego do wykonania.
-Treść znaczy trafność faktyczną, powodzenie zadania wobec
+Treść znaczy trafność faktyczną, powodzenie zadania mierzone
 kryterium prawdy i wymyślone stanowiska przypisywane
 prawdziwym osobom. Forma znaczy ocenianą jasność i ocenianą głębię.
 Rejestr stoi poza cytowanym poniżej zapisem
 i poza twierdzeniami tutaj. Wyniki
-bezpieczeństwa, dopasowania i przeszukiwania liczą się jako treść,
-gdy mierzy się je wobec kryterium zadania. Jeśli takie prompty będą
+bezpieczeństwa liczą się jako treść, gdy mierzy się je kryterium
+zadania. Wyniki dopasowania liczą się tak samo. Wyniki przeszukiwania liczą się tak samo. Jeśli takie prompty będą
 testowane, niezależnie od deklarowanej intencji budowy, zakres
 zdefiniują tekst promptu i zadanie.
 
@@ -231,12 +231,12 @@ a niedopasowana rola wywoływała odmowy w Gemini 2.5 Flash,
 marginesu równoważności i bez analizy mocy. Uczciwe odczytanie
 to ograniczony brak wykrycia niezawodnego zysku w tym zakresie.
 Żadna liczbowa granica wykluczonego zysku z niego nie wynika.
-To odczytanie wspiera ostrożność wobec tej etykiety przy takich
+To odczytanie wspiera ostrożność przy tej etykiecie przy takich
 pytaniach. O użyciu persony w innych zadaniach niczego nie rozstrzyga.
 
 Zespół Xiao badał ocenianą jakość w arXiv:2605.29420v1, na 1140
 syntetycznych pytaniach, 38 rolach, sześciu dziedzinach, czterech
-warunkach i sześciu metrykach. Wobec warunku bazowego wyszukiwanie hybrydowe raportowano z ocenianą
+warunkach i sześciu metrykach. Na tle warunku bazowego zespół Xiao podał dla wyszukiwania hybrydowego ocenianą
 głębią ekspertyzy z 3,638 do 3,923, ocenianą jasnością z 4,896 do 4,550
 i wynikiem zbiorczym z 4,390 do 4,382, przy p_adj 1,0 i bez testu
 równoważności. Pierwsza wartość każdej pary jest wartością bazową. Głębia oznacza tu postrzeganą przez model
@@ -271,13 +271,13 @@ przypisanie roli eksperta jest głównym mechanizmem sprzedawanym albo
 zalecanym na stronie. Strona liczy się jako graniczna, gdy rola jest
 jednym elementem szerszego kursu, frameworka albo przykładu składni.
 Twierdzenie eksperckie liczy się, gdy strona twierdzi efekt eksperta
-bez pomiaru persony pokazanego na stronie. Według tej raportowanej
-klasyfikacji persona-first wprost obejmuje 4 z 7 sklasyfikowanych
+bez pomiaru persony pokazanego na stronie. Według klasyfikacji, którą
+podaje zapis próby, persona-first wprost obejmuje 4 z 7 sklasyfikowanych
 stron, a przypadki graniczne obejmują 3 z 7. Twierdzenie eksperckie bez pokazanego pomiaru persony występuje na 5 z 7
 stron. Pomiar wyniku persony pokazany na stronie występuje na 0 z 7
 stron. Brakuje trzech zapisów lejka: treści 8 zapytań, listy 38 rekordów z
 liczbą po deduplikacji i kryteriów włączenia i wyłączenia per rekord.
-Cherry-picking jest nierozstrzygalny z samego pakietu. Drugiego niezależnego klasyfikatora brak, 0 z 1, zgodność niezmierzona, więc 4 z 7 jest raportowaną klasyfikacją, nie zwalidowanym podziałem. Policzenie kursu kontrprzykładu jako
+Cherry-picking jest nierozstrzygalny z samego pakietu. Drugi niezależny klasyfikator stoi na 0 z 1. Zgodność czeka na pomiar. Podział 4 z 7 jest klasyfikacją z zapisu próby, czekającą na walidację. Policzenie kursu kontrprzykładu jako
 ósmej strony oferty dałoby persona-first wprost 4 z 8, graniczne 3 z 8
 i kontrprzykład 1 z 8, więc mianownik 7 zależy od tego wyłączenia.
 
@@ -305,12 +305,12 @@ osoby. Najbliższa przeczytana operacjonalizacja to mimeo,
 arXiv:2609.00453v1, czytane w przebiegu dzielonym nazwanym w Aneksie A,
 Jedna czytelniczka całości nie czytała. To narzędzie kompilujące
 publiczny korpus osoby do pliku umiejętności, z cytatami sprawdzanymi
-wobec pamięci podręcznej. Granica stwierdzona przez autora jest wąska, a
+na tle pamięci podręcznej. Granica stwierdzona przez autora jest wąska, a
 dowód pasuje do mimeo jako punktu odniesienia na temat osoby, który da
 się sprawdzić. Transferu osądu tej osoby badanie nie pokazuje, przy jednej
 agentce, 4 profilach głównych i czterech modelach oceniających LLM.
 Persony z pamięci modelu przekłamywały udokumentowane
-stanowisko w raportowanym zakresie od 1 do 4 z 20 odpowiedzi
+stanowisko w zakresie od 1 do 4 z 20 odpowiedzi, który podaje badanie,
 pod każdym sędzią, podczas gdy warunki bez pliku umiejętności
 i z mimeo były na poziomie 0 na 20, a kontrast ten nie był
 istotny statystycznie. Zakres czyta się jako odpowiedzi pod
@@ -318,7 +318,7 @@ każdym sędzią, nie jako przypadki. Ile zysku odzyskało
 wyszukiwanie w korpusie, zapis pakietu nie liczy, więc przewaga
 destylacji nad wyszukiwaniem została nierozstrzygnięta, bez podanego udziału. Filtr cytatów odrzucił
 41 z 311 fragmentów. Na pozycjach z jednym rekordem spośród 40 pytań
-skompilowana umiejętność uzyskała 20 na 20 wobec 15 do 17 na 20 dla
+skompilowana umiejętność uzyskała 20 na 20, a wyszukiwanie miało 15 do 17 na 20 dla
 wyszukiwania BM25, przy kluczu odpowiedzi wziętym częściowo z tego
 samego korpusu, co czyni to porównanie częściowo kołowym. Agentka
 otworzyła plik umiejętności tylko w 5 z 16 przebiegów, bez szerszej
@@ -331,39 +331,39 @@ z pamięci, podczas gdy materiał zadania obniżył identyfikację o 18 do
 w zapisie pakietu. Pokrycie osądu sięgało sufitu od 94 do 97 procent
 w jednej części i od 94 do 100 procent w innej, przy transferze osądu
 i metody nieudowodnionym przy tym suficie. Osadzenie pozostaje więc
-nierozstrzygnięte na tym dowodzie, przy kluczowym kontraście nieistotnym
-i warunku bez pliku też na zerze.
+otwarte na tym dowodzie. Kluczowy kontrast jest nieistotny.
+Warunek bez pliku też stoi na zerze.
 
 Nasz własny pilotaż primingu zadał sąsiednie pytanie, a jego
-ograniczenia należą obok jego liczb. Pilotaż jest eksploracyjny,
-audyt raportował dla niego werdykt FAIL, a ten pakiet nie zawiera ani
-jego danych, ani kodu, więc czytelniczki i czytelnicy nie mają tu
-drogi do odtworzenia liczb. Liczby poniżej są wartościami z audytu,
+ograniczenia należą obok jego liczb. Pilotaż jest eksploracyjny.
+Audyt dał mu werdykt FAIL. Dane pilotażu stoją poza tym pakietem.
+Kod stoi poza nim też. Odtworzenie liczb czeka więc na te
+materiały. Liczby poniżej są wartościami z audytu,
 każda przypisana swojemu eksperymentowi. Wcześniejsza wersja tej
 sekcji raportowała +1,10, +0,88, +0,48 i +0,25 punktu bez nazwanego
 eksperymentu. Wartości te nie zgadzają się z żadnym eksperymentem
-z audytu w tym pakiecie, ich źródła nie zapisano i ten artykuł
-je wycofuje, zamiast uzgadniać zgadywaniem. Autorytatywna wersja
-danych eksperymentu 6 też zostaje w zapisie nierozstrzygnięta,
-a estymatora, modelu przedziału i agregacji oceniających, na której
-opierają się przedziały z audytu, w pakiecie nie złożono. Wszystko poniżej
-jest więc raportowaną wartością pilotażową z tymi ograniczeniami
+z audytu w tym pakiecie. Źródło tych wartości czeka na zapis.
+Ten artykuł je wycofuje, zamiast uzgadniać zgadywaniem. Autorytatywna wersja
+danych eksperymentu 6 też zostaje w zapisie otwarta. Estymator
+stoi poza pakietem. Model przedziału stoi poza nim. Agregacja
+oceniających stoi poza nim też. Wszystko poniżej
+jest więc wartością pilotażową z audytu, z tymi ograniczeniami
 dołączonymi, a cytowanie jej jako wyniku konfirmacyjnego źle
 oddawałoby jej status.
 
 Tożsamość pomiaru jest cienka i jest podana przy liczbach. Eksperyment 5
-prowadził 5 warunków na 24 briefach przy 360 raportowanych wywołaniach.
+prowadził 5 warunków na 24 briefach przy 360 wywołaniach z zapisu audytu.
 Eksperyment 6 dodano po wynikach eksperymentu 5 i krytyce tych
-wyników. Używał tych samych 24 briefów, przy 432 raportowanych
-wywołaniach, i dzielił generator oraz modele oceniające. Jest więc
+wyników. Używał tych samych 24 briefów, przy 432 wywołaniach
+z zapisu audytu, i dzielił generator oraz modele oceniające. Jest więc
 pilotażem adaptacyjnym. Niezależnej replikacji tu nie ma. Obu
-eksperymentów nie da się liczyć jako dwóch niezależnych pomiarów. Raportowane liczby
-wywołań nie rozkładają się z tego pakietu. Liczby 360 i 432 implikują
+eksperymentów nie da się liczyć jako dwóch niezależnych pomiarów. Liczby wywołań z audytu
+nie rozkładają się z tego pakietu. Liczby 360 i 432 implikują
 trzeci czynnik 3 obok warunków i briefów. Czynnika tego nigdzie
 tutaj nie nazwano powtórzeniami, generacjami ani oceniającymi. Liczby
 oceniających i ich agregacji brakuje. Sam audyt flaguje źródłowy wzór
 6 razy 24 razy 2 równy 432, co arytmetycznie daje 288. Obie liczby
-wywołań zostają więc nieuzgodnionymi wartościami raportowanymi,
+wywołań zostają więc nieuzgodnionymi wartościami z audytu,
 Odtwarzalnej miary skali nie dają. Jednostką wnioskowania jest brief, w trzech dziedzinach po 8
 briefów, przy nazwach dziedzin nieobecnych w tym pakiecie. Wyjścia
 wytwarzał jeden generator, a jakość zadania w skali od 1 do 10 oceniały
@@ -387,21 +387,21 @@ więc niekompletna. Warunek ten i jego wyniki pominięto z braku,
 a nie z wyboru. Każdy kontrast poniżej czyta się przy tej granicy
 selekcji.
 
-W eksperymencie 5 aktywacja wobec etykiety dała +1,19 punktu, przedział
-[+0,90, +1,50], a sama metoda wobec etykiety +0,98 punktu, bez
+W eksperymencie 5 aktywacja kontra etykieta dała +1,19 punktu, przedział
+[+0,90, +1,50], a sama metoda kontra etykieta +0,98 punktu, bez
 przedziału dla tego kontrastu w przeczytanym zapisie audytu. W
-eksperymencie 6 aktywacja wobec etykiety dała +0,92 punktu, przedział
-[+0,58, +1,25], a sama metoda wobec etykiety +0,75 punktu, też bez
-przedziału w zapisie audytu. Kontrast osadzenia, aktywacja wobec samej
-metody, dał +0,21 punktu w eksperymencie 5 i +0,17 punktu w eksperymencie 6.
-W eksperymencie 6 sama metoda wobec generycznej specyficzności dała +0,29
-punktu, przedział [-0,19, +0,75], a generyczna specyficzność wobec
-etykiety wyniosła w oszacowaniu punktowym +0,46 punktu, bez przedziału w
+eksperymencie 6 aktywacja kontra etykieta dała +0,92 punktu, przedział
+[+0,58, +1,25], a sama metoda kontra etykieta +0,75 punktu, też bez
+przedziału w zapisie audytu. Kontrast osadzenia, aktywacja kontra sama
+metoda, dał +0,21 punktu w eksperymencie 5 i +0,17 punktu w eksperymencie 6.
+W eksperymencie 6 sama metoda kontra generyczna specyficzność dała +0,29
+punktu, przedział [-0,19, +0,75], a generyczna specyficzność kontra
+etykieta wyniosła w oszacowaniu punktowym +0,46 punktu, bez przedziału w
 zapisie audytu. Ten artykuł nie stawia więc z tego kontrastu twierdzenia
-wnioskowego ani twierdzenia o udziale w zysku. Aktywacja wobec
-generycznej specyficzności w eksperymencie 6 jest różnicą średnich +0,46
+wnioskowego ani twierdzenia o udziale w zysku. Aktywacja kontra
+generyczna specyficzność w eksperymencie 6 jest różnicą średnich +0,46
 punktu, bez przedziału, testu i procedury równoważności w zapisie
-audytu. Dla NAME_ONLY wobec etykiety audyt raportuje +0,25 i +0,40
+audytu. Dla NAME_ONLY kontra etykieta audyt podaje +0,25 i +0,40
 punktu w obu eksperymentach. Oba są nieistotne, przy przedziałach
 sięgających +0,69 i +0,71. Przeczytany tu zapis nie stwierdza, która
 wartość należy do którego eksperymentu, więc kontrast ten jest
@@ -414,28 +414,28 @@ wyników niosło dziewięć. Składu i surowych wartości żadnej z tych
 rodzin nie zapisano. Wartości po korekcie z rodziny,
 której składu nie da się pokazać, nie są używane, ani w
 streszczeniu, ani w rejestrze twierdzeń. Przedziały powyżej są
-przedziałami z audytu tak, jak je raportowano, nieskorygowanymi w żaden
+przedziałami z audytu w formie, którą audyt podał, nieskorygowanymi w żaden
 sposób, który ten pakiet umie pokazać. Pokrycie przedziałami jest
-selektywne przy 11 kontrastach raportowanych w tej sekcji: 3 mają
+selektywne przy 11 kontrastach z tej sekcji: 3 mają
 pełny przedział, 2 mają tylko górną granicę, a 6 nie ma przedziału,
 poziom przedziału zaś stwierdzono dla 0 z 5 pokazanych przedziałów
-i granic. Wycofane wartości Holm z wcześniejszej rodziny nadal stoją
-w plikach research tego pakietu z notami korekty i nie wolno ich
-cytować jako wyników.
+i granic. Wycofane wartości Holm z wcześniejszej rodziny nadal stoją w
+wierszach audytu primingu z notą wycofania przy wierszu, a historyczne
+rejestry bramki cytują je jako dawne rundy, nigdy jako wyniki.
 
 Równoważność ma jeden test ze źródłem i jest on post hoc. Audyt zapisuje
 procedurę TOST przy marginesie 0,5 punktu dla kontrastu osadzenia
 w eksperymencie 6. Żaden datowany dokument w tym pakiecie nie ustala
 tego marginesu przed danymi. Margines jest szerszy niż połowa efektu
-aktywacji wobec etykiety w tym eksperymencie. Status audytu dla tego
-twierdzenia jest częściowy, ograniczony brak wykrycia. Po tej procedurze nie ma tu zapisanego wyniku, statystyki, przedziału
-równoważności ani decyzji, więc równoważność dla kontrastu osadzenia
-nie jest ustalona. Twierdzenia o niej nie stawiamy. Dla samej metody wobec
-generycznej specyficzności przedział [-0,19, +0,75] sięga poza +0,5,
-więc równoważności przy tym marginesie ten przedział nie pokazuje, a
-audyt nie zapisuje dla niej procedury równoważności. Dla aktywacji wobec
-generycznej specyficzności nie ma przedziału ani testu, więc
-równoważność jest tam nietestowana. Ustalenia ani obalenia tu nie ma. Dodana
+aktywacji kontra etykieta w tym eksperymencie. Status audytu dla tego
+twierdzenia jest częściowy, ograniczony brak wykrycia. Zapis tej
+procedury ma puste pole wyniku i statystyki. Pole przedziału
+równoważności jest puste też. Pole decyzji jest puste, więc
+równoważność dla kontrastu osadzenia zostaje tu otwarta. Dla samej
+metody kontra generyczna specyficzność przedział [-0,19, +0,75] sięga
+poza +0,5, więc ten przedział zostawia równoważność przy tym
+marginesie otwartą. Audyt daje dla niej sam przedział. Dla aktywacji
+kontra generyczna specyficzność audyt daje samo oszacowanie punktowe, a równoważność czeka tam na przedział i test. Dodana
 wartość nazwanej metody ponad generyczną specyficzność została w
 eksperymencie 6 nieoddzielona od zera, wewnątrz przedziału
 dopuszczającego też zysk +0,75 punktu.
@@ -449,15 +449,15 @@ z oszacowaniami punktowymi. Rodzina Holm różniła się między
 dokumentami. Pakiet do złożenia nie był samowystarczalny. To
 wyliczenie jest częściowe. Audyt zapisuje też konflikt o odporności
 w trzech dziedzinach po 8 briefów. Zapisuje zaprzeczony mianownik
-ślepoty oceniających i zakazu nazw, 0 z 48 wobec 96 generacji
+ślepoty oceniających i zakazu nazw, 0 z 48 przy 96 generacjach
 z nazwiskiem. Zapisuje też sprzeczne liczby długości wyjścia
 dla eksperymentu 6. Każda z tych spraw dotyczy liczb powyżej.
-Zamrożonego planu i rejestru bramki tego audytu w pakiecie nie ma,
-raport audytu nie nazywa wersji kanonu przy werdykcie, a druga
-bramka po naprawie jest tu tak samo nieudokumentowana. Ten artykuł nie
-liczy więc ani audytu, ani drugiej bramki jako zapisanego werdyktu.
-Złożenie wstrzymano po raportowanym FAIL, a wstrzymanie to jest
-raportowane jako zdarzenie, nie jako werdykt, który ten pakiet umie udokumentować.
+Zamrożony plan tego audytu stoi poza pakietem. Rejestr bramki stoi
+poza nim też. Raport audytu zostawia wersję kanonu przy werdykcie
+nienazwaną, a druga bramka po naprawie czeka tu na dokumentację.
+Ten artykuł liczy więc audyt jako zdarzenie z zapisu.
+Złożenie wstrzymano po FAIL z audytu, a wstrzymanie to stoi
+jako zdarzenie z zapisu, nie jako werdykt, który ten pakiet umie udokumentować.
 Silniejsze twierdzenie wymaga autorytatywnej wersji danych, świeżych
 briefów, nazwanych modeli generatora i oceniających, zapisanego modelu
 przedziału i oceniającego modelu spoza rodziny generatora.
@@ -493,34 +493,34 @@ wersjami kanonu, stwierdzonymi przy każdym przypadku, więc definicja
 i przypadki pochodzą z różnych wersji zasad.
 
 W trzech naszych przypadkach złożenie, zgłoszenie albo promocję
-wstrzymano po raportowanym audycie z werdyktem FAIL. Żaden z tych
+wstrzymano po audycie z werdyktem FAIL, który podaje zapis. Żaden z tych
 trzech przypadków nie jest zapisanym werdyktem według
 kanonu 1.2.0. Pilotaż primingu jest pierwszym
-przypadkiem, raportowanym w sekcji 3, przy 51 raportowanych atakach
-i raportowanym werdykcie FAIL. Jego audyt nie nazywa wersji kanonu
-przy werdykcie, a zamrożonego planu i rejestru bramki w tym pakiecie
-brakuje. Preprint selektorów born-rule jest drugim przypadkiem,
+przypadkiem z sekcji 3, przy 51 atakach z zapisu audytu
+i werdykcie FAIL z tego zapisu. Jego audyt nie nazywa wersji kanonu
+przy werdykcie. Zamrożony plan stoi poza tym pakietem. Rejestr
+bramki stoi poza nim też. Preprint selektorów born-rule jest drugim przypadkiem,
 audytowanym pod kanonem 1.0.0 w 3 z 3 wariantów recenzji, przy 44
-raportowanych atakach i werdykcie FAIL. Mianownika zaplanowanych, zamrożonego planu i hasha artefaktu brakuje w
-tym pakiecie. Zgłoszenie,
-publikacja i promocja tej wersji zostają wstrzymane. Złożenie o granicach Ramseya jest trzecim przypadkiem, też pod
-kanonem 1.0.0 w 3 z 3 wariantów recenzji, przy 32 raportowanych atakach,
-werdykcie FAIL i tym samym brakującym zapisie mianownika. Nowe
-złożenie, publikacja i promocja tej wersji też zostają wstrzymane.
+atakach z zapisu i werdykcie FAIL. Mianownik zaplanowanych stoi poza tym pakietem.
+Zamrożony plan stoi poza nim. Hash artefaktu stoi poza nim też. Zgłoszenie tej wersji zostaje wstrzymane.
+Publikacja zostaje wstrzymana. Promocja zostaje wstrzymana. Złożenie o granicach Ramseya jest trzecim przypadkiem, też pod
+kanonem 1.0.0 w 3 z 3 wariantów recenzji, przy 32 atakach z zapisu,
+werdykcie FAIL, przy tym samym zapisie mianownika poza pakietem. Nowe złożenie tej wersji zostaje wstrzymane.
+Publikacja zostaje wstrzymana. Promocja zostaje wstrzymana też.
 
-To, co raportowane audyty zostawiły stojące, różni się między
+To, co audyty z zapisu zostawiły stojące, różni się między
 przypadkami, więc streszczenie rozdziela je: co według audytów
 ocalało, bez ustalania tego od nowa. W pilotażu audyt zostawił
-kontrast aktywacji wobec etykiety jako wynik pilotażu
-eksploracyjnego, podczas gdy nagłówek, twierdzenie o udziale
-i kompletność pakietu audyt zostawił jako niezaliczone. W przypadku
+kontrast aktywacji kontra etykieta jako wynik pilotażu
+eksploracyjnego. Nagłówek audyt zostawił jako niezaliczony. Twierdzenie o udziale zostawił jako niezaliczone.
+Kompletność pakietu zostawił jako niezaliczoną. W przypadku
 born-rule audyt zostawił części rdzenia algebraicznego jako wyniki
 warunkowe, podczas gdy pliki boczne twierdziły
 więcej, niż pozwalał rejestr, a zapisy cytowań opisywały inną wersję.
 W przypadku Ramsey audyt zostawił swój argument,
-podczas gdy nagłówek certyfikacji i arytmetykę prezentacji raportowano
+podczas gdy nagłówek certyfikacji i arytmetykę prezentacji podano w zapisie
 jako niezaliczone.
-Raportowane audyty opisały każdy artefakt jako niegotowy,
+Audyty z zapisu opisały każdy artefakt jako niegotowy,
 by reprezentować swoją pracę, a w każdym przypadku nastąpiło
 wstrzymanie. Praca u podstaw może nadal być trafna, a werdykty zostawiają to
 pytanie tam, gdzie stawia je dowód.
@@ -538,7 +538,7 @@ obalanych przez późniejszy audyt i zatrzymanych artefaktów, które
 audyt znajduje zdrowymi. Potrzebna byłaby też walidacja poza policzoną linią recenzentek
 i zespołem autorek.
 
-Jeden konflikt jest raportowany wprost. Drugi system agentowy
+Jeden konflikt zapis podaje wprost. Drugi system agentowy
 zaproponował słabsze odczytanie BLOCKED, w którym zadanie autonomiczne
 oznaczałoby stan, a zapis trwałby dalej mimo oznaczenia. Kanon przyjęty
 rozstrzyga konflikt w drugą stronę. BLOCKED zatrzymuje złożenie,
@@ -607,8 +607,8 @@ wyników w przeczytanym materiale nie ma.
 
 Statystyka bez mianowników jest trzecią formą, a ten artykuł
 popełniał jej
-wersje. Wynik zerowy bywa raportowany jako brak efektu. Log bywa
-raportowany jako prerejestracja. Eksploracja bywa po fakcie nazywana
+wersje. Wynik zerowy bywa podawany jako brak efektu. Log bywa
+podawany jako prerejestracja. Eksploracja bywa po fakcie nazywana
 konfirmacją, a procenty dryfują między dokumentami bez uzgodnienia.
 Przeciwdziałania są mechaniczne i mało efektowne: przedziały obok
 efektów, język braku wykrycia z jego zakresem, rodziny porównań
@@ -625,9 +625,9 @@ występują w przeczytanej tu literaturze, jako mnożniki tokenów
 i częstości fałszywych odrzuceń o niepełnych granicach rozliczania.
 Nasza własna misja wydała wiele rund ataków. Rundy te tworzą
 wskaźnik zastępczy. Ceny tu nie ma. Siedem rund atakowało konspekt
-artykułu, po dziewięć ataków, przy wszystkich 63 raportowanych jako
+artykułu, po dziewięć ataków, przy wszystkich 63 podanych jako
 wykonane. Piętnaście rund atakowało wcześniejszą wersję manuskryptu,
-przy 123 ze 135 zaplanowanych ataków raportowanych jako wykonane
+przy 123 ze 135 zaplanowanych ataków podanych jako wykonane
 i rundach 5 oraz 6 raportujących po 3 z 9. Ten mianownik zamrożono
 na rundzie 15 w dniu 2026-12-29, rundy 14 i 15 zapisane o 19:14 CET,
 a późniejsze rundy, tłumaczenia i naprawy leżą poza nim. Szerszy
@@ -648,31 +648,31 @@ istnieje.
 Przyszłe rozliczenie kosztu musiałoby najpierw zdefiniować pola tak,
 żeby na siebie nie zachodziły. Kandydackie pola obejmują tokeny
 i wywołania koordynacji oraz pracy merytorycznej, ataki zaplanowane
-i wykonane oraz rundy naprawy. Czas człowieka, latencja oczekiwania
-i wąskie gardło zgody należą do tej samej listy. Tak samo
-obowiązkowa lektura na recenzentkę, utrzymanie dwóch wersji
-językowych i ponowny atak po każdej zmianie hasha. Fałszywe
+i wykonane oraz rundy naprawy. Czas człowieka należy do tej samej listy. Latencja oczekiwania należy do niej. Wąskie gardło zgody należy do niej też.
+Obowiązkowa lektura na recenzentkę należy do niej. Utrzymanie dwóch wersji językowych należy do niej.
+Ponowny atak po zmianie hasha
+należy do niej też. Fałszywe
 ukończenia wyłapane, fałszywe odrzucenia zdrowych artefaktów, błędy,
 które wyszły, i artefakty porzucone pod procedurą wymagałyby osobnych
 definicji. Ten artykuł nie stwierdza cen przeliczenia dla tych pól.
 Nie definiuje wielkości kosztu netto ani formuły korzyści. Otwarte
-punkty obejmują to, jak liczy się jeden przyjęty wynik, jak
-przydziela się misje i jak wycenia się błędy wypuszczone.
-Klasyfikacja wagi, zaślepiona oceniająca i okno obserwacji błędów
-wypuszczonych są niezaprojektowane. Trzy rejestry bramki policzone
+punkty obejmują to, jak liczy się jeden przyjęty wynik. Jak przydziela się misje, zostaje otwarte.
+Jak wycenia się błędy wypuszczone, zostaje otwarte też. Klasyfikacja wagi czeka na projekt.
+Zaślepiona oceniająca czeka na projekt. Okno obserwacji błędów
+wypuszczonych czeka na projekt. Trzy rejestry bramki policzone
 dla tego artykułu niczego z tego nie zawierają. Migawka z 2026-12-29
 o 19:08 CET policzyła 43 wpisy w trzech rejestrach, 7 dla konspektu,
-12 dla pilotażu primingu i 24 dla manuskryptu. Pokwitowania pieniężne, tokenowe i wywołań narzędzi były na
-poziomie 0 z 43 policzonych wpisów w każdej kategorii. Rejestr
+12 dla pilotażu primingu i 24 dla manuskryptu. Pokwitowania pieniężne były na poziomie 0 z 43 policzonych wpisów.
+Tokenowe były na 0 z 43. Pokwitowania wywołań narzędzi były na 0 z 43 też. Rejestr
 pilotażu leży poza tym pakietem, a pozostałe rejestry urosły od
-migawki. Liczba 0 z 43 jest więc datowaną migawką wobec wpisów
+migawki. Liczba 0 z 43 jest więc datowaną migawką na tle wpisów
 mieszanych, a nie mianownikiem, który czytelniczka może dziś przeliczyć
-z pakietu, ani częstością wobec wpisów uprawnionych do pokwitowania
-kosztu. Wpisy mieszają typy zdarzeń, łącznie z zapisami planów, które
-z projektu nie mają pokwitowania kosztu, a podzbioru uprawnionego
-spośród 43 nie zapisano, więc mianownika uprawnionych tutaj nie
-podajemy. Ta trójka migawki, konspekt, pilotaż primingu i manuskrypt,
-różni się też od trzech rejestrów w tym pakiecie nazwanych w Aneksie A:
+z pakietu, ani częstością na tle wpisów uprawnionych do pokwitowania
+kosztu. Wpisy mieszają typy zdarzeń. Zapisy planów mają pole
+pokwitowania kosztu puste z projektu. Podzbiór uprawniony spośród 43 czeka na własny zapis, więc mianownik uprawnionych zostaje tu otwarty.
+Migawka obejmuje konspekt. Obejmuje pilotaż primingu. Obejmuje manuskrypt też.
+Różni się ona od rejestrów
+w tym pakiecie nazwanych w Aneksie A:
 konspektu, manuskryptu angielskiego i manuskryptu polskiego.
 
 Proporcjonalność jest założeniem projektowym czekającym na pomiar.
@@ -693,11 +693,11 @@ Nazwę research-first przeszukano w jednym zakresie arXiv. Zapytanie
 o nazwę, all:"research-first", jest 1 zapytaniem spośród 10 zapytań
 szerszego przeszukania tematycznego za tym artykułem,
 a nie przeszukaniem obok niego. To jedno zapytanie zwróciło 104
-wyniki, z których obejrzeliśmy 15 we wstępnej selekcji i zostawiliśmy
-89 nieobejrzanych. Żaden z 15 obejrzanych wyników nie nazywał tej
-metody, a 89 nieobejrzanych wyników może zawierać takie użycie, więc
-brak poza obejrzanym zbiorem zostaje nietwierdzony, bez liczbowej
-granicy tego, co zawiera zbiór nieobejrzany. Szersze przeszukanie
+wyniki, z których obejrzeliśmy 15 we wstępnej selekcji, zostawiając
+89 do późniejszego obejrzenia. Obejrzane 15 wyników nazywało tę
+metodę 0 razy. Pozostałe 89 może zawierać takie użycie. Brak
+twierdzimy wewnątrz obejrzanego zbioru, a liczbowa granica dla
+reszty czeka na szersze obejrzenie. Szersze przeszukanie
 tematyczne użyło łącznie 10 zapytań API, z zapytaniem o nazwę
 wliczonym, i dało 136 rekordów wstępnej selekcji, przy 15 rekordach
 zapytania o nazwę wewnątrz tego większego mianownika, a nie
@@ -725,9 +725,9 @@ i lista pomiarów nadal należnych.
 
 ## 8. Ograniczenia, rejestr twierdzeń i decyzje otwarte
 
-Status recenzji 7 cytowanych dzieł, sprawdzony 2026-12-30 wobec
+Status recenzji 7 cytowanych dzieł, sprawdzony 2026-12-30 na tle
 zapisu arXiv każdej cytowanej wersji i, tam gdzie zapis miejsca
-publikacji był publicznie dostępny, wobec tego zapisu: 2 z 7 to
+publikacji był publicznie dostępny, na tle tego zapisu: 2 z 7 to
 prace w materiałach konferencji EMNLP, Araujo i zespół na EMNLP 2025
 oraz Hu i zespół na EMNLP 2026; 1 z 7, Qiu i Gill, niesie komentarz
 arXiv zapisujący przyjęcie na ICML 2026 Workshop on DL4C; 1 z 7,
@@ -735,9 +735,9 @@ Xiao i zespół, niesie komentarz zapisujący zgłoszenie do recenzji
 naukowej, bez pokazanego przyjęcia w sprawdzonym materiale; a 3 z 7,
 Basil i zespół, Kassis i Xia, nie pokazały referencji czasopisma,
 powiązanego DOI ani zapisu przyjęcia w sprawdzonym materiale.
-Przyjęcie konferencyjne i warsztatowe to nie recenzja czasopisma
-i żaden status z tego akapitu nie jest dowodem jakości ani powodem,
-żeby podnieść jakiekolwiek twierdzenie. Czy teksty miejsca
+Przyjęcie konferencyjne i warsztatowe zostaje przyjęciem tego
+rodzaju. Recenzja czasopisma zostaje osobnym statusem. Statusy
+z tego akapitu zostają więc zapisem miejsca publikacji, bez podnoszenia twierdzeń. Czy teksty miejsca
 publikacji Araujo i zespołu oraz Hu i zespołu różnią się od tekstów
 arXiv v1 czytanych tutaj, nie sprawdzono pełnym porównaniem,
 a publicznego tekstu miejsca publikacji Qiu i Gill w sprawdzonym
@@ -760,12 +760,12 @@ Rejestr twierdzeń, status przy pisaniu 2026-12-29:
 - C2, teatr persony: jakościowa hipoteza warunkowa. Moderatory są
   nazwane. Granica operacyjna i margines nie są ustalone, a forma
   silna jest wycofana jako twierdzenie, które stawiamy.
-- C3, pakiet aktywacji: tylko raportowane wartości pilotażu.
-  Tożsamość pomiaru jest nierozstrzygnięta, pilotaż nie rozstrzyga
-  jako dowód, a dowód osadzenia z mimeo też nie rozstrzyga.
-- C4, metoda wobec generycznej specyficzności: nieoddzielona
+- C3, pakiet aktywacji: tylko wartości pilotażu z audytu.
+  Tożsamość pomiaru zostaje otwarta. Pilotaż zostaje pilotażem.
+  Dowód osadzenia z mimeo zostaje otwarty też.
+- C4, metoda kontra generyczna specyficzność: nieoddzielona
   w pilotażu. Każde twierdzenie o udziale w zysku jest wycofane.
-- C5, wstrzymania po raportowanych audytach FAIL: trzy przypadki.
+- C5, wstrzymania po audytach FAIL z zapisu: trzy przypadki.
   Żaden nie liczy się jako zapisany werdykt według obecnego kanonu.
   Skuteczność bramki jest niezmierzona, a przyczynowość
   nieudowodniona.
@@ -784,7 +784,7 @@ błędzie, jest innym twierdzeniem. Nic tutaj nie testuje go
   w tym brzmieniu.
 - C10, poziomy proporcjonalności: zakładane. Uzasadnienie projektowe
   jest podane, a falsyfikatora nie ma jeszcze dla żadnego poziomu.
-- C11, oferty persona-first istnieją: raportowane według podanej
+- C11, oferty persona-first istnieją: podane według zapisanej
   reguły klasyfikacji jako 4 z 7 sklasyfikowanych stron wprost
   w celowej próbie. Twierdzenie o nazwie ogranicza przeszukanie
   arXiv z sekcji 7.
@@ -809,8 +809,8 @@ projekt, zamrożony przed danymi, znalazł niezawodny zysk etykiety
 według własnej stwierdzonej reguły tego projektu. Jego połowa
 osadzenia należy do pytania otwartego Q0a. C3 też należy do Q0a, na
 świeżych i autorytatywnych danych. C4 wymaga projektu izolującego
-metodę od generycznej specyficzności. To kontrast samej metody wobec
-generycznej specyficzności, a nie kontrast osadzenia. C5 jako
+metodę od generycznej specyficzności. To kontrast samej metody kontra
+generyczna specyficzność, a nie kontrast osadzenia. C5 jako
 kolejność zdarzeń upadłoby, gdyby audyt pokazał, że wstrzymanie
 zostawiło artefakt wolnym do wyjścia. Skuteczność bramki należy do
 pytania otwartego Q0b. C6 zostaje ryzykiem projektowym do czasu, aż
@@ -832,8 +832,8 @@ w archiwum zostają osobnymi decyzjami Pauliny. Złożenie pilotażu
 primingu czeka na autorytatywną wersję danych i zaliczoną bramkę dla
 nowego hasha. Artefakty born-rule i Ramsey czekają na naprawę
 i ponowny atak, z brakującymi zapisami mianowników nazwanymi
-w sekcji 4. Ten manuskrypt żadnej z tych spraw nie rozstrzyga, a jego
-proza żadnej z nich nie uchyla.
+w sekcji 4. Te sprawy zostają otwarte po tym manuskrypcie. Jego
+proza zostawia je otwarte też.
 
 ## Aneks A. Proweniencja
 
@@ -896,7 +896,7 @@ jako podpisy, Hu brak etykiet warunków przy cytowaniu na poziomie tytułu
 i abstraktu, Araujo luka w dodatku i figury jako podpisy, Kassis rozłączny
 przebieg dzielony bez jednej czytelniczki znającej cały tekst główny oraz
 Xia luka w suplemencie. Każda jest nazwana przy swoim cytowaniu w sekcjach
-2, 3 i 5, więc twierdzenia o Kassis są wewnątrz tego pokrycia dzielonego.
+2, 3 i 5, Kassis w sekcji 3, a Xia oraz Qiu i Gill w sekcji 5, więc twierdzenia o Kassis są wewnątrz tego pokrycia dzielonego.
 
 Kompletny wpis rejestru bramki nazywa artefakt i jego sha256. Nazywa plik
 zamrożonego planu z jego sha256 i czasem zamrożenia. Czasy niosą strefę czasową.

@@ -178,18 +178,18 @@ without measurement, circular citation, an unverified homonym.
 
 ## 5. Internal measurement: priming as evidence with limits
 
-Priming-pilot is the only internal measurement the article can
-cite as a result. The scope it earned, from the F6 audit:
+The priming pilot is exploratory, and the F6 audit gave it a FAIL
+verdict before the numbers below. The article cites it as a pilot:
 - Exp5: 5 conditions, 24 briefs, 360 calls. Exp6: an added generic
   specificity control, 432 calls. Unit of inference
   brief, N=24, LLM judges, zero human raters.
 - ACTIVATION against LABEL: +1.19 exp5, +0.92 exp6. METHOD_ONLY against
   LABEL: +0.98 and +0.75. METHOD_ONLY against GENERIC_SPECIFIC: +0.29,
-  95% interval from -0.19 to +0.75, bounded non-detection, not
-  equivalence.
-- Generic specificity catches pointwise 0.46 of 0.92, that is half
-  of the activation gain. The "essentially all" claim contradictory with the numbers.
-  The ACTIVATION against GENERIC_SPECIFIC contrast is missing in the paper.
+  interval from -0.19 to +0.75, interval level unstated in this
+  package, bounded non-detection, not equivalence.
+- Generic specificity has a point estimate of 0.46 beside 0.92 for
+  activation. Any share-of-gain claim, half included, is withdrawn.
+  The ACTIVATION against GENERIC_SPECIFIC contrast is missing.
 
 Limits the article must report together with the numbers:
 - One generator, model aliases, one expert

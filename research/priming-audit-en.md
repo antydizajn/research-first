@@ -37,12 +37,12 @@ the order of checking, not the truth.
 
 | # | Claim | Status | Evidence and limit |
 |---|---|---|---|
-| PC1 | ACTIVATION beats LABEL, exp5 +1.19 CI [+0.90, +1.50], exp6 +0.92 CI [+0.58, +1.25], Holm p<0.001 | MEASURED, SUPPORTED_WITH_SCOPE | This generator, 24 briefs, LLM judges. The strongest claim of the package. |
-| PC2 | METHOD_ONLY beats LABEL, +0.98 and +0.75, significant after correction | MEASURED, SUPPORTED_WITH_SCOPE | As PC1. Does not separate method from specificity. |
+| PC1 | ACTIVATION beats LABEL, exp5 +1.19 CI [+0.90, +1.50], exp6 +0.92 CI [+0.58, +1.25], Holm p<0.001, adjusted value withdrawn, do not cite as a result | MEASURED, SUPPORTED_WITH_SCOPE | This generator, 24 briefs, LLM judges. The strongest claim of the package, without the adjusted value. |
+| PC2 | METHOD_ONLY beats LABEL, +0.98 and +0.75, significance-after-correction claim withdrawn | MEASURED, SUPPORTED_WITH_SCOPE | As PC1, without the corrected claim. Does not separate method from specificity. |
 | PC3 | A surname on top of the method does not add detectably, +0.21 and +0.17, TOST at plus minus 0.5 in exp6 | MEASURED, PARTIAL | Bounded non-detection. The 0.5 margin is more than half of the PC1 effect in exp6, no evidence the margin was set before the data. |
 | PC4 | NAME_ONLY does not beat LABEL, +0.25 and +0.40 n.s., CI up to +0.69 and +0.71 | MEASURED, PARTIAL | Non-detection at N=24. Data consistent with a moderate positive effect. "Does nothing" unearned. |
 | PC5 | Method does not beat GENERIC_SPECIFIC, +0.29 CI [-0.19, +0.75] | MEASURED, PARTIAL | Bounded non-detection, no equivalence at 0.5, power only for large effects, MDE about 0.67 without correction according to the redteam approximation. |
-| PC6 | Generic specificity catches most or almost all of the gain | ASSUMED, CONTRADICTED in the "essentially all" form | Pointwise 0.46/0.92 against full activation, that is 50%. GENERIC_SPECIFIC against LABEL itself n.s., Holm 0.309. No ACTIVATION against GENERIC_SPECIFIC contrast. |
+| PC6 | Generic specificity catches most or almost all of the gain | ASSUMED, CONTRADICTED in the "essentially all" form | Pointwise 0.46/0.92 beside full activation. GENERIC_SPECIFIC against LABEL itself n.s., Holm 0.309, adjusted value and share of gain withdrawn, do not cite as a result. No ACTIVATION against GENERIC_SPECIFIC contrast. |
 | PC7 | Title: helps through specificity, not through surnames | ASSUMED, PARTIAL | Mediation was not tested. Title stronger than the abstract and CI. |
 | PC8 | Effect robust in all three domains | MEASURED, CONFLICT | Results say robustness, limitations say exploratory at 8 briefs. Two registers. |
 | PC9 | Judges blind, name ban 0/48 in both experiments | MEASURED, CONTRADICTED as to the denominator | Arithmetically 96 generations with a surname. Blindness to the label, not to behaviour. Audit only of the surname, not the framework and technique. |

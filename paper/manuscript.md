@@ -81,7 +81,7 @@ Five steps order the work.
    figures. Keep every claim inside the scope actually read.
 3. List each load-bearing claim before writing prose: status,
    evidence, counter-evidence.
-4. Report the inference unit, intervals and comparison family. Call a
+4. Report the inference unit. Give intervals with the comparison family. Call a
    null result a non-detection
    inside its stated scope.
 5. Attack the exact artefact before deposit or publication, with
@@ -120,17 +120,17 @@ with no named person, artefact or method; activation means the full
 grounded condition together; method-only means the method
 instructions alone, separate from the
 person and artefacts. Open points include the brief frame and assignment.
-Judge calibration within each condition, the comparison family and power are open too.
+Judge calibration within each condition stays open. The comparison family stays open. Power stays open too.
 A margin for a decision-relevant gain also stays open.
 
 Q0b asks whether the gate adds value beyond its authors. Open points
-include the unit, artefact or version, and the registry frame. Author
+include the unit. The artefact or version stays open. So does the registry frame. Author
 predictions could be gamed by under-flagging flaws. Auditor blinding
 to verdict and prediction is still to design. Denominators for passed
 and stopped artefacts stay open.
 
 Q0c asks about cost and reporting. Open points include the mission
-frame, assignment, and what counts as one accepted result. Cost
+frame. Assignment stays open. What counts as one accepted result stays open. Cost
 fields must be disjoint before any sum means anything. Conversion
 prices and the observation window for shipped errors are still to
 design. Severity classification is still to design too. Content aggregation per mission
@@ -138,9 +138,8 @@ and the reporting comparator also stay open.
 
 Q0d asks about the whole ordering against persona-first and
 prose-first work. The treatment itself awaits definition here. A repair
-loop after a gate FAIL, the number of reviewers and the budget unit
-all change the contrast. How stopped briefs score, which reporting
-comparison counts, and how cost joins the disposition remain open.
+loop after a gate FAIL changes the contrast. The number of reviewers changes it. The budget unit changes it too. How stopped briefs score remains open. Which reporting
+comparison counts remains open. How cost joins the disposition remains open.
 
 Withdrawal conditions can be stated only qualitatively at this stage.
 A claim would be withdrawn if a future complete design, frozen before
@@ -166,15 +165,15 @@ inside the slogan hypothesis, awaiting its test.
 
 An operational boundary for an empty label is still to establish in
 this article. Where a title ends and detail begins is an open question.
-Which label wordings, placements and controls a test should use is
-also open. Domain margins for alignment, safety or search outcomes
+Which label wordings a test should use is also open. Placements
+stay open. Controls stay open as well. Domain margins for alignment, safety or search outcomes
 stay open. These proposals stay incomplete, short of a falsifier
 ready to run. Content here means factual accuracy, task success against a
 ground-truth criterion, and invented positions attributed to real
 people. Form means judged clarity and judged depth. Register is not
 outside the cited record used below, and outside
-the claims here. Safety, alignment and search outcomes count
-as content when measured against a task criterion. If such prompts
+the claims here. Safety outcomes count as content when measured
+against a task criterion. Alignment outcomes count the same way. Search outcomes count the same way. If such prompts
 are tested, whatever the intention behind them, the
 prompt text and the task define the scope.
 
@@ -266,18 +265,18 @@ borderline cases cover 3 of 7. An expert claim with no persona
 measurement shown occurs on 5 of 7 pages. A persona outcome
 measurement shown on the page occurs on 0 of 7. Three funnel records are missing: the 8 query texts, the 38-record list
 with its deduplicated count, and per-record inclusion and exclusion
-criteria. Cherry-picking is undecidable from the package alone. A second independent classifier is absent, 0 of 1, agreement unmeasured, so 4 of 7 is the reported classification, not a validated split. Counting the counterexample course
+criteria. Cherry-picking is undecidable from the package alone. A second independent classifier stands at 0 of 1. Agreement awaits measurement. The 4 of 7 split is the classification in the record, awaiting validation. Counting the counterexample course
 as an eighth offer page would give persona-first outright 4 of 8,
 borderline 3 of 8 and counterexample 1 of 8, so the denominator of 7
 depends on that exclusion.
 
 No seller is named in this article, because naming would require
-independent checks of affiliation, track record and homonyms outside
-the offer page. A later identity check covered the 10 table rows. It
+independent checks of affiliation outside the offer page. Track
+record would need its own check. Homonyms would need one too. A later identity check covered the 10 table rows. It
 verified legal identity independently for 0 of them. Five rows named
 a person. Among those five, the check found one hard homonym, where
 the same name belongs to a different, real academic. Brand, page
-claim, URL and retrieval date therefore form the citation unit. The
+claim and URL therefore form the citation unit. The retrieval date belongs to that unit. The
 sample record with its URLs sits in the research files named in
 Appendix A. The narrow claim is that persona-first offers exist in
 this sample. Four of the 7 pages classified whole are persona-first
@@ -301,9 +300,9 @@ documented position in 1 to 4 of 20 answers under each judge,
 while the no-skill and mimeo conditions stood at 0 of 20, and
 that contrast was not statistically significant. Read the range as
 answers under each judge, not as cases.
-How much of any gain retrieval recovered is not numbered in the
-package record, so the advantage of distillation over retrieval stayed
-unresolved, with no share stated. The quotation filter rejected 41 of
+The package record gives the recovered share of any gain as an open
+quantity. The advantage of distillation over retrieval stays open
+on this evidence. The share awaits a numbered record. The quotation filter rejected 41 of
 311 spans. On single-record items among 40 questions, the compiled
 skill scored 20 of 20 against 15 to 17 of 20 for BM25 retrieval, with
 an answer key drawn partly from the same corpus, which makes that
@@ -379,9 +378,9 @@ in the audit record. The grounding contrast, activation against
 method-only, gave +0.21 points in experiment 5 and +0.17 points in
 experiment 6. In experiment 6, method-only against generic specificity
 gave +0.29 points, interval [-0.19, +0.75]. Generic specificity against
-label stood at a point estimate of +0.46 points with no interval in the
-audit record, so this article makes no inferential claim from that
-contrast and no claim about any share of a gain. Activation against
+label stood at a point estimate of +0.46 points. The audit record
+gives that contrast a point estimate only. This article therefore
+keeps the contrast descriptive. A share claim awaits an interval. Activation against
 generic specificity in experiment 6 is a difference of means of +0.46
 points with no interval, test or equivalence procedure in the audit
 record. For NAME_ONLY against label the audit reports +0.25 and +0.40
@@ -401,23 +400,23 @@ reported, unadjusted in any way this package can show. Interval
 coverage is selective across the 11 contrasts reported in this
 section: 3 carry a full interval, 2 carry an upper bound only and 6
 carry no interval, and an interval level is stated for 0 of the 5
-intervals and bounds shown. Withdrawn Holm values from an earlier
-family still sit in research files in this package with correction
-notes, and they are not citable as results.
+intervals and bounds shown. Withdrawn Holm values from an earlier family still sit in the
+priming audit rows with a withdrawal note at the row, and historical
+gate registers quote them as past rounds, never as results to cite.
 
 Equivalence has one sourced test and it is post hoc. The audit records a
 TOST procedure at a margin of 0.5 points for the grounding contrast in
 experiment 6. No dated document in this package fixes that margin
 before the data. The margin is wider than half the activation against
 label effect in that experiment. The audit status for that claim is
-partial, bounded non-detection. That procedure left no recorded outcome, statistic, equivalence interval
-or decision here, so equivalence for the grounding contrast is
-unestablished here and unclaimed. For method-only against generic
+partial, bounded non-detection. The record of that procedure holds
+empty outcome and statistic slots. Its equivalence interval and
+decision slots are empty too, so equivalence stays open here. For method-only against generic
 specificity, the interval [-0.19, +0.75] reaches beyond +0.5, so
 equivalence at that margin is not shown by that interval, and the audit
 records no equivalence procedure for it. For activation against generic
-specificity there is no interval and no test, so equivalence there is
-untested rather than established or refuted. The added value of the
+specificity, the audit record gives a point estimate only. Equivalence
+there awaits an interval and a test. The added value of the
 named method over generic specificity stayed unseparated from zero in
 experiment 6, inside an interval that also admits a gain of +0.75
 points.
@@ -479,17 +478,17 @@ In three of our own cases a deposit, submission or promotion was
 held after a reported FAIL audit. None of the three is counted here
 as a recorded verdict under canon 1.2.0. The priming pilot is the
 first case, reported in section 3, with 51 reported
-attacks and a reported FAIL verdict. Its audit names no canon version
-at the verdict, and its frozen plan and gate ledger are absent from
-this package. A born-rule selectors preprint is the second case,
+attacks, with a FAIL verdict in the record. Its audit leaves the
+canon version at the verdict unnamed. The frozen plan sits outside
+this package. The gate ledger sits outside it too. A born-rule selectors preprint is the second case,
 audited under canon 1.0.0 across 3 of 3 reviewer lines, with 44
-attacks reported and a FAIL verdict. The planned denominator, frozen plan and
-artefact hash are missing from this package. Submission, publication
-and promotion of that version stay held. A Ramsey bounds deposit is
+attacks in the record, with a FAIL verdict. The planned denominator
+sits outside this package. The frozen plan sits outside it. The
+artefact hash sits outside it too. Submission of that version stays held. Publication stays held. Promotion stays held. A Ramsey bounds deposit is
 the third case, also under canon 1.0.0 across 3 of 3 reviewer
-lines, with 32 attacks reported, a FAIL verdict and the same missing denominator
-record. New deposit, publication and promotion of that version stay
-held as well.
+lines, with 32 attacks in the record and a FAIL verdict. The same
+denominator record sits outside the package. A new deposit of that
+version stays held. Publication stays held. Promotion stays held as well.
 
 What the reported audits left standing differs per case, so the
 summary keeps them apart: audits reported what survived, and
@@ -636,22 +635,22 @@ the procedure would each need a definition. This article states no
 conversion prices for those fields. It defines no net cost quantity
 and no benefit formula. Open points include how one accepted result
 is counted, how missions are assigned, and how shipped errors are
-priced. Severity classification, a blinded assessor and an
-observation window for shipped errors are undesigned. The three gate
+priced. Severity classification awaits design. A blinded assessor
+awaits design. An observation window for shipped errors awaits design. The three gate
 ledgers counted for this article hold none of that. A snapshot on
 2026-12-29 at 19:08 CET counted 43 entries across three ledgers, 7
 for the outline, 12 for the priming pilot and 24 for the manuscript.
-Money, token and tool-call receipts stood at 0 of 43 counted
-entries in each category. The priming ledger sits outside this package
+Money receipts stood at 0 of 43 counted entries. Token receipts
+stood at 0 of 43. Tool-call receipts stood at 0 of 43 as well. The priming ledger sits outside this package
 and the other ledgers have grown since the snapshot. The count 0 of 43
 is therefore a dated snapshot over mixed entries, not a denominator a
 reader can recount from the package today, and not a rate over entries
-eligible for a cost receipt. The entries mix event types, including
-plan records that carry no cost receipt by design, and the eligible
-subset among the 43 is not recorded, so no eligible denominator is
-stated here. That snapshot triple, outline, priming pilot and
-manuscript, also differs from the three ledgers in this package named
-in Appendix A, outline, English manuscript and Polish manuscript.
+eligible for a cost receipt. The entries mix event types. Plan
+records carry a cost receipt slot empty by design. The eligible
+subset among the 43 awaits its own record, so the eligible
+denominator stays open here. That snapshot covers the outline. It covers the priming pilot. It
+covers the manuscript too, and it differs from the ledgers in this
+package named in Appendix A for the outline and both manuscripts.
 
 Proportionality is a design assumption awaiting measurement. Gate
 weight should scale with risk and irreversibility, so a reversible
@@ -672,19 +671,19 @@ Name research-first was searched in one arXiv scope. Name
 query, all:"research-first", is 1 query among the 10 queries of the
 wider thematic search behind this article. A search beside it is absent.
 That one query returned 104 results, of which we inspected 15 in
-triage and left 89 uninspected. None of the 15 inspected results named
-this method, and the 89 uninspected results could contain such a use,
-so absence outside the inspected set stays unclaimed, with no numeric
-bound on what the uninspected set holds. The wider thematic search
+triage, leaving 89 for later inspection. The 15 inspected results
+named this method 0 times. The other 89 could contain such a use.
+Absence is claimed inside the inspected set only, and a numeric
+bound for the rest awaits wider inspection. The wider thematic search
 used 10 API queries in total, the name query included, and produced
 136 triage records, with the 15 name-query records inside that larger
 denominator. Addition to it is absent. Two denominators answer
 different questions and overlap by construction. We define the name
 for this article inside that bound, and the bound is evidence about
 the search alone. Section 2 reports the market sample and its limits
-at their own denominators. Intent to mislead, market scale and a
-general verdict on persona use all sit outside what that sample can
-carry.
+at their own denominators. Intent to mislead sits outside what that
+sample can carry. Market scale sits outside it. A general verdict
+on persona use sits outside it too.
 
 This article may also be its own counterexample, because an article
 about research-first establishes nothing about research-first by
@@ -819,7 +818,7 @@ and NAME_ONLY. The Polish counterparts in the main text are etykieta,
 aktywacja, sama metoda, generyczna specyficzność and NAME_ONLY with a
 conflicting definition, with the name of generic specificity following
 the README. The English and Polish
-versions keep the same order of claims, numbers and statuses.
+versions keep the same order of claims. Numbers keep that order. Statuses keep it too.
 Sentence division follows each language, so a Polish sentence may
 split or merge English sentences. Checking across versions goes
 claim by claim, with numbers and negations, not sentence by
@@ -857,8 +856,9 @@ items carry reading or citation-scope gaps, 6 gap instances in all: Basil
 figures as captions, Hu condition labels absent, cited at title and abstract
 level, Araujo an appendix gap and figures as captions, Kassis a disjoint
 split pass, no single reader holding the whole main text, and Xia a supplement
-gap. Each is named at its citation in sections 2, 3 and 5, so claims resting
-on Kassis are claims inside that split coverage.
+gap. Each is named at its citation. The citations sit in sections 2,
+3 and 5, Kassis in section 3 and Xia and Qiu and Gill in section 5,
+so claims resting on Kassis stay inside that split coverage.
 
 A complete gate-ledger entry names the artefact and its sha256. It names
 the frozen plan file with its sha256 and freeze time. Times carry a time zone.

@@ -44,6 +44,15 @@ strony z JSONL wygrywa JSONL. Historii JSONL nie przepisano.
   z manuskryptu i 1/9 z README, 5/9 nadal dosłownie w obecnych
   plikach przy przeliczeniu 2026-12-29, cytaty b1, c1, c2 i e2
   nieobecne tam dosłownie.
+- Korekta indeksu bramki 2026-12-30: lista nieobecnych cytatów
+  wpisu 44 przy przeliczeniu 2026-12-29 to b1, c1, c2 i e2,
+  zgodnie z zapisem przeliczenia i tą stroną; indeks bramki
+  niósł błędnie d1 zamiast b1 i został poprawiony z datą.
+  Przeliczenie dokładne 2026-12-30 na obecnych plikach pakietu,
+  manuskrypcie angielskim i README, daje 4/9 cytatów nadal
+  dosłownie, cytaty b1, c1, c2, d1 i e2 nieobecne dosłownie.
+  Zapis 5/9 wyżej jest stanem przeliczenia 2026-12-29,
+  nie stanem bieżącym. Historii JSONL nie przepisano.
 - Nota korekty 2026-12-29, cytaty wpisu 44: pole podsumowania
   polskiego mówi o cytatach dosłownych 9/9 dla obecnego hasha.
   Rozbicie mianownika: 8/9 cytatów z manuskryptu angielskiego

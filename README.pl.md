@@ -19,8 +19,8 @@ nazwij, kto robi tę pracę, co te osoby wytworzyły, co pomyliły
 i jakie liczby ich praca wytworzyła, potem pisz. Etykieta
 persony, na przykład „specjalistka od marketingu”, nie
 dostarcza żadnej z tych rzeczy. Ten pakiet zawiera artykuł po
-polsku i po angielsku, zapis badań i zapis bramki, z pytaniami
-otwartymi postawionymi przed dowodami.
+polsku i po angielsku. Zawiera zapis badań. Zawiera zapis bramki
+też, z pytaniami otwartymi postawionymi przed dowodami.
 
 [English](README.md) · **Polski** ·
 [Artykuł PL](paper/manuscript-pl.md) · [Artykuł EN](paper/manuscript.md) ·
@@ -47,8 +47,8 @@ Werdykty historyczne obejmują dokładne hashe zapisane w rejestrach.
 
 O 23:40 założycielka prosi o plan wejścia
 na rynek: „jesteś specjalistką od marketingu”.
-Wracają płynne kanały. Klientki, nieudanej
-premiery i liczb z jej sklepu brakuje. Scena
+Wracają płynne kanały. Klientka zostaje poza planem. Nieudana
+premiera zostaje poza nim. Liczby z jej sklepu zostają poza nim też. Scena
 wymyślona, wariant otwarcia manuskryptu.
 Brakujące części to praca, którą etykieta
 miała dostarczyć.
@@ -63,8 +63,8 @@ w metadanych i została poza klasyfikacją, więc liczy się osobno,
 zamiast wchodzić do sklasyfikowanych ofert.
 
 Research-first odwraca kolejność pracy. Agentka najpierw nazywa,
-kto robi tę pracę, co te osoby wytworzyły i co pomyliły, oraz
-zapisuje liczby, które ich praca wytworzyła. Pisanie idzie po
+kto robi tę pracę. Nazywa, co te osoby wytworzyły. Nazywa, co
+pomyliły, potem zapisuje liczby, które ich praca wytworzyła. Pisanie idzie po
 tym, a jego zadaniem jest raportować badania, łącznie z miejscami,
 gdzie dowód się kończy.
 
@@ -77,7 +77,7 @@ W przypadku pilotażu podsumowanie audytu raportuje 51 z 51 zaplanowanych atakó
 i werdykt FAIL przy wstrzymanym złożeniu. Zamrożonego planu
 i rejestru bramki tego audytu w tym pakiecie brakuje, więc
 przypadek pokazuje mechanizm zatrzymania jako zdarzenie
-raportowane, tak mocno, jak pozwalają dowody.
+podane tak mocno, jak pozwalają dowody.
 
 ---
 
@@ -96,8 +96,8 @@ kontrprzykładu też nie ma, jest kierunek i nierozstrzygnięta tożsamość pro
 Pytanie główne, Q0, jest szersze niż slogan. Porównuje całe
 kolejności: czy research-first, z bramką, która ma konsekwencje,
 zmienia wyniki pracy w porównaniu z kolejnością persona-first
-i proza-first, czy zmienia tylko język raportowania? Pytanie otwarte Q0a pyta o pakiet aktywacji wobec generycznej
-specyficzności oraz o osadzenie wobec samej metody. Generyczna
+i proza-first, czy zmienia tylko język sprawozdania? Pytanie otwarte Q0a pyta o pakiet aktywacji kontra generyczna
+specyficzność oraz o osadzenie kontra sama metoda. Generyczna
 specyficzność znaczy równie szczegółowe instrukcje bez nazwanej
 osoby, artefaktu ani metody; aktywacja znaczy pełny warunek
 osadzony, rolę, nazwaną osobę, artefakty i metodę razem; sama
@@ -143,9 +143,9 @@ nikogo ze sprzedających nie nazywa. Usunięcie etykiet zerwałoby
 jednostkę cytowania i uczyniło próbę niesprawdzalną; zostawienie
 ich w tym zakresie jest decyzją o ujawnieniu zapisaną tutaj.
 
-Intencje sprzedających, skala rynku i pytanie, czy promptowanie
-persony czasem pomaga treści, zostają poza tym, co ta próba może
-rozstrzygnąć, i artykuł tam je zostawia.
+Intencje sprzedających zostają poza tym, co ta próba może
+rozstrzygnąć. Skala rynku zostaje poza tym. Czy promptowanie
+persony czasem pomaga treści, zostaje poza tym też.
 
 ---
 
@@ -169,7 +169,7 @@ potem DECYZJA O ZŁOŻENIU, osobno, po bramce
 
 Krok 5 atakuje dokładny szkic, recenzentkami, które go nie
 pisały, planem zamrożonym przed atakami i atakami wykonanymi
-raportowanymi wobec zaplanowanych. Werdykt FAIL wstrzymuje
+podanymi na tle zaplanowanych. Werdykt FAIL wstrzymuje
 złożenie do naprawy albo osłabienia twierdzenia, nowa wersja
 dostaje nowy hash, a świeży atak obejmuje klasy obowiązkowe na
 tym hashu.
@@ -244,10 +244,10 @@ oceniających za przedziałami audytu w pakiecie nie złożono.
 Aktywacja znaczy w pilotażu pełny warunek osadzony: rolę, nazwaną
 osobę, jej artefakty i instrukcje metody razem. Generyczna
 specyficzność jest równie szczegółową instrukcją bez nazwanej
-osoby, artefaktu ani metody. Aktywacja wobec generycznej
-specyficzności testuje więc cały pakiet, z metodą włącznie.
-Kontrast, który izoluje osadzenie, to aktywacja wobec samej
-metody, tych samych instrukcji metody bez nazwanej osoby
+osoby, artefaktu ani metody. Aktywacja kontra generyczna
+specyficzność testuje więc cały pakiet, z metodą włącznie.
+Kontrast, który izoluje osadzenie, to aktywacja kontra sama
+metoda, tych samych instrukcji metody bez nazwanej osoby
 i artefaktów.
 
 Recenzentki liczymy jako jedną linię dowodu, bo pakiet nie
@@ -370,14 +370,14 @@ w tym pakiecie. Werdykt bramki na hashu manuskryptu
 poświadcza wreszcie rejestr ataków na te bajty, a twierdzenia
 w środku nadal stoją albo padają na własnych dowodach.
 
-Zamknięcie tych pytań wymaga pomiaru na świeżych zadaniach wobec
-generycznej specyficzności, audytu w użyciu z mianownikiem okazji
+Zamknięcie tych pytań wymaga pomiaru na świeżych zadaniach kontra
+generyczna specyficzność, audytu w użyciu z mianownikiem okazji
 i pokwitowań kosztu. W migawce z 19:08 CET nazwanej wyżej
 0/43 policzonych wpisów miało takie pokwitowania [Dowód](research/tranche-b-market-cost.md#L84)
-w którejkolwiek kategorii, wobec mieszanych typów zdarzeń przy niezapisanym podzbiorze uprawnionym, więc liczba ta nie jest
-częstością. Migawka liczyła 7 wpisów konspektu, 12 pilotażu
-i 24 manuskryptu, a samego rejestru pilotażu w tym pakiecie
-nie ma.
+w którejkolwiek kategorii, na tle mieszanych typów zdarzeń przy niezapisanym podzbiorze uprawnionym, więc liczba ta nie jest
+częstością. Migawka liczyła 7 wpisów konspektu. Liczyła 12 wpisów
+pilotażu. Liczyła 24 wpisy manuskryptu, a rejestr pilotażu stoi
+poza tym pakietem.
 
 ---
 
@@ -479,8 +479,8 @@ Paulina Janowska tutaj to artystka i researcherka ANTYDIZAJN
 z Poznania w Polsce. Publikuje jako `antydizajn` na GitHubie.
 Gniewka tutaj to współautorka AI artykułu.
 
-Hermes, druga osobno działająca instancja agentki, wniosła recenzje i
-liczniki inwentarza. Wkłady te są nazwane wkładami; autorstwo artykułu
+Hermes, druga osobno działająca instancja agentki, wniosła
+recenzje. Hermes wniósł liczniki inwentarza też. Wkłady te są nazwane wkładami; autorstwo artykułu
 zostaje: Paulina Janowska i Gniewka, razem.
 
 „Research-first” nazywa regułę kolejności zdefiniowaną w zapisie
@@ -494,5 +494,5 @@ przeszukanym zakresem zostaje nietwierdzona w żadną stronę.
 
 Wszystkie prawa zastrzeżone. Artykuł to Paulina Janowska
 i Gniewka, razem, a żadna otwarta licencja na ten pakiet nie jest
-udzielona. Zakres zastrzeżenia, łącznie z zapisami i logo, jest
-w [`LICENSE.md`](LICENSE.md).
+udzielona. Zakres zastrzeżenia jest w [`LICENSE.md`](LICENSE.md).
+Zapisy siedzą w tym zakresie. Logo siedzi w nim też.

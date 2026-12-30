@@ -68,6 +68,12 @@ strony z JSONL wygrywa JSONL. Historii JSONL nie przepisano.
   wpisu 12 dotyczą wersji na hashu dba10489, zastąpionym
   naprawą, 8/9 z manuskryptu i 1/9 z README.pl.md, 5/9 nadal
   dosłownie w obecnych plikach przy przeliczeniu 2026-12-29.
+- Przeliczenie dokładne 2026-12-30 na obecnych plikach pakietu,
+  manuskrypcie polskim i README.pl.md, daje 3/9 cytatów wpisu 12
+  nadal dosłownie, cytaty a1, b1, c1, c2, d1 i e2 nieobecne
+  dosłownie. Zapis 5/9 wyżej jest stanem przeliczenia
+  2026-12-29, nie stanem bieżącym. Historii JSONL nie
+  przepisano.
 - Łańcuch hashów przelicza się bez rozjazdu w podstawie sha256
   poprzedniej linii bez końca linii, tam gdzie pole występuje.
 

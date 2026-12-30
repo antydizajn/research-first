@@ -36,12 +36,12 @@ kolejność sprawdzania, nie prawdę.
 
 | # | Claim | Status | Dowód i granica |
 |---|---|---|---|
-| PC1 | ACTIVATION bije LABEL, exp5 +1,19 CI [+0,90, +1,50], exp6 +0,92 CI [+0,58, +1,25], Holm p<0,001 | MEASURED, SUPPORTED_WITH_SCOPE | Ten generator, 24 briefy, sędziowie LLM. Najmocniejszy claim pakietu. |
-| PC2 | METHOD_ONLY bije LABEL, +0,98 i +0,75, istotne po korekcie | MEASURED, SUPPORTED_WITH_SCOPE | Jak PC1. Nie rozdziela metody od konkretności. |
+| PC1 | ACTIVATION bije LABEL, exp5 +1,19 CI [+0,90, +1,50], exp6 +0,92 CI [+0,58, +1,25], Holm p<0,001, wartość po korekcie wycofana, nie cytować jako wyniku | MEASURED, SUPPORTED_WITH_SCOPE | Ten generator, 24 briefy, sędziowie LLM. Najmocniejszy claim pakietu, bez wartości po korekcie. |
+| PC2 | METHOD_ONLY bije LABEL, +0,98 i +0,75, twierdzenie o istotności po korekcie wycofane | MEASURED, SUPPORTED_WITH_SCOPE | Jak PC1, bez twierdzenia po korekcie. Nie rozdziela metody od konkretności. |
 | PC3 | Nazwisko na wierzch metody nie dodaje wykrywalnie, +0,21 i +0,17, TOST przy plus minus 0,5 w exp6 | MEASURED, PARTIAL | Bounded non-detection. Margines 0,5 to ponad połowa efektu PC1 w exp6, brak dowodu ustalenia marginesu przed danymi. |
 | PC4 | NAME_ONLY nie bije LABEL, +0,25 i +0,40 n.s., CI do +0,69 i +0,71 | MEASURED, PARTIAL | Niewykrycie przy N=24. Dane zgodne z umiarkowanym efektem dodatnim. „Does nothing” niezarobione. |
 | PC5 | Metoda nie bije GENERIC_SPECIFIC, +0,29 CI [-0,19, +0,75] | MEASURED, PARTIAL | Bounded non-detection, brak równoważności przy 0,5, moc tylko na duże efekty, MDE około 0,67 bez korekty według przybliżenia redteamu. |
-| PC6 | Generyczna konkretność łapie większość albo prawie cały zysk | ASSUMED, CONTRADICTED w formie „essentially all” | Punktowo 0,46/0,92 wobec pełnej aktywacji, czyli 50%. GENERIC_SPECIFIC kontra LABEL samo n.s., Holm 0,309. Brak kontrastu ACTIVATION kontra GENERIC_SPECIFIC. |
+| PC6 | Generyczna konkretność łapie większość albo prawie cały zysk | ASSUMED, CONTRADICTED w formie „essentially all” | Punktowo 0,46/0,92 przy pełnej aktywacji. GENERIC_SPECIFIC kontra LABEL samo n.s., Holm 0,309, wartość po korekcie i udział w zysku wycofane, nie cytować jako wyniku. Brak kontrastu ACTIVATION kontra GENERIC_SPECIFIC. |
 | PC7 | Tytuł: pomaga przez konkretność, nie przez nazwiska | ASSUMED, PARTIAL | Mediacji nie testowano. Tytuł mocniejszy niż abstrakt i CI. |
 | PC8 | Efekt odporny we wszystkich trzech dziedzinach | MEASURED, CONFLICT | Wyniki mówią odporność, ograniczenia mówią eksploracyjne przy 8 briefach. Dwa rejestry. |
 | PC9 | Sędziowie ślepi, zakaz nazw 0/48 w obu eksperymentach | MEASURED, CONTRADICTED co do mianownika | Rachunkowo 96 generacji z nazwiskiem. Ślepota na etykietę, nie na zachowanie. Audyt tylko nazwiska, nie frameworka i techniki. |

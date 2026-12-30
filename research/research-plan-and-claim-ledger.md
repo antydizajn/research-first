@@ -178,18 +178,18 @@ bez pomiaru, cytowanie okrężne, homonim niezweryfikowany.
 
 ## 5. Pomiar wewnętrzny: priming jako dowód z limitami
 
-Priming-pilot jest jedynym pomiarem wewnętrznym, który artykuł może
-cytować jako wynik. Zakres, który zarobił, z audytu F6:
+Pilotaż primingu jest eksploracyjny, a audyt F6 dał mu werdykt FAIL
+przed liczbami poniżej. Artykuł cytuje go jako pilotaż, nie wynik:
 - Exp5: 5 warunków, 24 briefy, 360 wywołań. Exp6: dodana kontrola
   generycznej konkretności, 432 wywołania. Jednostka wnioskowania
   brief, N=24, sędziowie LLM, zero oceniających ludzi.
 - ACTIVATION wobec LABEL: +1,19 exp5, +0,92 exp6. METHOD_ONLY wobec
   LABEL: +0,98 i +0,75. METHOD_ONLY wobec GENERIC_SPECIFIC: +0,29,
-  przedział 95% od -0,19 do +0,75, bounded non-detection, nie
-  równoważność.
-- Generyczna konkretność łapie punktowo 0,46 z 0,92, czyli połowę
-  zysku aktywacji. Claim „essentially all” sprzeczny z liczbami.
-  Kontrastu ACTIVATION wobec GENERIC_SPECIFIC brakuje w papierze.
+  przedział od -0,19 do +0,75, poziom przedziału w pakiecie
+  niestwierdzony, bounded non-detection, nie równoważność.
+- Generyczna konkretność ma oszacowanie punktowe 0,46 przy 0,92
+  aktywacji. Twierdzenie o udziale w zysku, w tym połowa, jest
+  wycofane. Kontrastu ACTIVATION kontra GENERIC_SPECIFIC brak.
 
 Limity, które artykuł musi raportować razem z liczbami:
 - Jeden generator, aliasy modeli, jedna ekspertka albo ekspert
