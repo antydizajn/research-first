@@ -370,8 +370,8 @@ wytwarzał jeden generator, a jakość zadania w skali od 1 do 10 oceniały
 duże modele językowe, bez oceniających ludzi. Identyfikatorów generatora i modelu oceniającego ani ich relacji
 rodzinnej tu nie zapisano, więc stronniczość oceniającego z tej samej
 rodziny zostaje otwarta. Etykieta
-znaczy gołą etykietę ekspercką. Aktywacja znaczy rolę, nazwaną osobę,
-artefakty i metodę razem. Zapis badawczy dokłada limit, który należy
+znaczy gołą etykietę ekspercką. Aktywacja znaczy rolę i nazwaną osobę
+razem z artefaktami i metodą. Zapis badawczy dokłada limit, który należy
 obok liczb. Aktywacja używała jednej połączonej osoby eksperckiej na
 dziedzinę. Sama metoda znaczy instrukcje metody bez osoby
 i artefaktów. Generyczna specyficzność znaczy równie szczegółowe
@@ -470,9 +470,9 @@ i zamrażane przed wykonaniem, każdy atak cytuje artefakt i stwierdza
 scenariusz porażki, a recenzentkami są subagentki, które nie pisały ani
 artefaktu, ani badań, na których się opiera, co najmniej dwie, po
 instrukcji, bez transkryptu wykonawczyni i oczekiwanego werdyktu. Klasy obowiązkowe
-obejmują twierdzenie główne i nagłówek, dowód i dane, metodę
-i identyfikację, cytowania i proweniencję oraz obszar ryzyka przy
-złożeniu, publikacji i bezpieczeństwie operacyjnym (OPSEC). Werdykt to PASS, FAIL albo BLOCKED dla dokładnego hasha
+obejmują twierdzenie główne i nagłówek; dowód i dane; metodę
+i identyfikację; cytowania i proweniencję; oraz obszar ryzyka
+przy złożeniu i publikacji, z bezpieczeństwem operacyjnym (OPSEC). Werdykt to PASS, FAIL albo BLOCKED dla dokładnego hasha
 artefaktu, z atakami wykonanymi zestawionymi z zaplanowanymi. PASS
 wymaga kompletnego mianownika, czyli wykonania każdego
 zaplanowanego ataku, pokrycia każdej klasy obowiązkowej co

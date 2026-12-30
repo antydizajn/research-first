@@ -353,7 +353,7 @@ briefs each, with domain names not given in this package. One generator
 produced the outputs and large language model judges scored task quality
 from 1 to 10, with no human raters. Generator and judge identifiers and their family relation are unrecorded
 here, so same-family judge bias stays open. Label means a bare expert label. Activation
-means role, named person, artefacts and method together. The research
+means role and a named person together with artefacts and method. The research
 record adds a limit that belongs beside the numbers. Activation used
 one fused expert per domain. Method-only means method instructions
 without person or artefacts. Generic
@@ -452,9 +452,9 @@ frozen before execution, each attack quotes the artefact and states a
 failure scenario. Reviewers are subagents who wrote neither the
 artefact nor the research behind it, at least two of them, briefed
 without the executor's transcript and without an expected verdict.
-Mandatory classes cover the main claim and headline, evidence and
-data, method and identification, citations and provenance, and the
-deposit, publication and operational security (OPSEC) surface. The verdict is PASS, FAIL
+Mandatory classes cover the main claim and headline; evidence and
+data; method and identification; citations and provenance; and
+deposit plus publication, with operational security (OPSEC), as one surface. The verdict is PASS, FAIL
 or BLOCKED for an exact artefact hash, with attacks executed reported
 over attacks planned. PASS requires a complete denominator, with
 every planned attack executed, coverage of every mandatory class

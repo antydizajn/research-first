@@ -61,9 +61,9 @@ profile, the object of the stars claim is the prompts.chat
 repository, one sample unit and two name roles, not two
 pages. Paid in the classification is 5/7, the Jeri, Jonathan, Mejba,
 Coggno and Vault rows, advice 2/7 is IncomeJets and WeUpgrade.
-At least 6 paid of 12 sample pages adds Learnfly, whose 49 USD
-price comes only from the metadata row outside the classification,
-not from an opened page. Altkom and Akademia Future Skills from search results
+Pages with a price in the record are 7/12: 5 paid in the
+classification, Learnfly at 49 USD from metadata only outside it,
+and the counterexample course at 199 PLN outside the table. Altkom and Akademia Future Skills from search results
 were not opened, 0/2, and enter no denominator beyond this note.
 The admissible conclusion from the funnel: existence of offers
 with the behaviour described in the classification. Market

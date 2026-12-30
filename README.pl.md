@@ -100,7 +100,7 @@ i proza-first, czy zmienia tylko język sprawozdania? Pytanie otwarte Q0a pyta o
 specyficzność oraz o osadzenie kontra sama metoda. Generyczna
 specyficzność znaczy równie szczegółowe instrukcje bez nazwanej
 osoby, artefaktu ani metody; aktywacja znaczy pełny warunek
-osadzony, rolę, nazwaną osobę, artefakty i metodę razem; sama
+osadzony: rolę i nazwaną osobę razem z artefaktami i metodą; sama
 metoda znaczy instrukcje metody bez osoby i artefaktów. Propozycja
 zostaje otwarta, z limitami pod Co zostaje
 otwarte. Żaden
@@ -241,8 +241,8 @@ zamiast używane. Autorytatywna wersja danych eksperymentu 6 jest
 tak samo nierozstrzygnięta, a estymatora i agregacji modeli
 oceniających za przedziałami audytu w pakiecie nie złożono.
 
-Aktywacja znaczy w pilotażu pełny warunek osadzony: rolę, nazwaną
-osobę, jej artefakty i instrukcje metody razem. Generyczna
+Aktywacja znaczy w pilotażu pełny warunek osadzony: rolę i nazwaną
+osobę razem z jej artefaktami i instrukcjami metody. Generyczna
 specyficzność jest równie szczegółową instrukcją bez nazwanej
 osoby, artefaktu ani metody. Aktywacja kontra generyczna
 specyficzność testuje więc cały pakiet, z metodą włącznie.

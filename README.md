@@ -102,8 +102,8 @@ Open question Q0a asks about the activation package against
 generic specificity, and about grounding against method-only.
 Generic specificity means equally specific instructions with
 no named person, artefact or method; activation means the
-full grounded condition, role, named person, artefacts and
-method together; method-only means the method instructions
+full grounded condition: role and a named person together with
+artefacts and method; method-only means the method instructions
 without the person and artefacts. Proposal
 stays open, with its limits stated under
 What remains open. No contrast in
@@ -242,8 +242,8 @@ barred. The authoritative version of the experiment 6 data is
 likewise unresolved, and the estimator and judge aggregation
 behind the audit intervals are not deposited.
 
-Activation means the full grounded condition in the pilot, role,
-named person, their artefacts and method instructions together.
+Activation means the full grounded condition in the pilot: role
+and a named person together with their artefacts and method instructions.
 Generic specificity is equally specific instruction with no named
 person, artefact or method. Activation against generic
 specificity therefore tests the whole package, method included.

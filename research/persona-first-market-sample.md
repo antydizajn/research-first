@@ -58,9 +58,9 @@ otwarta strona to profil github.com/f, obiekt claimu
 o gwiazdkach to repozytorium prompts.chat, jedna jednostka
 próby i dwie role nazwy, nie dwie strony. Płatne w klasyfikacji
 to 5/7, wiersze Jeri, Jonathan, Mejba, Coggno i Vault, porady
-2/7 to IncomeJets i WeUpgrade. Co najmniej 6 płatnych z 12 stron
-próby dolicza Learnfly, którego cena 49 USD pochodzi tylko
-z metadanych wiersza poza klasyfikacją, nie z otwartej strony. Altkom i Akademia Future Skills z wyników
+2/7 to IncomeJets i WeUpgrade. Stron z ceną w zapisie jest 7/12: 5 płatnych w klasyfikacji,
+Learnfly z ceną 49 USD tylko z metadanych poza klasyfikacją
+i kurs kontrprzykładu za 199 PLN poza tabelą. Altkom i Akademia Future Skills z wyników
 wyszukiwania nie zostały otwarte, 0/2, i nie wchodzą do żadnego
 mianownika poza tą notą. Wniosek dopuszczalny z lejka: istnienie
 ofert o zachowaniu opisanym w klasyfikacji. Częstość rynkowa,
