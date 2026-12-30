@@ -15,45 +15,45 @@ prompt zaczyna się od nazwy stanowiska: jesteś specjalistką od
 marketingu, przygotuj kampanię. Model odpowiada płynnie tym głosem.
 Kanały brzmią pewnie. Budżet pojawia się znikąd, bo prompt dał rolę
 i prawie nic poza nią. Ta scenka jest wymyślona. Ilustruje
-pytanie. Nie mierzy wzorca, a ten artykuł nie twierdzi łącznego faktu,
-że styl rośnie przy niezmienionej treści.
+pytanie. Twierdzenia o stylu i o treści stoją dalej
+osobno, każde z własnym dowodem i zakresem.
 
 Research-first jest regułą kolejności pracy agentki. Źródła pierwotne
 czyta się w tekście głównym przed cytowaniem ich dla twierdzeń,
 na których stoi wniosek. Każde takie twierdzenie wchodzi do rejestru
-ze statusem, zanim powstanie proza. Pomiar nazywa jednostkę
-wnioskowania, przedziały i rodzinę porównań. Bramka ataku może wstrzymać
+ze statusem, zanim powstanie proza. Pomiar podaje
+jednostkę i przedziały. Bramka ataku może wstrzymać
 artefakt przed złożeniem. Hasło, że persona daje formę, a badania
-dają treść, zostaje hipotezą nietestowaną. Żadne cytowane
-badanie nie porównuje obu kolejności wprost na trafności treści.
+dają treść, zostaje hipotezą czekającą na test. Cytowane
+badania testują węższe kontrasty niż porównanie kolejności wprost.
 
 Cytowane dowody są węższe od tego hasła. Zespół
 Basila raportuje ograniczony brak wykrycia dla etykiety persony
 eksperckiej na trudnych pytaniach faktycznych. Przeczytany tu zapis
-nie pokazuje, żeby ten prompt spełniał jakąkolwiek granicę pustej
-etykiety, którą ten artykuł mógłby testować. Żaden margines
-równoważności ani analiza mocy nie ogranicza zysku, który to badanie
-wykluczyło. Zespół Xiao raportuje ocenianą głębię i jasność jako pary wartości, od
+zostawia ten prompt przed jakąkolwiek granicą pustej
+etykiety, którą ten artykuł mógłby testować. Margines
+równoważności i analiza mocy dla wykluczonego zysku
+zostają otwarte. Zespół Xiao raportuje ocenianą głębię i jasność jako pary wartości, od
 warunku bazowego do wyszukiwania hybrydowego.
-Badanie używało pytań syntetycznych, jednego generatora i jednego
-modelu oceniającego bez kalibracji. Osadzenie roli w korpusie
+Badanie używało pytań syntetycznych. Wyniki dał jeden
+generator i jeden model oceniający bez kalibracji. Osadzenie roli w korpusie
 nazwanej osoby dało nierozstrzygający kontrast
 w badaniu mimeo. Pilotaż primingu jest
-eksploracyjny, audyt dał mu FAIL, tożsamość jego
-raportowanych wartości jest nierozstrzygnięta,
-a danych i kodu tu nie ma. W trzech naszych
+eksploracyjny, a audyt dał mu FAIL. Tożsamość jego
+raportowanych wartości jest nierozstrzygnięta.
+Dane i kod stoją poza tym pakietem. W trzech naszych
 przypadkach złożenie albo promocję wstrzymano po
-raportowanym audycie z werdyktem FAIL. Żaden nie
-jest zapisanym werdyktem, miarą skuteczności
-bramki ani dowodem przyczyny. Koszt jest
+raportowanym audycie z werdyktem FAIL. Każde wstrzymanie
+jest zdarzeniem w zapisie. Co wstrzymania
+udowadniają, zostaje otwarte. Koszt jest
 niezmierzony (sekcja 6). Pytania pomiarowe zostają otwarte (sekcja 1).
 
 ## 1. Problem i definicja robocza
 
 Instrukcje często przypisują modelowi rolę zawodową. Specjalistka od
 marketingu. Recenzentka. Badaczka. Model pisze potem w stylu tej roli,
-chociaż etykieta przybyła sama. Za nią nie ma nazwanej osoby,
-artefaktu, metody ani zapisu dawnych błędów. Model wypełnia kostium
+chociaż etykieta przybyła sama. Za nią stoi sama
+etykieta. Model wypełnia kostium
 tym, jak taka etykieta zwykle brzmi. Paulina Janowska nazwała ten
 wzorzec teatrem persony. Zachowujemy tę frazę jako nazwę hipotezy,
 a samo twierdzenie stawiamy poniżej w kategoriach, które da się
@@ -66,27 +66,27 @@ Pisanie przychodzi po tej lekturze, w roli tylko wtedy, gdy rola
 nadal jest potrzebna. Dowód idzie przed twierdzeniem. Twierdzenie
 sprzeczne z lekturą wraca do
 przepisania albo wypada przed złożeniem. Norma rządzi pracą.
-Gwarancji dla każdego szkicu nie daje. Nasz pilotaż jest jednym przypadkiem
+Każdy szkic dalej zarabia własne sprawdzenie. Nasz pilotaż jest jednym przypadkiem
 tej normy w praktyce. Nagłówek wszedł do artefaktu
 mocniejszy, niż pozwalały przedziały. Audyt raportował FAIL, a
 złożenie wstrzymano. Planu i rejestru bramki tego audytu w pakiecie
 nie ma. Artykuł raportuje więc kolejność zdarzeń
-i wstrzymanie, bez twierdzenia o zapisanym werdykcie i bez
-udowodnionej przyczyny.
+i wstrzymanie, a werdykt i przyczyna
+zostają otwarte.
 
 Kolejność ma pięć kroków.
 
 1. Ustal pytanie i kryteria akceptacji przed danymi. Nazwij, jaki
    dowód zmieniłby każde twierdzenie.
 2. Czytaj tekst główny źródeł pierwotnych przed cytowaniem ich dla
-   twierdzeń, na których stoi wniosek. Zapisuj luki w dodatkach, suplementach,
-   bibliografiach i figurach dla każdego źródła. Utrzymuj każde
+   twierdzeń, na których stoi wniosek. Zapisuj luki dla każdego źródła:
+   dodatki, suplementy, bibliografie, figury. Utrzymuj każde
    twierdzenie w zakresie faktycznie przeczytanym.
-3. Spisz każde twierdzenie, na którym stoi wniosek, przed prozą, ze statusem,
-   dowodem i tym, co przemawiałoby przeciw niemu.
+3. Spisz każde twierdzenie, na którym stoi wniosek, przed prozą:
+   status, dowód, kontrdowód.
 4. Raportuj jednostkę wnioskowania, przedziały i rodzinę porównań.
-   Wynik zerowy nazywaj brakiem wykrycia w podanym zakresie.
-   Efektu w ten sposób nie wykluczaj.
+   Wynik zerowy nazywaj brakiem wykrycia
+   w podanym zakresie.
 5. Atakuj dokładny artefakt przed złożeniem albo publikacją,
    recenzentkami, które go nie pisały, planem zamrożonym przed
    atakami. Raportuj ataki wykonane wobec zaplanowanych. Werdykt FAIL
@@ -94,9 +94,9 @@ Kolejność ma pięć kroków.
 
 Trzy porażki rozróżniamy w artykule osobno, bo każda wymaga innej
 naprawy.
-Etykieta może nie dodać żadnej kompetencji. Forma może się poprawić,
-gdy treść stoi w miejscu. Sprawdzenie może istnieć na papierze
-i w praktyce niczego nie zatrzymywać. Metoda jest zaprojektowana
+Etykieta może zostawić kompetencję bez zmian. Forma może się poprawić,
+gdy treść stoi w miejscu. Sprawdzenie może istnieć na papierze,
+gdy praktyka idzie dalej bez zmian. Metoda jest zaprojektowana
 przeciw trzeciej porażce, przez bramkę z konsekwencją, i przeciw
 pierwszej, przez osadzanie ról w osobach i artefaktach. Czy któryś
 z tych projektów działa, jest pytaniem pomiarowym. Rejestr twierdzeń
@@ -108,39 +108,39 @@ kolumnach. Dla drugiej porażki metoda proponuje rozróżnienie stwierdzone prze
 Główne pytanie, Q0, porównuje całe kolejności. Czy research-first,
 z bramką mającą konsekwencję, zmienia wyniki pracy wobec kolejności
 persona-first i proza-first? Czy zmienia tylko język raportowania?
-Ten artykuł nie ma kompletnego projektu, który mógłby na Q0
-odpowiedzieć. Cztery pytania poniżej są propozycjami niekompletnymi.
-Nie stwierdzają progów operacyjnych, marginesów, liczebności prób ani
-stref decyzyjnych. Nazwanie ich falsyfikatorami z regułami
-decyzyjnymi twierdziłoby kompletność, której nie mają.
+Kompletny projekt dla Q0 jest jeszcze do zbudowania.
+Cztery pytania poniżej są propozycjami niekompletnymi. Progi i
+marginesy zostają w nich otwarte, z liczebnościami prób i strefami.
+Nazwanie ich falsyfikatorami z regułami decyzyjnymi twierdziłoby
+kompletność ponad ich obecną formę.
 
 Q0a pyta o pakiet aktywacji i o osadzenie. Jeden kontrast
 porównywałby aktywację z generyczną specyficznością. Drugi
 porównywałby aktywację z samą metodą, tak jak sekcja 3 definiuje te
 warunki. Generyczna specyficzność znaczy równie szczegółowe
 instrukcje bez nazwanej osoby, artefaktu ani metody; aktywacja
-znaczy pełny warunek osadzony, rolę, nazwaną osobę, artefakty
-i metodę razem; sama metoda znaczy instrukcje metody bez osoby
-i artefaktów. Otwarte punkty obejmują pulę briefów, przydział, kalibrację
-oceniających wewnątrz każdego warunku, rodzinę porównań i moc.
-Margines zysku ważnego dla decyzji też nie ma ustalonej wartości.
+znaczy pełny warunek osadzony razem; sama metoda znaczy
+instrukcje metody osobno, poza osobą
+i artefaktów. Otwarte punkty obejmują pulę briefów i przydział. Kalibracja
+oceniających wewnątrz każdego warunku, rodzina porównań i moc też są otwarte.
+Margines zysku ważnego dla decyzji też zostaje otwarty.
 
 Q0b pyta, czy bramka dokłada wartość ponad jej autorki. Otwarte
 punkty obejmują jednostkę, artefakt albo wersję oraz zakres spisu okazji.
 Przewidywania autorek dałoby się ograć niedoflagowaniem wad.
 Zaślepienie audytorek na werdykt i przewidywanie jest
-niezaprojektowane. Mianowniki artefaktów przepuszczonych
-i zatrzymanych nie mają ustalonych wartości.
+dopiero do zaprojektowania. Mianowniki artefaktów przepuszczonych
+i zatrzymanych zostają otwarte.
 
 Q0c pyta o koszt i raportowanie. Otwarte punkty obejmują zakres misji,
 przydział i to, co liczy się jako jeden przyjęty wynik. Pola kosztu
 muszą być rozłączne, zanim jakakolwiek suma cokolwiek znaczy. Ceny
-przeliczenia, okno obserwacji błędów wypuszczonych i klasyfikacja
-wagi są niezaprojektowane. Agregacja treści na misję i porównanie odniesienia dla raportowania
-też nie mają ustalonych zasad.
+przeliczenia i okno obserwacji błędów wypuszczonych są dopiero do
+zaprojektowania. Klasyfikacja wagi też jest dopiero do zaprojektowania. Agregacja treści na misję
+i porównanie odniesienia dla raportowania też zostają otwarte.
 
 Q0d pyta o całą kolejność w porównaniu z pracą persona-first i proza-first.
-Sam zabieg nie ma tu definicji. Pętla naprawy po werdykcie
+Sam zabieg czeka tu na definicję. Pętla naprawy po werdykcie
 FAIL bramki, liczba recenzentek i jednostka budżetu zmieniają
 kontrast. Jak punktować zatrzymane briefy, które porównanie
 raportowania się liczy i jak koszt łączy się z rozstrzygnięciem, pozostaje
@@ -149,42 +149,42 @@ otwarte.
 Warunki wycofania da się na tym etapie stwierdzić tylko jakościowo.
 Twierdzenie zostałoby wycofane, gdyby przyszły kompletny projekt,
 zamrożony przed danymi, znalazł wynik przeciw niemu według własnej
-stwierdzonej reguły tego projektu. Wynik nierozstrzygający nie uzasadniłby żadnego twierdzenia. Każde
-uzasadnione twierdzenie obejmowałoby tylko pulę faktycznie objętą próbą. Żadnego z tych
-pomiarów jeszcze nie mamy, co sekcja 8 zapisuje twierdzenie po
+stwierdzonej reguły tego projektu. Wynik nierozstrzygający zostawiłby twierdzenie otwarte. Każde
+uzasadnione twierdzenie obejmowałoby tylko pulę faktycznie objętą próbą. Te pomiary są jeszcze
+do wykonania, co sekcja 8 zapisuje twierdzenie po
 twierdzeniu.
 
 ## 2. Persona warunkowo: hipoteza teatru
 
 Silna forma hipotezy teatru twierdziła, że promptowanie personą jest
 puste w każdym przypadku. Wycofujemy tę formę jako twierdzenie,
-które stawiamy. Jej wycofanie nie jest jej obaleniem, a ten artykuł
-nie twierdzi zmierzonego kontrprzykładu wobec niej. Zostaje hipoteza
-warunkowa, stwierdzona jakościowo. Sama etykieta ekspercka, bez
-nazwanej osoby, artefaktu i metody za nią, może w części zakresów
-dokładać niewiele treści. Typ zadania, trafność detalu, długość
-i umieszczenie promptu oraz optymalizacja modelu mogą nieść część
-obserwowanego efektu. Ci moderatorzy są konkurencyjnymi
+które stawiamy. Wycofanie zostawia jej prawdziwość otwartą, a zmierzone
+kontrprzykłady stoją poza tym artykułem. Zostaje hipoteza
+warunkowa, stwierdzona jakościowo. Sama etykieta ekspercka,
+stojąca samotnie, może w części zakresów
+dokładać niewiele treści. Typ zadania i trafność detalu mogą nieść
+część obserwowanego efektu. Długość i umieszczenie promptu mogą
+nieść część też. Optymalizacja modelu może nieść część również. Ci moderatorzy są konkurencyjnymi
 wyjaśnieniami. Projekt zmieniający tylko etykietę zostawia ich
-splątanych. Czy forma porusza się łatwiej niż treść, nie ma
-wspólnej skali. To porównanie zostaje wewnątrz hipotezy hasła, bez
-twierdzonego dla niego testu.
+splątanych. Czy forma porusza się łatwiej niż treść, czeka na
+wspólną skalę. To porównanie zostaje wewnątrz hipotezy hasła,
+czekając na swój test.
 
-Żadna operacyjna granica pustej etykiety nie jest w tym artykule
-ustalona. Gdzie kończy się tytuł, a zaczyna detal, jest pytaniem
+Operacyjna granica pustej etykiety jest w tym artykule dopiero
+do ustalenia. Gdzie kończy się tytuł, a zaczyna detal, jest pytaniem
 otwartym. Których brzmień etykiety, umieszczeń i kontroli test
 powinien użyć, też jest otwarte. Marginesy dziedzinowe dla wyników
-dopasowania, bezpieczeństwa albo przeszukiwania nie mają ustalonych wartości. To
+dopasowania, bezpieczeństwa albo przeszukiwania zostają otwarte. To
 propozycje niekompletne, dalekie od falsyfikatora gotowego do wykonania.
 Treść znaczy trafność faktyczną, powodzenie zadania wobec
 kryterium prawdy i wymyślone stanowiska przypisywane
 prawdziwym osobom. Forma znaczy ocenianą jasność i ocenianą głębię.
-Rejestru cytowany poniżej zapis nie mierzy, więc ten artykuł nie
-stawia na jego podstawie twierdzenia o rejestrze. Wyniki
+Rejestr stoi poza cytowanym poniżej zapisem
+i poza twierdzeniami tutaj. Wyniki
 bezpieczeństwa, dopasowania i przeszukiwania liczą się jako treść,
-gdy mierzy się je wobec kryterium zadania. Żadna klasa promptów nie
-jest wyłączona przez deklarowaną intencję budowy. Jeśli takie prompty będą
-testowane, zakres zdefiniują tekst promptu i zadanie.
+gdy mierzy się je wobec kryterium zadania. Jeśli takie prompty będą
+testowane, niezależnie od deklarowanej intencji budowy, zakres
+zdefiniują tekst promptu i zadanie.
 
 Dwa cytowane badania bywają czytane przeciw silnej formie. Ich zapis
 jest cieńszy, niż takie odczytanie wymaga. Principled Personas,
@@ -258,11 +258,11 @@ w całości sklasyfikowano jako oferty albo strony z poradami
 sprzedażowymi: 5 ofert płatnych i 2 strony z poradami. Jedną dalszą
 stronę otwarto tylko jako metadane i niosła tam cenę. Nie przeszła
 klasyfikacji, więc nie wchodzi do żadnego mianownika
-klasyfikacji. Pozostałe strony to jeden profil GitHub, jedna strona
-uniwersytecka, jeden kurs kontrprzykładu i jeden artykuł obnażający
-schemat. Za próbą jest tabela 10 wierszy. Zawiera 7 sklasyfikowanych
-stron, niesklasyfikowaną stronę metadanych, profil GitHub i artykuł
-obnażający. Strona uniwersytecka i kurs kontrprzykładu są poza
+klasyfikacji. Pozostałe strony to jeden profil GitHub i jedna strona
+uniwersytecka. Jeden kurs kontrprzykładu i jeden artykuł obnażający
+schemat domykają próbę. Za próbą jest tabela 10 wierszy. Zawiera 7
+sklasyfikowanych stron i niesklasyfikowaną stronę metadanych.
+Profil GitHub i artykuł obnażający też w niej stoją. Strona uniwersytecka i kurs kontrprzykładu są poza
 tabelą. Ta mapa wyjaśnia mianowniki: 12 stron próby, 10 wierszy
 tabeli, 7 stron sklasyfikowanych w całości, 5 ofert płatnych wśród
 nich. Sama klasyfikacja jest częścią ustalenia, a jej reguła pochodzi
@@ -277,7 +277,7 @@ stron, a przypadki graniczne obejmują 3 z 7. Twierdzenie eksperckie bez pokazan
 stron. Pomiar wyniku persony pokazany na stronie występuje na 0 z 7
 stron. Brakuje trzech zapisów lejka: treści 8 zapytań, listy 38 rekordów z
 liczbą po deduplikacji i kryteriów włączenia i wyłączenia per rekord.
-Cherry-picking jest nierozstrzygalny z samego pakietu. Policzenie kursu kontrprzykładu jako
+Cherry-picking jest nierozstrzygalny z samego pakietu. Drugiego niezależnego klasyfikatora brak, 0 z 1, zgodność niezmierzona, więc 4 z 7 jest raportowaną klasyfikacją, nie zwalidowanym podziałem. Policzenie kursu kontrprzykładu jako
 ósmej strony oferty dałoby persona-first wprost 4 z 8, graniczne 3 z 8
 i kontrprzykład 1 z 8, więc mianownik 7 zależy od tego wyłączenia.
 
@@ -288,8 +288,8 @@ tożsamości objęło 10 wierszy tabeli. Niezależnie zweryfikowało
 tożsamość prawną dla 0 z nich. Pięć wierszy nazywało osobę. Wśród
 tych pięciu sprawdzenie znalazło jeden twardy homonim, gdzie to samo
 imię i nazwisko należy do innej, prawdziwej osoby ze świata
-akademickiego. Marka, twierdzenie strony, URL i data pobrania tworzą
-więc jednostkę cytowania. Zapis próby z adresami URL znajduje się
+akademickiego. Jednostka cytowania to marka plus twierdzenie strony
+plus URL plus data pobrania. Zapis próby z adresami URL znajduje się
 w plikach research nazwanych w Aneksie A. Wąskie twierdzenie mówi, że
 oferty persona-first istnieją w tej próbie. Cztery z 7 stron
 sklasyfikowanych w całości są persona-first wprost. Pięć z 7 to
@@ -898,10 +898,10 @@ przebieg dzielony bez jednej czytelniczki znającej cały tekst główny oraz
 Xia luka w suplemencie. Każda jest nazwana przy swoim cytowaniu w sekcjach
 2, 3 i 5, więc twierdzenia o Kassis są wewnątrz tego pokrycia dzielonego.
 
-Kompletny wpis rejestru bramki nazywa artefakt i jego sha256, plik
-zamrożonego planu z jego sha256 i czasem zamrożenia oraz czasy ze
-strefą czasową. Nazywa klasy obowiązkowe, mianownik wykonanych wobec
-zaplanowanych, recenzentki i przypisane im ataki. Daje werdykt dla
+Kompletny wpis rejestru bramki nazywa artefakt i jego sha256. Nazywa plik
+zamrożonego planu z jego sha256 i czasem zamrożenia. Czasy niosą strefę czasową.
+Nazywa klasy obowiązkowe i mianownik wykonanych na tle zaplanowanych.
+Recenzentki i przypisane im ataki też są nazwane. Daje werdykt dla
 każdego ataku z cytowanym dowodem, rozstrzygnięcie każdego ataku, wersję
 kanonu i hash ciała kanonu oraz czas werdyktu ze strefą czasową.
 Zapisuje każde uchylenie dokładnymi słowami albo jako jawne null

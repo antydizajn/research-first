@@ -118,7 +118,7 @@ data 0/7. The C11 counter is 4/7 outright with 3/7 boundary,
 not 7/7. The narrow existence claim for persona-first offers
 counts 4/7 outright. The 5/7 figure is paid in the
 classification, including one boundary row, Mejba, and is
-not a substitute for the persona-first outright counter.
+not a substitute for the persona-first outright counter. A second independent classifier is absent, 0 of 1: classifier agreement unmeasured, no agreement denominator, so the 4/7 to 3/7 split is the result of this reported classification. Funnel records preserved: 0 of 3, the 8 query texts, the 38-record list after deduplication and per-record criteria were not kept, cherry-picking undecidable from the package.
 
 ## Observations from the sample, n at each, correction note 2026-12-29
 

@@ -115,7 +115,7 @@ sprzedaży 0/7. Licznik C11 to 4/7 wprost przy 3/7 granicznych,
 nie 7/7. Wąskie twierdzenie istnienia ofert persona-first
 liczy 4/7 wprost. Liczba 5/7 to płatne w klasyfikacji,
 w tym jedna graniczna, Mejba, i nie jest zamiennikiem
-licznika persona-first wprost.
+licznika persona-first wprost. Drugiego niezależnego klasyfikatora brak, 0 z 1: zgodność klasyfikatorów niezmierzona, mianownika zgodności brak, więc podział 4/7 do 3/7 jest wynikiem tej raportowanej klasyfikacji. Lejek: zapisów 0 z 3, treści 8 zapytań, listy 38 rekordów po deduplikacji i kryteriów per rekord nie zachowano, cherry-picking nierozstrzygalny z pakietu.
 
 ## Obserwacje z próby, n przy każdej, nota korekty 2026-12-29
 

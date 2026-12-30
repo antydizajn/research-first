@@ -32,29 +32,29 @@ nie liczba niezależnych wad. Subagentki to ten sam model co audytorka:
 niezależność transkryptu, nie modelu. Zgodność soczewek ustala
 kolejność sprawdzania, nie prawdę.
 
-## Claim ledger
+## Claim ledger (przestrzeń nazw primingu PC1 do PC15; twierdzenia artykułu C1 do C12 to inny rejestr, PC9 ślepota sędziów to nie C9 koszt)
 
 | # | Claim | Status | Dowód i granica |
 |---|---|---|---|
-| C1 | ACTIVATION bije LABEL, exp5 +1,19 CI [+0,90, +1,50], exp6 +0,92 CI [+0,58, +1,25], Holm p<0,001 | MEASURED, SUPPORTED_WITH_SCOPE | Ten generator, 24 briefy, sędziowie LLM. Najmocniejszy claim pakietu. |
-| C2 | METHOD_ONLY bije LABEL, +0,98 i +0,75, istotne po korekcie | MEASURED, SUPPORTED_WITH_SCOPE | Jak C1. Nie rozdziela metody od konkretności. |
-| C3 | Nazwisko na wierzch metody nie dodaje wykrywalnie, +0,21 i +0,17, TOST przy plus minus 0,5 w exp6 | MEASURED, PARTIAL | Bounded non-detection. Margines 0,5 to ponad połowa efektu C1 w exp6, brak dowodu ustalenia marginesu przed danymi. |
-| C4 | NAME_ONLY nie bije LABEL, +0,25 i +0,40 n.s., CI do +0,69 i +0,71 | MEASURED, PARTIAL | Niewykrycie przy N=24. Dane zgodne z umiarkowanym efektem dodatnim. „Does nothing” niezarobione. |
-| C5 | Metoda nie bije GENERIC_SPECIFIC, +0,29 CI [-0,19, +0,75] | MEASURED, PARTIAL | Bounded non-detection, brak równoważności przy 0,5, moc tylko na duże efekty, MDE około 0,67 bez korekty według przybliżenia redteamu. |
-| C6 | Generyczna konkretność łapie większość albo prawie cały zysk | ASSUMED, CONTRADICTED w formie „essentially all” | Punktowo 0,46/0,92 wobec pełnej aktywacji, czyli 50%. GENERIC_SPECIFIC kontra LABEL samo n.s., Holm 0,309. Brak kontrastu ACTIVATION kontra GENERIC_SPECIFIC. |
-| C7 | Tytuł: pomaga przez konkretność, nie przez nazwiska | ASSUMED, PARTIAL | Mediacji nie testowano. Tytuł mocniejszy niż abstrakt i CI. |
-| C8 | Efekt odporny we wszystkich trzech dziedzinach | MEASURED, CONFLICT | Wyniki mówią odporność, ograniczenia mówią eksploracyjne przy 8 briefach. Dwa rejestry. |
-| C9 | Sędziowie ślepi, zakaz nazw 0/48 w obu eksperymentach | MEASURED, CONTRADICTED co do mianownika | Rachunkowo 96 generacji z nazwiskiem. Ślepota na etykietę, nie na zachowanie. Audyt tylko nazwiska, nie frameworka i techniki. |
-| C10 | Długość wyjścia płaska, 692 do 736 znaków | MEASURED, CONFLICT | STATISTICS.md podaje inne liczby exp6. Jedna wersja błędna albo liczona inaczej bez wyjaśnienia. |
-| C11 | Holm na sześciu ustalonych z góry kontrastach | ASSUMED, CONFLICT | STATISTICS.md pokazuje osiem dla exp6. Brak publicznej prerejestracji, „pre-specified” to deklaracja autorek. |
-| C12 | Dwa eksperymenty ustalone z góry, exp6 rozstrzyga | ASSUMED, PARTIAL | Te same briefy, kontrola po wynikach exp5 i krytyce. Adaptacyjny pilotaż, nie niezależna replikacja. |
-| C13 | Nazwisko to mnemonik dla człowieka, nie klucz aktywacji modelu | ASSUMED, UNKNOWN_SCOPE | Zero danych o ludziach, zero pomiaru aktywacji. Hipoteza interpretacyjna podana za mocno. |
-| C14 | Materiały zarchiwizowane, statystyka regenerowalna | ASSUMED, CONFLICT | Tekst mówi naraz „to be archived with a Zenodo DOI” i „Materials are archived”. Brak DOI, wersji, manifestu, ścieżki WORKSPACE niesamodzielne. |
-| C15 | Wcześniejsze nulle to artefakt sufitu | ASSUMED, PARTIAL | Zgodne z danymi, nieudowodnione. Tekst w sekcji 3.6 mówi to uczciwie, wstęp mocniej. |
+| PC1 | ACTIVATION bije LABEL, exp5 +1,19 CI [+0,90, +1,50], exp6 +0,92 CI [+0,58, +1,25], Holm p<0,001 | MEASURED, SUPPORTED_WITH_SCOPE | Ten generator, 24 briefy, sędziowie LLM. Najmocniejszy claim pakietu. |
+| PC2 | METHOD_ONLY bije LABEL, +0,98 i +0,75, istotne po korekcie | MEASURED, SUPPORTED_WITH_SCOPE | Jak PC1. Nie rozdziela metody od konkretności. |
+| PC3 | Nazwisko na wierzch metody nie dodaje wykrywalnie, +0,21 i +0,17, TOST przy plus minus 0,5 w exp6 | MEASURED, PARTIAL | Bounded non-detection. Margines 0,5 to ponad połowa efektu PC1 w exp6, brak dowodu ustalenia marginesu przed danymi. |
+| PC4 | NAME_ONLY nie bije LABEL, +0,25 i +0,40 n.s., CI do +0,69 i +0,71 | MEASURED, PARTIAL | Niewykrycie przy N=24. Dane zgodne z umiarkowanym efektem dodatnim. „Does nothing” niezarobione. |
+| PC5 | Metoda nie bije GENERIC_SPECIFIC, +0,29 CI [-0,19, +0,75] | MEASURED, PARTIAL | Bounded non-detection, brak równoważności przy 0,5, moc tylko na duże efekty, MDE około 0,67 bez korekty według przybliżenia redteamu. |
+| PC6 | Generyczna konkretność łapie większość albo prawie cały zysk | ASSUMED, CONTRADICTED w formie „essentially all” | Punktowo 0,46/0,92 wobec pełnej aktywacji, czyli 50%. GENERIC_SPECIFIC kontra LABEL samo n.s., Holm 0,309. Brak kontrastu ACTIVATION kontra GENERIC_SPECIFIC. |
+| PC7 | Tytuł: pomaga przez konkretność, nie przez nazwiska | ASSUMED, PARTIAL | Mediacji nie testowano. Tytuł mocniejszy niż abstrakt i CI. |
+| PC8 | Efekt odporny we wszystkich trzech dziedzinach | MEASURED, CONFLICT | Wyniki mówią odporność, ograniczenia mówią eksploracyjne przy 8 briefach. Dwa rejestry. |
+| PC9 | Sędziowie ślepi, zakaz nazw 0/48 w obu eksperymentach | MEASURED, CONTRADICTED co do mianownika | Rachunkowo 96 generacji z nazwiskiem. Ślepota na etykietę, nie na zachowanie. Audyt tylko nazwiska, nie frameworka i techniki. |
+| PC10 | Długość wyjścia płaska, 692 do 736 znaków | MEASURED, CONFLICT | STATISTICS.md podaje inne liczby exp6. Jedna wersja błędna albo liczona inaczej bez wyjaśnienia. |
+| PC11 | Holm na sześciu ustalonych z góry kontrastach | ASSUMED, CONFLICT | STATISTICS.md pokazuje osiem dla exp6. Brak publicznej prerejestracji, „pre-specified” to deklaracja autorek. |
+| PC12 | Dwa eksperymenty ustalone z góry, exp6 rozstrzyga | ASSUMED, PARTIAL | Te same briefy, kontrola po wynikach exp5 i krytyce. Adaptacyjny pilotaż, nie niezależna replikacja. |
+| PC13 | Nazwisko to mnemonik dla człowieka, nie klucz aktywacji modelu | ASSUMED, UNKNOWN_SCOPE | Zero danych o ludziach, zero pomiaru aktywacji. Hipoteza interpretacyjna podana za mocno. |
+| PC14 | Materiały zarchiwizowane, statystyka regenerowalna | ASSUMED, CONFLICT | Tekst mówi naraz „to be archived with a Zenodo DOI” i „Materials are archived”. Brak DOI, wersji, manifestu, ścieżki WORKSPACE niesamodzielne. |
+| PC15 | Wcześniejsze nulle to artefakt sufitu | ASSUMED, PARTIAL | Zgodne z danymi, nieudowodnione. Tekst w sekcji 3.6 mówi to uczciwie, wstęp mocniej. |
 
 ## Najcięższe ataki, blokujące depozyt
 
-1. **Tytuł i dyskusja mocniejsze niż CI** (C6, C7). „Through
+1. **Tytuł i dyskusja mocniejsze niż CI** (PC6, PC7). „Through
    Instruction Specificity, Not Expert Names”, „helps no more than”,
    „essentially all” przy CI do +0,75 i braku równoważności przy 0,5.
 2. **Brak kontrastu ACTIVATION kontra GENERIC_SPECIFIC.** Różnica
@@ -119,7 +119,7 @@ Pomógł realnie:
   rodzina korekty nazwana przed analizą. Bez niej audyt skończyłby
   się na „małe N”.
 - **Claim ledger** rozdzielił MEASURED od ASSUMED i pokazał, że
-  najmocniejsze zdania tekstu, C6, C7, C13, nie mają statusu pomiaru.
+  najmocniejsze zdania tekstu, PC6, PC7, PC13, nie mają statusu pomiaru.
 - **Bramka autorstwa AI i depozytu jako kontraktu** złapała formalne
   braki pakietu, których lektura merytoryczna nie widzi.
 

@@ -16,43 +16,43 @@ with a job title: you are a marketing specialist, write the campaign.
 The model answers fluently in that voice. Channels sound confident. A
 budget appears from nowhere, because the prompt gave a role and almost
 nothing else. That scene is invented here. It illustrates a question.
-It does not measure a pattern, and this article claims no joint fact
-about style rising while content stays fixed.
+Style and content claims stay separate in what follows, each with
+its own evidence and scope.
 
 Research-first is an ordering rule for agent work. Primary sources are
 read in the main text before load-bearing citation. Each load-bearing
 claim enters a ledger with its status before prose begins. Measurement
-names its inference unit, intervals and comparison family. An
+states its unit and intervals. An
 adversarial gate can hold an artefact before deposit. The slogan that
-persona gives form while research gives content stays an untested
-hypothesis here. No cited study compares the two orderings directly on
-content accuracy.
+persona gives form while research gives content stays a hypothesis
+awaiting a test here. Cited studies test narrower contrasts than a
+direct ordering comparison on content accuracy.
 
 Cited evidence is narrower than the slogan.
 Basil and co-authors report a limited non-detection for an expert
 persona label on difficult factual questions. Their record, as read
-here, does not show that prompt meeting any empty-label boundary this
-article could test. No equivalence margin or power analysis bounds
-the gain that study excluded. Xiao and co-authors report judged depth and clarity as value pairs, from
+here, leaves that prompt short of any empty-label boundary this
+article could test. Equivalence margin and power analysis for the
+excluded gain stay open. Xiao and co-authors report judged depth and clarity as value pairs, from
 a baseline condition to hybrid retrieval.
-That study used synthetic questions, one generator and one
-uncalibrated judge. Grounding a role in a named person's corpus gave
+That study used synthetic questions. One generator and one
+uncalibrated judge produced its scores. Grounding a role in a named person's corpus gave
 an inconclusive contrast in the mimeo study.
-Priming pilot is exploratory, its audit reported
-FAIL, its reported values have unresolved
-measurement identity, and its data and code are
-absent here. In three of our cases, deposit or
+Priming pilot is exploratory and its audit reported
+FAIL. Its reported values have unresolved
+measurement identity. Data and code sit outside
+this package. In three of our cases, deposit or
 promotion was held after a reported FAIL audit.
-None is a recorded verdict, a gate-effectiveness
-measure or a cause. Cost is unmeasured
+Each hold is an event in the record. What the
+holds prove stays open. Cost is unmeasured
 (section 6). Measurement questions stay open (section 1).
 
 ## 1. Problem and working definition
 
 Instructions often assign a model a professional role. Marketing
 specialist. Reviewer. Researcher. The model then writes in the style
-of that role, although the label arrived alone. Behind it stand no
-named person, artefact, method or record of past errors. The model
+of that role, although the label arrived alone. Behind it stands
+the label alone. The model
 fills the costume with whatever the label usually sounds like. Paulina
 Janowska called this pattern the theatre of persona. We keep the
 phrase as a name for a hypothesis, and state the claim in testable
@@ -64,26 +64,26 @@ She checks their errors together with the numbers their work produced.
 Writing comes after that reading, in a role when a role is still
 needed. Evidence comes before the claim. A claim that the reading
 contradicts gets rewritten
-or dropped before deposit. That norm governs the work. It
-guarantees nothing about any given draft. Our own pilot is one sequence behind
+or dropped before deposit. That norm governs the work. Each
+draft still earns its own check. Our own pilot is one sequence behind
 that norm. Its headline reached the artefact stronger than its
 intervals allowed. An audit reported FAIL, and the deposit was held.
 The package holds no frozen plan or gate ledger for that audit.
 This article therefore reports the sequence and the hold,
-without claiming a recorded verdict or a proven cause.
+and leaves verdict and cause open.
 
 Five steps order the work.
 
 1. Fix the question and acceptance criteria before data. Name what
    evidence would change each claim.
 2. Read the main text of primary sources before load-bearing citation.
-   Record appendix, supplement, bibliography and figure gaps per
-   source. Keep every claim inside the scope actually read.
-3. List each load-bearing claim before writing prose, with its status,
-   its evidence and what would count against it.
+   Record gaps per source: appendix, supplement, bibliography,
+   figures. Keep every claim inside the scope actually read.
+3. List each load-bearing claim before writing prose: status,
+   evidence, counter-evidence.
 4. Report the inference unit, intervals and comparison family. Call a
-   null result a non-detection inside its stated scope. Keep
-   absence of effect unclaimed.
+   null result a non-detection
+   inside its stated scope.
 5. Attack the exact artefact before deposit or publication, with
    reviewers who did not write it and a plan frozen before the
    attacks. Report attacks executed over attacks planned. A FAIL
@@ -91,9 +91,9 @@ Five steps order the work.
    hash.
 
 Three failures stay separate throughout the article, because they have
-different remedies. A label may add no competence at all. Form may
-improve while content stands still. A check may exist on paper and
-stop nothing in practice. The method is designed against the third
+different remedies. A label may leave competence unchanged. Form may
+improve while content stands still. A check may exist on paper while
+practice continues unchanged. The method is designed against the third
 failure, through a gate with consequences, and against the first,
 through grounding roles in people and artefacts. Whether either
 design works is a measurement question. The claim ledger in section 8
@@ -106,38 +106,38 @@ in section 2, so that form gains stop masquerading as content.
 Q0, the main question, compares whole orderings. Does research-first,
 with a gate that has consequences, change work outcomes against
 persona-first and prose-first orderings? Or does it change only the
-language of reporting? This article has no complete design that could
-answer Q0. Four questions below stay incomplete as proposals. They
-state no operational thresholds, margins, sample sizes or decision
-zones. Naming them as falsifiers with decision rules would claim a
-completeness they do not have.
+language of reporting? A complete design for Q0 is still to build.
+Four questions below stay incomplete as proposals. Thresholds and
+margins stay open in all four, with sample sizes and decision zones.
+Naming them as falsifiers with decision rules would claim a
+completeness beyond their current form.
 
 Q0a asks about the activation package and about grounding. One
 contrast would compare activation with generic specificity. Another
 would compare activation with method-only, as section 3 defines those
 conditions. Generic specificity means equally specific instructions
 with no named person, artefact or method; activation means the full
-grounded condition, role, named person, artefacts and method
-together; method-only means the method instructions without the
-person and artefacts. Open points include the brief frame, assignment, judge
-calibration within each condition, the comparison family and power.
-A margin for a decision-relevant gain is also unstated.
+grounded condition together; method-only means the method
+instructions alone, separate from the
+person and artefacts. Open points include the brief frame and assignment.
+Judge calibration within each condition, the comparison family and power are open too.
+A margin for a decision-relevant gain also stays open.
 
 Q0b asks whether the gate adds value beyond its authors. Open points
 include the unit, artefact or version, and the registry frame. Author
 predictions could be gamed by under-flagging flaws. Auditor blinding
-to verdict and prediction is undesigned. Denominators for passed and
-stopped artefacts are unstated.
+to verdict and prediction is still to design. Denominators for passed
+and stopped artefacts stay open.
 
 Q0c asks about cost and reporting. Open points include the mission
 frame, assignment, and what counts as one accepted result. Cost
 fields must be disjoint before any sum means anything. Conversion
-prices, the observation window for shipped errors and severity
-classification are undesigned. Content aggregation per mission and
-the reporting comparator are also unstated.
+prices and the observation window for shipped errors are still to
+design. Severity classification is still to design too. Content aggregation per mission
+and the reporting comparator also stay open.
 
 Q0d asks about the whole ordering against persona-first and
-prose-first work. The treatment itself is undefined here. A repair
+prose-first work. The treatment itself awaits definition here. A repair
 loop after a gate FAIL, the number of reviewers and the budget unit
 all change the contrast. How stopped briefs score, which reporting
 comparison counts, and how cost joins the disposition remain open.
@@ -145,37 +145,37 @@ comparison counts, and how cost joins the disposition remain open.
 Withdrawal conditions can be stated only qualitatively at this stage.
 A claim would be withdrawn if a future complete design, frozen before
 data, found against it under that design's own stated rule. An
-inconclusive result would earn no claim. Any earned claim would cover
-only the frame actually sampled. We have none of these measurements
-yet, which section 8 records claim by claim.
+inconclusive result would leave the claim open. Any earned claim would
+cover only the frame actually sampled. These measurements are still
+to run, which section 8 records claim by claim.
 
 ## 2. Persona, conditionally: the theatre hypothesis
 
 The strong form of the theatre hypothesis claimed that persona
 prompting is empty in every case. We retire that form as a claim we
-make. Retiring it is not disproving it, and this article claims no
-measured counterexample to it. What remains is a conditional
-hypothesis, stated qualitatively. An expert label alone, with no
-named person, artefact or method behind it, may add little content in
-some scopes. Task type, relevance of detail, prompt length and
-placement, and model optimisation may each carry part of an observed
-effect. Those moderators are competing explanations. A design that
+make. Retirement leaves its truth open, and measured counterexamples
+stay outside this article. What remains is a conditional
+hypothesis, stated qualitatively. An expert label standing alone
+may add little content in
+some scopes. Task type and relevance of detail may carry part of an
+observed effect. Prompt length and placement may carry part too.
+Model optimisation may carry part as well. Those moderators are competing explanations. A design that
 varies only the label leaves them entangled. Whether form moves more
-readily than content has no common scale here. That comparison stays
-inside the slogan hypothesis, with no test claimed for it.
+readily than content awaits a common scale here. That comparison stays
+inside the slogan hypothesis, awaiting its test.
 
-No operational boundary for an empty label is established in this
-article. Where a title ends and detail begins is an open question.
+An operational boundary for an empty label is still to establish in
+this article. Where a title ends and detail begins is an open question.
 Which label wordings, placements and controls a test should use is
 also open. Domain margins for alignment, safety or search outcomes
-are unstated. These proposals stay incomplete, short of a falsifier
+stay open. These proposals stay incomplete, short of a falsifier
 ready to run. Content here means factual accuracy, task success against a
 ground-truth criterion, and invented positions attributed to real
 people. Form means judged clarity and judged depth. Register is not
-measured in the cited record used below, so this article makes no
-register claim from it. Safety, alignment and search outcomes count
-as content when measured against a task criterion. No prompt class is
-excluded by the intention behind it. If such prompts are tested, the
+outside the cited record used below, and outside
+the claims here. Safety, alignment and search outcomes count
+as content when measured against a task criterion. If such prompts
+are tested, whatever the intention behind them, the
 prompt text and the task define the scope.
 
 Two cited studies are sometimes read against the strong form. Their
@@ -247,11 +247,11 @@ keeps its denominator. Seven pages opened whole were classified as
 offers or sales-advice pages: 5 paid offers and 2 advice pages. One
 further page opened only as metadata and carried a price there. It
 was not classified, so it enters no classification denominator here.
-The remaining pages were one GitHub profile, one university page, one
-counterexample course and one article exposing the scheme. A table of
-10 rows sits behind the sample. It holds the 7 classified pages, the
-unclassified metadata page, the GitHub profile and the exposing
-article. The university page and the counterexample course stand
+The remaining pages were one GitHub profile and one university page.
+One counterexample course and one article exposing the scheme
+complete the sample. A table of 10 rows sits behind the sample. It
+holds the 7 classified pages and the unclassified metadata page.
+The GitHub profile and the exposing article sit in it too. The university page and the counterexample course stand
 outside the table. That map explains the denominators: 12 sampled
 pages, 10 table rows, 7 pages classified whole, 5 paid offers among
 them. The classification itself is part of the finding, and its rule is
@@ -266,7 +266,7 @@ borderline cases cover 3 of 7. An expert claim with no persona
 measurement shown occurs on 5 of 7 pages. A persona outcome
 measurement shown on the page occurs on 0 of 7. Three funnel records are missing: the 8 query texts, the 38-record list
 with its deduplicated count, and per-record inclusion and exclusion
-criteria. Cherry-picking is undecidable from the package alone. Counting the counterexample course
+criteria. Cherry-picking is undecidable from the package alone. A second independent classifier is absent, 0 of 1, agreement unmeasured, so 4 of 7 is the reported classification, not a validated split. Counting the counterexample course
 as an eighth offer page would give persona-first outright 4 of 8,
 borderline 3 of 8 and counterexample 1 of 8, so the denominator of 7
 depends on that exclusion.
@@ -625,12 +625,12 @@ performed yet. Calling it inconclusive would imply a measurement that
 came back ambiguous. No such measurement exists.
 
 A future cost account would first have to define its fields so that
-they do not overlap. Candidate fields include coordination and
-substantive tokens and calls, attacks planned and executed, and
-repair rounds. Human time, waiting latency and the approval
-bottleneck belong on the same list. So do mandatory reading per
-reviewer, maintenance of two language versions and re-attack after
-every hash change. False completions caught, false rejections of
+they do not overlap. Candidate fields include coordination tokens
+and calls. Attacks planned and executed belong there, with repair
+rounds. Human time and waiting latency belong on the same list.
+The approval bottleneck belongs there too. So do mandatory reading
+per reviewer and maintenance of two language versions. Re-attack
+after every hash change belongs there as well. False completions caught, false rejections of
 sound artefacts, errors that shipped and artefacts abandoned under
 the procedure would each need a definition. This article states no
 conversion prices for those fields. It defines no net cost quantity
@@ -722,8 +722,8 @@ checked, so every citation in this article stays inside the arXiv v1
 scope named at its citation. Appendix A holds the single
 reading-status table for
 cited works and the wider reading set, with gaps counted under a
-stated definition. The priming pilot has one generator, model judges,
-no human raters and briefs reused across experiments. Its
+stated definition. The priming pilot has one generator and model
+judges. Human raters: 0. Briefs were reused across experiments. Its
 authoritative data version is unresolved, and its data and code are
 not in this package. Gate reviewers are counted as one line of evidence, with their
 model composition unrecorded in this package. Cost
@@ -860,10 +860,10 @@ split pass, no single reader holding the whole main text, and Xia a supplement
 gap. Each is named at its citation in sections 2, 3 and 5, so claims resting
 on Kassis are claims inside that split coverage.
 
-A complete gate-ledger entry names the artefact and its sha256, the
-frozen plan file with its sha256 and freeze time, and times with a
-time zone. It names mandatory classes, the executed-over-planned
-denominator, reviewers and their assigned attacks. It gives a verdict
+A complete gate-ledger entry names the artefact and its sha256. It names
+the frozen plan file with its sha256 and freeze time. Times carry a time zone.
+It names mandatory classes and the executed-over-planned denominator.
+Reviewers and their assigned attacks are named too. It gives a verdict
 for each attack with quoted evidence, the disposition of each attack,
 the canon version and canon body hash, and the verdict time with time
 zone. It records any waiver in exact words or as an explicit null, and

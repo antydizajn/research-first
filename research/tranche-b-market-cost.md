@@ -52,8 +52,8 @@ Proxy nie są kosztem i nie wolno ich tak nazwać w artykule.
   12 otwartych w całości był błędny. Klasyfikacja 7 stron, liczniki
   i lejek 38 do 12 są w research/persona-first-market-sample.md
   po korekcie, persona-first wprost 4/7, graniczne 3/7, pomiar
-  persony na stronie 0/7. Jednostka cytowania: marka plus claim
-  strony plus URL plus data pobrania 2026-12-29 13:38 CET.
+  persony na stronie 0/7. Jednostka cytowania: marka plus claim strony plus URL plus data pobrania 2026-12-29 13:38 CET. Łańcuch hashów tego pliku: 2ab36349 wyżej to wersja sprzed not korekty 2026-12-29, mierzona przez tę transzę; d5d5d93f8696f13a84fac470361f68bc080798eb28ce532071e8f3e7c46e42e9 to wersja w manifeście 1b081106; bieżąca wersja po nocie o braku drugiego klasyfikatora 2026-12-30 ma sha256 428e4567ebe4ff3620e55106da543277407a6936943e34ceb3e9ec10fdf4848e i ten hash stoi w bieżącym manifeście pakietu.
+  Drugiego niezależnego klasyfikatora brak, 0 z 1, zgodność niezmierzona.
 - Ta transza: 12/12 URL-i pierwotnych z materiału otwartych ponownie
   2026-12-29 około 19:06-19:07 CET, w całości 11/12, Learnfly
   ponownie tylko metadane, 1 częściowa blokada na 12. To jest

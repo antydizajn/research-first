@@ -72,7 +72,7 @@ claim about seller intent.
 | [`arxiv-list.md`](arxiv-list.md) | [`arxiv-list-en.md`](arxiv-list-en.md) | arXiv selection list and denominator |
 | [`arxiv-reading-notes.md`](arxiv-reading-notes.md) | [`arxiv-reading-notes-en.md`](arxiv-reading-notes-en.md) | Reading notes, status per work, gaps named |
 | [`persona-first-market-sample.md`](persona-first-market-sample.md) | [`persona-first-market-sample-en.md`](persona-first-market-sample-en.md) | Act-as market sample, offers selling an expert role, URL per row |
-| [`priming-audit.md`](priming-audit.md) | [`priming-audit-en.md`](priming-audit-en.md) | Adversarial audit of the priming pilot, FAIL included |
+| [`priming-audit.md`](priming-audit.md) | [`priming-audit-en.md`](priming-audit-en.md) | Adversarial audit of the priming pilot, FAIL included, own claim namespace PC1 to PC15, PC9 is not article C9 cost |
 | [`born-ramsey-audits.md`](born-ramsey-audits.md) | [`born-ramsey-audits-en.md`](born-ramsey-audits-en.md) | Adversarial audits of the born-rule selectors preprint and the Ramsey bounds deposit, called born selectors and Ramsey v2 in the record |
 | [`audit-gaps.md`](audit-gaps.md) | [`audit-gaps-en.md`](audit-gaps-en.md) | Gaps from real audits and their repairs |
 | [`article-research-continuation.md`](article-research-continuation.md) | [`article-research-continuation-en.md`](article-research-continuation-en.md) | Research continuation record |
@@ -141,7 +141,7 @@ twierdzenia o intencji sprzedawców.
 | [`arxiv-list.md`](arxiv-list.md) | [`arxiv-list-en.md`](arxiv-list-en.md) | Lista selekcji arXiv i mianownik |
 | [`arxiv-reading-notes.md`](arxiv-reading-notes.md) | [`arxiv-reading-notes-en.md`](arxiv-reading-notes-en.md) | Notatki z lektury, status per praca, luki nazwane |
 | [`persona-first-market-sample.md`](persona-first-market-sample.md) | [`persona-first-market-sample-en.md`](persona-first-market-sample-en.md) | Próba rynku act-as, ofert sprzedających rolę eksperta, URL per wiersz |
-| [`priming-audit.md`](priming-audit.md) | [`priming-audit-en.md`](priming-audit-en.md) | Audyt adwersarialny pilota priming, z FAIL |
+| [`priming-audit.md`](priming-audit.md) | [`priming-audit-en.md`](priming-audit-en.md) | Audyt adwersarialny pilota priming, z FAIL, własna przestrzeń twierdzeń PC1 do PC15, PC9 to nie C9 koszt artykułu |
 | [`born-ramsey-audits.md`](born-ramsey-audits.md) | [`born-ramsey-audits-en.md`](born-ramsey-audits-en.md) | Audyty adwersarialne preprintu selektorów born-rule i złożenia o granicach Ramseya, nazywanych w zapisie born selectors i Ramsey v2 |
 | [`audit-gaps.md`](audit-gaps.md) | [`audit-gaps-en.md`](audit-gaps-en.md) | Luki z realnych audytów i ich naprawy |
 | [`article-research-continuation.md`](article-research-continuation.md) | [`article-research-continuation-en.md`](article-research-continuation-en.md) | Zapis kontynuacji badań |
