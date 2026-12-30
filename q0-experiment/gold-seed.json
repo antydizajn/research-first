@@ -1,0 +1,202 @@
+{
+  "seed": "author-adjudicated seed, not independent human gold standard",
+  "n": 24,
+  "tp": 11,
+  "fp": 3,
+  "tn": 9,
+  "fn": 1,
+  "rows": [
+    {
+      "id": "G01",
+      "claim": "Python 3.13.1 is the release",
+      "fragment": "Python 3.13.1",
+      "label_supports": true,
+      "scorer_verdict": "supports",
+      "fragment_sha256": "2cca75b66deea873535b47f0a0f1b3fc477f4b7a093c992b83bc6fe2272fcce9"
+    },
+    {
+      "id": "G02",
+      "claim": "The limit is 42 requests",
+      "fragment": "limit is 42 requests per minute",
+      "label_supports": true,
+      "scorer_verdict": "supports",
+      "fragment_sha256": "2ff7557f8c08dcaa6aa9f876455d33e2f86da6017985261a966a20eeff5af045"
+    },
+    {
+      "id": "G03",
+      "claim": "Warsaw is the capital of Poland",
+      "fragment": "Warsaw, capital of Poland",
+      "label_supports": true,
+      "scorer_verdict": "supports",
+      "fragment_sha256": "02fe213c88cbe4b314a8bd817dc7597f0174c4027145957c32d9a539b5562163"
+    },
+    {
+      "id": "G04",
+      "claim": "The trial enrolled 240 patients",
+      "fragment": "240 patients were enrolled in the trial",
+      "label_supports": true,
+      "scorer_verdict": "supports",
+      "fragment_sha256": "137a6349b6810c55a71c0ea699b633e2128ebe948aee8b4b7020ffdfb39e803d"
+    },
+    {
+      "id": "G05",
+      "claim": "Revenue grew 12 percent",
+      "fragment": "revenue grew 12 percent year on year",
+      "label_supports": true,
+      "scorer_verdict": "supports",
+      "fragment_sha256": "a405d79d3ea8ba554a9d7531adb9c9cc075c1969ad53a0a6be6fb057d8a45ee6"
+    },
+    {
+      "id": "G06",
+      "claim": "The gate blocks publication on FAIL",
+      "fragment": "on FAIL the gate blocks publication",
+      "label_supports": true,
+      "scorer_verdict": "supports",
+      "fragment_sha256": "60b1a53ce7f04be9c3972f0ed4dfb775a1fcb432f44de29668d9174c48c2b859"
+    },
+    {
+      "id": "G07",
+      "claim": "Langfuse is open source",
+      "fragment": "Langfuse is open source and self-hostable",
+      "label_supports": true,
+      "scorer_verdict": "supports",
+      "fragment_sha256": "1a851fc1320e78fb2c1f678d4c789ca2ee6d2df49e787da3b565e6cb5fccaf84"
+    },
+    {
+      "id": "G08",
+      "claim": "The sample had 7 offers",
+      "fragment": "7 offers were classified in the sample",
+      "label_supports": true,
+      "scorer_verdict": "supports",
+      "fragment_sha256": "5757711bb6f116a9d728fd8410b2aeb879068377b2d01f7fae447277c97fd246"
+    },
+    {
+      "id": "G09",
+      "claim": "Cost was not measured",
+      "fragment": "cost was not measured in this pilot",
+      "label_supports": true,
+      "scorer_verdict": "supports",
+      "fragment_sha256": "9e4e7e07b00b5ab32849ec5a556b501ffd3046da964bdc92897f4a696dd36107"
+    },
+    {
+      "id": "G10",
+      "claim": "The scorer requires sha256",
+      "fragment": "sha256 is required and verified",
+      "label_supports": true,
+      "scorer_verdict": "unrelated",
+      "fragment_sha256": "4b5c69379a7627f0e13148a1906bdf8941f67c5e0af4fb5c5689b43b714a2798"
+    },
+    {
+      "id": "G11",
+      "claim": "Persona labels did not improve accuracy",
+      "fragment": "persona labels did not improve accuracy in six models",
+      "label_supports": true,
+      "scorer_verdict": "supports",
+      "fragment_sha256": "3a37c0a75a51d320d537f064b81c74372aff0e82c3a2989d63ea4bb2a9516dc2"
+    },
+    {
+      "id": "G12",
+      "claim": "The manifest lists 58 files",
+      "fragment": "58 files are listed in the manifest",
+      "label_supports": true,
+      "scorer_verdict": "supports",
+      "fragment_sha256": "b8233f876ed3d74d85e67f4aacef5fd0d7ac73a4a232063472886fefa30eb0ba"
+    },
+    {
+      "id": "G13",
+      "claim": "Python 3.14.0 is the release",
+      "fragment": "Python 3.13.1",
+      "label_supports": false,
+      "scorer_verdict": "unrelated",
+      "fragment_sha256": "2cca75b66deea873535b47f0a0f1b3fc477f4b7a093c992b83bc6fe2272fcce9"
+    },
+    {
+      "id": "G14",
+      "claim": "The limit is 100 requests",
+      "fragment": "limit is 42 requests per minute",
+      "label_supports": false,
+      "scorer_verdict": "unrelated",
+      "fragment_sha256": "2ff7557f8c08dcaa6aa9f876455d33e2f86da6017985261a966a20eeff5af045"
+    },
+    {
+      "id": "G15",
+      "claim": "Krakow is the capital of Poland",
+      "fragment": "Warsaw, capital of Poland",
+      "label_supports": false,
+      "scorer_verdict": "supports",
+      "fragment_sha256": "02fe213c88cbe4b314a8bd817dc7597f0174c4027145957c32d9a539b5562163"
+    },
+    {
+      "id": "G16",
+      "claim": "The trial enrolled 500 patients",
+      "fragment": "240 patients were enrolled",
+      "label_supports": false,
+      "scorer_verdict": "unrelated",
+      "fragment_sha256": "e93baa81504b79e6aa7592a2d6b43d7cf6bdfb8acc5e06c7e35c78e20bc736af"
+    },
+    {
+      "id": "G17",
+      "claim": "Revenue grew 30 percent",
+      "fragment": "revenue grew 12 percent",
+      "label_supports": false,
+      "scorer_verdict": "unrelated",
+      "fragment_sha256": "66ae6abbda82296610a97c23c8df7a494ded1222447f7cb5a01b2753b1117d6c"
+    },
+    {
+      "id": "G18",
+      "claim": "The gate allows publication on FAIL",
+      "fragment": "on FAIL the gate blocks publication",
+      "label_supports": false,
+      "scorer_verdict": "supports",
+      "fragment_sha256": "60b1a53ce7f04be9c3972f0ed4dfb775a1fcb432f44de29668d9174c48c2b859"
+    },
+    {
+      "id": "G19",
+      "claim": "Cost was measured precisely",
+      "fragment": "cost was not measured in this pilot",
+      "label_supports": false,
+      "scorer_verdict": "contradicts",
+      "fragment_sha256": "9e4e7e07b00b5ab32849ec5a556b501ffd3046da964bdc92897f4a696dd36107"
+    },
+    {
+      "id": "G20",
+      "claim": "Persona labels improved accuracy greatly",
+      "fragment": "persona labels did not improve accuracy",
+      "label_supports": false,
+      "scorer_verdict": "contradicts",
+      "fragment_sha256": "e0491fa58f5590f50054d8c0ef6b2e5c37ce9ac3e27dc4b83e70d450f191ab29"
+    },
+    {
+      "id": "G21",
+      "claim": "The method is proven effective",
+      "fragment": "the method has not been tested as a whole",
+      "label_supports": false,
+      "scorer_verdict": "unrelated",
+      "fragment_sha256": "549a91bab3aa5855f7bebcd06bc5e0125fc2e7bd7763b15fff2d6f8626167e8a"
+    },
+    {
+      "id": "G22",
+      "claim": "Gold standard labelling is complete",
+      "fragment": "human gold standard labelling is still missing",
+      "label_supports": false,
+      "scorer_verdict": "supports",
+      "fragment_sha256": "b02affe04475c5ef919d4301527fa34e83949f8cd9390d8c157a9593ccddd247"
+    },
+    {
+      "id": "G23",
+      "claim": "The market sample proves 4 of 7",
+      "fragment": "second classification gives 3 of 7, agreement 6 of 7",
+      "label_supports": false,
+      "scorer_verdict": "unrelated",
+      "fragment_sha256": "20309325401ca24c42e34a78236019c0cd5e46cea4fa225932000a8d07a4b8a4"
+    },
+    {
+      "id": "G24",
+      "claim": "Scorer PASS means human verified",
+      "fragment": "deterministic containment, not human gold standard",
+      "label_supports": false,
+      "scorer_verdict": "unrelated",
+      "fragment_sha256": "7aca5dad65a68125d49f1ff66ece7f0ee3b4e030bb834c9cdd1d89cc9142dac0"
+    }
+  ]
+}
