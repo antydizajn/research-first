@@ -8,3 +8,9 @@ __pycache__/
 .DS_Store
 _batch1_scored.json
 *_scored.json
+_batch*.json
+_dryf*
+*_sessions.json
+*_results.json
+*_results.jsonl
+*_probe.json
