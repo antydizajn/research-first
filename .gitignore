@@ -1,0 +1,8 @@
+# Local scan state and workspace artefacts, never publish
+_skan_state.json
+_skan.jsonl
+*_state.json
+*.log
+__pycache__/
+*.pyc
+.DS_Store
