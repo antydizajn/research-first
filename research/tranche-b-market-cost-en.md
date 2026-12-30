@@ -21,12 +21,13 @@ norm. The brief and the canon decided the scope.
 ## Verdict in plain terms
 
 Market: the identities in the table are mostly brands and names
-from offer pages, not verified legal identities.
-The safe citation unit in the article is brand plus page claim
-plus URL plus retrieval date. A person's name may be given
-only with a brand or affiliation disambiguator, and qualifications
-and track record from offer pages are seller declarations, not facts
-verified independently. One homonym is hard and dangerous:
+from offer pages, not verified legal identities, 0 of 10.
+Names stay in this record only as page-claimed labels with
+brand plus page claim plus URL plus retrieval date, the safe
+citation unit, asserting no legal identity or intent. A name
+may be given only with a brand disambiguator, and qualifications
+and track record are seller declarations, not verified facts.
+One homonym is hard and dangerous:
 Uday Chandra from IncomeJets is not Uday Chandra the academic from Yale,
 Georgetown and Ashoka University.
 
@@ -442,7 +443,7 @@ is 0/3 vendors.
 - Money: 0 receipts. The subscription price, model cost
   and the cost of Hermes on the second machine do not appear in the mission
   and article folders. Hermes according to the final report worked
-  on a free model, deepseek-v4.1-flash:free, but the number of Hermes calls
+  on a free runtime model, names removed from this surface, but the count of calls
   and tokens is not in the folders.
 - Input and output tokens of the coordinator and subagents: 0 receipts.
   Without the coordinator's log, the ceremony budget from the work model,

@@ -21,12 +21,13 @@ rządzącą. Brief i kanon rozstrzygały zakres.
 ## Werdykt wprost
 
 Rynek: tożsamości w tabeli są w większości markami i nazwiskami
-ze stron ofert, nie zweryfikowanymi tożsamościami prawnymi.
-Bezpieczna jednostka cytowania w artykule to marka plus claim
-strony plus URL plus data pobrania. Nazwisko osoby wolno podać
-tylko z dysambiguatorem marki albo afiliacji, a kwalifikacje
-i dorobek ze stron ofert są deklaracjami sprzedawcy, nie faktami
-zweryfikowanymi niezależnie. Jeden homonim jest twardy i groźny:
+ze stron ofert, nie tożsamościami prawnymi, zweryfikowano 0 z 10.
+Nazwy zostają w tym zapisie tylko jako etykiety deklarowane na
+stronach, z marką plus twierdzeniem strony plus URL plus datą
+pobrania, bezpieczną jednostką cytowania, bez twierdzenia
+tożsamości prawnej ani intencji. Nazwisko wolno podać tylko
+z dysambiguatorem marki, a kwalifikacje i dorobek są deklaracjami
+sprzedawcy, nie zweryfikowanymi faktami. Homonim twardy i groźny:
 Uday Chandra z IncomeJets to nie Uday Chandra akademik z Yale,
 Georgetown i Ashoka University.
 
@@ -440,7 +441,7 @@ to 0/3 vendorów.
 - Pieniądze: 0 receiptów. Cena subskrypcji, koszt modelu
   i koszt Hermesa na drugiej maszynie nie występują w folderach misji
   i artykułu. Hermes według raportu finałowego pracował
-  na modelu free, deepseek-v4.1-flash:free, ale liczby wywołań
+  na darmowym modelu runtime, nazwy usunięte z powierzchni, ale wywołań
   i tokenów Hermesa w folderach nie ma.
 - Tokeny wejścia i wyjścia koordynatorki i subagentek: 0 receiptów.
   Bez logu koordynatorki budżet ceremonii z modelu pracy,

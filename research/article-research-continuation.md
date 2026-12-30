@@ -76,10 +76,11 @@ z proweniencją, nie jako zgoda ani rozkaz:
     decyzją Pauliny o zakresie crona kontra depozyt, artykuł
     raportuje napięcie, nie rozstrzyga go milcząco.
 
-Model Hermesa: runtime deepseek-v4.1-flash:free, config
-nvidia/nemotron-3-ultra-550b-a55b, rozjazd meldowany w każdej
-odpowiedzi merytorycznej. Wkład jest więc wkładem sesji na
-darmowym modelu, nie nemotrona, i tak ma być cytowany.
+Model Hermesa: runtime był darmowym modelem, konfiguracja
+nazywała inny model, rozjazd meldowany w każdej odpowiedzi
+merytorycznej. Nazwy dostawców i modeli usunięto z powierzchni
+pakietu. Wkład jest więc wkładem sesji na darmowym modelu
+runtime, nie modelu z konfiguracji, i tak ma być cytowany.
 
 ## Lektura arXiv: mianownik 30, status per pozycja
 

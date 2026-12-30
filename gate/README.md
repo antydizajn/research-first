@@ -101,9 +101,11 @@ record carries no roster of reviewers with model identifiers, so
 their agreement is treated as independence of transcript rather than
 independence of model, as a caution rather than a recorded fact
 about their composition. Whether reviews contributed by Hermes, a
-separately running agent instance whose provider and model the
-record leaves unresolved, sit inside the gate record is likewise
-unresolved here.
+separately running agent instance whose research contribution
+the record cites as a session on a free runtime model rather
+than the different configured model, with provider and model
+names removed from this package surface, sit inside the gate
+record is likewise unresolved here.
 
 | English original | Polish pair | What it is |
 |---|---|---|
@@ -200,9 +202,11 @@ zawiera spisu recenzentek z identyfikatorami modeli, więc ich
 zgodność traktujemy jako niezależność transkryptu, a nie
 niezależność modelu, jako ostrożność, a nie jako zapisany fakt
 o ich składzie. Czy recenzje wniesione przez Hermesa, osobno
-działającą instancję agentki, której dostawcę i model zapis
-zostawia nierozstrzygnięte, znajdują się wewnątrz zapisu bramki,
-tutaj też jest nierozstrzygnięte.
+działającą instancję agentki, której wkład badawczy zapis
+cytuje jako sesję na darmowym modelu runtime zamiast innego
+modelu z konfiguracji, przy nazwach dostawców i modeli
+usuniętych z powierzchni pakietu, znajdują się wewnątrz zapisu
+bramki, tutaj też jest nierozstrzygnięte.
 
 | Oryginał angielski | Para polska | Co to jest |
 |---|---|---|

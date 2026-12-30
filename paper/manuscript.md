@@ -33,8 +33,8 @@ Basil and co-authors report a limited non-detection for an expert
 persona label on difficult factual questions. Their record, as read
 here, does not show that prompt meeting any empty-label boundary this
 article could test. No equivalence margin or power analysis bounds
-the gain that study excluded. Xiao and co-authors found judged depth
-rising and judged clarity falling in one hybrid-retrieval comparison.
+the gain that study excluded. Xiao and co-authors report judged depth
+and clarity as value pairs, comparator unnamed in the package record.
 That study used synthetic questions, one generator and one
 uncalibrated judge. Grounding a role in a named person's corpus gave
 an inconclusive contrast in the mimeo study. Our priming pilot is
@@ -116,7 +116,11 @@ completeness they do not have.
 Q0a asks about the activation package and about grounding. One
 contrast would compare activation with generic specificity. Another
 would compare activation with method-only, as section 3 defines those
-conditions. Open points include the brief frame, assignment, judge
+conditions. Generic specificity means equally specific instructions
+with no named person, artefact or method; activation means the full
+grounded condition, role, named person, artefacts and method
+together; method-only means the method instructions without the
+person and artefacts. Open points include the brief frame, assignment, judge
 calibration within each condition, the comparison family and power.
 A margin for a decision-relevant gain is also unstated.
 
@@ -237,8 +241,8 @@ numbers. The judge had no human calibration, answer length remains a
 possible confound, the question-type denominator in the record falls
 short by 6, and the aggregate is not reproducible from the metrics
 given. Cited at
-that scope, the study shows a trade between judged surface qualities.
-Judged depth rose. Judged clarity fell. Competence went unmeasured.
+that scope, the study shows two judged value pairs with no named
+comparator for the first values. Competence went unmeasured.
 
 Persona-first advice is also sold as a product, and we examined a
 purposive sample of that market on 2026-12-29. The sample held 12

@@ -12,6 +12,15 @@ behawioralna i stosowana per wiersz niżej: strona sprzedaje albo
 zaleca przypisanie roli eksperta jako mechanizm produktu lub porady.
 Intencji sprzedawców ten materiał nie ustala i nie twierdzi.
 
+Dlaczego nazwy zostają w tym zapisie: są etykietami
+deklarowanymi na stronach ofert, trzymanymi tylko z twierdzeniem
+strony, adresem URL i datą pobrania jako jednostką cytowania.
+Tożsamość prawną zweryfikowano niezależnie dla 0 z 10 wierszy,
+5 wierszy nazywa osobę, a 1 z tych 5 to twardy homonim. Nazwa
+tutaj nie twierdzi tożsamości prawnej, afiliacji, dorobku ani
+intencji. Artykuł nikogo ze sprzedających nie nazywa; ten zapis
+trzyma etykiety, żeby próba została sprawdzalna wobec źródeł.
+
 Data pobrania: 2026-12-29 13:38 CET. Status: materiał badawczy do artykułu research-first, nie dowód skuteczności persony i nie dowód nieskuteczności. Hipoteza teatru persony Pauliny z 2026-12-29 brzmi: polecenie agentowi, że jest specjalistą, bez ugruntowania daje grę wyobrażenia o specjaliście. Ten plik dokumentuje, które strony sprzedają albo zalecają takie przypisanie roli, co obiecują i jaki dowód pokazują na stronie oferty. Jednostka cytowania każdego wiersza: marka plus claim strony plus URL plus data pobrania 2026-12-29 13:38 CET. Bez tych czterech elementów wiersza nie cytować.
 
 ## Mianownik przeszukania

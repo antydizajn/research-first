@@ -33,8 +33,8 @@ eksperckiej na trudnych pytaniach faktycznych. Przeczytany tu zapis
 nie pokazuje, żeby ten prompt spełniał jakąkolwiek granicę pustej
 etykiety, którą ten artykuł mógłby testować. Żaden margines
 równoważności ani analiza mocy nie ogranicza zysku, który to badanie
-wykluczyło. Zespół Xiao znalazł ocenianą głębię rosnącą i ocenianą
-jasność spadającą w jednym porównaniu z wyszukiwaniem hybrydowym.
+wykluczyło. Zespół Xiao raportuje ocenianą głębię i jasność jako
+pary wartości, bez nazwanego komparatora w zapisie pakietu.
 Badanie używało pytań syntetycznych, jednego generatora i jednego
 modelu oceniającego bez kalibracji. Osadzenie roli w korpusie
 nazwanej osoby dało nierozstrzygający kontrast w badaniu mimeo. Nasz
@@ -119,7 +119,11 @@ decyzyjnymi twierdziłoby kompletność, której nie mają.
 Q0a pyta o pakiet aktywacji i o osadzenie. Jeden kontrast
 porównywałby aktywację z generyczną specyficznością. Drugi
 porównywałby aktywację z samą metodą, tak jak sekcja 3 definiuje te
-warunki. Otwarte punkty obejmują ramę briefów, przydział, kalibrację
+warunki. Generyczna specyficzność znaczy równie szczegółowe
+instrukcje bez nazwanej osoby, artefaktu ani metody; aktywacja
+znaczy pełny warunek osadzony, rolę, nazwaną osobę, artefakty
+i metodę razem; sama metoda znaczy instrukcje metody bez osoby
+i artefaktów. Otwarte punkty obejmują ramę briefów, przydział, kalibrację
 oceniających wewnątrz każdego warunku, rodzinę porównań i moc.
 Margines zysku ważnego dla decyzji też jest niestwierdzony.
 
@@ -249,8 +253,8 @@ oceniający, Claude Haiku 4.5. Model oceniający nie miał kalibracji
 ludzkiej, długość odpowiedzi zostaje możliwym zakłóceniem, mianownik
 typów pytań w zapisie nie domyka się o 6, a wyniku zbiorczego nie da
 się odtworzyć z podanych metryk. Cytowane w tym zakresie
-badanie pokazuje wymianę ocenianych cech powierzchni. Oceniana
-głębia wzrosła. Oceniana jasność spadła. Kompetencji nie zmierzono.
+badanie pokazuje dwie pary ocenianych wartości bez nazwanego
+komparatora pierwszych wartości. Kompetencji nie zmierzono.
 
 Porady persona-first są też sprzedawane jako produkt, a my
 zbadaliśmy celową próbę tego rynku 2026-12-29. Próba miała 12 stron

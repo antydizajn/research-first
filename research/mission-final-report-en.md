@@ -63,9 +63,10 @@ theatre. Names of new creations in English, on Paulina's instruction.
   5 minutes, consumption 13 new to 0 at 13:59 CET. A reply
   came back: status 15:40 CET inbox total 16, new 13
   from 14:10-14:11 CET, return mailbox total 22, new 0. In the replies
-  a redteam of changes and the outline and a division of skills. The default model
-  nemotron does not respond at the provider level, the job stands on
-  deepseek-v4.1-flash:free.
+  a redteam of changes and the outline and a division of skills. The configured
+  model did not respond at the provider level, so the job ran on
+  a free runtime model. Provider and model names are removed
+  from this package surface.
 - Research for the research-first article: Paulina's definition with persona
   theatre recorded, a plan with questions Q0-Q6 and a claim ledger
   C1-C12, arXiv list whole search 10 queries, 136 triage records, the name query 1 query, 104 results, 15 triage, correction note 2026-12-29,
@@ -94,9 +95,11 @@ theatre. Names of new creations in English, on Paulina's instruction.
 - In the work audits, code, DRAT and witnesses were not recalculated.
   Redteam ledgers at the priming, born and Ramsey manuscripts
   do not yet exist as files at the artifacts.
-- Hermes: the consumer provider and model permanently unresolved,
-  the archive of 11/24 skills and synchronisation of improved skills
-  to the second machine open.
+- Hermes: the contribution is cited as a session on the free
+  runtime model, not the different configured model, with
+  provider and model names removed from this package surface;
+  the archive of 11/24 skills and synchronisation of improved
+  skills to the second machine open.
 - The F8 scope error at dead path markers withdrawn
   in the same phase, with a reservation about a possible final newline
   in files outside the mission.
@@ -110,7 +113,7 @@ theatre. Names of new creations in English, on Paulina's instruction.
 1. Repairs of priming, born and Ramsey after FAIL audits and the order.
    The priming repair package ready as a proposal, without repo edits.
 2. AI authorship and disclosure per work before deposit.
-3. Hermes provider and credit, archive 11/24, synchronisation
+3. Hermes credit, archive 11/24, synchronisation
    of skills to the second machine.
 4. Full cleaning of historical emdashes and references
    in depth: yes or no.

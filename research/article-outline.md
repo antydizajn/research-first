@@ -185,7 +185,7 @@ zarobił, z werdyktem bramki tam, gdzie bramka dała FAIL.
    słabszy, 1 strona profilu GitHub, repozytorium jako obiekt claimu o gwiazdkach, 1 strona uczelniana, 1 kurs
    kontrprzykładu zaczynam.ai, 1 artykuł demaskujący schemat.
    W całości otwartych 11/12, oferta z metadanych nie, wiersze nieotwarte w całości nie wchodzą do prozy z nazwą ani klasyfikacją. Konspekt nazw osób rynku
-   nie niesie, proza bierze je tylko z raportu rynku z URL i
+   nie niesie, tożsamość prawna zweryfikowana niezależnie dla 0 z 10 wierszy rynku, etykiety marek tylko w zapisie rynku z URL i datą pobrania, proza bierze je tylko z raportu rynku z URL i
    tylko po niezależnym sprawdzeniu afiliacji, dorobku i
    homonimów poza stroną oferty, próbka celowa 12 stron,
    nie cenzus rynku.

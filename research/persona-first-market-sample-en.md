@@ -14,6 +14,15 @@ or recommends assigning an expert role as the mechanism of the
 product or advice. This material does not establish or claim
 seller intentions.
 
+Why names stay in this record: they are labels claimed on the
+offer pages, kept only with page claim, URL and fetch date as
+the citation unit. Legal identity was verified independently
+for 0 of 10 rows, 5 rows name a person, and 1 of those 5 is a
+hard homonym. A name here asserts no legal identity,
+affiliation, track record or intent. The article names no
+seller; this record keeps the labels so the sample stays
+checkable against its sources.
+
 Fetch date: 2026-12-29 13:38 CET. Status: research material for the research-first article, not proof of persona effectiveness and not proof of ineffectiveness. Paulina's persona theatre hypothesis from 2026-12-29 reads: telling an agent that it is a specialist, without grounding, gives a performance of an imagining of a specialist. This file documents which pages sell or recommend such a role assignment, what they promise and what evidence they show on the offer page. The citation unit of every row: brand plus page claim plus URL plus fetch date 2026-12-29 13:38 CET. Do not cite a row without those four elements.
 
 ## Search denominator

@@ -64,9 +64,10 @@ persony. Nazwy nowych tworów po angielsku, na polecenie Pauliny.
   5 minut, konsumpcja 13 nowych na 0 o 13:59 CET. Odpowiedź
   wróciła: status 15:40 CET skrzynka wejściowa razem 16, nowe 13
   z 14:10-14:11 CET, skrzynka zwrotna razem 22, nowe 0. W odpowiedziach
-  redteam zmian i konspektu oraz podział skilli. Model domyślny
-  nemotron nie odpowiada na poziomie providera, job stoi na
-  deepseek-v4.1-flash:free.
+  redteam zmian i konspektu oraz podział skilli. Model
+  z konfiguracji nie odpowiadał na poziomie dostawcy, więc job
+  działał na darmowym modelu runtime. Nazwy dostawców i modeli
+  usunięto z powierzchni pakietu.
 - Badania artykułu research-first: definicja Pauliny z teatrem
   persony zapisana, plan z pytaniami Q0-Q6 i claim ledgerem
   C1-C12, lista arXiv całe przeszukanie 10 zapytań, 136 rekordów triage, zapytanie o nazwę 1 zapytanie, 104 wyniki, 15 triage, nota korekty 2026-12-29,
@@ -95,7 +96,9 @@ persony. Nazwy nowych tworów po angielsku, na polecenie Pauliny.
 - W audytach prac nie przeliczano kodu, DRAT ani świadków.
   Ledgery redteam przy manuskryptach priming, born i Ramsey
   jeszcze nie istnieją jako pliki przy artefaktach.
-- Hermes: provider i model konsumenta na stałe nierozstrzygnięte,
+- Hermes: wkład cytuje się jako sesję na darmowym modelu
+  runtime, nie inny model z konfiguracji, przy nazwach
+  dostawców i modeli usuniętych z powierzchni pakietu;
   archiwum 11/24 skilli i synchronizacja ulepszonych skilli
   na drugą maszynę otwarte.
 - Błąd zakresu F8 przy markerach martwych ścieżek cofnięty
@@ -111,7 +114,7 @@ persony. Nazwy nowych tworów po angielsku, na polecenie Pauliny.
 1. Naprawy priming, born i Ramsey po audytach FAIL i kolejność.
    Pakiet napraw priming gotowy jako propozycja, bez edycji repo.
 2. Autorstwo AI i disclosure per dzieło przed depozytem.
-3. Provider i kredyt Hermesa, archiwum 11/24, synchronizacja
+3. Kredyt Hermesa, archiwum 11/24, synchronizacja
    skilli na drugą maszynę.
 4. Pełne czyszczenie historycznych emdashów i references
    w głębi: tak albo nie.

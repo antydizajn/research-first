@@ -185,7 +185,7 @@ earned them, with the gate verdict where the gate gave FAIL.
    advice, including one offer metadata only, without a name in the outline and prose until opened in full and a weaker
    row, 1 GitHub profile page, the repository as the object of the stars claim, 1 university page, 1 counterexample
    course zaczynam.ai, 1 article exposing the scheme.
-   Opened in full 11/12, the metadata offer not, rows not opened in full do not enter prose with a name or classification. The outline carries no market person names,
+   Opened in full 11/12, the metadata offer not, rows not opened in full do not enter prose with a name or classification. The outline carries no market person names, legal identity verified independently for 0 of 10 market rows, brand labels kept only in the market record with URL and fetch date,
    prose takes them only from the market report with a URL and
    only after independent checking of affiliation, track record and
    homonyms outside the offer page, a purposive sample of 12 pages,

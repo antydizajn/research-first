@@ -93,9 +93,11 @@ zawiera spisu recenzentek z identyfikatorami modeli, więc ich
 zgodność traktujemy jako niezależność transkryptu, a nie
 niezależność modelu, jako ostrożność, a nie jako zapisany fakt
 o ich składzie. Czy recenzje wniesione przez Hermesa, osobno
-działającą instancję agentki, której dostawcę i model zapis
-zostawia nierozstrzygnięte, znajdują się wewnątrz zapisu bramki,
-tutaj też jest nierozstrzygnięte.
+działającą instancję agentki, której wkład badawczy zapis
+cytuje jako sesję na darmowym modelu runtime zamiast innego
+modelu z konfiguracji, przy nazwach dostawców i modeli
+usuniętych z powierzchni pakietu, znajdują się wewnątrz zapisu
+bramki, tutaj też jest nierozstrzygnięte.
 
 | Oryginał angielski | Para polska | Co to jest |
 |---|---|---|

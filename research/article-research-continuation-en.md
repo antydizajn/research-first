@@ -77,10 +77,12 @@ with provenance, not as consent or an order:
     Paulina's decision on the cron scope against deposit, the article
     reports the tension, does not settle it silently.
 
-Hermes model: runtime deepseek-v4.1-flash:free, config
-nvidia/nemotron-3-ultra-550b-a55b, the divergence reported in every
-substantive reply. The contribution is therefore a contribution of a session on
-a free model, not of nemotron, and is to be cited that way.
+Hermes model: the runtime was a free model while the config
+named a different model, the divergence reported in every
+substantive reply. Provider and model names are removed from
+this package surface. The contribution is therefore a
+contribution of a session on the free runtime model, not of
+the configured model, and is to be cited that way.
 
 ## arXiv reading: denominator 30, status per item
 
