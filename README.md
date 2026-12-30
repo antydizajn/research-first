@@ -127,14 +127,14 @@ The 12 sampled pages came from 38 triage records returned by
 is purposive, so it speaks about existence inside the sample,
 not about the size of a market. The article maps
 the units behind those denominators. A table of 10 rows holds
-the 7 classified offer and advice pages, the metadata-only page,
-a GitHub profile and an article exposing the scheme. A university
+the 7 classified offer and advice pages plus the metadata-only page.
+A GitHub profile and an article exposing the scheme complete it. A university
 page and a counterexample course stand outside the table. That
-is how 12 sampled pages, 10 table rows, 7 pages classified whole
-and 5 paid offers among them fit together. A later identity
+is how 12 sampled pages and 10 table rows fit together. Seven pages
+were classified whole, with 5 paid offers among them. A later identity
 check covered the 10 table rows. It verified legal identity
 independently for 0 of them [Evidence](paper/manuscript.md#L276),
-so brand, page claim, URL and retrieval date form the citation
+so brand and page claim, with URL and retrieval date, form the citation
 unit.
 
 Seller and brand names stay only inside the research records,
@@ -290,8 +290,8 @@ and publication of the hashes needs an anchor outside the
 package, since a file and its manifest entry can be replaced
 together.
 
-Gate ledgers in `gate/` record attack plans, denominators and
-verdicts per round, and historical verdicts cover the exact
+Gate ledgers in `gate/` record attack plans with denominators.
+Verdicts per round sit there too, and historical verdicts cover the exact
 hashes recorded in those ledgers. The gate index names the ledger
 gaps in one place, incomplete completeness records for all 3 ledgers among
 them, together with missing frozen-plan fields and bare per-attack
@@ -379,8 +379,8 @@ and cost receipts. In the 19:08 CET snapshot named above,
 0/43 counted entries carried such receipts [Evidence](research/tranche-b-market-cost-en.md#L85)
 in any category, over mixed event types with the eligible
 subset unrecorded, so that count is no rate. That snapshot
-counted 7 outline, 12 priming and 24 manuscript entries, and
-the priming ledger itself sits outside this package.
+counted 7 outline entries plus 12 priming entries. Manuscript entries
+were 24, and the priming ledger itself sits outside this package.
 
 ---
 

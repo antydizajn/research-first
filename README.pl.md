@@ -111,9 +111,9 @@ Odpowiedź na samo Q0a zostawiłaby Q0 otwarte.
 |---|---|
 | Etykiety persony eksperckiej, test sąsiedni, wynik | W teście 498 pytań brak niezawodnego zysku trafności faktycznej na trudnych pytaniach faktycznych tego rodzaju, a artykuł nie ustala granicy pustej etykiety, którą ten prompt miałby spełniać [dowód](paper/manuscript-pl.md#L214) |
 | Etykiety persony eksperckiej, test sąsiedni, projekt | Sześć modeli, 498 pytań wielokrotnego wyboru, 198 z GPQA Diamond i 300 z podzbioru MMLU-Pro, dwanaście warunków łącznie, dziewięć promptów na benchmark, 25 prób na pytanie i warunek, pytanie jako jednostka wnioskowania [dowód](paper/manuscript-pl.md#L215) |
-| Promptowanie roli, wynik | Od warunku bazowego do wyszukiwania hybrydowego: ocenianą głębię raportowano z 3,638 do 3,923, ocenianą jasność z 4,896 do 4,550, wynik zbiorczy z 4,390 do 4,382 [dowód](paper/manuscript-pl.md#L240) |
+| Promptowanie roli, wynik | Od warunku bazowego do wyszukiwania hybrydowego: ocenianą głębię podano z 3,638 do 3,923, ocenianą jasność z 4,896 do 4,550, wynik zbiorczy z 4,390 do 4,382 [dowód](paper/manuscript-pl.md#L240) |
 | Promptowanie roli, projekt | 1140 syntetycznych pytań, 38 ról, sześć dziedzin, cztery warunki, sześć metryk, jeden generator i jeden model oceniający bez kalibracji ludzkiej [dowód](paper/manuscript-pl.md#L238) |
-| Przekłamane udokumentowane stanowiska | Persony z pamięci modelu przekłamywały udokumentowane stanowisko w raportowanym zakresie od 1 do 4 z 20 odpowiedzi pod każdym sędzią [dowód](paper/manuscript-pl.md#L313) |
+| Przekłamane udokumentowane stanowiska | Persony z pamięci modelu przekłamywały udokumentowane stanowisko w podanym zakresie od 1 do 4 z 20 odpowiedzi pod każdym sędzią [dowód](paper/manuscript-pl.md#L313) |
 | Przekłamane udokumentowane stanowiska, porównanie | Warunek bez pliku umiejętności oraz mimeo, narzędzie składające publiczny korpus nazwanej osoby w umiejętności agentki, były na poziomie 0 z 20, kontrast nieistotny, a ile odzyskało wyszukiwanie, pakiet nie liczy [dowód](paper/manuscript-pl.md#L315) |
 | Produkty act-as, próba | 11 z 12 stron otwartych w całości, 1 strona tylko metadane.<br>Klasyfikacja obejmuje 7 stron otwartych w całości według podanej reguły: persona-first wprost, gdy główny mechanizm jest sprzedawany albo zalecany; graniczne, gdy persona jest jednym elementem szerszego kursu, frameworka albo przykładu składni [dowód](paper/manuscript-pl.md#L276) |
 | Produkty act-as, liczby | Persona-first wprost 4/7, graniczne 3/7, twierdzenie eksperckie bez pomiaru persony 5/7, pomiar wyniku persony pokazany na stronie 0/7; wśród tych 7 jest 5 ofert płatnych i 2 strony porad; policzenie kursu kontrprzykładu jako ósmej strony daje 4/8, 3/8 i 1/8 [dowód](paper/manuscript-pl.md#L276) |
@@ -124,14 +124,14 @@ z 8 zapytań [Dowód](paper/manuscript-pl.md#L254), a próba jest
 celowa, więc mówi o istnieniu wewnątrz próby. Rozmiaru
 rynku nie mierzy.
 Artykuł mapuje jednostki stojące za tymi mianownikami. Tabela
-10 wierszy zawiera 7 sklasyfikowanych stron ofert i porad,
-stronę tylko z metadanymi, profil GitHub i artykuł obnażający
-schemat. Strona uniwersytecka i kurs kontrprzykładu stoją poza
-tabelą. Tak składają się 12 stron próby, 10 wierszy tabeli,
-7 stron sklasyfikowanych w całości i 5 ofert płatnych wśród
+10 wierszy zawiera 7 sklasyfikowanych stron ofert i porad plus
+stronę tylko z metadanymi. Profil GitHub i artykuł obnażający schemat
+domykają tabelę. Strona uniwersytecka i kurs kontrprzykładu stoją poza
+tabelą. Tak składają się 12 stron próby i 10 wierszy tabeli.
+Siedem stron sklasyfikowano w całości, z 5 ofertami płatnymi wśród
 nich. Późniejsze sprawdzenie tożsamości objęło 10 wierszy
 tabeli. Niezależnie zweryfikowało tożsamość prawną dla 0 z nich [Dowód](paper/manuscript-pl.md#L288), więc jednostką cytowania
-zostaje marka, twierdzenie strony, adres URL i data pobrania.
+zostaje marka i twierdzenie strony, z adresem URL i datą pobrania.
 
 Nazwiska sprzedających i marki zostają tylko wewnątrz zapisów
 badań, jako etykiety deklarowane na samych stronach ofert. Taka
@@ -167,9 +167,9 @@ po werdykcie bramki.
 potem DECYZJA O ZŁOŻENIU, osobno, po bramce
 ```
 
-Krok 5 atakuje dokładny szkic, recenzentkami, które go nie
-pisały, planem zamrożonym przed atakami i atakami wykonanymi
-podanymi na tle zaplanowanych. Werdykt FAIL wstrzymuje
+Krok 5 atakuje dokładny szkic. Recenzentki go nie pisały, plan
+zamrożono przed atakami, a ataki wykonane podano na tle
+zaplanowanych. Werdykt FAIL wstrzymuje
 złożenie do naprawy albo osłabienia twierdzenia, nowa wersja
 dostaje nowy hash, a świeży atak obejmuje klasy obowiązkowe na
 tym hashu.
@@ -219,20 +219,20 @@ nazwane.
 | Cytowane w artykule, lektura | 7 cytowanych prac: tekst główny przeczytany w całości dla 6.<br>Pokryty w rozłącznym przebiegu dzielonym przez dwie czytelniczki dla Kassis, Hu przeczytany w całości i cytowany tylko na poziomie tytułu i abstraktu za brak etykiet warunków [dowód](paper/manuscript-pl.md#L890) |
 | Cytowane w artykule, luki i status recenzji | 5 cytowanych pozycji z lukami lektury albo zakresu cytowania, razem 6 wystąpień luk; status recenzji sprawdzony 2026-12-30: 2 z 7 prac w materiałach EMNLP, 1 z 7 przyjęcie warsztatowe, 1 z 7 zgłoszona do recenzji naukowej bez pokazanego przyjęcia, 3 z 7 bez zapisu przyjęcia w sprawdzonym materiale [dowód](paper/manuscript-pl.md#L893) [dowód](paper/manuscript-pl.md#L728) |
 | Próba rynku act-as, ofert sprzedających rolę eksperta | 8 zapytań, 38 rekordów wstępnej selekcji, 12 stron w próbie, 11 otwartych w całości, 1 tylko metadane, klasyfikacja 7 stron otwartych w całości: persona-first wprost 4/7, graniczne 3/7 [dowód](paper/manuscript-pl.md#L276) |
-| Własny pilotaż primingu, wartości | Wartości audytu eksperymentu 6: aktywacja wobec generycznej specyficzności +0,46 punktu jako różnica średnich, bez przedziału i testu w audycie; sama metoda wobec generycznej specyficzności +0,29, przedział [-0,19, +0,75] [dowód](paper/manuscript-pl.md#L402) [dowód](paper/manuscript-pl.md#L397) |
-| Własny pilotaż primingu, status, eksploracyjny, FAIL | Jednostka 24 briefy; wcześniejsze +0,48 i wartości Holm wycofane, wartości po korekcie nieraportowane [dowód](paper/manuscript-pl.md#L343) |
-| Własny artefakt, pilotaż primingu | 51 z 51 zaplanowanych ataków raportowanych jako wykonane w audycie, raportowany werdykt FAIL, zamrożonego planu i rejestru bramki nie ma w pakiecie, wersja kanonu przy werdykcie nienazwana, złożenie wstrzymane [dowód](paper/manuscript-pl.md#L445) |
-| Własny artefakt, selektory born-rule | Artefakt nazywany born selectors: 44 raportowane ataki, werdykt FAIL, mianownika zaplanowanego, zamrożonego planu i hasha artefaktu brak, zgłoszenie, publikacja i promocja wstrzymane [dowód](paper/manuscript-pl.md#L503) |
-| Własny artefakt, granice Ramseya | Artefakt nazywany Ramsey v2: 32 raportowane ataki, werdykt FAIL, ten sam brak mianownika, nowe złożenie, publikacja i promocja wstrzymane [dowód](paper/manuscript-pl.md#L507) |
+| Własny pilotaż primingu, wartości | Wartości audytu eksperymentu 6: aktywacja kontra generyczna specyficzność +0,46 punktu jako różnica średnich, bez przedziału i testu w audycie; sama metoda kontra generyczna specyficzność +0,29, przedział [-0,19, +0,75] [dowód](paper/manuscript-pl.md#L402) [dowód](paper/manuscript-pl.md#L397) |
+| Własny pilotaż primingu, status, eksploracyjny, FAIL | Jednostka 24 briefy; wcześniejsze +0,48 i wartości Holm wycofane, wartości po korekcie niepodane [dowód](paper/manuscript-pl.md#L343) |
+| Własny artefakt, pilotaż primingu | 51 z 51 zaplanowanych ataków podanych jako wykonane w audycie, podany werdykt FAIL, zamrożonego planu i rejestru bramki nie ma w pakiecie, wersja kanonu przy werdykcie nienazwana, złożenie wstrzymane [dowód](paper/manuscript-pl.md#L445) |
+| Własny artefakt, selektory born-rule | Artefakt nazywany born selectors: 44 podane ataki, werdykt FAIL, mianownika zaplanowanego, zamrożonego planu i hasha artefaktu brak, zgłoszenie, publikacja i promocja wstrzymane [dowód](paper/manuscript-pl.md#L503) |
+| Własny artefakt, granice Ramseya | Artefakt nazywany Ramsey v2: 32 podane ataki, werdykt FAIL, ten sam brak mianownika, nowe złożenie, publikacja i promocja wstrzymane [dowód](paper/manuscript-pl.md#L507) |
 | Bramka manuskryptów | Rejestr bramki z planami ataków, mianownikami i werdyktami per runda, werdykty historyczne obejmują dokładne hashe tam podane [indeks bramki](gate/README.pl.md) |
 | Koszt, niezmierzony | Twierdzenie C9, że kolejność jest warta kosztu, jest niezmierzone, bez wykonanego testu kosztu [dowód](research/tranche-b-market-cost.md#L91) |
-| Koszt, migawka pokwitowań | Migawka 2026-12-29 19:08 CET: 0/43 policzonych wpisów rejestrów z pokwitowaniami pieniężnymi, tokenowymi albo wywołań narzędzi, wobec mieszanych typów zdarzeń, podzbiór uprawniony spośród 43 niezapisany, więc bez mianownika uprawnionych i bez częstości [dowód](research/tranche-b-market-cost.md#L84) |
-| Koszt, licznik zastępczy ataków, liczby | Zamrożony na rundzie 15 manuskryptu w dniu 2026-12-29, rundy 14 i 15 odnotowane o 19:14 CET: konspekt 7 rund, 63/63 raportowanych jako wykonane; wcześniejszy manuskrypt 15 rund, 123/135 raportowanych jako wykonane [dowód](paper/manuscript-pl.md#L630) |
+| Koszt, migawka pokwitowań | Migawka 2026-12-29 19:08 CET: 0/43 policzonych wpisów rejestrów z pokwitowaniami pieniężnymi, tokenowymi albo wywołań narzędzi, przy mieszanych typach zdarzeń, podzbiór uprawniony spośród 43 niezapisany, więc bez mianownika uprawnionych i bez częstości [dowód](research/tranche-b-market-cost.md#L84) |
+| Koszt, licznik zastępczy ataków, liczby | Zamrożony na rundzie 15 manuskryptu w dniu 2026-12-29, rundy 14 i 15 odnotowane o 19:14 CET: konspekt 7 rund, 63/63 podanych jako wykonane; wcześniejszy manuskrypt 15 rund, 123/135 podanych jako wykonane [dowód](paper/manuscript-pl.md#L630) |
 | Koszt, licznik zastępczy ataków, szerszy licznik | Szerszy licznik procedury 494 instancji ataku udokumentowanych liczbowo, rozszerzony z migawki kosztu z 19:08 CET, w której składnik manuskryptu stał na 105 do rundy 13, o 18 ataków rund 14 i 15, przy 196 pod bezpośrednim pokryciem rejestrów, 63 plus 123 plus 10 [dowód](paper/manuscript-pl.md#L635) |
 | Koszt, wniosek | Zastępczy licznik 494 instancji nie jest ceną [dowód](paper/manuscript-pl.md#L635) |
 
 Przedziały pilotażu powyżej są przedziałami z audytu tak, jak je
-raportowano. Wartości po korekcie dla pilotażu nie raportujemy.
+podano. Wartości po korekcie dla pilotażu nie podajemy.
 Wcześniejsze dokumenty niosły rodziny Holm sześciu i ośmiu
 kontrastów. Przeliczenie po zobaczeniu wyników niosło dziewięć.
 Składu i surowych wartości żadnej z tych rodzin nie podano,
@@ -287,12 +287,12 @@ Prawda twierdzeń w plikach wymaga sekcji dowodów, a publikacja
 hashów wymaga kotwicy poza pakietem, bo plik i jego wpis
 w manifeście da się podmienić razem.
 
-Rejestry bramki w `gate/` zawierają plany ataków, mianowniki
-i werdykty per runda, a historyczne werdykty obejmują dokładne
+Rejestry bramki w `gate/` zawierają plany ataków z mianownikami.
+Werdykty per runda stoją tam też, a historyczne werdykty obejmują dokładne
 hashe podane w tych rejestrach. Indeks bramki nazywa luki
 rejestrów w jednym miejscu, w tym niekompletne zapisy kompletności dla
-wszystkich 3 rejestrów, brakujące pola zamrożonego planu
-i gołe werdykty per atak. Zobacz
+wszystkich 3 rejestrów. Brakujące pola zamrożonego planu i gołe
+werdykty per atak stoją tam też. Zobacz
 [`gate/README.pl.md`](gate/README.pl.md). Rejestry są dowodem
 z lukami i artykuł tak je traktuje.
 
@@ -302,10 +302,10 @@ z lukami i artykuł tak je traktuje.
 
 Ten pakiet zawiera włączone badania, wymienione dokładnie
 poniżej i w mapie repozytorium, a włączony znaczy te pliki i nic
-więcej. Wcześniejsze plany ataków poza wymienionymi, backupy
-manuskryptów, inne pliki robocze poza tym pakietem oraz pliki,
-które istniały w tym repozytorium przed pakietem z 2026-12-29,
-zostają poza nim i poza jego twierdzeniami.
+więcej. Wcześniejsze plany ataków poza wymienionymi i backupy
+manuskryptów zostają poza pakietem. Inne pliki robocze też, razem
+z plikami sprzed pakietu z 2026-12-29 w tym repozytorium. Twierdzenia
+pakietu ich nie obejmują.
 
 Zakres dwujęzyczności, dokładnie: para artykułu i para README,
 plus cztery pliki indeksów w trzech katalogach. Pary badań

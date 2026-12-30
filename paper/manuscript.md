@@ -224,8 +224,8 @@ that label on such questions. It settles nothing about persona use in
 other tasks.
 
 Xiao and co-authors studied judged quality in arXiv:2605.29420v1,
-using 1140 synthetic questions, 38 roles, six domains, four conditions
-and six metrics. Against a baseline condition, hybrid retrieval is reported with judged
+using 1140 synthetic questions in 38 roles across six domains.
+The design used four conditions and six metrics. Against a baseline condition, hybrid retrieval is reported with judged
 expertise depth from 3.638 to 3.923, judged clarity from 4.896 to 4.550,
 and the aggregate score from 4.390 to 4.382, at p_adj 1.0 with no
 equivalence test. Each pair lists its baseline value first. Depth here is a judge's perception of
@@ -263,11 +263,11 @@ measurement shown on the page. Under that reported classification,
 persona-first outright covers 4 of the 7 classified pages, and
 borderline cases cover 3 of 7. An expert claim with no persona
 measurement shown occurs on 5 of 7 pages. A persona outcome
-measurement shown on the page occurs on 0 of 7. Three funnel records are missing: the 8 query texts, the 38-record list
-with its deduplicated count, and per-record inclusion and exclusion
-criteria. Cherry-picking is undecidable from the package alone. A second independent classifier stands at 0 of 1. Agreement awaits measurement. The 4 of 7 split is the classification in the record, awaiting validation. Counting the counterexample course
+measurement shown on the page occurs on 0 of 7. Three funnel records are missing. They are the 8 query texts plus the
+38-record list with its deduplicated count. Per-record inclusion and
+exclusion criteria are missing too. Cherry-picking is undecidable from the package alone. A second independent classifier stands at 0 of 1. Agreement awaits measurement. The 4 of 7 split is the classification in the record, awaiting validation. Counting the counterexample course
 as an eighth offer page would give persona-first outright 4 of 8,
-borderline 3 of 8 and counterexample 1 of 8, so the denominator of 7
+borderline 3 of 8, with counterexample at 1 of 8, so the denominator of 7
 depends on that exclusion.
 
 No seller is named in this article, because naming would require
@@ -275,8 +275,8 @@ independent checks of affiliation outside the offer page. Track
 record would need its own check. Homonyms would need one too. A later identity check covered the 10 table rows. It
 verified legal identity independently for 0 of them. Five rows named
 a person. Among those five, the check found one hard homonym, where
-the same name belongs to a different, real academic. Brand, page
-claim and URL therefore form the citation unit. The retrieval date belongs to that unit. The
+the same name belongs to a different, real academic. Brand and page
+claim, with the URL, therefore form the citation unit. The retrieval date belongs to that unit. The
 sample record with its URLs sits in the research files named in
 Appendix A. The narrow claim is that persona-first offers exist in
 this sample. Four of the 7 pages classified whole are persona-first
@@ -294,8 +294,8 @@ whole by one reader. It is a tool that compiles a person's public corpus
 into a skill file with quotations checked against a cache. The author's
 stated boundary is narrow, and the evidence fits mimeo as an inspectable
 reference on a person. Transfer of the person's judgment remains
-undemonstrated in that study, which used one agent, 4 main profiles
-and four LLM judges. Personas from model memory distorted the
+undemonstrated in that study, which used one agent with 4 main profiles,
+judged by four LLM judges. Personas from model memory distorted the
 documented position in 1 to 4 of 20 answers under each judge,
 while the no-skill and mimeo conditions stood at 0 of 20, and
 that contrast was not statistically significant. Read the range as
@@ -440,9 +440,9 @@ is likewise undocumented here. This article therefore counts neither
 the audit nor a second gate as a recorded verdict. The deposit was
 held after the reported FAIL, and that hold is reported as an event, not as a
 verdict this package can document. A stronger claim needs an
-authoritative data version, fresh briefs, named generator and judge
-models, a recorded interval model and a judge outside the generator
-family.
+authoritative data version with fresh briefs. Generator and judge
+models must be named, the interval model recorded, and the judge
+placed outside the generator family.
 
 ## 4. The gate and its authors
 
@@ -581,7 +581,7 @@ reported. Typed dissent with quoted evidence is a
 design hypothesis to test in this setting, with no status in the claim
 ledger below and no recommendation carried by one tuned benchmark. A
 claim that one protocol wins everywhere goes beyond that paper.
-The denominators are stated, 105, 500 and 100. Intervals and repetitions
+The denominators are stated. They run 105, 500, then 100. Intervals and repetitions
 for those scores are not in the material read.
 
 Statistics without denominators are the third form, and this
@@ -629,9 +629,9 @@ and calls. Attacks planned and executed belong there, with repair
 rounds. Human time and waiting latency belong on the same list.
 The approval bottleneck belongs there too. So do mandatory reading
 per reviewer and maintenance of two language versions. Re-attack
-after every hash change belongs there as well. False completions caught, false rejections of
-sound artefacts, errors that shipped and artefacts abandoned under
-the procedure would each need a definition. This article states no
+after every hash change belongs there as well. False completions caught and false rejections of sound artefacts
+would each need a definition. So would errors that shipped, plus
+artefacts abandoned under the procedure. This article states no
 conversion prices for those fields. It defines no net cost quantity
 and no benefit formula. Open points include how one accepted result
 is counted, how missions are assigned, and how shipped errors are
@@ -856,17 +856,17 @@ items carry reading or citation-scope gaps, 6 gap instances in all: Basil
 figures as captions, Hu condition labels absent, cited at title and abstract
 level, Araujo an appendix gap and figures as captions, Kassis a disjoint
 split pass, no single reader holding the whole main text, and Xia a supplement
-gap. Each is named at its citation. The citations sit in sections 2,
-3 and 5, Kassis in section 3 and Xia and Qiu and Gill in section 5,
+gap. Each is named at its citation. The citations sit in sections 2 and 3, and in section 5.
+Kassis sits in section 3, Xia with Qiu and Gill in section 5,
 so claims resting on Kassis stay inside that split coverage.
 
 A complete gate-ledger entry names the artefact and its sha256. It names
 the frozen plan file with its sha256 and freeze time. Times carry a time zone.
 It names mandatory classes and the executed-over-planned denominator.
 Reviewers and their assigned attacks are named too. It gives a verdict
-for each attack with quoted evidence, the disposition of each attack,
-the canon version and canon body hash, and the verdict time with time
-zone. It records any waiver in exact words or as an explicit null, and
+for each attack with quoted evidence plus the disposition of each
+attack. Canon version and canon body hash are named, with the verdict
+time and its time zone. It records any waiver in exact words or as an explicit null, and
 it links to the previous entry by sha256 with the hash basis stated.
 An entry missing a required field leaves completeness BLOCKED.
 
