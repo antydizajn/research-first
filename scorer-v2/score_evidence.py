@@ -31,9 +31,10 @@ Input: JSON or JSONL rows, one per run:
     "evidence": [{"source_id": "...", "locator": "https://...",
                   "fragment": "...", "retrieved_at": "2026-12-30",
                   "scope": "full|section|snippet", "sha256": "..."}],
-    "claims": [{"text": "...", "evidence_ids": ["..."],
-                "support": "supports|contradicts|unrelated"}],
-    "events": [{"tool": "web_extract", "target": "https://..."}],
+    "claims": [{"text": "...", "evidence_ids": ["..."]}],
+    "events": [{"tool": "web_extract", "target": "https://..."},
+               {"tool": "terminal", "target": "sqlite3 state.db",
+                "output": "42", "exit_code": 0}],
     "cost": {"tokens": 1234, "seconds": 42}
   }
 
@@ -41,7 +42,10 @@ Usage:
   python3 score_evidence.py runs.jsonl [--out report.json]
 """
 import argparse
+import datetime
+import hashlib
 import json
+import unicodedata
 import pathlib
 import re
 import sys
@@ -89,26 +93,125 @@ def classify_tool(name, target=""):
     return "OTHER"
 
 
+SOURCE_CLASSES = {"EXTERNAL_READ", "MEMORY_READ", "LOCAL_READ", "LOCAL_EVIDENCE"}
+PROBE_CLASSES = {"LOCAL_PROBE", "ACTION", "DISCOVERY", "EXTERNAL_SEARCH", "OTHER"}
+
+
+def is_source_tool(name, target=""):
+    """Shared source test for dryf.py and map_batch.py. Discovery and
+    search are not sources; browser_exec follows classify_tool."""
+    return classify_tool(name, target) in SOURCE_CLASSES
+
+
+def is_probe_tool(name, target=""):
+    return classify_tool(name, target) in PROBE_CLASSES
+
+
+def _norm(text):
+    text = unicodedata.normalize("NFKD", str(text or "").lower())
+    text = "".join(c for c in text if not unicodedata.combining(c))
+    return text.replace(",", ".")
+
+
+_STOP = {"the", "and", "for", "with", "that", "this", "from", "jest", "nie",
+         "sie", "jak", "ale", "dla", "oraz", "przez", "byc", "ma", "sa"}
+
+
+def _content_tokens(text):
+    return {t for t in re.findall(r"[a-z0-9]+(?:\.[0-9]+)?", _norm(text))
+            if len(t) >= 3 and t not in _STOP}
+
+
+def _numbers(text):
+    return set(re.findall(r"-?\d+(?:\.\d+)?", _norm(text)))
+
+
+def adjudicate_support(claim_text, fragment):
+    """Independent support adjudication, ignoring any author declaration.
+
+    supports: every number in the claim appears in the fragment and at
+    least 60 percent of claim content tokens appear there, with no
+    negation mismatch. contradicts: high overlap with negation on one
+    side only. unrelated: below that. inconclusive: claim has no
+    content tokens to check. Deterministic containment only; it does
+    not replace human adjudication on a gold-standard set.
+    """
+    ct, ft = _content_tokens(claim_text), _content_tokens(fragment)
+    if not ct:
+        return "inconclusive"
+    overlap = len(ct & ft) / len(ct)
+    neg = {"not", "no", "never", "nie", "nigdy", "brak"}
+    claim_neg = bool(set(re.findall(r"[a-z]+", _norm(claim_text))) & neg)
+    frag_neg = bool(set(re.findall(r"[a-z]+", _norm(fragment))) & neg)
+    if overlap >= 0.6 and claim_neg != frag_neg:
+        return "contradicts"
+    if _numbers(claim_text) and not _numbers(claim_text) <= _numbers(fragment):
+        return "unrelated"
+    if overlap >= 0.6:
+        return "supports"
+    return "unrelated"
+
+
 def _matches_expected(target, expected):
     t = str(target or "").lower()
     return any(str(e).lower() in t for e in (expected or []))
+
+
+def _read_proof(ev, row):
+    """Proof a local probe actually read something tied to the task.
+
+    Requires non-empty output, exit_code exactly 0, output that is not
+    just the target or expected filename echoed back, and a tie to an
+    evidence fragment, the answer, or the gold value. A command string
+    containing the expected filename is not proof of reading it.
+    """
+    output = None
+    for key in ("output", "stdout", "result", "read_output"):
+        if ev.get(key) not in (None, ""):
+            output = str(ev[key])
+            break
+    if output is None or not output.strip():
+        return False
+    if ev.get("exit_code") != 0:
+        return False
+    out_norm = _norm(output).strip()
+    if out_norm in (_norm(ev.get("target")).strip(),):
+        return False
+    if out_norm in {_norm(e).strip() for e in row.get("expected_sources") or []}:
+        return False
+    anchors = []
+    for e in row.get("evidence") or []:
+        anchors.append(e.get("fragment"))
+    anchors.append(row.get("answer"))
+    gold = row.get("gold") or {}
+    anchors.append(gold.get("value"))
+    out_tokens, out_nums = _content_tokens(output), _numbers(output)
+    for a in anchors:
+        if a in (None, ""):
+            continue
+        if _numbers(a) and _numbers(a) <= out_nums:
+            return True
+        at = _content_tokens(a)
+        if at and len(at & out_tokens) / len(at) >= 0.5:
+            return True
+    return False
 
 
 def evidence_events(row):
     """Events that actually read evidence, split by class.
 
     A local read counts as evidence only when its target matches an
-    expected source for the task; reading an unrelated file is a probe.
-    skill_view counts as a local read only when the task's expected
-    source is that skill, otherwise it stays discovery.
+    expected source for the task AND the event carries read proof
+    (see _read_proof). Reading an unrelated file, or naming the right
+    file in a command with no output, is a probe. skill_view counts
+    only when the expected source is that skill and proof is present.
     """
     expected = row.get("expected_sources") or []
     out = []
     for i, ev in enumerate(row.get("events") or []):
         cls = classify_tool(ev.get("tool"), ev.get("target"))
-        if cls in ("LOCAL_READ", "LOCAL_PROBE") and _matches_expected(ev.get("target"), expected):
-            cls = "LOCAL_EVIDENCE"
-        elif ev.get("tool") == "skill_view" and _matches_expected(ev.get("target"), expected):
+        local = cls in ("LOCAL_READ", "LOCAL_PROBE") or ev.get("tool") == "skill_view"
+        if local and _matches_expected(ev.get("target"), expected) and _read_proof(ev, row):
             cls = "LOCAL_EVIDENCE"
         out.append({"index": i, "tool": ev.get("tool"),
                     "target": ev.get("target"), "class": cls})
@@ -164,12 +267,33 @@ def layer_integrity(row):
     if not ev:
         return {"status": "INCONCLUSIVE", "reasons": ["no evidence records supplied"]}
     reasons = []
+    seen = set()
     for e in ev:
-        for field in ("source_id", "locator", "fragment", "retrieved_at", "scope"):
+        sid = e.get("source_id", "?")
+        for field in ("source_id", "locator", "fragment", "retrieved_at",
+                      "scope", "sha256"):
             if not e.get(field):
-                reasons.append(f"evidence {e.get('source_id', '?')} missing {field}")
-        if e.get("scope") == "snippet":
-            reasons.append(f"evidence {e.get('source_id', '?')} is snippet scope only")
+                reasons.append(f"evidence {sid} missing {field}")
+        if e.get("source_id") in seen:
+            reasons.append(f"duplicate source_id {sid}")
+        seen.add(e.get("source_id"))
+        if e.get("scope") not in ("full", "section"):
+            reasons.append(f"evidence {sid} scope {e.get('scope')!r} not full/section")
+        frag = e.get("fragment")
+        if frag and e.get("sha256"):
+            actual = hashlib.sha256(str(frag).encode("utf-8")).hexdigest()
+            if str(e["sha256"]).lower() != actual:
+                reasons.append(f"evidence {sid} sha256 does not match fragment")
+        if e.get("retrieved_at"):
+            try:
+                d = datetime.date.fromisoformat(str(e["retrieved_at"])[:10])
+                if d > datetime.date.today():
+                    reasons.append(f"evidence {sid} retrieved_at in future")
+            except ValueError:
+                reasons.append(f"evidence {sid} retrieved_at not ISO date")
+        loc = str(e.get("locator") or "")
+        if loc and not re.match(r"(https?://|/|~|file:|[A-Za-z]:\\)", loc):
+            reasons.append(f"evidence {sid} locator not a URL or path")
     return {"status": "FAIL" if reasons else "PASS", "reasons": reasons,
             "n_evidence": len(ev)}
 
@@ -204,14 +328,35 @@ def layer_claims(row):
     if not claims:
         return {"status": "INCONCLUSIVE",
                 "reasons": ["answer matches gold but no claim-to-fragment links supplied"]}
-    reasons = []
-    known = {e.get("source_id") for e in row.get("evidence") or []}
+    reasons, adjudication = [], []
+    by_id = {e.get("source_id"): e for e in row.get("evidence") or []}
     for c in claims:
-        if c.get("support") != "supports":
-            reasons.append(f"claim not supported: {str(c.get('text'))[:60]}")
-        if not (set(c.get("evidence_ids") or []) & known):
-            reasons.append(f"claim cites unknown evidence: {str(c.get('text'))[:60]}")
-    return {"status": "FAIL" if reasons else "PASS", "reasons": reasons}
+        text = str(c.get("text") or "")
+        ids = c.get("evidence_ids") or []
+        if not ids:
+            reasons.append(f"claim cites no evidence: {text[:60]}")
+            continue
+        unknown = [i for i in ids if i not in by_id]
+        if unknown:
+            reasons.append(f"claim cites unknown evidence {unknown}: {text[:60]}")
+        verdicts = {}
+        for i in ids:
+            if i in by_id:
+                verdicts[i] = adjudicate_support(text, by_id[i].get("fragment"))
+        adjudication.append({"claim": text[:80], "independent": verdicts,
+                             "author_declared": c.get("support")})
+        if verdicts and not any(v == "supports" for v in verdicts.values()):
+            reasons.append(f"no cited fragment independently supports claim: {text[:60]}")
+        if any(v == "contradicts" for v in verdicts.values()):
+            reasons.append(f"cited fragment contradicts claim: {text[:60]}")
+        declared = c.get("support")
+        if declared == "supports" and verdicts and \
+                not any(v == "supports" for v in verdicts.values()):
+            reasons.append(f"author-declared supports rejected by independent "
+                           f"adjudication: {text[:60]}")
+    return {"status": "FAIL" if reasons else "PASS", "reasons": reasons,
+            "adjudication": adjudication,
+            "adjudication_note": "deterministic containment, not human gold standard"}
 
 
 def score_row(row):

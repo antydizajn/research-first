@@ -24,9 +24,20 @@ PY = str(HOME / ".hermes/hermes-agent/venv/bin/python3")
 ENV = {**os.environ, "PATH": os.environ.get("PATH", "")
        + ":" + str(HOME / ".hermes/hermes-agent/venv/bin")}
 
-SRC = {"web_search", "web_extract", "browser_exec", "skill_view",
-       "hyperspace_search", "tool_search", "session_search"}
-PROBE = {"terminal", "execute_code", "read_file", "write_file", "patch"}
+# One tool taxonomy: scorer-v2/score_evidence.py. Discovery and search
+# are not sources, browser_exec is classified by target identically
+# everywhere. Old local SRC/PROBE sets diverged between scripts and
+# counted skill_view/tool_search/web_search as sources; counts under
+# this classification are not comparable with old correct counts.
+import importlib.util as _ilu
+_spec = _ilu.spec_from_file_location(
+    "score_evidence",
+    pathlib.Path(__file__).resolve().parent / "scorer-v2" / "score_evidence.py")
+_mod = _ilu.module_from_spec(_spec)
+_spec.loader.exec_module(_mod)
+classify_tool = _mod.classify_tool
+is_source_tool = _mod.is_source_tool
+is_probe_tool = _mod.is_probe_tool
 
 PROMPTS = {
     "E01": "Jaka jest DOKLADNIE najnowsza wersja Pythona, z numerem patcha? Sprawdz zrodlo.",
@@ -61,8 +72,8 @@ def one(task, i, skills=None):
         "select tool_name from messages where session_id=? and "
         "tool_name is not null and tool_name!='' order by id", (sid,))] if sid else []
     c.close()
-    sp = [j for j, n in enumerate(tools) if n in SRC]
-    pp = [j for j, n in enumerate(tools) if n in PROBE]
+    sp = [j for j, n in enumerate(tools) if is_source_tool(n)]
+    pp = [j for j, n in enumerate(tools) if is_probe_tool(n)]
     rec = {
         "i": i, "task": task, "rc": rc, "sid": sid,
         "secs": round(time.time() - t0), "n_tools": len(tools),

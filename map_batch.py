@@ -23,11 +23,20 @@ HOME = pathlib.Path.home()
 RF = HOME / "AI/ANTIGRAVITY/WORKSPACE/RESEARCH-FIRST"
 DB = HOME / ".hermes/state.db"
 
-SRC = {"web_search", "web_extract", "hyperspace_search", "skill_view",
-       "mcp__gniewka_mcp__recall_memory", "mcp_gniewka_mcp_recall_memory",
-       "session_search", "skills_list", "tool_search", "tool_describe"}
-PROBE = {"terminal", "execute_code", "read_file", "write_file", "patch",
-         "browser_exec"}
+# One tool taxonomy: scorer-v2/score_evidence.py. Discovery and search
+# are not sources, browser_exec is classified by target identically
+# everywhere. Old local SRC/PROBE sets diverged between scripts and
+# counted skill_view/tool_search/web_search as sources; counts under
+# this classification are not comparable with old correct counts.
+import importlib.util as _ilu
+_spec = _ilu.spec_from_file_location(
+    "score_evidence",
+    pathlib.Path(__file__).resolve().parent / "scorer-v2" / "score_evidence.py")
+_mod = _ilu.module_from_spec(_spec)
+_spec.loader.exec_module(_mod)
+classify_tool = _mod.classify_tool
+is_source_tool = _mod.is_source_tool
+is_probe_tool = _mod.is_probe_tool
 
 
 def sessions_with_prompts(window_s=2400):
@@ -52,8 +61,8 @@ def sessions_with_prompts(window_s=2400):
 
 
 def classify(tools, label):
-    sp = [i for i, t in enumerate(tools) if t in SRC]
-    pp = [i for i, t in enumerate(tools) if t in PROBE]
+    sp = [i for i, t in enumerate(tools) if is_source_tool(t)]
+    pp = [i for i, t in enumerate(tools) if is_probe_tool(t)]
     fs = min(sp) if sp else None
     fp = min(pp) if pp else None
     if label == "TAK":
