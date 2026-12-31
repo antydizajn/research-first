@@ -1303,6 +1303,73 @@ repair and re-attack. Their missing denominator records are named in section 4.
 These expectations are separate from the historical holds in section 4. This
 manuscript decides none of those matters and is not a waiver of any of them.
 
+## 9. After the external audit: demonstrator, power repair, scorer limits
+
+An external audit on 2026-12-31 rated this work in three layers that we
+refuse to average: 7 of 10 as a research package, 3 of 10 as a proven
+system that improves agent work, and 2 of 10 as a market product. The
+strong layer does not repair the weak ones. This section reports what we
+built in answer, and what it does not license.
+
+The product, in one sentence: research-first is an order of work in which
+research and a gate with consequences come before persona and before
+prose. The sentence claims no efficacy. Whether the order improves
+outcomes is Q0, and Q0 remains open.
+
+The demonstrator is the smallest end-to-end run of that order. One
+question, three variants, one command, offline. The pass variant searches,
+then reads the expected source, and the claim stands in the retrieved
+fragment: PASS. The fail variant reads the same source and claims a
+version the fragment does not contain: FAIL. The blocked variant declares
+no gold value, so the audit cannot decide: BLOCKED, with the scorer
+verdict INCONCLUSIVE printed beside it. All 3 of 3 variants match their
+expected verdict, and 13 of 13 demonstrator tests pass, including the
+falsifications that doing nothing never passes and that search alone is
+not reading a source. Sources in the demonstrator are declared records
+with locator, date, scope and hash, not live fetches. One case in three
+variants shows the mechanism can run and the gate can stop work. It is
+not a benchmark, estimates no effect size, and licenses no claim about
+other tasks or models.
+
+The scorer limit stands where the scorer is used. Scorer-v2 passes 143
+of 143 unit tests and rejects 19 of 22 red-team probes; the 3 probes
+that pass are named boundaries, not successes. A scorer PASS certifies
+internal consistency of an evidence row under four layers. It does not
+certify that a cited source exists, that a claim is semantically true,
+that claims outside the declared list are absent, or that provenance
+outside the row was checked. A coherently fabricated row can still pass.
+PASS is evidence of form, never evidence of truth.
+
+Q0 power was the audit's sharpest technical point, and it was right.
+Protocol v12 reports minimum power 0.0345 across six decision cells.
+Our repair simulation shows why: four of the six cells concentrate a
+nominal 40 percentage point effect in a category with base rate 0.90,
+so the realised effect is 1.4 to 2.9 percentage points, and raising the
+task count alone does not fix it, with simulated power 0.0704 at 120
+tasks and 0.1731 at 480 tasks in the worst cell. The repair changes the
+population and the design, so it requires a v13 protocol, not an edit of
+v12: categories calibrated to base rates 0.45 to 0.75, a paired design,
+one confirmatory contrast, research-first against persona-first, at
+alpha 0.05, the gate contrast exploratory with an interval and no label,
+and the prose arm deferred. At 200 complete tasks, 50 per category,
+arms A, B and D, 2 repetitions, 1200 runs, simulated power at a 10
+percentage point effect is 0.908, 0.855, 0.821 and 0.808 across four
+named scenarios, minimum 0.808 against the v12 minimum 0.0345, on a
+different population. Human labelling falls to 1818 to 1836 labels,
+7272 to 7344 minutes at 4 minutes per label, against 3192 to 3264 labels
+in v12 with adjudication. Both counts exclude calibration, task
+authorship, drafts and the kappa enrichment scan. The repair powers detection above zero, not proof
+above 10 percentage points and not equivalence within 5. Calibration of
+the base-rate bands is a load-bearing assumption, label error is modelled
+as independent and equal across arms, missing data are not simulated, and
+a BCa simulation of the v13 decision is still required before any freeze.
+
+What we may claim today: a defined order of work, a working demonstrator
+with named limits, a scorer whose PASS means form, and a power repair
+that makes Q0 decidable in principle. We may not claim proven efficacy.
+That claim waits for a frozen v13, fresh tasks, human labels, and a run
+reported in the zone it lands in, including negative and inconclusive.
+
 ## Contributions
 
 Paulina Janowska named the false theatre behind the question in section 2. The

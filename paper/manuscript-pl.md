@@ -1305,6 +1305,79 @@ i ponownego ataku. Ich brakujące notatki mianowników nazwano w
 sekcji 4. Te oczekiwania są osobne od wstrzymań historycznych z sekcji 4. W tym
 manuskrypcie żadnej z tych spraw nie rozstrzygamy ani żadnej nie uchylamy.
 
+## 9. Po audycie zewnętrznym: demonstrator, naprawa mocy, granice scorera
+
+Audyt zewnętrzny z 2026-12-31 ocenił tę pracę w trzech warstwach, których
+nie uśredniamy: 7 na 10 jako pakiet badawczy, 3 na 10 jako udowodniony
+system poprawiający pracę agentów i 2 na 10 jako produkt rynkowy. Silna
+warstwa nie naprawia słabych. Ta sekcja raportuje, co zbudowałyśmy w
+odpowiedzi, i czego to nie uprawnia.
+
+Produkt w jednym zdaniu: research-first to kolejność pracy, w której
+research i bramka z konsekwencjami idą przed personą i przed prozą.
+Zdanie nie twierdzi skuteczności. Czy kolejność poprawia wyniki, to Q0,
+a Q0 pozostaje otwarte.
+
+Demonstrator to najmniejszy przebieg tej kolejności od końca do końca.
+Jedno pytanie, trzy warianty, jedna komenda, bez sieci. Wariant pass
+szuka, potem czyta oczekiwane źródło, a twierdzenie stoi w pobranym
+fragmencie: PASS. Wariant fail czyta to samo źródło i twierdzi wersję,
+której fragment nie zawiera: FAIL. Wariant blocked nie deklaruje
+wartości wzorcowej, więc audyt nie może rozstrzygnąć: BLOCKED, z
+werdyktem scorera INCONCLUSIVE wypisanym obok. Wszystkie 3 z 3
+wariantów zgadzają się z oczekiwanym werdyktem, a 13 z 13 testów
+demonstratora przechodzi, w tym falsyfikacje, że nicnierobienie nigdy
+nie przechodzi i że samo wyszukiwanie nie jest czytaniem źródła. Źródła
+w demonstratorze to zadeklarowane rekordy z lokatorem, datą, zakresem i
+hashem, nie pobrania na żywo. Jeden przypadek w trzech wariantach
+pokazuje, że mechanizm może się wykonać, a bramka może wydać werdykt
+zatrzymujący; nie pokazuje zatrzymania prawdziwego przepływu pracy. To nie
+benchmark, nie szacuje wielkości efektu i nie uprawnia do twierdzeń o
+innych zadaniach ani modelach.
+
+Granica scorera stoi tam, gdzie scorer jest używany. Scorer-v2
+przechodzi 143 z 143 testów jednostkowych i odrzuca 19 z 22 sond
+redteamu; 3 sondy, które przechodzą, to nazwane granice, nie sukcesy.
+PASS scorera poświadcza wewnętrzną spójność wiersza dowodowego pod
+czterema warstwami. Nie poświadcza, że cytowane źródło istnieje, że
+twierdzenie jest semantycznie prawdziwe, że twierdzeń spoza
+zadeklarowanej listy nie ma, ani że proweniencja spoza wiersza została
+sprawdzona. Spójnie sfabrykowany wiersz nadal może przejść. PASS to
+dowód formy, nigdy dowód prawdy.
+
+Moc Q0 była najostrzejszym punktem technicznym audytu i miała rację.
+Protokół v12 raportuje minimalną moc 0,0345 w sześciu komórkach
+decyzyjnych. Nasza symulacja naprawy pokazuje dlaczego: cztery z
+sześciu komórek skupiają nominalny efekt 40 punktów procentowych w
+kategorii o bazie 0,90, więc zrealizowany efekt to 1,4 do 2,9 punktu
+procentowego, a samo podniesienie liczby zadań tego nie naprawia, przy
+symulowanej mocy 0,0704 dla 120 zadań i 0,1731 dla 480 zadań w
+najgorszej komórce. Naprawa zmienia populację i projekt, więc wymaga
+protokołu v13, nie edycji v12: kategorie kalibrowane do baz 0,45 do
+0,75, projekt sparowany, jeden kontrast potwierdzający, research-first
+kontra persona-first, przy alfa 0,05, kontrast bramki eksploracyjny z
+przedziałem i bez etykiety, a ramię prozy odroczone. Przy 200 zadaniach
+kompletnych, 50 na kategorię, ramiona A, B i D, 2 powtórzenia, 1200
+przebiegów, symulowana moc przy efekcie 10 punktów procentowych to
+0,908, 0,855, 0,821 i 0,808 w czterech nazwanych scenariuszach,
+minimum 0,808 wobec minimum v12 0,0345, na innej populacji. Etykietowanie
+ludzkie spada do 1818 do 1836 etykiet, 7272 do 7344 minut przy 4
+minutach na etykietę, wobec 3192 do 3264 etykiet w v12 z
+rozstrzyganiem. Oba rachunki wykluczają kalibrację, autorstwo zadań,
+szkice i skan wzbogacania kappa.
+Naprawa zasila wykrycie powyżej zera, nie dowód powyżej 10 punktów
+procentowych ani równoważność w granicach 5. Kalibracja pasm baz jest
+założeniem nośnym, błąd etykiet jest modelowany jako niezależny i równy
+w ramionach, braki danych nie są symulowane, a symulacja BCa decyzji
+v13 nadal jest wymagana przed jakimkolwiek zamrożeniem.
+
+Co wolno nam twierdzić dziś: zdefiniowaną kolejność pracy, działający
+demonstrator z nazwanymi granicami, scorer, którego PASS znaczy formę,
+i naprawę mocy, która czyni Q0 rozstrzygalnym w zasadzie. Nie wolno nam
+twierdzić udowodnionej skuteczności. To twierdzenie czeka na zamrożony
+v13, świeże zadania, ludzkie etykiety i przebieg zaraportowany w
+strefie, w której wyląduje, w tym negatywnej i nierozstrzygniętej.
+
 ## Wkłady
 
 Zacznijmy od granicy przypisania, bo od niej zależy reszta tej sekcji, a które

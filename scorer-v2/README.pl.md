@@ -28,7 +28,7 @@ zgodności procesu. Nie są dowodem jakości odpowiedzi i nie wolno ich tak
 cytować. `dryf.py` i `map_batch.py` powinny importować `classify_tool`
 stąd, zamiast trzymać własne zbiory narzędzi.
 
-Autorki: Paulina Janowska i Gniewka. Wszelkie prawa zastrzeżone, patrz LICENSE.md.
+Autorki: Paulina Janowska i Gniewka. Wszelkie prawa zastrzeżone, patrz ../LICENSE.md.
 
 Poprawki po drugim audycie, 2026-12-30: deklarowane przez autora pole
 support nigdy nie jest zaufane. Wsparcie jest rozstrzygane niezależnie
@@ -931,3 +931,53 @@ claim nie musi występować w odpowiedzi (S5), zakres
 jest deklaracją autorki wiersza (S16), a PASS znaczy,
 że wiersz jest wewnętrznie spójny, nie że źródło
 istnieje.
+
+## Granice: czym ten scorer nie jest
+
+Dodane 2026-12-31 jako proste podsumowanie granic nazwanych
+już w rundach utwardzania powyżej. To nie zmienia żadnej
+reguły punktacji.
+
+- Ten scorer nie jest wykrywaczem prawdy. PASS znaczy, że
+  wiersz jest wewnętrznie spójny pod czterema warstwami.
+  Nie znaczy, że źródło istnieje, zdarzenie się wydarzyło
+  albo twierdzenie jest prawdziwe w świecie.
+- Spójnie sfabrykowany rekord nadal przechodzi. Jeśli
+  zdarzenie, jego wyjście, lokator, fragment, hash i gold
+  są wymyślone razem tak, że zgadzają się ze sobą,
+  pochodzenie spoza wiersza nie jest sprawdzane i wiersz
+  może dostać PASS. Sprawdzenie, czy źródło naprawdę
+  istnieje i naprawdę to mówi, wymaga pracy poza tym
+  scorerem.
+- Claims deklaruje autorka albo autor wiersza, nie są
+  wyciągane z odpowiedzi. Fałszywe twierdzenia
+  w odpowiedzi poza listą claims są dla tego scorera
+  niewidoczne, a zadeklarowany claim wcale nie musi
+  występować w odpowiedzi. Czysta lista claims obok
+  fałszywej odpowiedzi może więc dostać PASS.
+- Zakres jest deklaracją autorki albo autora wiersza.
+  Krótki fragment może zadeklarować zakres full. Scorer
+  sprawdza zadeklarowaną wartość, nie to, czy całe źródło
+  naprawdę przeczytano.
+- Pochodzenie gold nie jest weryfikowane, tylko jego
+  forma. Wsparcie to deterministyczne zawieranie ze
+  skończonymi leksykonami i skanami tekstu, nie ludzka
+  adjudykacja semantyczna i nie gold standard. Zestaw
+  oznaczony przez ludzi nadal brakuje, a następna forma
+  naprawionej klasy nadal może przejść.
+- Znany mianownik: 22 zapisane sondy redteamu F w pliku
+  probes-redteam-f.jsonl dają FAIL 19 z 22 i PASS 3 z 22.
+  Te 3 przechodzące sondy to 3 znane klasy graniczne,
+  potwierdzane w testach jako granice, nie jako sukcesy:
+  S4, fałszywe twierdzenia poza listą claims są
+  niewidoczne;
+  S5, claim nie musi występować w odpowiedzi;
+  S16, zakres jest deklaracją.
+  Sfabrykowany spójny rekord powyżej to ta sama granica
+  kontraktu powiedziana od strony pochodzenia.
+- PASS cytuj tylko jako wewnętrzną spójność tego wiersza
+  pod tą taksonomią. Nigdy nie cytuj go jako dowodu, że
+  źródło istnieje, że pochodzenie sprawdzono albo że
+  odpowiedź jest prawdziwa. Stare wyniki spod
+  score_variant.py zostają tylko pomiarami zgodności
+  procesu, tak jak napisano na górze tego README.

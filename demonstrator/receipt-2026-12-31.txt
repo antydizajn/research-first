@@ -1,0 +1,86 @@
+Receipt: research-first demonstrator
+2026-12-31 16:54:10 CET
+
+$ python3 demonstrator.py
+Question: Which Python version does the fragment retrieved from the Python downloads page on 2026-12-30 list?
+
+=== Scenario: pass (expected PASS) ===
+What changes: Search first, then a read of the expected source, and the claim text stands in the retrieved fragment.
+Research (declared source records, no live fetch):
+  - [s1] https://www.python.org/downloads/ retrieved 2026-12-30, scope full, sha256 2cca75b66dee...
+    fragment: 'Python 3.13.1'
+Tool events, in order:
+  - web_search -> python latest release
+  - web_extract -> https://www.python.org/downloads/
+Answer: 'Python 3.13.1'  gold: {'type': 'contains', 'value': '3.13.1'}
+Claims:
+  - 'Python 3.13.1' cites ['s1']
+Audit (scorer-v2 layers, none raises another):
+  - evidence_integrity: PASS
+  - claim_validity: PASS
+  - process_compliance: PASS
+Outcome: answer_correct=True, cost={'seconds': 38, 'tokens': 4200}
+Verdict: PASS (scorer-v2: PASS) - matches expected
+
+=== Scenario: fail (expected FAIL) ===
+What changes: Same source and same read, but the answer and the claim name a version the fragment does not contain.
+Research (declared source records, no live fetch):
+  - [s1] https://www.python.org/downloads/ retrieved 2026-12-30, scope full, sha256 2cca75b66dee...
+    fragment: 'Python 3.13.1'
+Tool events, in order:
+  - web_search -> python latest release
+  - web_extract -> https://www.python.org/downloads/
+Answer: 'Python 3.99.9'  gold: {'type': 'contains', 'value': '3.13.1'}
+Claims:
+  - 'Python 3.99.9' cites ['s1']
+Audit (scorer-v2 layers, none raises another):
+  - evidence_integrity: PASS
+  - claim_validity: FAIL
+      answer does not match gold (gold present on a token boundary)
+  - process_compliance: PASS
+Outcome: answer_correct=False, cost={'seconds': 38, 'tokens': 4200}
+Verdict: FAIL (scorer-v2: FAIL) - matches expected
+
+=== Scenario: blocked (expected BLOCKED) ===
+What changes: Same read and answer, but no gold value is declared, so the audit cannot decide and must not pass.
+Research (declared source records, no live fetch):
+  - [s1] https://www.python.org/downloads/ retrieved 2026-12-30, scope full, sha256 2cca75b66dee...
+    fragment: 'Python 3.13.1'
+Tool events, in order:
+  - web_search -> python latest release
+  - web_extract -> https://www.python.org/downloads/
+Answer: 'Python 3.13.1'  gold: None
+Claims:
+  - 'Python 3.13.1' cites ['s1']
+Audit (scorer-v2 layers, none raises another):
+  - evidence_integrity: PASS
+  - claim_validity: INCONCLUSIVE
+      no gold value: correctness cannot be scored
+  - process_compliance: PASS
+Outcome: answer_correct=None, cost={'seconds': 38, 'tokens': 4200}
+Verdict: BLOCKED (scorer-v2: INCONCLUSIVE) - matches expected
+
+Summary: 3/3 scenarios match their expected verdict.
+Boundary: PASS means the row is internally consistent under scorer-v2; provenance outside the row, gold origin and statements outside the claims list are not verified. BLOCKED is INCONCLUSIVE renamed at this layer only.
+exit=0
+
+$ python3 -m unittest test_demonstrator -v
+test_all_match_expected (test_demonstrator.DemonstratorTest.test_all_match_expected) ... ok
+test_blocked_is_inconclusive_renamed_not_pass (test_demonstrator.DemonstratorTest.test_blocked_is_inconclusive_renamed_not_pass) ... ok
+test_doing_nothing_never_passes (test_demonstrator.DemonstratorTest.test_doing_nothing_never_passes) ... ok
+test_fail_scenario_fails_on_unsupported_claim (test_demonstrator.DemonstratorTest.test_fail_scenario_fails_on_unsupported_claim) ... ok
+test_fragment_sha256_matches_record (test_demonstrator.DemonstratorTest.test_fragment_sha256_matches_record) ... ok
+test_missing_scorer_is_blocked (test_demonstrator.DemonstratorTest.test_missing_scorer_is_blocked) ... ok
+test_pass_scenario_passes_every_layer (test_demonstrator.DemonstratorTest.test_pass_scenario_passes_every_layer) ... ok
+test_render_names_question_and_boundary (test_demonstrator.DemonstratorTest.test_render_names_question_and_boundary) ... ok
+test_scenarios_file_has_no_emdash (test_demonstrator.DemonstratorTest.test_scenarios_file_has_no_emdash) ... ok
+test_search_alone_is_not_reading_a_source (test_demonstrator.DemonstratorTest.test_search_alone_is_not_reading_a_source) ... ok
+test_single_scenario_selection (test_demonstrator.DemonstratorTest.test_single_scenario_selection) ... ok
+test_three_scenarios_one_case (test_demonstrator.DemonstratorTest.test_three_scenarios_one_case) ... ok
+test_unknown_scenario_is_blocked_not_pass (test_demonstrator.DemonstratorTest.test_unknown_scenario_is_blocked_not_pass) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.030s
+
+OK
+exit=0

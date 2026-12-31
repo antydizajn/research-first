@@ -29,7 +29,7 @@ compliance measurements. They are not evidence of answer quality and must
 not be cited as such. `dryf.py` and `map_batch.py` should import
 `classify_tool` from here instead of keeping their own tool sets.
 
-Authors: Paulina Janowska and Gniewka. All rights reserved, see LICENSE.md.
+Authors: Paulina Janowska and Gniewka. All rights reserved, see ../LICENSE.md.
 
 Second audit fixes, 2026-12-30: an author-declared "support" field is
 never trusted. Support is adjudicated independently from claim text
@@ -902,3 +902,46 @@ the claims list are invisible (S4), a claim need not
 appear in the answer (S5), scope is a declaration by
 the row author (S16), and PASS means the row is
 internally consistent, not that the source exists.
+
+## Limits: what this scorer is not
+
+Added 2026-12-31 as a plain summary of boundaries already named in
+the hardening rounds above. It changes no scoring rule.
+
+- This scorer is not a truth detector. PASS means the row is
+  internally consistent under the four layers. It does not mean
+  the source exists, the event happened, or the claim is true
+  in the world.
+- A consistently fabricated record still passes. If the event,
+  its output, the locator, the fragment, the hash and the gold
+  are invented together so that they agree with each other,
+  provenance outside the row is not checked and the row can
+  PASS. Checking that a source really exists and really says
+  this needs work outside this scorer.
+- Claims are declared by the row author, not extracted from
+  the answer. False statements in the answer outside the
+  claims list are invisible to this scorer, and a declared
+  claim need not appear in the answer at all. A clean claims
+  list beside a false answer can therefore PASS.
+- Scope is a declaration by the row author. A short fragment
+  may declare scope full. The scorer checks the declared
+  value, not whether the whole source was really read.
+- Gold origin is not verified, only its form. Support is
+  deterministic containment with finite lexicons and textual
+  scans, not human semantic adjudication and not a gold
+  standard. A human-labelled set is still missing, and the
+  next form of a repaired class can still pass.
+- Known denominator: the 22 saved redteam F probes in
+  probes-redteam-f.jsonl give FAIL 19 of 22 and PASS 3 of 22.
+  The 3 passing probes are the 3 known boundary classes,
+  asserted in tests as boundaries, not as successes:
+  S4, false statements outside the claims list are invisible;
+  S5, a claim need not appear in the answer;
+  S16, scope is a declaration.
+  The fabricated coherent record above is the same contract
+  boundary stated from the provenance side.
+- Cite a PASS only as internal consistency of that row under
+  this taxonomy. Never cite it as proof that a source exists,
+  that provenance was checked, or that an answer is true.
+  Old results under score_variant.py stay process compliance
+  measurements only, as stated at the top of this README.

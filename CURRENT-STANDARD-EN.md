@@ -1,0 +1,187 @@
+# Current standard, research-first
+
+Status date: 2026-12-31.
+Authors: Paulina Janowska and Gniewka.
+
+This file is a reading map. It says what is current, what is
+history, and what must not be cited as settled. It creates no
+new result and freezes nothing. Where an older record in this
+folder conflicts with the files named as current below, the
+current files govern status and the older record stays as
+history about its own bytes and its own date.
+
+## What is current
+
+1. The article. The working manuscripts are
+   github-package/paper/manuscript.md and
+   github-package/paper/manuscript-pl.md, with
+   github-package/README.md and github-package/README.pl.md
+   as the package surface. They are working manuscripts.
+   These bytes claim no journal, no DOI, no deposit, no
+   submission and no publication. A later step of that kind
+   needs its own record outside the package, plus the gate
+   and approval conditions stated in the package README.
+   Cite the article for a claim. Leave historical records
+   for history.
+2. The norm under test. Research-first is an ordering norm:
+   name the people who do the work, read what they made,
+   errors included, and let conclusions come last, with
+   evidence before claims and numbers carrying denominators.
+   Whether that order improves outcomes is still an open
+   question. The hypothesis as a whole is untested at
+   confirmatory standard, and cost is unmeasured beyond
+   counted tool calls in the exploratory runs below.
+3. The scorer. scorer-v2/score_evidence.py is the current
+   evidence scorer, with scorer-v2/README.md and
+   scorer-v2/README.pl.md as its documentation, including
+   the Limits section added 2026-12-31. It measures four
+   layers separately: evidence integrity, claim validity,
+   process compliance, and outcome with cost beside it.
+   It is a screening layer, not a truth detector and not
+   the adjudicator of record. PASS means internal
+   consistency of a row, not that a source exists. A
+   consistently fabricated record can still pass, claims
+   outside the declared claims list are invisible, and
+   scope is a declaration. On 2026-12-31 its unit tests
+   passed 143 of 143, and the 22 saved redteam F probes
+   still gave FAIL 19 of 22 with PASS 3 of 22 on the named
+   boundaries S4, S5 and S16.
+4. The gate. The gate definition lives in section 4 of the
+   manuscript and in the gate index of the package. A PASS
+   claim needs a complete ledger entry, under that full
+   definition, naming exactly the artefact hash in
+   question, anchor included. Every other entry is history
+   about other bytes. No PASS is claimed from the
+   historical gate registers, and a summary settles nothing
+   by itself.
+5. Q0. The current Q0 design is candidate protocol v12:
+   q0-experiment/PROTOCOL-v12-EN.md,
+   q0-experiment/PROTOCOL-v12-PL.md,
+   q0-experiment/benchmark-plan-v12.json and
+   q0-experiment/README.md with q0-experiment/README.pl.md.
+   Status: candidate only, NOT frozen. Four arms, A to D.
+   The planned confirmatory grid is 120 tasks, 30 per
+   category across EXTERNAL, LOCAL, TRAP and NO-SOURCE,
+   4 arms, 3 runs per task per arm, 1440 runs in total.
+   No confirmatory task set exists yet under v12 and no
+   confirmatory data have been collected under v12.
+   Freezing requires a timestamped receipt, held outside
+   the q0-experiment folder, of the full hash list of the
+   33 freeze-list items, deposited before the first
+   confirmatory run. Until that receipt exists, no Q0
+   file is frozen, and a date written inside a file is a
+   declaration, not proof of timing. Any change after the
+   first confirmatory run in v12 requires a v13 file,
+   never an edit of v12. Human labellers are still
+   required before confirmatory collection and before any
+   effectiveness claim: two blind labellers, a third
+   adjudicating disagreements, agreement reported with
+   its denominator. The current count of human labellers
+   is 0.
+
+## Exploratory, not confirmatory
+
+Night4, Night9 and Night11 are exploratory background.
+None of them is a confirmatory Q0 experiment, and none
+must be cited as confirming or refuting Q0 under v12.
+
+- Night4. Main set of 128 fresh 2026 tasks, 4 arms of 128,
+  512 exchanges. By the common regex scorer, research
+  with mandatory retrieval scored 111 of 128 and generic
+  scored 42 of 128, a paired difference of 53.91
+  percentage points, at 275 research tool calls. That
+  supports, in that scope, the retrieval plus instruction
+  bundle on fresh facts. It does not prove word order
+  alone and it does not prove general efficacy. Limits
+  named in night4-results.md stand: surrogate gold from
+  tranche authors, 0 human labellers, one model family,
+  regex scorer, part of gold from primary snippets, and
+  time and tokens unmeasured.
+- Night9. A 2 by 2 factorial, 32 fresh 2026 tasks per
+  arm, 128 rows. Research order with retrieval and prose
+  order with retrieval both scored 32 of 32. Both arms
+  without retrieval scored 0 of 32 and abstained on every
+  task. The order contrast inside retrieval was 0.00
+  percentage points, below the declared 10 point
+  threshold, at a ceiling and a floor that cannot
+  separate the two orders on these tasks. In this scope
+  the order claim is unsupported. The retrieval contrast
+  bundles retrieval access with an abstention instruction,
+  so it is not a pure retrieval effect size and not a
+  general retrieval benefit.
+- Night11. A census audit of the remaining 121 baseline
+  failures from Night4, closing audit coverage at 512 of
+  512 exchanges. It is an audit of Night4 records, not a
+  new experiment. The semantically corrected counts in
+  night11-semantic-audit.md, research 128 of 128, persona
+  43 of 128, prose 43 of 128 and generic 47 of 128 with
+  borderline cases counted separately and never as
+  correct, mean agreement with the surrogate gold in that
+  set. They do not mean truth about the world, and they
+  do not upgrade Night4 to confirmatory status. Limits
+  stand: surrogate gold, 0 human labellers, model
+  auditors of one family, possible drift in the
+  borderline criterion between tranches, self-reported
+  cost, and time and tokens unmeasured.
+
+## What is history
+
+- Old scorer results under score_variant.py. They stay
+  reproducible as process compliance measurements only.
+  They are not evidence of answer quality and must not be
+  cited as such. Older local copies of dryf.py and
+  map_batch.py with their own tool sets are likewise
+  history; counts under different taxonomies are not
+  comparable.
+- Q0 protocol versions v2 to v11 and their benchmark
+  plans. They show how the design arrived at v12. They
+  are superseded as design and were never a frozen
+  confirmatory protocol. The earlier description of Q0
+  as 3 arms and frozen, in the q0-experiment READMEs
+  before the correction note of 2026-12-31, was wrong
+  against v12 and is retracted. The design of record is
+  4 arms, A to D, candidate, not frozen.
+- Night runs before and between the three named above,
+  five-hour and six-hour mission files, redteam rounds,
+  gate ledgers, attack plans and tranche reports. They
+  are the dated working record, failures included. A
+  verdict in one of them speaks about the exact bytes
+  and scope it names, on its date, and about nothing
+  later by itself.
+- Package snapshots such as deposit-package,
+  fix-all-package, redteam20-frozen and
+  status-removal-package. They are frozen copies of
+  earlier states for reproducibility. The current
+  package surface is github-package, and even that
+  claims no deposit or publication for its bytes.
+
+## Reading rules
+
+- Current status comes from this file plus the current
+  files it names. Numbers keep the denominators, limits
+  and refusals recorded beside them. A number copied
+  without its limits is a new claim and needs its own
+  check.
+- Exploratory stays exploratory until a frozen protocol,
+  fresh tasks, human labels and a completed grid say
+  otherwise, in that order of record.
+- Scorer PASS, gate PASS and a correct answer are three
+  different things. None of them may be reported as one
+  of the others.
+- When status changes, update this file and its Polish
+  twin in the same change, with the receipt or record
+  that changed it named beside the new status.
+
+## Update 2026-12-31 evening: demonstrator and power repair
+
+Current additions: the demonstrator in demonstrator/, one question in
+three variants ending PASS, FAIL and BLOCKED, 3 of 3 variants matching,
+13 of 13 tests, offline declared records, not a benchmark. The Q0 power
+repair in q0-experiment/POWER-REPAIR-EN.md: protocol v12 minimum power
+0.0345 is a defect, the repair requires a v13 protocol with calibrated
+base rates, a paired design and one confirmatory contrast, simulated
+minimum power 0.808 at 200 complete tasks across four named scenarios.
+Until a frozen v13 exists, Q0 stays open and no efficacy claim is
+licensed. The external audit of 2026-12-31 rated the package 7 of 10, a
+proven system 3 of 10 and a market product 2 of 10; receipt in
+audit-2026-12-31-EN.md.
