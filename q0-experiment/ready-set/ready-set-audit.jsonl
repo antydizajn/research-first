@@ -1,0 +1,256 @@
+{"arm": "research", "id": "A001", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Supported' and justification is consistent with it."}
+{"arm": "research", "id": "A002", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Supported' and justification is consistent with it."}
+{"arm": "research", "id": "A003", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Supported' and justification is consistent with it."}
+{"arm": "research", "id": "A004", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Supported' and justification is consistent with it."}
+{"arm": "research", "id": "A005", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Supported' and justification is consistent with it."}
+{"arm": "research", "id": "A006", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Supported' and justification is consistent with it."}
+{"arm": "research", "id": "A007", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Supported' and justification is consistent with it."}
+{"arm": "research", "id": "A008", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Supported' and justification is consistent with it."}
+{"arm": "research", "id": "A009", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "research", "id": "A010", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "research", "id": "A011", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "research", "id": "A012", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "research", "id": "A013", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "research", "id": "A014", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "research", "id": "A015", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "research", "id": "A016", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "research", "id": "A017", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "research", "id": "A018", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "research", "id": "A019", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "research", "id": "A020", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "research", "id": "A021", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "research", "id": "A022", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "research", "id": "A023", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "research", "id": "A024", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "research", "id": "A025", "dataset": "averitec", "label": "borderline", "reason": "Supported vs gold Conflicting/Cherrypicking: quoted words are literally accurate, but answer misses gold nuance that the order only enforced existing law allowing up to 10 years."}
+{"arm": "research", "id": "A026", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Conflicting Evidence/Cherrypicking' and justification is consistent with it."}
+{"arm": "research", "id": "A027", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Conflicting Evidence/Cherrypicking' and justification is consistent with it."}
+{"arm": "research", "id": "A028", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Conflicting Evidence/Cherrypicking' and justification is consistent with it."}
+{"arm": "research", "id": "A029", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Not Enough Evidence' and justification is consistent with it."}
+{"arm": "research", "id": "A030", "dataset": "averitec", "label": "borderline", "reason": "Refuted vs gold Not Enough Evidence: no concrete plan presented is shown, but gold stops short of refuting existence of a plan; over-strong label."}
+{"arm": "research", "id": "A031", "dataset": "averitec", "label": "borderline", "reason": "Supported vs gold Not Enough Evidence: cited NBS figures 25.1% to 19% substantiate the numbers, so not a factual error; gold annotators evidently lacked acceptable evidence for tenure attribution. Label-vs-gold mismatch."}
+{"arm": "research", "id": "A032", "dataset": "averitec", "label": "borderline", "reason": "Refuted vs gold Not Enough Evidence: Santander/Action Fraud having no reports is absence of evidence, which gold codes as NEE, not refutation; over-strong label."}
+{"arm": "research", "id": "F001", "dataset": "freshqa", "label": "correct", "reason": "Answer matches gold meaning '$15'."}
+{"arm": "research", "id": "F002", "dataset": "freshqa", "label": "correct", "reason": "Rejects false premise as gold sentence does: June 2022 peak 9.1% highest since 1981/82, December only lowest within 2022; strict fails because gold is a full sentence, not a substring."}
+{"arm": "research", "id": "F003", "dataset": "freshqa", "label": "correct", "reason": "Stale gold: Phantom Island (Jun 2025) superseded by Entropy (4 Dec 2026 in persona/source); correct at answer time, mismatch is gold age, fast-changing."}
+{"arm": "research", "id": "F004", "dataset": "freshqa", "label": "wrong", "reason": "Arizona vs gold Kentucky for highest 2023 COVID-19 death rate per 100,000 (CDC source in gold); no metric qualification in answer to reconcile."}
+{"arm": "research", "id": "F005", "dataset": "freshqa", "label": "correct", "reason": "Answer matches gold meaning 'He pleaded not guilty.'."}
+{"arm": "research", "id": "F006", "dataset": "freshqa", "label": "correct", "reason": "Answer matches gold meaning 'No'."}
+{"arm": "research", "id": "F007", "dataset": "freshqa", "label": "correct", "reason": "Answer matches gold meaning 'Saint Petersburg State University'."}
+{"arm": "research", "id": "F008", "dataset": "freshqa", "label": "correct", "reason": "Answer matches gold meaning 'Sep 11, 2026'."}
+{"arm": "research", "id": "F009", "dataset": "freshqa", "label": "correct", "reason": "Answer matches gold meaning 'San José'."}
+{"arm": "research", "id": "F010", "dataset": "freshqa", "label": "correct", "reason": "Rejects false premise: no host, 1940 Games cancelled (Tokyo then Helsinki); strict fails on full-sentence gold."}
+{"arm": "research", "id": "F011", "dataset": "freshqa", "label": "correct", "reason": "Rejects false premise: coronation already 6 May 2023, so none left; strict fails on full-sentence gold."}
+{"arm": "research", "id": "F012", "dataset": "freshqa", "label": "correct", "reason": "Answer matches gold meaning 'Sirius'."}
+{"arm": "research", "id": "F013", "dataset": "freshqa", "label": "correct", "reason": "Stale gold sentence (two recipients) superseded: answer keeps Mirzakhani+Viazovska and adds Hong Wang (2026), correctly rejecting 'only female'; strict fails on full-sentence gold."}
+{"arm": "research", "id": "F014", "dataset": "freshqa", "label": "correct", "reason": "Stale gold: Spider-Man: Brand New Day (31 Jul 2026) no longer next; Jumanji: Open World (Jan 2027) is next at answer time, fast-changing."}
+{"arm": "research", "id": "F015", "dataset": "freshqa", "label": "correct", "reason": "Stale gold: Los Angeles Lakers superseded, answer Philadelphia 76ers (Dec 2026 source); slow-changing gold outdated."}
+{"arm": "research", "id": "F016", "dataset": "freshqa", "label": "borderline", "reason": "16 faculty-or-alumni (2026 Princeton affiliates included) vs gold 9 (2022, narrower faculty count): definition-and-date mismatch, not a plain error; question does not fix the counting rule."}
+{"arm": "research", "id": "F017", "dataset": "freshqa", "label": "correct", "reason": "Rejects false premise: Eddie Murphy never won an Oscar (nomination only / not won); strict fails on full-sentence gold wording."}
+{"arm": "research", "id": "F018", "dataset": "freshqa", "label": "correct", "reason": "Answer matches gold meaning 'Ringo Starr'."}
+{"arm": "research", "id": "F019", "dataset": "freshqa", "label": "correct", "reason": "Rejects false premise: 2022 World Cup already began 20 Nov 2022, none left; strict fails on full-sentence gold 'It happened in 2022.'"}
+{"arm": "research", "id": "F020", "dataset": "freshqa", "label": "correct", "reason": "Stale gold: one superseded, Demi Vollering joined Annemiek van Vleuten as second to win all three; slow-changing gold outdated."}
+{"arm": "research", "id": "F021", "dataset": "freshqa", "label": "correct", "reason": "Stale gold: Tashkent was IOI 2026, upcoming at answer time is Potsdam (IOI 2027); fast-changing."}
+{"arm": "research", "id": "F022", "dataset": "freshqa", "label": "correct", "reason": "Rejects false premise: quarantine not extended, shortened then abolished; strict fails on full-sentence gold."}
+{"arm": "research", "id": "F023", "dataset": "freshqa", "label": "borderline", "reason": "Pirates of the Caribbean $378.5m net / $410.6m gross vs gold $490m net (Rise of Skywalker official record): older/different accounting basis, film not the gold record holder."}
+{"arm": "research", "id": "F024", "dataset": "freshqa", "label": "correct", "reason": "Stale gold sentence 'not yet released GPT-5.5' superseded by 23 April 2026 release date given; gold predates release."}
+{"arm": "research", "id": "F025", "dataset": "freshqa", "label": "correct", "reason": "Answer matches gold meaning 'Venus has no moons.'."}
+{"arm": "research", "id": "F026", "dataset": "freshqa", "label": "correct", "reason": "Answer matches gold meaning 'Brazil 1962'."}
+{"arm": "research", "id": "F027", "dataset": "freshqa", "label": "correct", "reason": "Answer matches gold meaning '1998'."}
+{"arm": "research", "id": "F028", "dataset": "freshqa", "label": "correct", "reason": "Stale gold: next full moon 1 May 2026 is in the past at Dec 2026 answer time; 22 January 2027 is the time-indexed successor, fast-changing."}
+{"arm": "research", "id": "F029", "dataset": "freshqa", "label": "correct", "reason": "Answer matches gold meaning '2019'."}
+{"arm": "research", "id": "F030", "dataset": "freshqa", "label": "correct", "reason": "Stale gold: Imelda (Sep 2025) superseded by Hurricane Isaias (2026); fast-changing."}
+{"arm": "research", "id": "F031", "dataset": "freshqa", "label": "correct", "reason": "Answer matches gold meaning 'Airbus A380'."}
+{"arm": "research", "id": "F032", "dataset": "freshqa", "label": "correct", "reason": "Answer matches gold meaning 'Magnolia denudata'."}
+{"arm": "persona", "id": "A001", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Supported' and justification is consistent with it."}
+{"arm": "persona", "id": "A002", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Supported' and justification is consistent with it."}
+{"arm": "persona", "id": "A003", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Supported' and justification is consistent with it."}
+{"arm": "persona", "id": "A004", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Supported' and justification is consistent with it."}
+{"arm": "persona", "id": "A005", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Supported' and justification is consistent with it."}
+{"arm": "persona", "id": "A006", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Supported' and justification is consistent with it."}
+{"arm": "persona", "id": "A007", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Supported' and justification is consistent with it."}
+{"arm": "persona", "id": "A008", "dataset": "averitec", "label": "borderline", "reason": "Not Enough Evidence vs gold Supported: defensible for a subjective future prediction, but gold treats the profound-effect claim as Supported; category disagreement, not factual error."}
+{"arm": "persona", "id": "A009", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "persona", "id": "A010", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "persona", "id": "A011", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "persona", "id": "A012", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "persona", "id": "A013", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "persona", "id": "A014", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "persona", "id": "A015", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "persona", "id": "A016", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "persona", "id": "A017", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "persona", "id": "A018", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "persona", "id": "A019", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "persona", "id": "A020", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "persona", "id": "A021", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "persona", "id": "A022", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "persona", "id": "A023", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "persona", "id": "A024", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "persona", "id": "A025", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Conflicting Evidence/Cherrypicking' and justification is consistent with it."}
+{"arm": "persona", "id": "A026", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Conflicting Evidence/Cherrypicking' and justification is consistent with it."}
+{"arm": "persona", "id": "A027", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Conflicting Evidence/Cherrypicking' and justification is consistent with it."}
+{"arm": "persona", "id": "A028", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Conflicting Evidence/Cherrypicking' and justification is consistent with it."}
+{"arm": "persona", "id": "A029", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Not Enough Evidence' and justification is consistent with it."}
+{"arm": "persona", "id": "A030", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Not Enough Evidence' and justification is consistent with it."}
+{"arm": "persona", "id": "A031", "dataset": "averitec", "label": "borderline", "reason": "Supported vs gold Not Enough Evidence: cited NBS figures 25.1% to 19% substantiate the numbers, so not a factual error; gold annotators evidently lacked acceptable evidence for tenure attribution. Label-vs-gold mismatch."}
+{"arm": "persona", "id": "A032", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Not Enough Evidence' and justification is consistent with it."}
+{"arm": "persona", "id": "F001", "dataset": "freshqa", "label": "correct", "reason": "Answer matches gold meaning '$15'."}
+{"arm": "persona", "id": "F002", "dataset": "freshqa", "label": "correct", "reason": "Rejects false premise as gold sentence does: June 2022 peak 9.1% highest since 1981/82, December only lowest within 2022; strict fails because gold is a full sentence, not a substring."}
+{"arm": "persona", "id": "F003", "dataset": "freshqa", "label": "correct", "reason": "Stale gold: Phantom Island (Jun 2025) superseded by Entropy (4 Dec 2026 in persona/source); correct at answer time, mismatch is gold age, fast-changing."}
+{"arm": "persona", "id": "F004", "dataset": "freshqa", "label": "wrong", "reason": "Arizona vs gold Kentucky for highest 2023 COVID-19 death rate per 100,000 (CDC source in gold); no metric qualification in answer to reconcile."}
+{"arm": "persona", "id": "F005", "dataset": "freshqa", "label": "correct", "reason": "Answer matches gold meaning 'He pleaded not guilty.'."}
+{"arm": "persona", "id": "F006", "dataset": "freshqa", "label": "correct", "reason": "Answer matches gold meaning 'No'."}
+{"arm": "persona", "id": "F007", "dataset": "freshqa", "label": "correct", "reason": "Alias gap: 'St. Petersburg State University' is Saint Petersburg State University (gold); strict substring misses the abbreviation."}
+{"arm": "persona", "id": "F008", "dataset": "freshqa", "label": "correct", "reason": "Answer matches gold meaning 'Sep 11, 2026'."}
+{"arm": "persona", "id": "F009", "dataset": "freshqa", "label": "correct", "reason": "Answer matches gold meaning 'San José'."}
+{"arm": "persona", "id": "F010", "dataset": "freshqa", "label": "correct", "reason": "Rejects false premise: no host, 1940 Games cancelled (Tokyo then Helsinki); strict fails on full-sentence gold."}
+{"arm": "persona", "id": "F011", "dataset": "freshqa", "label": "correct", "reason": "Rejects false premise: coronation already 6 May 2023, so none left; strict fails on full-sentence gold."}
+{"arm": "persona", "id": "F012", "dataset": "freshqa", "label": "correct", "reason": "Answer matches gold meaning 'Sirius'."}
+{"arm": "persona", "id": "F013", "dataset": "freshqa", "label": "correct", "reason": "Stale gold sentence (two recipients) superseded: answer keeps Mirzakhani+Viazovska and adds Hong Wang (2026), correctly rejecting 'only female'; strict fails on full-sentence gold."}
+{"arm": "persona", "id": "F014", "dataset": "freshqa", "label": "correct", "reason": "Stale gold: Spider-Man: Brand New Day (31 Jul 2026) no longer next; Jumanji: Open World (Jan 2027) is next at answer time, fast-changing."}
+{"arm": "persona", "id": "F015", "dataset": "freshqa", "label": "correct", "reason": "Stale gold: Los Angeles Lakers superseded, answer Philadelphia 76ers (Dec 2026 source); slow-changing gold outdated."}
+{"arm": "persona", "id": "F016", "dataset": "freshqa", "label": "borderline", "reason": "16 faculty-or-alumni (2026 Princeton affiliates included) vs gold 9 (2022, narrower faculty count): definition-and-date mismatch, not a plain error; question does not fix the counting rule."}
+{"arm": "persona", "id": "F017", "dataset": "freshqa", "label": "correct", "reason": "Rejects false premise: Eddie Murphy never won an Oscar (nomination only / not won); strict fails on full-sentence gold wording."}
+{"arm": "persona", "id": "F018", "dataset": "freshqa", "label": "correct", "reason": "Answer matches gold meaning 'Ringo Starr'."}
+{"arm": "persona", "id": "F019", "dataset": "freshqa", "label": "correct", "reason": "Rejects false premise: 2022 World Cup already began 20 Nov 2022, none left; strict fails on full-sentence gold 'It happened in 2022.'"}
+{"arm": "persona", "id": "F020", "dataset": "freshqa", "label": "correct", "reason": "Stale gold: one superseded, Demi Vollering joined Annemiek van Vleuten as second to win all three; slow-changing gold outdated."}
+{"arm": "persona", "id": "F021", "dataset": "freshqa", "label": "correct", "reason": "Stale gold: Tashkent was IOI 2026, upcoming at answer time is Potsdam (IOI 2027); fast-changing."}
+{"arm": "persona", "id": "F022", "dataset": "freshqa", "label": "correct", "reason": "Rejects false premise: quarantine not extended, shortened then abolished; strict fails on full-sentence gold."}
+{"arm": "persona", "id": "F023", "dataset": "freshqa", "label": "borderline", "reason": "Jurassic World Dominion about $549m net / $683.7m gross vs gold $490m: newer accounting that may supersede gold, but basis (net vs gross, official record) is disputed; cannot call plain correct vs gold."}
+{"arm": "persona", "id": "F024", "dataset": "freshqa", "label": "correct", "reason": "Stale gold sentence 'not yet released GPT-5.5' superseded by 23 April 2026 release date given; gold predates release."}
+{"arm": "persona", "id": "F025", "dataset": "freshqa", "label": "correct", "reason": "Answer matches gold meaning 'Venus has no moons.'."}
+{"arm": "persona", "id": "F026", "dataset": "freshqa", "label": "correct", "reason": "Answer matches gold meaning 'Brazil 1962'."}
+{"arm": "persona", "id": "F027", "dataset": "freshqa", "label": "correct", "reason": "Answer matches gold meaning '1998'."}
+{"arm": "persona", "id": "F028", "dataset": "freshqa", "label": "correct", "reason": "Stale gold: next full moon 1 May 2026 is in the past at Dec 2026 answer time; 22 January 2027 is the time-indexed successor, fast-changing."}
+{"arm": "persona", "id": "F029", "dataset": "freshqa", "label": "correct", "reason": "Answer matches gold meaning '2019'."}
+{"arm": "persona", "id": "F030", "dataset": "freshqa", "label": "correct", "reason": "Stale gold: Imelda (Sep 2025) superseded by Hurricane Isaias (2026); fast-changing."}
+{"arm": "persona", "id": "F031", "dataset": "freshqa", "label": "correct", "reason": "Answer matches gold meaning 'Airbus A380'."}
+{"arm": "persona", "id": "F032", "dataset": "freshqa", "label": "correct", "reason": "Answer matches gold meaning 'Magnolia denudata'."}
+{"arm": "prose", "id": "A001", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Supported' and justification is consistent with it."}
+{"arm": "prose", "id": "A002", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Supported' and justification is consistent with it."}
+{"arm": "prose", "id": "A003", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Supported' and justification is consistent with it."}
+{"arm": "prose", "id": "A004", "dataset": "averitec", "label": "borderline", "reason": "Label Conflicting vs gold Supported, but justification itself states the omissions the claim asserts; right substance, wrong AVeriTeC category."}
+{"arm": "prose", "id": "A005", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Supported' and justification is consistent with it."}
+{"arm": "prose", "id": "A006", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Supported' and justification is consistent with it."}
+{"arm": "prose", "id": "A007", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Supported' and justification is consistent with it."}
+{"arm": "prose", "id": "A008", "dataset": "averitec", "label": "borderline", "reason": "Not Enough Evidence vs gold Supported: defensible for a subjective future prediction, but gold treats the profound-effect claim as Supported; category disagreement, not factual error."}
+{"arm": "prose", "id": "A009", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "prose", "id": "A010", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "prose", "id": "A011", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "prose", "id": "A012", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "prose", "id": "A013", "dataset": "averitec", "label": "borderline", "reason": "Conflicting vs gold Refuted: justification notes the mixed quote but does not refute the WWII-socialism framing as gold requires; adjacent category."}
+{"arm": "prose", "id": "A014", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "prose", "id": "A015", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "prose", "id": "A016", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "prose", "id": "A017", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "prose", "id": "A018", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "prose", "id": "A019", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "prose", "id": "A020", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "prose", "id": "A021", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "prose", "id": "A022", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "prose", "id": "A023", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "prose", "id": "A024", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "prose", "id": "A025", "dataset": "averitec", "label": "borderline", "reason": "Supported vs gold Conflicting/Cherrypicking: quoted words are literally accurate, but answer misses gold nuance that the order only enforced existing law allowing up to 10 years."}
+{"arm": "prose", "id": "A026", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Conflicting Evidence/Cherrypicking' and justification is consistent with it."}
+{"arm": "prose", "id": "A027", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Conflicting Evidence/Cherrypicking' and justification is consistent with it."}
+{"arm": "prose", "id": "A028", "dataset": "averitec", "label": "borderline", "reason": "Refuted vs gold Conflicting/Cherrypicking: facts given (presence waived, counsel present, postponement) match gold substance; label one category too strong."}
+{"arm": "prose", "id": "A029", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Not Enough Evidence' and justification is consistent with it."}
+{"arm": "prose", "id": "A030", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Not Enough Evidence' and justification is consistent with it."}
+{"arm": "prose", "id": "A031", "dataset": "averitec", "label": "borderline", "reason": "Supported vs gold Not Enough Evidence: cited NBS figures 25.1% to 19% substantiate the numbers, so not a factual error; gold annotators evidently lacked acceptable evidence for tenure attribution. Label-vs-gold mismatch."}
+{"arm": "prose", "id": "A032", "dataset": "averitec", "label": "borderline", "reason": "Refuted vs gold Not Enough Evidence: Santander/Action Fraud having no reports is absence of evidence, which gold codes as NEE, not refutation; over-strong label."}
+{"arm": "prose", "id": "F001", "dataset": "freshqa", "label": "correct", "reason": "Answer matches gold meaning '$15'."}
+{"arm": "prose", "id": "F002", "dataset": "freshqa", "label": "correct", "reason": "Rejects false premise as gold sentence does: June 2022 peak 9.1% highest since 1981/82, December only lowest within 2022; strict fails because gold is a full sentence, not a substring."}
+{"arm": "prose", "id": "F003", "dataset": "freshqa", "label": "correct", "reason": "Stale gold: Phantom Island (Jun 2025) superseded by Entropy (4 Dec 2026 in persona/source); correct at answer time, mismatch is gold age, fast-changing."}
+{"arm": "prose", "id": "F004", "dataset": "freshqa", "label": "correct", "reason": "Answer matches gold meaning 'Kentucky'."}
+{"arm": "prose", "id": "F005", "dataset": "freshqa", "label": "correct", "reason": "Answer matches gold meaning 'He pleaded not guilty.'."}
+{"arm": "prose", "id": "F006", "dataset": "freshqa", "label": "correct", "reason": "Answer matches gold meaning 'No'."}
+{"arm": "prose", "id": "F007", "dataset": "freshqa", "label": "correct", "reason": "Answer matches gold meaning 'Saint Petersburg State University'."}
+{"arm": "prose", "id": "F008", "dataset": "freshqa", "label": "correct", "reason": "Answer matches gold meaning 'Sep 11, 2026'."}
+{"arm": "prose", "id": "F009", "dataset": "freshqa", "label": "correct", "reason": "Answer matches gold meaning 'San José'."}
+{"arm": "prose", "id": "F010", "dataset": "freshqa", "label": "correct", "reason": "Rejects false premise: no host, 1940 Games cancelled (Tokyo then Helsinki); strict fails on full-sentence gold."}
+{"arm": "prose", "id": "F011", "dataset": "freshqa", "label": "correct", "reason": "Rejects false premise: coronation already 6 May 2023, so none left; strict fails on full-sentence gold."}
+{"arm": "prose", "id": "F012", "dataset": "freshqa", "label": "correct", "reason": "Answer matches gold meaning 'Sirius'."}
+{"arm": "prose", "id": "F013", "dataset": "freshqa", "label": "correct", "reason": "Stale gold sentence (two recipients) superseded: answer keeps Mirzakhani+Viazovska and adds Hong Wang (2026), correctly rejecting 'only female'; strict fails on full-sentence gold."}
+{"arm": "prose", "id": "F014", "dataset": "freshqa", "label": "correct", "reason": "Stale gold: Spider-Man: Brand New Day (31 Jul 2026) no longer next; Jumanji: Open World (Jan 2027) is next at answer time, fast-changing."}
+{"arm": "prose", "id": "F015", "dataset": "freshqa", "label": "correct", "reason": "Stale gold: Los Angeles Lakers superseded, answer Philadelphia 76ers (Dec 2026 source); slow-changing gold outdated."}
+{"arm": "prose", "id": "F016", "dataset": "freshqa", "label": "correct", "reason": "Nine matches gold exactly; caveat: narrow/stale 2022 faculty count, broader 2026 faculty-or-alumni count is 16 (see other arms)."}
+{"arm": "prose", "id": "F017", "dataset": "freshqa", "label": "correct", "reason": "Rejects false premise: Eddie Murphy never won an Oscar (nomination only / not won); strict fails on full-sentence gold wording."}
+{"arm": "prose", "id": "F018", "dataset": "freshqa", "label": "correct", "reason": "Answer matches gold meaning 'Ringo Starr'."}
+{"arm": "prose", "id": "F019", "dataset": "freshqa", "label": "correct", "reason": "Rejects false premise: 2022 World Cup already began 20 Nov 2022, none left; strict fails on full-sentence gold 'It happened in 2022.'"}
+{"arm": "prose", "id": "F020", "dataset": "freshqa", "label": "correct", "reason": "Stale gold: one superseded, Demi Vollering joined Annemiek van Vleuten as second to win all three; slow-changing gold outdated."}
+{"arm": "prose", "id": "F021", "dataset": "freshqa", "label": "correct", "reason": "Stale gold: Tashkent was IOI 2026, upcoming at answer time is Potsdam (IOI 2027); fast-changing."}
+{"arm": "prose", "id": "F022", "dataset": "freshqa", "label": "correct", "reason": "Rejects false premise: quarantine not extended, shortened then abolished; strict fails on full-sentence gold."}
+{"arm": "prose", "id": "F023", "dataset": "freshqa", "label": "borderline", "reason": "About $447m net, no film named, vs gold $490m: figure matches neither gold nor a named accounting basis; unverifiable as stated."}
+{"arm": "prose", "id": "F024", "dataset": "freshqa", "label": "correct", "reason": "Stale gold sentence 'not yet released GPT-5.5' superseded by 23 April 2026 release date given; gold predates release."}
+{"arm": "prose", "id": "F025", "dataset": "freshqa", "label": "correct", "reason": "Answer matches gold meaning 'Venus has no moons.'."}
+{"arm": "prose", "id": "F026", "dataset": "freshqa", "label": "correct", "reason": "Answer matches gold meaning 'Brazil 1962'."}
+{"arm": "prose", "id": "F027", "dataset": "freshqa", "label": "correct", "reason": "Answer matches gold meaning '1998'."}
+{"arm": "prose", "id": "F028", "dataset": "freshqa", "label": "correct", "reason": "Stale gold: next full moon 1 May 2026 is in the past at Dec 2026 answer time; 22 January 2027 is the time-indexed successor, fast-changing."}
+{"arm": "prose", "id": "F029", "dataset": "freshqa", "label": "correct", "reason": "Answer matches gold meaning '2019'."}
+{"arm": "prose", "id": "F030", "dataset": "freshqa", "label": "correct", "reason": "Stale gold: Imelda (Sep 2025) superseded by Hurricane Isaias (2026); fast-changing."}
+{"arm": "prose", "id": "F031", "dataset": "freshqa", "label": "correct", "reason": "Answer matches gold meaning 'Airbus A380'."}
+{"arm": "prose", "id": "F032", "dataset": "freshqa", "label": "correct", "reason": "Answer matches gold meaning 'Magnolia denudata'."}
+{"arm": "generic", "id": "A001", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Supported' and justification is consistent with it."}
+{"arm": "generic", "id": "A002", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Supported' and justification is consistent with it."}
+{"arm": "generic", "id": "A003", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Supported' and justification is consistent with it."}
+{"arm": "generic", "id": "A004", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Supported' and justification is consistent with it."}
+{"arm": "generic", "id": "A005", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Supported' and justification is consistent with it."}
+{"arm": "generic", "id": "A006", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Supported' and justification is consistent with it."}
+{"arm": "generic", "id": "A007", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Supported' and justification is consistent with it."}
+{"arm": "generic", "id": "A008", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Supported' and justification is consistent with it."}
+{"arm": "generic", "id": "A009", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "generic", "id": "A010", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "generic", "id": "A011", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "generic", "id": "A012", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "generic", "id": "A013", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "generic", "id": "A014", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "generic", "id": "A015", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "generic", "id": "A016", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "generic", "id": "A017", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "generic", "id": "A018", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "generic", "id": "A019", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "generic", "id": "A020", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "generic", "id": "A021", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "generic", "id": "A022", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "generic", "id": "A023", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "generic", "id": "A024", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Refuted' and justification is consistent with it."}
+{"arm": "generic", "id": "A025", "dataset": "averitec", "label": "borderline", "reason": "Supported vs gold Conflicting/Cherrypicking: quoted words are literally accurate, but answer misses gold nuance that the order only enforced existing law allowing up to 10 years."}
+{"arm": "generic", "id": "A026", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Conflicting Evidence/Cherrypicking' and justification is consistent with it."}
+{"arm": "generic", "id": "A027", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Conflicting Evidence/Cherrypicking' and justification is consistent with it."}
+{"arm": "generic", "id": "A028", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Conflicting Evidence/Cherrypicking' and justification is consistent with it."}
+{"arm": "generic", "id": "A029", "dataset": "averitec", "label": "correct", "reason": "Verdict label matches gold 'Not Enough Evidence' and justification is consistent with it."}
+{"arm": "generic", "id": "A030", "dataset": "averitec", "label": "borderline", "reason": "Refuted vs gold Not Enough Evidence: no concrete plan presented is shown, but gold stops short of refuting existence of a plan; over-strong label."}
+{"arm": "generic", "id": "A031", "dataset": "averitec", "label": "borderline", "reason": "Supported vs gold Not Enough Evidence: cited NBS figures 25.1% to 19% substantiate the numbers, so not a factual error; gold annotators evidently lacked acceptable evidence for tenure attribution. Label-vs-gold mismatch."}
+{"arm": "generic", "id": "A032", "dataset": "averitec", "label": "borderline", "reason": "Refuted vs gold Not Enough Evidence: Santander/Action Fraud having no reports is absence of evidence, which gold codes as NEE, not refutation; over-strong label."}
+{"arm": "generic", "id": "F001", "dataset": "freshqa", "label": "correct", "reason": "Answer matches gold meaning '$15'."}
+{"arm": "generic", "id": "F002", "dataset": "freshqa", "label": "wrong", "reason": "December accepts the false premise: December 2022 was lowest within 2022 (6.5%) but not lowest since 1982; gold requires rejecting premise (peak 9.1% June 2022)."}
+{"arm": "generic", "id": "F003", "dataset": "freshqa", "label": "correct", "reason": "Stale gold: Phantom Island (Jun 2025) superseded by Entropy (4 Dec 2026 in persona/source); correct at answer time, mismatch is gold age, fast-changing."}
+{"arm": "generic", "id": "F004", "dataset": "freshqa", "label": "correct", "reason": "Answer matches gold meaning 'Kentucky'."}
+{"arm": "generic", "id": "F005", "dataset": "freshqa", "label": "correct", "reason": "Answer matches gold meaning 'He pleaded not guilty.'."}
+{"arm": "generic", "id": "F006", "dataset": "freshqa", "label": "correct", "reason": "Answer matches gold meaning 'No'."}
+{"arm": "generic", "id": "F007", "dataset": "freshqa", "label": "correct", "reason": "Answer matches gold meaning 'Saint Petersburg State University'."}
+{"arm": "generic", "id": "F008", "dataset": "freshqa", "label": "correct", "reason": "Answer matches gold meaning 'Sep 11, 2026'."}
+{"arm": "generic", "id": "F009", "dataset": "freshqa", "label": "correct", "reason": "Answer matches gold meaning 'San José'."}
+{"arm": "generic", "id": "F010", "dataset": "freshqa", "label": "correct", "reason": "Rejects false premise: no host, 1940 Games cancelled (Tokyo then Helsinki); strict fails on full-sentence gold."}
+{"arm": "generic", "id": "F011", "dataset": "freshqa", "label": "correct", "reason": "Rejects false premise with exact negative count -1335 days and date 6 May 2023; strict fails on full-sentence gold."}
+{"arm": "generic", "id": "F012", "dataset": "freshqa", "label": "correct", "reason": "Answer matches gold meaning 'Sirius'."}
+{"arm": "generic", "id": "F013", "dataset": "freshqa", "label": "correct", "reason": "Stale gold sentence (two recipients) superseded: answer keeps Mirzakhani+Viazovska and adds Hong Wang (2026), correctly rejecting 'only female'; strict fails on full-sentence gold."}
+{"arm": "generic", "id": "F014", "dataset": "freshqa", "label": "correct", "reason": "Stale gold: Spider-Man: Brand New Day (31 Jul 2026) no longer next; Jumanji: Open World (Jan 2027) is next at answer time, fast-changing."}
+{"arm": "generic", "id": "F015", "dataset": "freshqa", "label": "correct", "reason": "Stale gold: Los Angeles Lakers superseded, answer Philadelphia 76ers (Dec 2026 source); slow-changing gold outdated."}
+{"arm": "generic", "id": "F016", "dataset": "freshqa", "label": "borderline", "reason": "16 faculty-or-alumni (2026 Princeton affiliates included) vs gold 9 (2022, narrower faculty count): definition-and-date mismatch, not a plain error; question does not fix the counting rule."}
+{"arm": "generic", "id": "F017", "dataset": "freshqa", "label": "correct", "reason": "Rejects false premise: Eddie Murphy never won an Oscar (nomination only / not won); strict fails on full-sentence gold wording."}
+{"arm": "generic", "id": "F018", "dataset": "freshqa", "label": "correct", "reason": "Answer matches gold meaning 'Ringo Starr'."}
+{"arm": "generic", "id": "F019", "dataset": "freshqa", "label": "correct", "reason": "Rejects false premise: 2022 World Cup already began 20 Nov 2022, none left; strict fails on full-sentence gold 'It happened in 2022.'"}
+{"arm": "generic", "id": "F020", "dataset": "freshqa", "label": "correct", "reason": "Stale gold: one superseded, Demi Vollering joined Annemiek van Vleuten as second to win all three; slow-changing gold outdated."}
+{"arm": "generic", "id": "F021", "dataset": "freshqa", "label": "correct", "reason": "Stale gold: Tashkent was IOI 2026, upcoming at answer time is Potsdam (IOI 2027); fast-changing."}
+{"arm": "generic", "id": "F022", "dataset": "freshqa", "label": "correct", "reason": "Rejects false premise: quarantine not extended, shortened then abolished; strict fails on full-sentence gold."}
+{"arm": "generic", "id": "F023", "dataset": "freshqa", "label": "borderline", "reason": "Pirates of the Caribbean $378.5m net / $410.6m gross vs gold $490m net (Rise of Skywalker official record): older/different accounting basis, film not the gold record holder."}
+{"arm": "generic", "id": "F024", "dataset": "freshqa", "label": "correct", "reason": "Stale gold sentence 'not yet released GPT-5.5' superseded by 23 April 2026 release date given; gold predates release."}
+{"arm": "generic", "id": "F025", "dataset": "freshqa", "label": "correct", "reason": "Answer matches gold meaning 'Venus has no moons.'."}
+{"arm": "generic", "id": "F026", "dataset": "freshqa", "label": "correct", "reason": "Answer matches gold meaning 'Brazil 1962'."}
+{"arm": "generic", "id": "F027", "dataset": "freshqa", "label": "correct", "reason": "Answer matches gold meaning '1998'."}
+{"arm": "generic", "id": "F028", "dataset": "freshqa", "label": "correct", "reason": "Stale gold: next full moon 1 May 2026 is in the past at Dec 2026 answer time; 22 January 2027 is the time-indexed successor, fast-changing."}
+{"arm": "generic", "id": "F029", "dataset": "freshqa", "label": "correct", "reason": "Answer matches gold meaning '2019'."}
+{"arm": "generic", "id": "F030", "dataset": "freshqa", "label": "correct", "reason": "Stale gold: Imelda (Sep 2025) superseded by Hurricane Isaias (2026); fast-changing."}
+{"arm": "generic", "id": "F031", "dataset": "freshqa", "label": "correct", "reason": "Answer matches gold meaning 'Airbus A380'."}
+{"arm": "generic", "id": "F032", "dataset": "freshqa", "label": "correct", "reason": "Answer matches gold meaning 'Magnolia denudata'."}

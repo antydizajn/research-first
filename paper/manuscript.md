@@ -37,7 +37,7 @@ Our 95 percent interval norm comes from step 4 in section 1. We cite
 Hu and co-authors from title and abstract only, for the direction reported
 there. Araujo and co-authors give us two abstract numbers, 9 models and 27
 tasks. Their reading status is disputed. Appendix A lists the reading gaps: 4 of
-7 cited items carry gaps, with six gap instances in all. Kassis came through two
+the 7 reading-table cited items carry gaps, with six gap instances in all. Kassis came through two
 readers in a split pass.
 
 Basil and co-authors tested an elaborate expert label on difficult factual
@@ -63,10 +63,9 @@ this package. Every contrast we show falls short of our full measurement
 requirement for a confirmatory reading. Three holds followed FAIL audits in our files. The pilot deposit, born-rule submission, publication and promotion, and a new Ramsey deposit, publication and promotion were held. Recorded verdicts
 across those 3 cases number zero under canon 1.2.0. We lack a count of occasions when work could have stopped
 that way. Gate effectiveness is unmeasured. Cost is unmeasured too. In the
-material we read from the 7 cited works, nobody compares the two orderings
+material we read from the 7 reading-table cited works, nobody compares the two orderings
 directly on content accuracy. Hu enters that scope on title and abstract only.
-Araujo counts in it with disputed reading status. Running that comparison
-belongs to work after this version.
+Araujo counts in it with disputed reading status. Section 11 reports that comparison on ready public sets, with equal retrieval and no measurable ordering advantage in that sample.
 
 Later checks narrowed the claims again. Two blind labellers from the same model agreed with each other on 24 of 24 claim and fragment pairs. Each of them agreed with the author labels on 22 of 24 pairs. The disagreements are G01 and G10, and both labellers marked both pairs uncertain. No human labeller and no human adjudicator has settled G01 or G10, so the author labels stay disputed there. A scoring program checked against the labellers' shared labels matched 20 of 24 pairs and produced 4 false positives. A night pilot on 16 fresh 2026 tasks put the best no-retrieval baseline at 0.5781 on a 4-check rubric, below the 0.85 ceiling gate, while the retrieval arm answered the asked target fact in 16 of 16 tasks at a bill of 83 tool calls, with surrogate gold, 0 human labellers, and no common measure between the baseline mean and the research count. The 128-task main set then gave regex-strict 111 of 128 for research against 42 of 128 for the best baseline, with a semantic audit finding all 17 research regex failures correct, at 275 self-reported tool calls, surrogate gold, 0 human labellers, audit of all 17 research failures, 64 of 111 research passes audited across two samples with 0 false passes in the audited 64, 68 of 119 baseline passes audited with 65 true passes and 3 borderline, and 144 of 265 baseline failures audited across two samples with 10 false failures, 11 borderline and 123 wrong, one model family, 18 of 128 reference records not primary, contaminated ranges rerun research 48, persona 48, generic 16 and prose 0, model Muse Spark, no corrected 128 of 128 claimed. A fifth, factorial check on 32 fresh 2026 tasks then gave RR 32 of 32 and PR 32 of 32 against R0 0 of 32 and P0 0 of 32 by abstention, so order inside retrieval was 0.00 percentage points and did not pass the 10 pp falsifier declared in the protocol, while the 100.00 pp retrieval contrast bundles access with abstention at a ceiling. That protocol has no external anchor, gold sealing and execution of the order rest on coordinator records without an access log or session identifiers, time is unmeasured, and tokens are an answer-field estimate only. Calibration tasks with source packets hit a ceiling. Four arms scored 40 of 40 in the first pool, and the one arm run on the second pool also scored 40 of 40. We rejected those pools for the comparison, because a ceiling separates nothing. Sixteen briefs for a harder real-research test and a blind scoring rubric exist, and each named practitioner has an artefact matching the method role in the brief, 16 of 16, which does not cover the strong client claim in a brief. A design for sealed dossiers and human labellers exists. The dossiers stand at 0 of 16 and human labellers at 0, so the test has produced no result. Cost claim C9 stays undecided, with 0 cost receipts in the gate registers to sum from. The historical gate registers hold 4 PASS labels, and the latest PASS in each register cites quoted evidence for 0 of 9 attacks. We claim no PASS from those registers.
 
@@ -132,7 +131,7 @@ agent doing the work, and the article keeps our voice as its authors:
    co-authors from title and abstract only, for the direction given there.
    Araujo and co-authors give two numbers, 9 models and 27 tasks, from the
    abstract. Their reading status is disputed. Appendix A counts the reading
-   gaps: 4 of 7 cited items carry gaps, with six gap instances in all. Split
+   gaps: 4 of the 7 reading-table cited items carry gaps, with six gap instances in all. Split
    reading is a separate limit, flagged where it occurs. It gives union
    coverage, while whole-text reading by one reader, with one reader holding the
    whole text, is a different thing. Note appendix, supplement, bibliography and
@@ -1410,6 +1409,46 @@ efficacy number in this article still rests on substitute gold and
 model auditors of one family. The survey is the instrument that can
 change that; it has not changed it yet.
 
+## 11. Ready public sets: AVeriTeC and FreshQA, equal retrieval
+
+On 2026-12-31 we ran the four arms on ready public datasets instead of
+our own tasks. The sample was frozen before outputs: 64 tasks, 32 from
+AVeriTeC dev and 32 from FreshQA DEV, snapshot 2026-04-21, seed
+20261231, protocol and hashes in q0-experiment/ready-set/. AVeriTeC is
+CC BY-NC 4.0 (Schlichtkrull, Guo and Vlachos 2023). The FreshQA
+repository licence is Apache-2.0, with the data-sheet boundary named in
+the sources file (Vu et al. 2023). Every arm searched at least once and
+at most twice per task, so retrieval access was equal and only ordering
+and framing differed. Four separate sessions produced 256 answers.
+
+Strict scoring gives research 42 of 64, persona 43, prose 41 and
+generic 43. On AVeriTeC the strict counts are 28, 30, 25 and 28 of 32.
+On FreshQA they are 14, 13, 16 and 15 of 32, and that FreshQA strict
+number mostly measures the scorer and the age of gold: a semantic audit
+of all 256 answers counts correct 57, 59, 56 and 57, borderline 6, 4, 8
+and 6, wrong 1, 1, 0 and 1. Of 70 FreshQA strict failures, 60 are semantically
+correct, 36 because time-indexed gold from the April snapshot had gone
+stale by December and 24 because sentence-form gold or a missing alias
+cannot be matched by substring. Counting stale gold as disagreement
+instead of correct gives 48, 50, 47 and 48. Every AVeriTeC strict
+failure is an adjacent category with sound substance in the judgement of that one auditor, who did not verify the newer facts live. Cost was 69 tool
+calls and 182 seconds for research, 76 and 273 for persona, 73 and 299
+for prose, 72 and 180 for generic, with answer characters 5306, 5593,
+4357 and 5291.
+
+Against the frozen falsifier, research did not exceed the best
+comparator by 10 percentage points, and it led in neither dataset, 28 against 30 on AVeriTeC and 14 against 16 on FreshQA. The paired strict difference against persona and generic is minus 1 of 64 tasks. It trailed persona and generic by
+one strict answer. With equal retrieval on ready public sets, ordering
+added no measurable advantage in this sample. That is not proof that
+ordering never matters: 64 tasks, public gold with possible training
+contamination, one model family running and auditing, dated FreshQA
+gold, self-reported tool calls and arm-session wall time. Human labels
+remain zero. A second survey, blind only procedurally because style can leak the arm and the public repository can be searched by question text, carries 64 disjoint responses from
+this run, 16 per arm, at
+https://research-first-human-eval-v2-antydizajns-projects.vercel.app/ ,
+judgement locked before gold reveal, each record needing at least 2
+independent raters by design.
+
 ## Contributions
 
 Paulina Janowska named the false theatre behind the question in section 2. The
@@ -1497,7 +1536,7 @@ as captions only |
 
 Across the wider set of 30, the union of items carrying at least one named gap
 under that definition is 20, because the counters overlap. Claims in the main
-text are inside the scope named in the table for the seven cited works. 4 of 7
+text are inside the scope named in the table for the seven cited works. 4 of the 7 reading-table
 cited items carry reading gaps. Six gap instances occur in all. Basil has
 figures as captions only. Hu has title and abstract only. Araujo has main text
 read in part, an appendix gap and figures as captions only. Xia has a supplement
@@ -1650,7 +1689,20 @@ Works cited:
   for Agentic AI in DER-Rich Distribution Grids. arXiv:2611.15363v1,
   2026-11-11, eess.SY. Reading gap: supplement unread.
 
+- Michael Sejr Schlichtkrull, Zhijiang Guo, Andreas Vlachos. AVeriTeC: A
+  Dataset for Real-world Claim Verification with Evidence from the Web.
+  NeurIPS 2023 Datasets and Benchmarks, arXiv:2305.13117. Dataset licence
+  CC BY-NC 4.0.
+- Tu Vu, Mohit Iyyer, Xuezhi Wang, Noah Constant, Jerry Wei, Jason Wei, Chris
+  Tar, Yun-Hsuan Sung, Denny Zhou, Quoc Le, Thang Luong. FreshLLMs:
+  Refreshing Large Language Models with Search Engine Augmentation.
+  arXiv:2310.03214, 2023.
+
 Back to the [repository README](../README.md) and the [paper index](README.md).
 
 Night sources, published beside this package in the repository under q0-experiment/night3/, with SHA-256: night3-prose-recalc.md 0f39ec5959ed693bc41fb5e42c688a57eaec16e4696366b3a40032e5ba640f03, night3-pilot-results.md eda182ec5059db12a05f093336e980471cd95b9422bb5a3db227e00cdffdcd51, night3-research-arm.md 0e174ee432f890b1046c01939106d724a6d0094453c59f1173f3e9d361bfbce2. night3-pilot-tasks.jsonl 8fd188c86d5f2643d262822f9a655f2d3d1edf843096a72b65b0f1dfd1066286, night3-pilot-answers.jsonl a26ec6bd036f7254e3a53b3ce270bf97b490cdc97dcd98e2dab0271bec1b37e1, night3-research-arm.jsonl 885c9000a15b0faec54a799e2f81ea534199c0730c155c675a3046221c0aea25, night2-hard-protocol.md 0b3a1ca964ff7694b1aa510a01397addbe607b1419f042e0f6870d79c3219804, night2-hard-results.md 3487ba7dce41c50546d201aca04696fd2eb701c8fc90e57dde38a8f5c5cabeb6, night2b-hard-results.md c35d136f867bf8bd6f07297070be64a5e678f3e08b0855662b311ff71ae73e78, night2-cost-retrieval-audit.md 8b7563eefc630566f2e7bc3c01cadc29e85ffa152a9a46d59dff082126fd5c1a.
  Main-set sources, published beside this package under q0-experiment/night4/, with SHA-256: night4-protocol.md 647f9fed5bab39eec41c0e1c4251e3d63391d13a1504f848afe946fd10ec8ef6, night4-results.md f96532da1a8fbc85e31fa7f3f9722243e536325466d6fecdb50976a8c16083d3, night4-semantic-audit.md 0a2d954568c542db7ba4a9451b4060e8bac0551cad6df122cf8425dd7f0691ca, night4-q-all.jsonl 408e8db1fbac016adcdddee98113792f97aba3b6be35f5252c2cb374c2f0f9fa, night4-gold-all.jsonl 53700e09c213ef2cdcf5c36c9a2a5528edef45c4423ea3319ef9fe6f2e388ace, night4-ans-research-all.jsonl 3cf5f123813b593ba87fd79f7e2592db5b4d04f157d1b9f9f6c1cc2dab07ad12, night4-ans-persona-all.jsonl bd6eef4132e3f7ac76a5d6b433a9dd5f8628f7aeba8395b2c0026af7a95b37bc, night4-ans-prose-all.jsonl 625da332cef981674ffe12f3d9f48067e8400e56c9e0b8c0e9ea6644ccbb4e70, night4-ans-generic-all.jsonl 4a7af8169be4ecbe6afa8d35a4f34d8c84c1ef301c7fc3fcaecf4c0254f2141f, night4-score.py c4240e22d44a81f95397406e9bb225e887d7c255f04555264547fc8cadb15f2d. night4-arm-prompts.md a9d479fb7334400a1e9af3dd7be1181e63362acd3a4d0622c487c2432e07f942, night4-merge.py 048772e18d391b251ed8e9ab1ac636e0c66bf211e3dcc4ef5cf9f1c1640e7043, night4-ans-persona-fix.jsonl 7a1ad8c996bd3ea8de261f2ff9652bb2011cb4900881ea21447873af1157a830, night4-ans-generic-fix.jsonl 73d96c7f3932898e842b2a03410796774194cd99120e4e611e28c235656a1f2a, night4-ans-research-fix.jsonl e56b29ecac51bff60c17cc7a042e64ba047bac580938a469962289172c3a47e2. night4-ans-research-a.jsonl 4356587b7142cf6248201224d71216b444b4d40298bfdd3d9ca9eb93eb015031, night4-ans-research-b.jsonl abea3a5c76211cda3e4cabfa5718acfdb6e41829b78bea2c68ac1d397c3c015b, night4-ans-persona-a.jsonl cfcd12108e19d7f22bdf6d22886f95388e80c6ce8c2d4853c586b97c547c18d3, night4-ans-persona-b.jsonl acb706dd95f85126345063bd3df03d85b4f774dd9ea7554f843a7223242ba25d, night4-ans-prose-a.jsonl 166ad386940de8e26aa71eb0213f7210fcf3f7d71a7861aed4c77616f678545c, night4-ans-prose-b.jsonl c9c66244f70715aa8750a52e68904f4aae967bc94cec29a48ef3c4fb7fb348ea, night4-ans-generic-a.jsonl 0c879d3fa69b4e075f34843fce26db34cc5f803d66fa488f1b79445e5ee40311, night4-ans-generic-b.jsonl 1017541e00abd364dd80006a2ae4980af6c7a6ab5c6c19a682b9ad3011ee1cd2. Follow-up audit sources, published beside this package under q0-experiment/night5/, with SHA-256: night5-protocol.md 90f8428449b0b926da3dab6301f3c3ece7277002f0987da17d3f929ddc207d2f, night5-audit-sample.jsonl 82eba2f251bdccb36f53a275e42cf5ae0bddd5807b5e044886426279d5bf8c4c, night5-semantic-audit.md 917b4d95b770f167eb562fbb96c3489af8fc2d556b6dd0a8130d4e26499efc68. Second follow-up audit sources, published beside this package under q0-experiment/night7/, with SHA-256: night7-protocol.md 80449a4e46cdfc7e42f18dcdb3968d35a99f622254ca9c45dd5638d071503908, night7-audit-sample.jsonl a70bed3205fedc3d45852196af5047c986dc85f9ce0db865f4a07f4ca177f822, night7-semantic-audit.md cb2c39f09d8fe7fe50b46e70ca5da91ee5e9f1ce63b7431ef36bddae8f8c3a6a. Third follow-up audit sources, published beside this package under q0-experiment/night8/, with SHA-256: night8-protocol.md 27bd832b7bb86af4041b11f43d108b81f7853ec9d16d57a099da50c63b4a8ca5, night8-audit-sample.jsonl 0d9b4c5a48609e3de57ff478327f915376ac76dd13d44f5f57c40cc322180f5d, night8-semantic-audit.md 88495d001672dc0cd588a37b28c238f1d3653d73e4ab338742e25f727645f12d. Fourth follow-up audit sources, published beside this package under q0-experiment/night10/, with SHA-256: night10-protocol.md 80cb337e01905dcc7749ec0f4759d769042d915e70ca54a864a048b54b5187a1, night10-audit-sample.jsonl e9084a50fa560f188dbcec2d1babf6cc8ce0e0809e4d85008ddde7da19b53e7f, night10-semantic-audit.md a68ac2ec7751b83e986fee51c4ead144631e2c516c4d9b528655c711932076be. Sixth-audit sources, published beside this package under q0-experiment/night11/, with SHA-256: night11-protocol.md a4e39a5cdc64d7cfac73d539a1e04c606b73c01773bccffffb35a2044e5df923, night11-audit-sample.jsonl 2220f1c3c29b043e1219f4ec720142933f1bc6aabf243c57097c52c58ccc46d9, night11-semantic-audit.md 9ad0c7e7e7d32ed31151ffc09676331052a1c02bdbf034a7256de24a591df261. Fifth-check sources, for publication beside this package under q0-experiment/night9/, with SHA-256: night9-protocol.md d198aec343fcd4967dc0749a30706896dd88091e3cb417caefdf6601db2e7b1c, night9-results.md 18628c018882c9c2a2fd7195ffb8a67b2afa8d9ddf0cae771b949a16b6a7d3eb, night9-results-pl.md 00f505beff265ddc59a4445fbd33ba0899f7cd1f480cfbfe5985f169262e0323, night9-results-raw.txt fe6491888e48cff6ac98e6e44f6542c71af18d48a3534c4e9fcbd82c2ee0ebd3, night9-runner-briefs.md d960d862aabc656eb1b150a9f888dd203ee66df641e1a7ef0495edc6bd3fe785, night9-q.jsonl ecbb72bcbf0c7f170c0839ee2f551ee46d6893ed9f914b01e278e5ffda38950a, night9-gold.jsonl 61ca56551e0dd21caee2c449b6a1118eff2bb281587f6742d481239719b52e2a, night9-ans-rr.jsonl 560f19df9b086a037feff8f8fc8af83a3da9ca3860f8fc1d7da8076d86cd8b4a, night9-ans-pr.jsonl b37318079e0a32e8103bc1cf52c3209962f7999bb868015c06c4270229dd8425, night9-ans-r0.jsonl b71646f7cfb87a7cca5f922f73b0a249beb8dcc20eb62e4a3db8b159ce0caaeb, night9-ans-p0.jsonl b71646f7cfb87a7cca5f922f73b0a249beb8dcc20eb62e4a3db8b159ce0caaeb, night9-score.py 2300deaa22427192da728f222f1213cb0e4c26cc0e775b81b43a964fd12a7a92.
+
+Ready-set sources, published beside this package under q0-experiment/ready-set/, with SHA-256: ready-set-protocol.md df87ddcfa9c680dfb24001da11e1198049516e9c4141d7fbad3748f2f3984004, ready-set-sources.md d0a841e54d3f6e1a7ac6169c3baa5171257af91feea2c44ea31525e17b439e43, ready-set-thinking.md 64098bc9f5d9ee5cd0f46618c9c7239f7ce38d918760828a3e3e921b8bb39278, ready-set-results.md 760b4acb9569b4e2ba7f4c531dfc0c668e500d01188435a25daaac6924856704, ready-set-results-pl.md f052216448676ec1d8be5b8103d72e7d163925ab895cea7b7fb0252197fd5f4b, ready-set-audit.md 6843aeec97c74c068b473608740452bd461e70c7002a5f3e1d365d2df9622d33, ready-set-tasks.jsonl 8dcf23d53feb29d6a107cdaee4093bd556cdeec4c3e56e660dc95283104fdb06, ready-set-gold.jsonl eb1fcd853bded43330a5d37152c499d2ae24500ef3b1175793e15920a7eabbd4, ready-set-ans-research.jsonl f3596bca6f54895047d4c8b39512821fbf4645c92908d3cb4fc38af5a34b163f, ready-set-ans-persona.jsonl 9ecefba33d1248e185050dab8c4b3828d7aec8f6f04f4af24ae681fa554185fb, ready-set-ans-prose.jsonl e805ac6bb5afd2d3bffbefdfe3fd9ea69e53d348b414202d070b587eac90b01e, ready-set-ans-generic.jsonl f959eb4935d0c03e7e6fd9ee4d4264366e7c2e3e8dfdc8e790cea7503fd14231, ready-set-score.py e9aa2dcdc24b9e90af467bf226c14de47de2b2e1810ae10d7c37045f1b1b3104, ready-set-results-raw.txt acf041a9edd383f89a1e7a84cb16525fdaddeeadde59a8dbc7b41a7d298c63e8.
+
+Ready-set audit and survey hashes: ready-set-audit.jsonl 8e0840c4fe852053656fcf55e55949443377fad6a015ca029cfb15d729e50fe3, ready-set-survey-receipt.md 684e4251ca322de5323cd036a458295230761be626ac732221a72898002693d5, ready-set-persona-brief.md a6145e89b0e1062cb64531c89b79456fa8376437b54d9e52d23f90ec8d462d78, ready-set-prose-draft.jsonl 007acf0e80866cffb11f80bfe728c31663e6ba091c1d585142e88651f0deba18, human-eval-v2/items.json 97e1b0dd42b0cac1230095bffe36255a1bc19ab985584aad1d5a7ad92b18a3d7, human-eval-v2/index.html 63741943eca577b36a57a623556d90073277ca175c091f8b2a1a6d6c3b515773.
