@@ -1,6 +1,6 @@
 # Night4 main set results / Wyniki zestawu głównego
 
-PL: Zestaw główny 128 świeżych zadań 2026 świeżych z 2026 roku,
+PL: Zestaw główny 128 świeżych zadań z 2026 roku,
 4 ramiona po 128, razem 512 wymian. Strict target według wspólnego
 scorera regex: research z obowiązkowym retrieval 111/128 (0,8672,
 Wilson 95% 0,7976-0,9154), persona 40/128 (0,3125), prose 37/128
