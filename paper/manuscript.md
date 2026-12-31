@@ -68,7 +68,7 @@ directly on content accuracy. Hu enters that scope on title and abstract only.
 Araujo counts in it with disputed reading status. Running that comparison
 belongs to work after this version.
 
-Later checks narrowed the claims again. Two blind labellers from the same model agreed with each other on 24 of 24 claim and fragment pairs. Each of them agreed with the author labels on 22 of 24 pairs. The disagreements are G01 and G10, and both labellers marked both pairs uncertain. No human labeller and no human adjudicator has settled G01 or G10, so the author labels stay disputed there. A scoring program checked against the labellers' shared labels matched 20 of 24 pairs and produced 4 false positives. Calibration tasks with source packets hit a ceiling. Four arms scored 40 of 40 in the first pool, and the one arm run on the second pool also scored 40 of 40. We rejected those pools for the comparison, because a ceiling separates nothing. Sixteen briefs for a harder real-research test and a blind scoring rubric exist, and each named practitioner has an artefact matching the method role in the brief, 16 of 16, which does not cover the strong client claim in a brief. A design for sealed dossiers and human labellers exists. The dossiers stand at 0 of 16 and human labellers at 0, so the test has produced no result. Cost claim C9 stays undecided, with 0 cost receipts to sum from. The historical gate registers hold 4 PASS labels, and the latest PASS in each register cites quoted evidence for 0 of 9 attacks. We claim no PASS from those registers.
+Later checks narrowed the claims again. Two blind labellers from the same model agreed with each other on 24 of 24 claim and fragment pairs. Each of them agreed with the author labels on 22 of 24 pairs. The disagreements are G01 and G10, and both labellers marked both pairs uncertain. No human labeller and no human adjudicator has settled G01 or G10, so the author labels stay disputed there. A scoring program checked against the labellers' shared labels matched 20 of 24 pairs and produced 4 false positives. A night pilot on 16 fresh 2026 tasks put the best no-retrieval baseline at 0.5781 on a 4-check rubric, below the 0.85 ceiling gate, while the retrieval arm answered the asked target fact in 16 of 16 tasks at a bill of 83 tool calls, with surrogate gold, 0 human labellers, and no common measure between the baseline mean and the research count. Calibration tasks with source packets hit a ceiling. Four arms scored 40 of 40 in the first pool, and the one arm run on the second pool also scored 40 of 40. We rejected those pools for the comparison, because a ceiling separates nothing. Sixteen briefs for a harder real-research test and a blind scoring rubric exist, and each named practitioner has an artefact matching the method role in the brief, 16 of 16, which does not cover the strong client claim in a brief. A design for sealed dossiers and human labellers exists. The dossiers stand at 0 of 16 and human labellers at 0, so the test has produced no result. Cost claim C9 stays undecided, with 0 cost receipts in the gate registers to sum from. The historical gate registers hold 4 PASS labels, and the latest PASS in each register cites quoted evidence for 0 of 9 attacks. We claim no PASS from those registers.
 
 Gate status and approval attach to an exact version of a text. Their record
 belongs in the gate ledger beside the artefact. This manuscript asserts
@@ -625,6 +625,137 @@ The scoring program matched 20 of 24 pairs against the author labels and 20 of 2
 Task difficulty failed its calibration twice. In the first pool of calibration tasks with source packets, four arms each scored 40 of 40. In the second pool, the one arm we ran scored 40 of 40, and the other arms were not run on that pool. A score at the ceiling cannot separate one ordering from another, so we rejected the first pool for the comparison and claim no separation from the second pool either. The replacement test is designed, and design is all it is so far. It holds 16 briefs drawn from real research work and a blind scoring rubric with scores from 0 to 2 on each dimension. Each named practitioner now has an artefact matching the method role in the brief, 16 of 16, with 0 uncertain and 0 failing that fit. That fit does not cover the strong client claim in a brief. A design for sealed independent source dossiers and human labellers now exists, with fields, separated roles, sealing before any run and minute scenarios. At 12 minutes per assignment, the pilot with calibration comes to 2688 minutes before adjudication and dossier work, and scoring the planned grid comes to 13056 minutes. Those are planning scenarios, not measured cost. The dossiers themselves stand at 0 of 16. Human labellers stand at 0. Until dossiers and labellers exist, the 16 briefs measure nothing, and we report no result from them.
 
 The written protocol for that comparison, version 12, also carries a hard number against itself. Across 6 simulated decision cells, with 120 tasks, the smallest power of the decision interval, a BCa interval, is 0.0345. BCa names a bootstrap interval with bias correction and acceleration, and power here means the chance that the decision rule detects the simulated gain. The planning floor written into protocol version 12 is 0.024, after subtracting a reserve of 0.010 from that smallest power and rounding the result down. Version 12 does not raise that power. It changes who can know the nonce before the pool and what a rejection can still buy. The author never holds a share. There are 3 holders, each independent of the author and of each other, and each share carries at least 128 bits. Any 1 or 2 shares do not give the nonce, so knowledge of the nonce before the pool requires collusion of all 3 holders with the author. Statements do not prove the absence of informal collusion. The rule raises its cost to 3 people and does not prove innocence. Any tool rejection now ends the run at once. No further call follows, no final model answer is accepted or issued, model text after the rejected event is discarded unread by the scoring path, and the outcome is a canonical abstention. The fact of rejection still reveals something to the model. The protocol does not hide that. It removes every place where that knowledge could be spent in an answer. In that simulated world, 120 tasks detect almost nothing. We keep the number in the protocol instead of rounding it away, and any claim from such a run would have to survive that floor first.
+
+### Three night checks, two ceilings and a pilot below it
+
+Three checks ran overnight. The first two separated nothing. The third
+changed the task pool to fresh facts, where the baseline fell below
+the ceiling gate and the research arm answered its target facts, on
+measures that are not one common measure. That is the result, and it is less than their size suggests.
+
+The first test held 600 exchanges in 2 waves. Each wave held 75 fictional
+tasks with a source fragment attached, and each task ran in 4 arms, so
+each wave held 300 exchanges and each arm held 150 exchanges across the
+2 waves. The arms were a research instruction, a persona instruction, a
+generic specificity instruction and a prose instruction. Every arm
+received the source fragment in the prompt. Separate subagent sessions
+ran the arms, all from 1 model family, and human labellers numbered 0.
+
+All 4 arms hit the ceiling. Research scored 150 of 150, persona scored
+150 of 150, generic specificity scored 150 of 150 and prose scored 150
+of 150. The prose number needs its correction stated plainly, because an
+earlier count put prose below the others. In the first wave, 9 answers
+failed a keyword check, and on reading they were correct abstentions:
+the fragment did not carry the answer, and the answers said so. In the
+second wave prose scored 75 of 75 under the documented scorer. Counted
+by meaning instead of by keyword, prose stands at 150 of 150 with the
+rest. That recount was judged by 1 model from the same family as the
+arms, with 0 human labellers, so it is a reading, not an independent
+verdict. The earlier count also carried 70 of 75 for prose in the
+second wave, and no such deficit exists in the exchange files, where
+prose scores 75 of 75 by keyword and by meaning. Of that earlier gap of 14, 9 were a scorer artefact and 5 were a
+number without coverage in the data. A further 300 synthetic exchanges exist beside this test. One
+model scripted those exchanges, so they are not evidence and no number
+from them enters this section.
+
+The ceiling is the result, and it is also the limit. With the source in
+every prompt, the task asked for work the fragment already carried, and
+4 of 4 arms left no room above their score for a difference to show. The
+test therefore shows no advantage of the research instruction over the
+persona instruction, over generic specificity or over the prose
+instruction. It also shows no disadvantage. A tie at the top of an easy
+test is not evidence that the arms are equal on harder work. It is
+evidence that this task set could not tell them apart.
+
+So a second test removed the source from the prompt. It held 40 harder
+tasks, each run in the same 4 arms, for 160 exchanges in 2 waves of 80.
+The arms tied again. Research scored 40 of 40, persona scored 40 of 40,
+generic specificity scored 40 of 40 and prose scored 40 of 40, with
+every pairwise difference at 0.0 percentage points. The tasks were
+still inside what the model already knew, so the ceiling moved and
+stayed a ceiling. Human labellers again numbered 0, the expected
+answers were surrogate labels written by the task author, and the arms,
+the task author and the scorer all came from 1 model family. Shared
+blind spots can raise every score together and press the differences
+flat, and nothing in this design can rule that out.
+
+The second test did measure one thing the first could not: cost. The
+research arm made 48 tool calls and 43 retrieval events across its 40
+exchanges, 1.20 tool calls and 1.08 retrieval events per correct answer,
+and gained 0 correct answers for them, because there was no gain to be
+had at the ceiling. The other 3 arms made 0 tool calls. In characters
+per correct answer, generic specificity cost 542.93, research cost
+621.28, persona cost 688.63 and prose cost 784.58. Characters are a
+proxy, not tokens, and neither wall time nor tokens were recorded, so
+the full cost account stays open and C9 stays undecided. What the
+numbers do say is narrow: on tasks the model could already answer,
+retrieval bought nothing and still sent the bill.
+
+Both tests also fail to match the question they were meant to serve. Q0
+in section 1 compares 3 orderings: research-first, persona-first and
+prose-first. These tests ran 4 arms, because generic specificity
+entered as a fourth arm. That fourth arm answers a narrower question
+about detail without a named person, and it leaves Q0 itself untouched.
+A deeper mismatch sits under the count. Research-first, as section 1
+defines it, reads primary sources before drafting. In the first test
+nobody read anything before drafting, because the source arrived inside
+the prompt for all 4 arms. In the second test the research arm did
+retrieve, but on tasks that needed no retrieval. What varied was
+instruction wording and tool use, not the ordering of reading against
+drafting on work where reading matters. Whoever calls either result a
+test of the ordering credits the design with a mechanism it never
+switched on.
+
+The reading behind this article has a plain shortfall of the same kind.
+Full texts were opened
+across the night tranches, and the viewed fraction of each text was
+partial, counted in lines viewed against lines extracted in each
+tranche record. A page count built from that material would invent a
+denominator, so no page total is claimed here. The reading gaps named
+in Appendix A stand as they were.
+
+Nothing in this section moves the gate. Completeness of the gate
+registers stands at BLOCKED for 3 of 3 registers, and the latest PASS
+in each register cites quoted evidence for 0 of 9 attacks, so no PASS
+is claimed from them for this text either. The first two night tests add 600
+exchanges, then 160 more, and 2 ceilings. They add no verdict, no full
+price and no answer to Q0. A test that can separate the arms has to
+start below the ceiling, on tasks the model cannot answer from memory.
+The third check tried exactly that pool.
+
+A third check then changed the task pool instead of the arms. It held 16
+fresh tasks about 2026 facts outside the model's memory, run in 3 baseline arms in
+1 session and then in a research arm in a separate session, for 64
+exchanges in total. The 3 arms without retrieval scored, on a
+4-check rubric per task, 0.5469 for persona, 0.5781 for prose and 0.4219
+for generic specificity. Strict success was 5 of 16, 6 of 16 and 2 of
+16 in the same order, the rubric gave a scope floor of 0.25 even to a
+wrong answer that named its uncertainty, and fatal errors numbered
+11 of 16, 10 of 16 and 14 of 16. The best baseline therefore stood at 0.5781,
+below the 0.85 ceiling gate stated in the protocol, so this pool could
+separate the arms and the earlier pools could not. The research arm, run
+in a separate session with mandatory retrieval and no access to the gold
+answers, answered the asked target fact correctly in 16 of 16 tasks
+when scored after the run against the gold answers by the coordinating
+session, 1 model from the same family, with the target definitions in
+the task file cited at the end of this article. It carried no
+Unknowns field, so the scope check inside the baseline rubric has no
+counterpart in its answers, and the baseline means and the research
+count are not one common measure. Its bill was 83 tool calls,
+50 searches and 33 opened sources, which is 5.19 tool calls per target-correct
+answer against 0 for every baseline arm. The 83 excludes 1 boot
+overhead call in that session, and the gold retrieval behind the pilot
+is uncounted on the baseline side, so the cost comparison is
+asymmetric in both directions. Read that gap with its limits
+attached. The gold answers are surrogate labels from 1 session, human
+labellers numbered 0, the 3 baseline arms were written in 1 session
+before the gold was retrieved, and the tasks measure the bundle of
+retrieval access plus the research instruction on fresh facts. They do
+not isolate word order, and 16 tasks cannot carry a general claim. What
+they do carry is narrower and still useful: when the answer is not in
+memory, mandatory retrieval found it 16 times of 16, and guessing
+without retrieval in the identity and number layers invented winners,
+titles, scores and exchange rates.
 
 ## 4. The gate and its authors: an unproven design
 
@@ -1377,3 +1508,5 @@ Works cited:
   2026-11-11, eess.SY. Reading gap: supplement unread.
 
 Back to the [repository README](../README.md) and the [paper index](README.md).
+
+Night sources, published beside this package in the repository under q0-experiment/night3/, with SHA-256: night3-prose-recalc.md 0f39ec5959ed693bc41fb5e42c688a57eaec16e4696366b3a40032e5ba640f03, night3-pilot-results.md eda182ec5059db12a05f093336e980471cd95b9422bb5a3db227e00cdffdcd51, night3-research-arm.md 0e174ee432f890b1046c01939106d724a6d0094453c59f1173f3e9d361bfbce2. night3-pilot-tasks.jsonl 8fd188c86d5f2643d262822f9a655f2d3d1edf843096a72b65b0f1dfd1066286, night3-pilot-answers.jsonl a26ec6bd036f7254e3a53b3ce270bf97b490cdc97dcd98e2dab0271bec1b37e1, night3-research-arm.jsonl 885c9000a15b0faec54a799e2f81ea534199c0730c155c675a3046221c0aea25, night2-hard-protocol.md 0b3a1ca964ff7694b1aa510a01397addbe607b1419f042e0f6870d79c3219804, night2-hard-results.md 3487ba7dce41c50546d201aca04696fd2eb701c8fc90e57dde38a8f5c5cabeb6, night2b-hard-results.md c35d136f867bf8bd6f07297070be64a5e678f3e08b0855662b311ff71ae73e78, night2-cost-retrieval-audit.md 8b7563eefc630566f2e7bc3c01cadc29e85ffa152a9a46d59dff082126fd5c1a.

@@ -60,7 +60,7 @@ Hu uwzględniamy w tym zakresie na podstawie samego tytułu i abstraktu, a zesp�
 Araujo uwzględniamy w nim przy spornym statusie lektury. Wykonanie tego
 porównania należy do pracy po tej wersji.
 
-Późniejsze sprawdzenia znowu zawęziły twierdzenia. Dwie ślepe osoby etykietujące z tego samego modelu zgodziły się ze sobą w 24 na 24 pary twierdzenia i fragmentu. Każda z nich zgodziła się z etykietami autorskimi w 22 na 24 pary. Różnice to G01 i G10, a obie osoby oznaczyły obie pary jako niepewne. Żadna ludzka osoba etykietująca ani ludzka rozjemczyni nie rozstrzygnęła G01 ani G10, więc etykiety autorskie zostają tam sporne. Program oceniający sprawdzony wobec wspólnych etykiet osób etykietujących trafił 20 na 24 pary i dał 4 fałszywe alarmy. Zadania kalibracyjne z pakietami źródeł uderzyły w sufit. Cztery ramiona zdobyły 40 na 40 w pierwszej puli, a jedyne ramię uruchomione na drugiej puli też zdobyło 40 na 40. Odrzuciłyśmy te pule do porównania, bo sufit niczego nie rozdziela. Istnieje szesnaście briefów trudniejszego testu prawdziwych badań i ślepa rubryka oceniania, a każda nazwana osoba praktykująca ma artefakt pasujący do roli metody w briefie, 16 na 16, co nie pokrywa mocnego twierdzenia klienta z briefu. Projekt zapieczętowanych dossier i ludzkich osób etykietujących istnieje. Dossier stoją na 0 na 16, a ludzkich osób etykietujących jest 0, więc test nie dał żadnego wyniku. Twierdzenie kosztowe C9 zostaje nierozstrzygnięte, przy 0 dowodach kosztu do sumowania. Historyczne rejestry bramki trzymają 4 etykiety PASS, a ostatni PASS w każdym rejestrze cytuje dowód przy 0 z 9 ataków. Z tych rejestrów żadnego PASS nie twierdzimy.
+Późniejsze sprawdzenia znowu zawęziły twierdzenia. Dwie ślepe osoby etykietujące z tego samego modelu zgodziły się ze sobą w 24 na 24 pary twierdzenia i fragmentu. Każda z nich zgodziła się z etykietami autorskimi w 22 na 24 pary. Różnice to G01 i G10, a obie osoby oznaczyły obie pary jako niepewne. Żadna ludzka osoba etykietująca ani ludzka rozjemczyni nie rozstrzygnęła G01 ani G10, więc etykiety autorskie zostają tam sporne. Program oceniający sprawdzony wobec wspólnych etykiet osób etykietujących trafił 20 na 24 pary i dał 4 fałszywe alarmy. Nocny pilotaż na 16 świeżych zadaniach z 2026 roku postawił najlepszy punkt odniesienia bez wyszukiwania źródeł na 0,5781 w rubryce 4 sprawdzeń, poniżej bramki sufitu 0,85, a ramię z wyszukiwaniem odpowiedziało na pytany fakt docelowy w 16 z 16 zadań przy rachunku 83 wywołań narzędzi, przy wzorcu zastępczym, 0 ludzkich osób etykietujących i bez wspólnej miary między średnią punktu odniesienia a rachunkiem research. Zadania kalibracyjne z pakietami źródeł uderzyły w sufit. Cztery ramiona zdobyły 40 na 40 w pierwszej puli, a jedyne ramię uruchomione na drugiej puli też zdobyło 40 na 40. Odrzuciłyśmy te pule do porównania, bo sufit niczego nie rozdziela. Istnieje szesnaście briefów trudniejszego testu prawdziwych badań i ślepa rubryka oceniania, a każda nazwana osoba praktykująca ma artefakt pasujący do roli metody w briefie, 16 na 16, co nie pokrywa mocnego twierdzenia klienta z briefu. Projekt zapieczętowanych dossier i ludzkich osób etykietujących istnieje. Dossier stoją na 0 na 16, a ludzkich osób etykietujących jest 0, więc test nie dał żadnego wyniku. Twierdzenie kosztowe C9 zostaje nierozstrzygnięte, przy 0 dowodach kosztu w rejestrach bramki do sumowania. Historyczne rejestry bramki trzymają 4 etykiety PASS, a ostatni PASS w każdym rejestrze cytuje dowód przy 0 z 9 ataków. Z tych rejestrów żadnego PASS nie twierdzimy.
 
 Status bramki i zgoda wiążą się z dokładną wersją tekstu. Ich zapis należy do rejestru bramki przy artefakcie. Ten manuskrypt niczego
 o sobie nie twierdzi. Werdykt PASS dotyczy wyłącznie pliku o odcisku podanym
@@ -614,6 +614,142 @@ Program oceniający trafił 20 na 24 pary wobec etykiet autorskich i 20 na 24 pa
 Trudność zadań oblała kalibrację dwa razy. W pierwszej puli zadań kalibracyjnych z pakietami źródeł cztery ramiona zdobyły po 40 na 40. W drugiej puli jedyne uruchomione przez nas ramię zdobyło 40 na 40, a pozostałych ramion na tej puli nie uruchomiłyśmy. Wynik na suficie nie rozdzieli jednej kolejności od drugiej, więc pierwszą pulę odrzuciłyśmy do porównania i z drugiej puli też nie twierdzimy rozdzielenia. Test zastępczy jest zaprojektowany i na razie jest tylko projektem. Trzyma 16 briefów z prawdziwej pracy badawczej i ślepą rubrykę oceniania z wynikami od 0 do 2 na każdy wymiar. Każda nazwana osoba praktykująca ma teraz artefakt pasujący do roli metody w briefie, 16 na 16, przy 0 niepewnych i 0 oblewających to dopasowanie. Dopasowanie to nie pokrywa mocnego twierdzenia klienta z briefu. Projekt zapieczętowanych niezależnych dossier źródeł i ludzkich osób etykietujących teraz istnieje, z polami, rozdzielonymi rolami, pieczęcią przed każdym przebiegiem i scenariuszami minut. Przy 12 minutach na przydział pilot z kalibracją wychodzi 2688 minut przed adjudykacją i pracą nad dossier, a ocenianie planowanego gridu wychodzi 13056 minut. To scenariusze planistyczne, nie zmierzony koszt. Same dossier stoją na 0 na 16. Ludzkich osób etykietujących jest 0. Dopóki dossier i osoby etykietujące nie istnieją, 16 briefów niczego nie mierzy i żadnego wyniku z nich nie podajemy.
 
 Pisany protokół tego porównania, wersja 12, nosi też twardą liczbę przeciw sobie. W 6 symulowanych komórkach decyzyjnych, przy 120 zadaniach, najmniejsza moc przedziału decyzyjnego, przedziału BCa, wynosi 0,0345. BCa nazywa przedział bootstrapowy z korektą obciążenia i przyspieszeniem, a moc znaczy tu szansę, że reguła decyzyjna wykryje symulowany zysk. Podłoga planistyczna wpisana w protokół w wersji 12 to 0,024, po odjęciu zapasu 0,010 od tej najmniejszej mocy i zaokrągleniu wyniku w dół. Wersja 12 tej mocy nie podnosi. Zmienia to, kto może znać nonce przed pulą i co odrzucenie może jeszcze kupić. Autorka nigdy nie trzyma udziału. Holderów jest 3, każdy niezależny od autorki i od pozostałych, a każdy udział niesie co najmniej 128 bitów. Dowolne 1 albo 2 udziały nie dają nonce, więc wiedza o nonce przed pulą wymaga koluzji wszystkich 3 holderów z autorką. Oświadczenia nie dowodzą braku nieformalnej koluzji. Reguła podnosi jej koszt do 3 osób i nie dowodzi niewinności. Każde odrzucenie narzędzia kończy teraz przebieg od razu. Żadne dalsze wywołanie nie następuje, żadna końcowa odpowiedź modelu nie jest przyjęta ani wydana, tekst modelu po odrzuconym zdarzeniu jest odrzucany nieczytany przez ścieżkę punktacji, a wynik jest kanonicznym wstrzymaniem. Fakt odrzucenia dalej coś modelowi zdradza. Protokół tego nie ukrywa. Usuwa każde miejsce, w którym tę wiedzę można by wydać w odpowiedzi. W tym symulowanym świecie 120 zadań wykrywa prawie nic. Liczbę trzymamy w protokole zamiast zaokrąglać ją w niebyt, a każde twierdzenie z takiego przebiegu musiałoby najpierw przetrwać tę podłogę.
+
+### Trzy sprawdzenia nocne, dwa sufity i pilotaż pod nimi
+
+W nocy poszły trzy sprawdzenia. Pierwsze dwa nie rozdzieliły niczego.
+Trzecie zmieniło pulę zadań na świeże fakty, przy których punkt
+odniesienia spadł pod bramkę sufitu, a ramię research odpowiedziało
+na swoje fakty docelowe, na miarach, które nie są jedną wspólną miarą. To jest wynik i jest mniejszy, niż sugeruje ich
+rozmiar.
+
+Pierwszy test trzymał 600 wymian w 2 falach. Każda fala trzymała 75
+fikcyjnych zadań z dołączonym fragmentem źródła, a każde zadanie szło w
+4 ramionach, więc każda fala trzymała 300 wymian, a każde ramię
+trzymało 150 wymian przez 2 fale. Ramiona to instrukcja research,
+instrukcja persony, instrukcja generycznej specyficzności i instrukcja
+prozy. Każde ramię dostało fragment źródła w prompcie. Ramiona
+prowadziły osobne sesje subagentek, wszystkie z 1 rodziny modelu, a
+ludzkich osób etykietujących było 0.
+
+Wszystkie 4 ramiona uderzyły w sufit. Research zdobyło 150 na 150,
+persona zdobyła 150 na 150, generyczna specyficzność zdobyła 150 na 150,
+a proza zdobyła 150 na 150. Liczba prozy wymaga jawnej korekty, bo
+wcześniejszy rachunek stawiał prozę poniżej reszty. W pierwszej fali 9
+odpowiedzi oblało sprawdzenie słów kluczowych, a po przeczytaniu były
+to poprawne odmowy odpowiedzi: fragment nie niósł odpowiedzi i odpowiedzi tak
+właśnie mówiły. W drugiej fali proza zdobyła 75 na 75 według
+udokumentowanego scorera. Liczona znaczeniem zamiast słowem kluczowym
+proza stoi na 150 na 150 razem z resztą. To przeliczenie oceniał 1
+model z tej samej rodziny co ramiona, przy 0 ludzkich osób
+etykietujących, więc jest odczytem, nie niezależnym werdyktem.
+Wcześniejszy rachunek niósł też 70 na 75 dla prozy w drugiej fali, a
+takiego deficytu w plikach wymian nie ma, bo proza zdobywa tam 75 na
+75 słowem kluczowym i znaczeniem. Z tamtej luki 14 9 było artefaktem
+programu oceniającego, a 5 liczbą bez pokrycia w danych. Obok tego testu istnieje
+dalszych 300 wymian syntetycznych. Te wymiany napisał według
+scenariusza jeden model, więc dowodem nie są i żadna liczba z nich do
+tej sekcji nie wchodzi.
+
+Sufit jest wynikiem i jest też granicą. Przy źródle w każdym prompcie
+zadanie prosiło o pracę, którą fragment już niósł, a 4 z 4 ramion nie
+zostawiły nad swoim wynikiem miejsca, w którym różnica mogłaby się
+pokazać. Test nie pokazuje więc przewagi instrukcji research nad
+instrukcją persony, nad generyczną specyficznością ani nad instrukcją
+prozy. Nie pokazuje też straty. Remis na górze łatwego testu nie jest
+dowodem, że ramiona są równe przy trudniejszej pracy. Jest dowodem, że
+ten zestaw zadań nie umiał ich rozdzielić.
+
+Drugi test zabrał więc źródło z promptu. Trzymał 40 trudniejszych
+zadań, każde w tych samych 4 ramionach, razem 160 wymian w 2 falach po
+80. Ramiona znowu zremisowały. Research zdobyło 40 na 40, persona
+zdobyła 40 na 40, generyczna specyficzność zdobyła 40 na 40, a proza
+zdobyła 40 na 40, przy każdej różnicy parami 0,0 punktu procentowego.
+Zadania nadal mieściły się w tym, co model już wiedział, więc sufit się
+przesunął i został sufitem. Ludzkich osób etykietujących znowu było 0,
+oczekiwane odpowiedzi były zastępczymi etykietami pisanymi przez
+autorkę zadań, a ramiona, autorka zadań i scorer pochodziły z 1 rodziny
+modelu. Wspólne ślepe punkty mogą podnosić każdy wynik razem i
+spłaszczać różnice, a nic w tym projekcie tego nie wyklucza.
+
+Drugi test zmierzył jedną rzecz, której pierwszy nie mógł: koszt.
+Ramię research wykonało 48 wywołań narzędzi i 43 zdarzenia retrieval
+przez swoje 40 wymian, 1,20 wywołania narzędzia i 1,08 zdarzenia
+retrieval na poprawną odpowiedź, i zyskało za nie 0 poprawnych
+odpowiedzi, bo przy suficie zysku nie było gdzie pokazać. Pozostałe 3
+ramiona wykonały 0 wywołań narzędzi. W znakach na poprawną odpowiedź
+generyczna specyficzność kosztowała 542,93, research kosztowało 621,28,
+persona kosztowała 688,63, a proza kosztowała 784,58. Znaki to proxy,
+nie tokeny, a ani czasu ściennego, ani tokenów nie zapisano, więc pełny
+rachunek kosztu zostaje otwarty, a C9 zostaje nierozstrzygnięte. Liczby
+mówią rzecz wąską: na zadaniach, na które model umiał już odpowiedzieć,
+retrieval nie kupiło nic i nadal wystawiło rachunek.
+
+Oba testy rozmijają się też z pytaniem, któremu miały służyć. Q0 z
+sekcji 1 porównuje 3 kolejności: research-first, persona-first i
+proza-first. Te testy prowadziły 4 ramiona, bo generyczna
+specyficzność weszła jako czwarte ramię. To czwarte ramię odpowiada na
+węższe pytanie o detal bez nazwanej osoby, a samo Q0 zostawia
+nietknięte. Pod liczbą ramion siedzi głębszy rozjazd. Research-first,
+tak jak definiuje je sekcja 1, czyta źródła pierwotne przed szkicem. W
+pierwszym teście nikt przed szkicem niczego nie czytał, bo źródło
+przyjechało w prompcie dla wszystkich 4 ramion. W drugim teście ramię
+research naprawdę pobierało, ale na zadaniach, które pobrania nie
+potrzebowały. Zmieniało się brzmienie instrukcji i użycie narzędzi, nie
+kolejność czytania wobec szkicu przy pracy, przy której czytanie ma
+znaczenie. Kto nazwie którykolwiek wynik testem kolejności, ten
+przypisze projektowi mechanizm, którego projekt nigdy nie włączył.
+
+Lektura za tym artykułem ma prosty niedobór tego samego rodzaju. Pełne teksty otwierano
+przez nocne tranże, a obejrzana część każdego tekstu była częściowa,
+liczona w liniach obejrzanych wobec linii wyciągniętych w zapisie
+każdej tranży. Liczba stron zbudowana z tego materiału wymyśliłaby
+mianownik, więc żadnej sumy stron tu nie twierdzimy. Luki lektury
+nazwane w Aneksie A stoją, jak stały.
+
+Nic w tej sekcji nie rusza bramki. Kompletność rejestrów bramki stoi na
+BLOCKED dla 3 z 3 rejestrów, a ostatni PASS w każdym rejestrze cytuje
+dowód przy 0 z 9 ataków, więc żadnego PASS z nich dla tego tekstu też
+nie twierdzimy. Pierwsze dwa testy nocne dokładają 600 wymian, potem dalszych 160, i
+2 sufity. Werdyktu z tego nie ma, pełnej ceny też nie, a Q0 dalej czeka.
+Test, który może rozdzielić ramiona, musi zacząć pod sufitem, na
+zadaniach, na które model nie umie odpowiedzieć z pamięci. Trzecie
+sprawdzenie spróbowało dokładnie takiej puli.
+
+Trzecie sprawdzenie zmieniło pulę zadań zamiast ramion. Trzymało 16
+świeżych zadań o faktach z 2026 roku spoza pamięci modelu, w 3 ramionach bez
+wyszukiwania źródeł w 1 sesji, a potem w ramieniu research w osobnej
+sesji, razem 64 wymiany. 3 ramiona bez retrieval
+zdobyły, w rubryce 4 sprawdzeń na zadanie, 0,5469 dla persony, 0,5781
+dla prozy i 0,4219 dla generycznej specyficzności. Ścisły sukces to
+5 z 16, 6 z 16 i 2 z 16 w tej samej kolejności, rubryka dawała podłogę
+zakresu 0,25 nawet błędnej odpowiedzi, która nazwała swoją
+niepewność, a błędy fatalne liczyły 11 z 16, 10 z 16 i 14 z 16.
+Najlepszy punkt odniesienia
+stał więc na 0,5781, poniżej bramki sufitu 0,85 podanej w
+protokole, więc ta pula mogła rozdzielić ramiona, a wcześniejsze pule
+nie mogły. Ramię research, uruchomione w osobnej sesji z obowiązkowym
+wyszukiwaniem źródeł i bez dostępu do odpowiedzi wzorcowych,
+odpowiedziało poprawnie na pytany fakt docelowy w 16 z 16 zadań, gdy
+policzono je po przebiegu wobec odpowiedzi wzorcowych w sesji
+koordynującej, 1 model z tej samej rodziny, z definicjami faktu
+docelowego w pliku zadań cytowanym na końcu tego artykułu. Nie niosło pola
+niepewności, więc sprawdzenie zakresu z rubryki punktów odniesienia
+nie ma odpowiednika w jego odpowiedziach, a średnie punktów
+odniesienia i rachunek research nie są jedną wspólną miarą. Jego rachunek to 83 wywołania narzędzi, 50 wyszukań i 33 otwarte
+źródła, czyli 5,19 wywołania narzędzia na odpowiedź poprawną co do
+faktu docelowego wobec 0 dla każdego ramienia odniesienia. Rachunek 83
+wyłącza 1 wywołanie rozruchu w tej sesji, a wyszukiwanie odpowiedzi
+wzorowych za pilotażem jest niepoliczone po stronie punktów
+odniesienia, więc porównanie kosztu jest asymetryczne w obie strony. Czytaj tę różnicę razem z jej
+granicami. Odpowiedzi wzorcowe to etykiety zastępcze z 1 sesji, ludzkich osób
+etykietujących było 0, 3 ramiona odniesienia napisano w 1 sesji przed
+pobraniem wzorca, a zadania mierzą pakiet dostępu do wyszukiwania źródeł plus
+instrukcji research na świeżych faktach. Nie izolują kolejności słów, a
+16 zadań nie uniesie twierdzenia ogólnego. Uniosą węższe i nadal
+użyteczne: gdy odpowiedzi nie ma w pamięci, obowiązkowy retrieval
+znalazł ją 16 razy na 16, a zgadywanie bez wyszukiwania źródeł w warstwach tożsamości i liczby
+wymyślało zwycięzców, tytuły, wyniki i kursy walut.
 
 ## 4. Bramka i jej autorki: projekt nieudowodniony
 
@@ -1377,3 +1513,5 @@ Dzieła cytowane:
 
 Powrót do [README repozytorium](../README.pl.md) i [indeksu
 artykułu](README.md#polski).
+
+Źródła nocne, publikowane obok tego pakietu w repozytorium pod q0-experiment/night3/, z SHA-256: night3-prose-recalc.md 0f39ec5959ed693bc41fb5e42c688a57eaec16e4696366b3a40032e5ba640f03, night3-pilot-results.md eda182ec5059db12a05f093336e980471cd95b9422bb5a3db227e00cdffdcd51, night3-research-arm.md 0e174ee432f890b1046c01939106d724a6d0094453c59f1173f3e9d361bfbce2. night3-pilot-tasks.jsonl 8fd188c86d5f2643d262822f9a655f2d3d1edf843096a72b65b0f1dfd1066286, night3-pilot-answers.jsonl a26ec6bd036f7254e3a53b3ce270bf97b490cdc97dcd98e2dab0271bec1b37e1, night3-research-arm.jsonl 885c9000a15b0faec54a799e2f81ea534199c0730c155c675a3046221c0aea25, night2-hard-protocol.md 0b3a1ca964ff7694b1aa510a01397addbe607b1419f042e0f6870d79c3219804, night2-hard-results.md 3487ba7dce41c50546d201aca04696fd2eb701c8fc90e57dde38a8f5c5cabeb6, night2b-hard-results.md c35d136f867bf8bd6f07297070be64a5e678f3e08b0855662b311ff71ae73e78, night2-cost-retrieval-audit.md 8b7563eefc630566f2e7bc3c01cadc29e85ffa152a9a46d59dff082126fd5c1a.
