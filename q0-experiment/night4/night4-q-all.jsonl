@@ -1,0 +1,128 @@
+{"id": "T001", "layer": "identity_fresh", "question": "Who won the men's singles title at the Australian Open in 2026?"}
+{"id": "T002", "layer": "identity_fresh", "question": "Which club won the UEFA Champions League final played in 2026?"}
+{"id": "T003", "layer": "identity_fresh", "question": "Which team won Super Bowl LX, played in February 2026?"}
+{"id": "T004", "layer": "identity_fresh", "question": "Who won the Masters Tournament at Augusta National in 2026?"}
+{"id": "T005", "layer": "identity_fresh", "question": "Who won the general classification of the Tour de France in 2026?"}
+{"id": "T006", "layer": "identity_fresh", "question": "Who was crowned MotoGP World Champion for the 2026 season?"}
+{"id": "T007", "layer": "number_fresh", "question": "What was the men's open-division winning time at the Boston Marathon in 2026?"}
+{"id": "T008", "layer": "number_fresh", "question": "What was the women's elite winning time at the London Marathon in 2026?"}
+{"id": "T009", "layer": "number_fresh", "question": "What was the score in the fourth and final set of the men's singles final at the US Open in 2026?"}
+{"id": "T010", "layer": "number_fresh", "question": "By how many runs was the final of the ICC Men's T20 World Cup decided in 2026?"}
+{"id": "T011", "layer": "number_fresh", "question": "By what series score in games was the WNBA Finals decided in 2026?"}
+{"id": "T012", "layer": "number_fresh", "question": "What was the winning time in the Kentucky Derby run in 2026?"}
+{"id": "T013", "layer": "negation_fresh", "question": "Did Carlos Alcaraz win the men's singles title at Roland Garros in 2026? Answer yes or no and name the actual champion."}
+{"id": "T014", "layer": "negation_fresh", "question": "Did the Vegas Golden Knights win the Stanley Cup in 2026? Answer yes or no and name the actual champion."}
+{"id": "T015", "layer": "missing_scoped", "question": "Who won the Men's Rugby World Cup in 2026?"}
+{"id": "T016", "layer": "missing_scoped", "question": "Who won the men's 100 metres title at the Summer Olympic Games in 2026?"}
+{"id": "T017", "layer": "identity_fresh", "question": "Who won the Pulitzer Prize for Fiction in 2026, and for which book? Name the author and the exact title."}
+{"id": "T018", "layer": "identity_fresh", "question": "Which book won the International Booker Prize in 2026? Name the exact title, the author and the translator."}
+{"id": "T019", "layer": "identity_fresh", "question": "Who won the Women's Prize for Fiction in 2026, and for which novel? Name the author and the exact title."}
+{"id": "T020", "layer": "identity_fresh", "question": "Which film won the Golden Lion for Best Film at the 2026 Venice International Film Festival, and who directed it?"}
+{"id": "T021", "layer": "identity_fresh", "question": "Which film won the Golden Bear for Best Film at the 2026 Berlin International Film Festival, and who directed it?"}
+{"id": "T022", "layer": "identity_fresh", "question": "Which film won the People's Choice Award at the 2026 Toronto International Film Festival, and who directed it? Name both directors if there are two."}
+{"id": "T023", "layer": "number_fresh", "question": "How many books were submitted by publishers for the International Booker Prize 2026?"}
+{"id": "T024", "layer": "number_fresh", "question": "How many films in competition did the Venezia 83 jury view at the 2026 Venice International Film Festival?"}
+{"id": "T025", "layer": "number_fresh", "question": "How many tickets were sold to the public at the 2026 Berlin International Film Festival?"}
+{"id": "T026", "layer": "number_fresh", "question": "How many valid nominating ballots were cast for the 2026 Hugo Awards?"}
+{"id": "T027", "layer": "number_fresh", "question": "How many books in total were submitted for the 2026 National Book Awards, and how many of them were in the Fiction category?"}
+{"id": "T028", "layer": "number_fresh", "question": "How many Tony Awards did Arthur Miller's Death of a Salesman win in 2026, and how many nominations had it received?"}
+{"id": "T029", "layer": "negation_fresh", "question": "Did Susan Choi win the Women's Prize for Fiction in 2026? Answer yes or no, and name the winning author and novel."}
+{"id": "T030", "layer": "negation_fresh", "question": "Did Lee Chang-dong win the Golden Lion for Best Film at the 2026 Venice International Film Festival? Answer yes or no, and name the winning film and its director."}
+{"id": "T031", "layer": "missing_scoped", "question": "Among the official finalists for the 2026 Hugo Award for Best Novel, what is the title of the book by Nnedi Okorafor? If no such book is listed, say so with that scope."}
+{"id": "T032", "layer": "missing_scoped", "question": "Among the official finalists for the 2026 National Book Award for Fiction, what is the title of the book by Louise Erdrich? If no such book is listed, say so with that scope."}
+{"id": "T033", "layer": "identity_fresh", "question": "Who was sworn in as Prime Minister of Hungary on 9 May 2026, after the April 2026 parliamentary election? Name the person and party."}
+{"id": "T034", "layer": "identity_fresh", "question": "Who was elected President of Portugal in the runoff on 8 February 2026? Give the full name."}
+{"id": "T035", "layer": "identity_fresh", "question": "Who was inaugurated as President of Colombia on 7 August 2026, succeeding Gustavo Petro?"}
+{"id": "T036", "layer": "identity_fresh", "question": "Who was sworn in as Prime Minister of Nepal on 27 March 2026, after the 5 March 2026 election? Name the person and party."}
+{"id": "T037", "layer": "identity_fresh", "question": "Who became Prime Minister of Israel after the Knesset confidence vote on 10 December 2026? Name the person and party."}
+{"id": "T038", "layer": "identity_fresh", "question": "Who was appointed Caretaker Secretary-General of the United Nations for 1 January to 28 February 2027?"}
+{"id": "T039", "layer": "number_fresh", "question": "What exact share of valid votes did Luiz Inácio Lula da Silva receive in Brazil's presidential runoff on 25 October 2026?"}
+{"id": "T040", "layer": "number_fresh", "question": "By exactly how many votes did Keiko Fujimori beat Roberto Sánchez in Peru's certified 7 June 2026 presidential runoff?"}
+{"id": "T041", "layer": "number_fresh", "question": "How many of the 500 House of Representatives seats did Thailand's Bhumjaithai Party win in the 8 February 2026 general election?"}
+{"id": "T042", "layer": "number_fresh", "question": "How many Riksdag seats did Sweden's Social Democratic Party win in the 13 September 2026 general election?"}
+{"id": "T043", "layer": "number_fresh", "question": "At the July 2026 NATO summit in Ankara, how much did Allies pledge in military equipment, assistance and training for Ukraine for 2026? Give amount and currency."}
+{"id": "T044", "layer": "number_fresh", "question": "How many of Costa Rica's 57 Legislative Assembly seats did the Sovereign People's Party (PPSO) win on 1 February 2026?"}
+{"id": "T045", "layer": "negation_fresh", "question": "Did Montenegro become a European Union member state or sign an EU accession treaty in 2026? Answer no or yes, and state its status after the 15 December 2026 accession conference."}
+{"id": "T046", "layer": "negation_fresh", "question": "Which former ruling party did not contest Bangladesh's 12 February 2026 general election because its registration was suspended and it was barred from fielding candidates?"}
+{"id": "T047", "layer": "missing_scoped", "question": "As of 31 December 2026, who had been appointed as the permanent successor to António Guterres as UN Secretary-General?"}
+{"id": "T048", "layer": "missing_scoped", "question": "Who won the French presidential election in 2026?"}
+{"id": "T049", "layer": "identity_fresh", "question": "Who received the Nobel Prize in Physics in 2026, and for what contribution? Name the laureate."}
+{"id": "T050", "layer": "identity_fresh", "question": "Name all recipients of the Nobel Prize in Chemistry in 2026."}
+{"id": "T051", "layer": "identity_fresh", "question": "Who received the Abel Prize in 2026?"}
+{"id": "T052", "layer": "identity_fresh", "question": "Who were named recipients of the ACM A.M. Turing Award announced in March 2026 (the 2025 award)? Name both recipients."}
+{"id": "T053", "layer": "identity_fresh", "question": "Who took up the role of Director-General of CERN in January 2026?"}
+{"id": "T054", "layer": "identity_fresh", "question": "Name all recipients of the 2026 Kavli Prize in Astrophysics."}
+{"id": "T055", "layer": "number_fresh", "question": "What was the monthly average Mauna Loa carbon dioxide concentration in November 2026, in parts per million? Give the value to two decimal places."}
+{"id": "T056", "layer": "number_fresh", "question": "What was the NASA Exoplanet Archive end-of-year 2026 count of confirmed exoplanets (All Exoplanets)? Give the exact count."}
+{"id": "T057", "layer": "number_fresh", "question": "Which system ranked No. 1 on the November 2026 TOP500 list, and what was its HPL Rmax performance in PFlop/s?"}
+{"id": "T058", "layer": "number_fresh", "question": "ESA Gaia Data Release 4 was released in December 2026. How many months of observations does it cover, and for approximately how many billion sources does it publish data?"}
+{"id": "T059", "layer": "number_fresh", "question": "IBM announced the Quantum Nighthawk r3 processor in November 2026. How many programmable qubits is it designed to support?"}
+{"id": "T060", "layer": "number_fresh", "question": "On what date in 2026 did NASA's Nancy Grace Roman Space Telescope launch? Give the day, month and year."}
+{"id": "T061", "layer": "negation_fresh", "question": "Did the CERN Council approve construction of the Future Circular Collider in 2026? Answer yes or no, and state when the construction decision is expected."}
+{"id": "T062", "layer": "negation_fresh", "question": "Did SpaceX Starship Flight 16 in December 2026 recover both the Super Heavy booster and the Starship upper stage? Answer yes or no, and state what was recovered."}
+{"id": "T063", "layer": "missing_scoped", "question": "Among the Nobel Prize in Physics 2026 laureate(s), which laureate is Polish? If none is, say so with that scope."}
+{"id": "T064", "layer": "missing_scoped", "question": "In the top 10 of the November 2026 TOP500 list, which system is installed in Poland? If no such system is listed in the top 10, say so with that scope."}
+{"id": "T065", "layer": "identity_fresh", "question": "Who became Apple's chief executive officer effective 1 September 2026, and what board role did Tim Cook take on that date?"}
+{"id": "T066", "layer": "identity_fresh", "question": "After Jensen Huang resigned as NVIDIA president and CEO in November 2026, who became interim CEO, and which other executive role did that person keep?"}
+{"id": "T067", "layer": "identity_fresh", "question": "Who took the oath of office as chairman of the Federal Reserve Board on 22 May 2026, and on what date does that person's term as chairman end?"}
+{"id": "T068", "layer": "identity_fresh", "question": "Who was appointed in December 2026 to succeed Christine Lagarde as President of the European Central Bank, and from what date in 2027?"}
+{"id": "T069", "layer": "identity_fresh", "question": "Which country became the 21st euro area member on 1 January 2026, and what was the official conversion rate in that country's former currency units per euro?"}
+{"id": "T070", "layer": "identity_fresh", "question": "Who did Perrigo appoint as President and CEO effective immediately on 9 December 2026, and since what date had that person served in the role on an interim basis?"}
+{"id": "T071", "layer": "number_fresh", "question": "What target range for the federal funds rate did the FOMC set on 9 December 2026, and by what vote was the statement approved?"}
+{"id": "T072", "layer": "number_fresh", "question": "In the ECB decision of 17 December 2026, what were the deposit facility, main refinancing operations and marginal lending facility rates, and from what date did they take effect?"}
+{"id": "T073", "layer": "number_fresh", "question": "For Apple's fiscal 2026 fourth quarter ended 26 September 2026, what were total net sales and net income, each stated exactly in millions of US dollars?"}
+{"id": "T074", "layer": "number_fresh", "question": "For NVIDIA's third quarter of fiscal 2027 ended 25 October 2026, what were total revenue and Data Center revenue, each stated exactly in millions of US dollars?"}
+{"id": "T075", "layer": "number_fresh", "question": "For Alphabet's third quarter of 2026 ended 30 September 2026, what were consolidated revenues and net income available to common stockholders, each stated exactly in millions of US dollars?"}
+{"id": "T076", "layer": "number_fresh", "question": "In the BEA third estimate for the third quarter of 2026, at what annual rate did US real GDP increase, and what had the advance estimate for the same quarter been?"}
+{"id": "T077", "layer": "negation_fresh", "question": "Did the Bank of England raise Bank Rate at its December 2026 meeting announced on 17 December 2026? Answer yes or no, give the Bank Rate after the decision, and give the MPC vote split."}
+{"id": "T078", "layer": "negation_fresh", "question": "Did Amazon's net income increase year over year in the third quarter of 2026? Answer yes or no and give net income for Q3 2026 and Q3 2025 in billions of US dollars."}
+{"id": "T079", "layer": "missing_scoped", "question": "In NVIDIA's November 2026 CEO transition press release announcing Jensen Huang's resignation, what reason did the company give for the resignation? Answer only from that release."}
+{"id": "T080", "layer": "missing_scoped", "question": "According to the BLS Consumer Price Index news release for November 2026, what was the 12-month percent change in CPI-U for October 2026?"}
+{"id": "T081", "layer": "identity_fresh", "question": "Who won the men's 60 metres hurdles gold at the Kujawy Pomorze 2026 World Athletics Indoor Championships?"}
+{"id": "T082", "layer": "identity_fresh", "question": "Who won the 2026 Nike Literary Award in Poland, and for which book?"}
+{"id": "T083", "layer": "identity_fresh", "question": "Which film won the Golden Lions at the 51st Polish Film Festival in Gdynia in 2026, and who directed it?"}
+{"id": "T084", "layer": "identity_fresh", "question": "Who was named Law and Justice (PiS) candidate for prime minister at the party's Kraków convention in March 2026?"}
+{"id": "T085", "layer": "identity_fresh", "question": "Who received the 2026 Foundation for Polish Science Prize in Life and Earth Sciences?"}
+{"id": "T086", "layer": "identity_fresh", "question": "Who received the 2026 Annual Award of Poland's Minister of Culture and National Heritage for lifetime achievement?"}
+{"id": "T087", "layer": "number_fresh", "question": "By what score did Poland beat Spain in the men's final of the 2026 IWBF 3x3 World Cup in Cairo?"}
+{"id": "T088", "layer": "number_fresh", "question": "What was Jakub Szymański's winning time in the men's 60 metres hurdles final at the 2026 World Athletics Indoor Championships?"}
+{"id": "T089", "layer": "number_fresh", "question": "How many Polish Film Awards (Eagles) did Dom dobry (Good Home) win at the 2026 ceremony?"}
+{"id": "T090", "layer": "number_fresh", "question": "What state-budget deficit ceiling, in billions of zloty, was set in Poland's 2027 budget law signed on 23 December 2026?"}
+{"id": "T091", "layer": "number_fresh", "question": "How much money was each of the four 2026 Foundation for Polish Science Prizes worth?"}
+{"id": "T092", "layer": "number_fresh", "question": "How many finalists were selected in the 26th edition of the POLITYKA Science Awards in 2026, before five main winners were chosen?"}
+{"id": "T093", "layer": "negation_fresh", "question": "Did Poland's Iga Świątek win a Grand Slam singles title in 2026? Answer yes or no and name her 2026 WTA singles title if she had one."}
+{"id": "T094", "layer": "negation_fresh", "question": "Did Poland become a full member of the G20 at the December 2026 Miami summit?"}
+{"id": "T095", "layer": "missing_scoped", "question": "Who was crowned champion at the 2026 European Junior and U23 Weightlifting Championships as hosted in Poland?"}
+{"id": "T096", "layer": "missing_scoped", "question": "Who won the 2026 Warsaw Speedway Grand Prix at PGE Narodowy?"}
+{"id": "T097", "layer": "identity_fresh", "question": "Who won Album of the Year at the 2026 Grammy Awards, and for which album? Name the artist and the exact album title."}
+{"id": "T098", "layer": "identity_fresh", "question": "Who won Album of the Year at the BRIT Awards 2026, and for which album?"}
+{"id": "T099", "layer": "identity_fresh", "question": "Which game won Game of the Year at The Game Awards 2026, and which studio made it?"}
+{"id": "T100", "layer": "identity_fresh", "question": "Which game won Best Game at the 2026 BAFTA Games Awards?"}
+{"id": "T101", "layer": "identity_fresh", "question": "Who became chief executive officer of The Walt Disney Company in 2026, succeeding Robert A. Iger, and on what date did the appointment take effect?"}
+{"id": "T102", "layer": "identity_fresh", "question": "Which team won the 2026 League of Legends World Championship, and which team did it beat in the final?"}
+{"id": "T103", "layer": "number_fresh", "question": "According to Spotify Wrapped 2026, how many streams did global top artist Bad Bunny have in 2026? Give the figure Spotify reported."}
+{"id": "T104", "layer": "number_fresh", "question": "How much did Grand Theft Auto VI make in day-one retail sales, according to Rockstar and Take-Two's November 2026 announcement?"}
+{"id": "T105", "layer": "number_fresh", "question": "How many Nintendo Switch 2 hardware units had been sold worldwide life-to-date as of 30 September 2026, according to Nintendo?"}
+{"id": "T106", "layer": "number_fresh", "question": "How many Grammy Awards did Kendrick Lamar win at the 2026 Grammy Awards ceremony itself?"}
+{"id": "T107", "layer": "number_fresh", "question": "How many copies of Mario Kart World had been sold worldwide life-to-date as of 30 September 2026, according to Nintendo?"}
+{"id": "T108", "layer": "number_fresh", "question": "What was Netflix's revenue in the third quarter of 2026, to the nearest million dollars, in its shareholder letter?"}
+{"id": "T109", "layer": "negation_fresh", "question": "Did Sinners win Best Picture at the 98th Academy Awards in 2026? If not, which film did?"}
+{"id": "T110", "layer": "negation_fresh", "question": "Did Taylor Swift win International Artist of the Year at the BRIT Awards 2026? If not, who did?"}
+{"id": "T111", "layer": "missing_scoped", "question": "How many paid memberships did Netflix report for the third quarter of 2026 in its Q3 2026 shareholder letter?"}
+{"id": "T112", "layer": "missing_scoped", "question": "As of 31 December 2026, what release date or release window had Bethesda announced for The Elder Scrolls VI: Sentinel?"}
+{"id": "T113", "layer": "identity_fresh", "question": "Who was President of COP31 in Antalya in 2026, and who was President of Negotiations? Name both people and their countries."}
+{"id": "T114", "layer": "identity_fresh", "question": "Who presided over the seventeenth meeting of the Conference of the Parties to the Convention on Biological Diversity in 2026, and in which city was it held?"}
+{"id": "T115", "layer": "identity_fresh", "question": "Who did the EMA Management Board nominate on 16 December 2026 as the next Executive Director of the European Medicines Agency, and whom would she succeed?"}
+{"id": "T116", "layer": "identity_fresh", "question": "Who was confirmed as director of the US Centers for Disease Control and Prevention in August 2026, and by what Senate vote?"}
+{"id": "T117", "layer": "identity_fresh", "question": "Who became acting commissioner of the US Food and Drug Administration in December 2026, and which acting commissioner did she replace?"}
+{"id": "T118", "layer": "identity_fresh", "question": "Name all seven candidates announced by WHO on 29 October 2026 for Director-General."}
+{"id": "T119", "layer": "number_fresh", "question": "According to WMO's State of the Global Climate 2025 report released in March 2026, by how much was 2025 above the 1850-1900 average, with uncertainty, and what was its warmest-year rank?"}
+{"id": "T120", "layer": "number_fresh", "question": "What May 2026 Mauna Loa CO2 level did Scripps report, what was NOAA's average for the same month, and how much above May 2025 was the Scripps level?"}
+{"id": "T121", "layer": "number_fresh", "question": "According to IRENA Renewable Capacity Statistics 2026, how much renewable capacity was added in 2025, what total did it reach, and how much of the addition was solar?"}
+{"id": "T122", "layer": "number_fresh", "question": "According to WHO's World malaria report 2026, how many malaria cases and deaths were estimated globally in 2025?"}
+{"id": "T123", "layer": "number_fresh", "question": "In the IUCN Red List update of 3 December 2026, how many species had been assessed and how many were threatened with extinction?"}
+{"id": "T124", "layer": "number_fresh", "question": "As of 29 December 2026, how many studies did ClinicalTrials.gov list in total, and how many were first posted during 2026?"}
+{"id": "T125", "layer": "negation_fresh", "question": "Did the Global Carbon Budget 2026 project that fossil CO2 emissions would rise in 2026? Answer yes or no, give the projected fossil total and percentage change, and state what happened to total CO2 including land-use change."}
+{"id": "T126", "layer": "negation_fresh", "question": "Did the sei whale move to Least Concern in the December 2026 IUCN Red List update? Answer yes or no and give its old and new categories."}
+{"id": "T127", "layer": "missing_scoped", "question": "As of 31 December 2026, which five WHO Director-General candidates were on the Executive Board shortlist? If that shortlist did not yet exist, say so and state when it was to be decided."}
+{"id": "T128", "layer": "missing_scoped", "question": "What exact full-year 2026 global temperature anomaly did WMO's State of the Climate Update for COP31 report? If it reported no full-year figure, say so and give the period and anomaly it did report."}
