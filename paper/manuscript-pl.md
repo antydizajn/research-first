@@ -1378,6 +1378,48 @@ twierdzić udowodnionej skuteczności. To twierdzenie czeka na zamrożony
 v13, świeże zadania, ludzkie etykiety i przebieg zaraportowany w
 strefie, w której wyląduje, w tym negatywnej i nierozstrzygniętej.
 
+## 10. Warstwa oceny ludzkiej: ślepa ankieta na żywo, etykiet jeszcze zero
+
+Brakującą warstwą według audytu były etykiety ludzkie: 0 z 512 wymian
+zestawu głównego miało taką etykietę. 2026-12-31 zbudowałyśmy
+instrument, nie etykiety. Ślepa ankieta działa pod adresem
+https://research-first-human-eval-antydizajns-projects.vercel.app/
+i ma 128 rekordów, po 32 z ramienia, warstwowo 12 identity, 12 number,
+4 negation i 4 missing na ramię, seed 20261231. Zestawy zadań są
+rozłączne między ramionami, więc żadne pytanie nie wraca drugi raz;
+porównanie ramion niesie przez to zmienność zestawu zadań, zmniejszoną
+losowaniem warstwowym, nie usuniętą. Osoba oceniająca widzi jeden rekord naraz, najpierw tylko pytanie
+i odpowiedź, oceniane jako poprawna, graniczna albo błędna; gold i link
+do źródła pojawiają się dopiero po zamknięciu tej oceny, a gold jest
+potem oceniane jako prawdziwe: tak, nie, nie wiem, po otwarciu źródła.
+Kolejność losowa per kod, bez nazwy ramienia, id zadania i warstwy.
+URL-e wycięto z odpowiedzi przed oceną, bo w surowych odpowiedziach
+zestawu głównego URL był separatorem doskonałym: obecny w 32 z 32
+odpowiedzi research w próbce i 0 z 96 pozostałych. Wrogi przegląd
+pierwszej wersji na żywo złapał ten separator oraz nadpisywalne kody
+oceniających i widmowe id rekordów; wszystkie trzy naprawiono
+i ankietę wdrożono ponownie, zanim zrekrutowano kogokolwiek. Oceny zapisują się
+w prywatnym magazynie po stronie serwera; mapa ramion żyje tylko
+w zmiennej środowiskowej wdrożenia, nigdy w tym repozytorium, bo jej
+publikacja odślepiłaby ankietę. Każdy rekord ma projektowo minimum
+2 niezależne osoby oceniające, a eksport właścicielki raportuje
+pokrycie wobec tego mianownika, z kappa Cohena parami policzalną
+z eksportu CSV i JSON.
+
+Czego to nie pokazuje: etykiet ludzkich zebranych do tej pory jest 0,
+poza oznaczonymi ocenami testowymi z testów end to end i redteamu,
+wykluczonymi z eksportu i analizy. Ślepota jest częściowa
+i proceduralna, nie kryptograficzna: po wycięciu URL-i frazy
+abstynencji i długość odpowiedzi nadal różnią się między ramionami,
+więc osoba oceniająca może nauczyć się zgadywać ramiona lepiej niż
+losowo, zdeterminowana osoba może przeszukać to publiczne
+repozytorium po treści pytania, a dwóch kodów nie da się dowieść jako
+dwóch osób. Niezależność się rekrutuje, nie dowodzi: jedna osoba z dwoma kodami może sama domknąć pokrycie 2 oceniających, a zmierzone odciski zostają: podciąg Unknown w 60 ze 128 odpowiedzi, best estimate albo best guess w 58 i ogon Unknowns: w 25, obok samej poprawności jako kanału. Gold da się zebrać programowo na kod jednorazowy i drugi kod może potem oceniać perfekcyjnie, kod oceniającej osoby da się zająć przy pierwszym kontakcie, także samym odsłonięciem gold, a lock oceny trzyma per kod, nie per osoba, oceny są append-only, a bez limitu szybkości kody jednorazowe mogą zalać magazyn i zagłodzić eksport właścicielki. Dopóki
+niezależne osoby nie skończą, każda liczba skuteczności w tym artykule
+nadal stoi na zastępczym gold i audytorach modelowych jednej rodziny.
+Ankieta jest instrumentem, który może to zmienić; jeszcze tego nie
+zmieniła.
+
 ## Wkłady
 
 Zacznijmy od granicy przypisania, bo od niej zależy reszta tej sekcji, a które

@@ -1370,6 +1370,46 @@ that makes Q0 decidable in principle. We may not claim proven efficacy.
 That claim waits for a frozen v13, fresh tasks, human labels, and a run
 reported in the zone it lands in, including negative and inconclusive.
 
+## 10. Human evaluation layer: a blind survey, live, no labels yet
+
+The audit's missing layer was human labels: 0 of 512 main-set exchanges
+had one. On 2026-12-31 we built the instrument, not the labels. A blind
+survey is live at
+https://research-first-human-eval-antydizajns-projects.vercel.app/ with
+128 records, 32 per arm, stratified by layer at 12 identity, 12 number,
+4 negation and 4 missing per arm, seed 20261231. Task sets are disjoint
+across arms, so no question appears twice; arm comparison therefore
+carries task-set variation, reduced by stratified random assignment, not
+removed. The rater sees one record at a time, first only question and answer,
+judged correct, borderline or wrong; gold and its source link appear
+only after that judgement locks, and gold is then judged true yes, no
+or unknown after opening the source. Order is shuffled per rater code,
+with no arm name, task id or layer shown. URLs were stripped from
+answers before rating, because in the raw main-set answers a URL was a
+perfect separator: present in 32 of 32 research answers in the sample
+and 0 of 96 others. A hostile review of the first live version caught
+that separator, plus overwritable rater codes and phantom record ids;
+all three were fixed and the survey redeployed before any rater was
+recruited. Ratings are
+stored in a private server-side store; the arm mapping lives only in a
+deployment environment variable, never in this repository, because
+publishing it would unblind the survey. Each record needs at least 2
+independent raters by design, and the owner export reports coverage
+against that denominator, with pairwise Cohen kappa computable from the
+exported CSV and JSON.
+
+What this does not show: human labels collected so far are 0, apart from
+marked test ratings written in end-to-end and redteam checks and
+excluded from export and analysis. Blindness is partial and procedural,
+not cryptographic: after URL stripping, abstention phrasing and answer
+length still differ by arm, so a rater can learn to guess arms better
+than chance, a determined rater could search this public repository by
+question text, and two rater codes cannot be proven to be two people.
+Independence is recruited, not proven: one person with two codes can close the 2-rater coverage alone, and measured fingerprints remain, with the substring Unknown in 60 of 128 answers, best estimate or best guess in 58, and an Unknowns: tail in 25, besides correctness itself as a channel. Gold can be harvested programmatically under a throwaway code and a second code can then rate perfectly, a rater code can be squatted on first contact including a mere gold reveal, and the judgement lock holds per code, not per person, ratings are append-only, and with no rate limit throwaway codes can flood the store and starve the owner export. Until independent raters finish, every
+efficacy number in this article still rests on substitute gold and
+model auditors of one family. The survey is the instrument that can
+change that; it has not changed it yet.
+
 ## Contributions
 
 Paulina Janowska named the false theatre behind the question in section 2. The
