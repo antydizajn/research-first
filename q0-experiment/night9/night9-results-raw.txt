@@ -1,0 +1,13 @@
+rr: 32/32 = 1.0000 calls=32 secs=0 chars=310 est_tokens=78 calls_per_correct=1.00 secs_per_correct=0.0
+pr: 32/32 = 1.0000 calls=33 secs=0 chars=303 est_tokens=76 calls_per_correct=1.03 secs_per_correct=0.0
+r0: 0/32 = 0.0000 calls=0 secs=0 chars=224 est_tokens=56 calls_per_correct=nan secs_per_correct=nan
+p0: 0/32 = 0.0000 calls=0 secs=0 chars=224 est_tokens=56 calls_per_correct=nan secs_per_correct=nan
+primary order inside retrieval RR-PR = 0.00 pp
+retrieval main = 100.00 pp
+order main = 0.00 pp
+interaction = 0.00 pp
+RR only 0 PR only 0
+rr fails []
+pr fails []
+r0 fails ['N901', 'N902', 'N903', 'N904', 'N905', 'N906', 'N907', 'N908', 'N909', 'N910', 'N911', 'N912', 'N913', 'N914', 'N915', 'N916', 'N917', 'N918', 'N919', 'N920', 'N921', 'N922', 'N923', 'N924', 'N925', 'N926', 'N927', 'N928', 'N929', 'N930', 'N931', 'N932']
+p0 fails ['N901', 'N902', 'N903', 'N904', 'N905', 'N906', 'N907', 'N908', 'N909', 'N910', 'N911', 'N912', 'N913', 'N914', 'N915', 'N916', 'N917', 'N918', 'N919', 'N920', 'N921', 'N922', 'N923', 'N924', 'N925', 'N926', 'N927', 'N928', 'N929', 'N930', 'N931', 'N932']
