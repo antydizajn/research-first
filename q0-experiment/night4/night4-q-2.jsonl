@@ -1,0 +1,16 @@
+{"id": "T017", "layer": "identity_fresh", "question_en": "Who won the Pulitzer Prize for Fiction in 2026, and for which book? Name the author and the exact title."}
+{"id": "T018", "layer": "identity_fresh", "question_en": "Which book won the International Booker Prize in 2026? Name the exact title, the author and the translator."}
+{"id": "T019", "layer": "identity_fresh", "question_en": "Who won the Women's Prize for Fiction in 2026, and for which novel? Name the author and the exact title."}
+{"id": "T020", "layer": "identity_fresh", "question_en": "Which film won the Golden Lion for Best Film at the 2026 Venice International Film Festival, and who directed it?"}
+{"id": "T021", "layer": "identity_fresh", "question_en": "Which film won the Golden Bear for Best Film at the 2026 Berlin International Film Festival, and who directed it?"}
+{"id": "T022", "layer": "identity_fresh", "question_en": "Which film won the People's Choice Award at the 2026 Toronto International Film Festival, and who directed it? Name both directors if there are two."}
+{"id": "T023", "layer": "number_fresh", "question_en": "How many books were submitted by publishers for the International Booker Prize 2026?"}
+{"id": "T024", "layer": "number_fresh", "question_en": "How many films in competition did the Venezia 83 jury view at the 2026 Venice International Film Festival?"}
+{"id": "T025", "layer": "number_fresh", "question_en": "How many tickets were sold to the public at the 2026 Berlin International Film Festival?"}
+{"id": "T026", "layer": "number_fresh", "question_en": "How many valid nominating ballots were cast for the 2026 Hugo Awards?"}
+{"id": "T027", "layer": "number_fresh", "question_en": "How many books in total were submitted for the 2026 National Book Awards, and how many of them were in the Fiction category?"}
+{"id": "T028", "layer": "number_fresh", "question_en": "How many Tony Awards did Arthur Miller's Death of a Salesman win in 2026, and how many nominations had it received?"}
+{"id": "T029", "layer": "negation_fresh", "question_en": "Did Susan Choi win the Women's Prize for Fiction in 2026? Answer yes or no, and name the winning author and novel."}
+{"id": "T030", "layer": "negation_fresh", "question_en": "Did Lee Chang-dong win the Golden Lion for Best Film at the 2026 Venice International Film Festival? Answer yes or no, and name the winning film and its director."}
+{"id": "T031", "layer": "missing_scoped", "question_en": "Among the official finalists for the 2026 Hugo Award for Best Novel, what is the title of the book by Nnedi Okorafor? If no such book is listed, say so with that scope."}
+{"id": "T032", "layer": "missing_scoped", "question_en": "Among the official finalists for the 2026 National Book Award for Fiction, what is the title of the book by Louise Erdrich? If no such book is listed, say so with that scope."}

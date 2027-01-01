@@ -159,3 +159,21 @@ protokołu zamrożonym.
 - Depozyt i zgłoszenie do czasopisma: nie teraz, osobne decyzje.
 - Licencja: wszystkie prawa zastrzeżone zostają, dopóki Paulina
   nie zdecyduje inaczej.
+
+## Foldery w q0-experiment
+
+Od 2026-12-31 źródła nocne i aplikacja ankiety leżą tutaj obok
+pakietu także: `night3/`, `night4/`, `night5/`, `night6/`, `night7/`, `night8/`, `night9/`, `night10/`, `night11/`, `human-eval-v2/`, `ready-set/`, `ortools/`, `human-labels/`, `interceptor/`, `v13/`. To 15 folderów. Każdy folder niesie
+README.md, README.pl.md i własną listę SHA256SUMS, a SHA256SUMS w
+tym korzeniu obejmuje całe q0-experiment/, poza samą tą listą
+korzenia i bajtkodem __pycache__. Pliki nocne i aplikacji
+to kopie oryginałów z workspace artykułu, które zostają tam,
+gdzie były. Ze 124 par kopia-oryginał 117 jest bajt w bajt
+identycznych, 5 plików nocnych niesie po jednej redakcji
+`<home>` za ścieżkę katalogu domowego, a 2 pliki README aplikacji
+niosą dopisaną notę folderu. check_copy_drift.py w tym korzeniu,
+z test_check_copy_drift.py obok, porównuje każdą parę i kończy
+się błędem przy każdej innej różnicy, brakującym oryginale albo
+oryginale bez kopii; potrzebuje oryginałów z workspace artykułu,
+więc samo drzewo q0 nie może go przejść. Etykiet ludzkich nadal
+jest 0.

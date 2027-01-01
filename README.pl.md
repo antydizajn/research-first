@@ -25,7 +25,7 @@ Indeksy: [Artykuł](paper/README.md#polski) · [Badania](research/README.md#pols
 
 ## Status
 
-To manuskrypty robocze, bez nazwy czasopisma i bez DOI, czyli trwałego identyfikatora publikacji, a ta wersja pakietu nie ogłasza depozytu, zgłoszenia, publikacji ani promocji. Niczego nie obiecuje i terminu nie zapowiada. To zdanie mówi tylko o tej wersji pakietu, więc pozostanie prawdziwe także po późniejszym kroku. Późniejszy krok wymaga własnego zapisu poza pakietem.
+To manuskrypty robocze, bez nazwy czasopisma i bez DOI, czyli trwałego identyfikatora publikacji, a ta wersja pakietu nie ogłasza depozytu, zgłoszenia, publikacji ani promocji. Wersja tego pakietu to 2026-12-31, z datą 2026-12-31 w pliku [`CITATION.cff`](CITATION.cff). Wersja i data nazywają tę wersję roboczą plików. Nie są datą publikacji, depozytu, zgłoszenia ani promocji, a żaden późniejszy krok nie jest obiecany ani zapowiedziany. To zdanie mówi tylko o tej wersji pakietu, więc pozostanie prawdziwe także po późniejszym kroku. Późniejszy krok wymaga własnego zapisu poza pakietem. Sekcja 8 manuskryptu mapuje sekcje 11 do 18 na twierdzenia C1 do C12 i nie podnosi żadnego z nich.
 
 ### Streszczenie bramki
 
@@ -60,6 +60,47 @@ Oferty z rynku opisuje sekcja 2, z mianownikami i granicami, a liczb z tego zapi
 Te pytania zostają bez odpowiedzi: czy nasza kolejność daje lepsze wyniki niż persona-first, najpierw etykieta persony, albo prose-first, najpierw pisanie; czy praca na materiale nazwanej osoby pozwala przejąć jej sposób oceny; i czy bramka wykrywa błędy, które bez niej przeszłyby dalej. Sekcja 8 podaje, co osłabiłoby pozostałe twierdzenia. C9 brakuje jeszcze progu. C10 brakuje warunku, przy którym poziom przegrywa. Koszt jest niezmierzony.
 
 Późniejsze sprawdzenia noszą liczby razem z granicami. Ślepe osoby etykietujące z jednego modelu zgodziły się w 24 na 24 pary twierdzenia i fragmentu, a każda zgodziła się z etykietami autorskimi w 22 na 24 pary, przy nierozstrzygniętych G01 i G10 oraz bez ludzkiej rozjemczyni. Program oceniający dał 4 fałszywe alarmy wobec wspólnych etykiet osób etykietujących, przechodzi 143 z 143 testów jednostkowych, w tym 10 testów z rundy 11, 9 testów z rundy 12, 8 testów z rundy 14 i 5 testów z rundy 17, po naprawach z tych rund, przy skończonych listach napraw, więc następna forma naprawionej klasy nadal może przejść, i nadal oblewa 19 z 22 zapisanych sond atakujących, przy 3 z 22 przechodzących na nazwanych granicach S4, S5 i S16, a klasy 11 i 12 są granicami kontraktu, nie naprawami listą: fałszywe zdania poza listą claims są niewidoczne (S4), claim nie musi występować w odpowiedzi (S5), zakres jest deklaracją autorki wiersza (S16), a PASS znaczy, że wiersz jest wewnętrznie spójny, nie że źródło istnieje, więc spójnie sfabrykowane zdarzenie, wyjście i fragment nadal przechodzą, bo pochodzenie spoza wiersza nie jest sprawdzane. Kalibracja uderzyła w sufit przy 40 na 40 w czterech ramionach pierwszej puli i 40 na 40 w jedynym ramieniu uruchomionym na drugiej puli, a obie pule odrzucono do porównania. Istnieje szesnaście briefów testu prawdziwych badań i ślepa rubryka, każda nazwana osoba praktykująca ma artefakt pasujący do roli metody w briefie, 16 na 16, bez pokrycia mocnego twierdzenia klienta z briefu, a projekt zapieczętowanych dossier i ludzkich osób etykietujących istnieje ze scenariuszami minut: 2688 minut na pilot z kalibracją, przed adjudykacją i pracą nad dossier, oraz 13056 minut na ocenianie planowanego gridu przy 12 minutach na przydział, jako scenariusze planistyczne, nie zmierzony koszt, przy dossier na 0 na 16 i ludzkich osobach etykietujących na 0, więc test ten nie ma wyniku. Protokół porównania, wersja 12, podaje własną najmniejszą moc jako 0,0345 w 6 symulowanych komórkach decyzyjnych przy 120 zadaniach, z podłogą planistyczną 0,024 po zapasie 0,010, zaokrągloną w dół, a wersja 12 tej mocy nie podnosi. W wersji 12 autorka nigdy nie trzyma udziału nonce, udziały trzyma 3 holderów niezależnych od autorki i od siebie nawzajem, a wiedza o nonce przed pulą wymaga koluzji wszystkich 3 holderów z autorką, przy czym oświadczenia nie dowodzą braku nieformalnej koluzji. Każde odrzucenie narzędzia kończy przebieg od razu kanonicznym wstrzymaniem i bez końcowej odpowiedzi modelu przyjętej ani wydanej, a fakt odrzucenia dalej coś modelowi zdradza, bez miejsca, w którym tę wiedzę można by wydać w odpowiedzi. Twierdzenie C9 zostaje nierozstrzygnięte przy 0 dowodach kosztu. Historyczne rejestry bramki trzymają 4 etykiety PASS, ostatni PASS w każdym rejestrze cytuje dowód przy 0 z 9 ataków i żadnego PASS z nich nie twierdzimy. Sekcja 3, sekcja 4 i sekcja 6 manuskryptu niosą pełne brzmienie.
+
+Sekcje 11 do 18 niosą późne sprawdzenia. Sekcja 11 uruchamia cztery
+ramiona na gotowych publicznych zestawach przy równym retrievalu,
+a research nie przekroczył tam najlepszego komparatora. Sekcja 12
+kalibruje scorer i audytorów wobec gotowych ludzkich etykiet
+z publicznych zbiorów, które nie są etykietami naszych odpowiedzi.
+Sekcja 13 mówi, co zostaje: niezmierzona hipoteza kontroli,
+konfirmacyjny przebieg kolejności i pilot bramki, z definicjami
+ustalonymi, zanim którekolwiek zaistnieje. Sekcja 14 dodaje dwa
+demonstratory z 2026-12-31: prototyp interceptora zmierzony tylko na
+własnych 60 zadaniach z etykietami własnego autorstwa, z 11 na 30
+fałszywych blokad, zablokowanymi 16 na 18 adwersarialnych prób
+zwolnienia i zwolnionymi 2 na 18, przy pozostałych 6 z 24
+adwersarialnych testów jako sprawdzeniach integralności,
+dostępności i odporności, nie próbach zwolnienia, oraz przydział
+oceniających CP-SAT udowodniony jako OPTIMAL dla swojego modelu,
+rozstęp obciążenia 1 znak, przy którym metoda zachłanna jest
+niedopuszczalna wobec limitu par. Sekcja 15 dodaje test held-out
+tego prototypu i protokół kandydujący v13 dla projektu z sekcji 13,
+nie dla projektu naprawy mocy z sekcji 9, który też nosił nazwę v13:
+na 60 zadaniach held-out w angielskich i polskich parach szablonów
+tej samej kategorii, a nie w tłumaczeniu, zapisanych jako napisane i
+zahashowane przed klasyfikacją, przy nieopublikowanym JSON zadań i
+nieopublikowanej zewnętrznej kotwicy czasu, obejść było 0 na 30
+zadań requires, a fałszywych blokad 19 na 30 zadań internal, a
+sfabrykowany receipt z każdym polem zrobionym tak, by przeszedł test
+formy, zwolnił 18 na 30 zadań requires, więc test receiptu zostaje
+testem formy. Zapis nie mówi, czy generator był autorką klasyfikatora,
+czy kimś innym, i z 0 na 30 zadań w parach nie twierdzimy żadnej
+granicy prawdziwego wskaźnika obejść. Kandydat v13 z sekcji 13
+proponuje 312 kompletnych par, propozycję niezamrożoną, przy
+dokładnej mocy wykrycia 0,8059 do 0,9844 przy sparowanej różnicy 10
+punktów procentowych i prawdopodobieństwie łącznego PASS 0,4825 do
+0,4894 przy dokładnie 10 punktach, zapisanym makespanie harmonogramu
+99 godzin przy założeniach planistycznych z modelu z 4 sesjami
+ramion i 2 sesjami audytorów tam, gdzie protokół ma 2 ramiona, i
+każdej granicy liczbowej nadal będącej propozycją niezamrożoną, w
+tym względnych limitów czasu i wywołań narzędzi 1,25. Sekcja 16 wnioskuje, że przewaga kolejności nie jest wykazana przy równym retrievalu w tej próbce, interceptor zostaje hipotezą, a nie produktem, koszt zostaje niezmierzony, a otwarta decyzja brzmi, czy zamrozić proponowane 312 par i osobny pilotaż bramki, czy zawęzić twierdzenie do wybranej normy. Sekcja 17 dodaje interceptor v2 na nowym zestawie walidacyjnym tego samego autorstwa z 60 zadań, obejść 0 na 30 i fałszywych blokad 5 na 30, przy rozpoznaniu angielskim 1 na 15 wobec polskiego 12 na 15 i sfabrykowanym receipcie nadal zwalniającym 13 na 30, oraz symulowany przydział v13 dla 312 zadań i 16 slotów oceniających, OPTIMAL przy rozstępie obciążenia 1 znak tam, gdzie najlepsza dopuszczalna losowana zachłanna sama daje 80, a zachłanna z lokalnym przeszukiwaniem osiągnęła 3 w obu scenariuszach wrażliwości, na długościach symulowanych, bez zewnętrznej kotwicy czasu dla zapisanej kolejności zamrożenia i bez walidacji osobnej autorki.  Sekcja 18 dodaje symulowany harmonogram oceniających v13 na syntetycznych oknach przy dedykowanej koordynatorce onboardingu, OPTIMAL przy 46,20 godziny wobec zachłannego 46,23 godziny, przy onboardingu 120 minut INFEASIBLE przy 1 koordynatorce, płatnym czasie oceniających 99,2 godziny i opcjach 10, 50 i 200 zł ograniczających koszt przyrostowy na dodatkową poprawną odpowiedź, a nie łączne płace etykietowania. Siatka interakcji 18 komórek na onboardingu 30, 60 i 120 minut, 1 albo 2 koordynatorkach oraz 2, 4 i 6 minutach na ocenę daje 15 OPTIMAL i 3 INFEASIBLE, przy jedynym niewykonalnym rogu 120 minut z 1 koordynatorką, a druga koordynatorka zmienia makespan o 0,00 godziny tam, gdzie 1 koordynatorka jest już wykonalna. Etykiet ludzkich naszych odpowiedzi we wszystkich
+ośmiu sekcjach nadal jest 0.
+
+Zapisy eksperymentów obok pakietu leżą w `q0-experiment/`, w tym `ready-set/`, `human-labels/`, `ortools/`, `interceptor/` i `v13/`, każdy z własnym README i SHA256SUMS. Te foldery są poza manifestem pakietu 58 plików.
 
 ## Pozycjonowanie wobec nazwanych sąsiadów
 
@@ -226,7 +267,7 @@ Paulina jest artystką i researcherką ANTYDIZAJN z Poznania, publikującą na G
 
 Hermes to druga, osobno działająca instancja agentki, a zaimek żeński odnosi się do tej instancji, nie do nazwy Hermes. Jej zapisany wkład to 13 nowych punktów. Z tych 13 punktów 2 z 13 dotyczą tego artykułu. Kolejne 2 z 13 dotyczą misji i bramki. Dalsze 3 z 13 są poza artykułem. Pozostałe 6 z 13 to testy konsumenta, bez treści merytorycznej w tej części. Sesja, która podała te punkty, działała na modelu deepseek-v4.1-flash:free. Nie działała na modelu nemotron nazwanym w konfiguracji. Cytuj proweniencję sesji. Konfigurację zostaw na boku. Subagentki zbiorczo wniosły recenzje, ataki i zapisy. Przypisanie wkładów do pojedynczych plików historycznych pozostaje niepełne, a zbiorcze nazywanie nie jest spisem. Żadna cytowana decyzja nie nadaje Hermesowi ani subagentkom autorstwa artykułu, a ich praca należy do wkładów i zapisów historycznych w tym pakiecie.
 
-Cytując nas, podaj tytuł i obie nazwy, a gdy wersja ma znaczenie, dodaj dokładny hash manuskryptu z pliku [`MANIFEST.sha256`](MANIFEST.sha256). Eksportowane cytowanie zawiera tytuł, autorki, typ, języki i rok praw autorskich 2026, a roku publikacji, hasha, DOI ani adresu nie zawiera. Eksport może zgubić pola alias i notes, a wraz z nimi ujawnienie AI Gniewki, które zawierają niniejsze README i sam [`CITATION.cff`](CITATION.cff). Sam eksport jest niepełny do cytowania dokładnej wersji.
+Cytując nas, podaj tytuł i obie nazwy, a gdy wersja ma znaczenie, dodaj dokładny hash manuskryptu z pliku [`MANIFEST.sha256`](MANIFEST.sha256). Zapis cytowania niesie wersję 2026-12-31 i tę datę dla tej wersji roboczej plików, nie jako datę publikacji. Eksportowane cytowanie może zgubić wersję i datę razem z polami alias i notes, a roku publikacji, hasha, DOI ani adresu nie zawiera. Eksport może zgubić pola alias i notes, a wraz z nimi ujawnienie AI Gniewki, które zawierają niniejsze README i sam [`CITATION.cff`](CITATION.cff). Sam eksport jest niepełny do cytowania dokładnej wersji.
 
 ## Licencja
 
@@ -240,7 +281,7 @@ Kopiowanie albo adaptowanie innego pliku pakietu wymaga uprzedniej pisemnej zgod
 
 Weryfikacja jest na końcu, po artykule, celowo. Pakiet ma razem 59 plików, a [`MANIFEST.sha256`](MANIFEST.sha256) wymienia pozostałe 58 z hashami. Skrypt bash przy błędzie zatrzymuje się: nieudana kontrola drukuje FAILED i kończy się kodem niezerowym, a 58 OK drukuje się dopiero po przejściu wszystkich kontroli. Skrypt PowerShell jest napisany według tej samej reguły. W bashu linie OK idą na wyjście standardowe, a FAILED na wyjście błędów. Skrypt PowerShell poniżej publikujemy bez zapisanego uruchomienia przez autorki, więc zachowanie strumieni jest odczytem kodu, nie zaobserwowanym wynikiem. Czytaj kod wyjścia razem z liniami FAILED, bo sam kod przyczyny porażki nie nazywa. Sama porażka hasha przyczyny nie wskazuje: końce CRLF, zmieniona treść albo brakujący plik dadzą ten sam ślad. Plik [`.gitattributes`](.gitattributes) przypina w Gicie końce LF właśnie dlatego.
 
-Skrypt uruchamiaj z korzenia pakietu, czyli folderu z plikiem [`MANIFEST.sha256`](MANIFEST.sha256), bo starsze pliki repozytorium spoza korzenia są poza sprawdzeniem. Uruchomienie z korzenia repozytorium włączy je jako dodatkowe wpisy, a taka porażka sama zmiany plików nie dowodzi.
+W tym repozytorium pliki pakietu i `q0-experiment/` leżą obok siebie w korzeniu repozytorium i tam też leży [`MANIFEST.sha256`](MANIFEST.sha256). Uruchomienie skryptu w korzeniu repozytorium włączy więc foldery eksperymentów jako dodatkowe wpisy i padnie, a taka porażka sama zmiany plików nie dowodzi. Żeby zweryfikować, skopiuj 58 ścieżek z manifestu i sam manifest do pustego folderu, zachowując ścieżki względne, i uruchom skrypt w tym drzewie samego pakietu.
 
 Na GNU/Linuxie i macOS skrypt bash sprawdza format manifestu i typy wpisów przed hashowaniem, więc końce CRLF, znacznik kolejności bajtów, duplikaty, ścieżki wychodzące poza pakiet i ścieżki ze znakiem wieloznacznym, linki, fifo, gniazda i urządzenia odpadają przed podsumowaniem. Twarde linki, pliki wykonywalne, puste katalogi oraz pliki dodatkowe i brakujące odpadają tam też. Katalog `.git` w korzeniu pakietu jako link albo zwykły plik też odpada, a kontrole drzewa powtarzają się po hashowaniu, zanim pojawi się podsumowanie. Skrypt przy przeglądaniu drzewa pomija zwykły katalog `.git` w korzeniu pakietu. Używa `sha256sum`, gdy jest, a inaczej `shasum -a 256`.
 

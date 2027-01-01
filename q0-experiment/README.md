@@ -153,3 +153,21 @@ the protocol frozen.
 - Deposit and journal submission: not now, separate decisions.
 - Licence: all rights reserved stays until Paulina decides
   otherwise.
+
+## Folders in q0-experiment
+
+Since 2026-12-31 the night sources and the survey application sit
+here beside the package as well: `night3/`, `night4/`, `night5/`, `night6/`, `night7/`, `night8/`, `night9/`, `night10/`, `night11/`, `human-eval-v2/`, `ready-set/`, `ortools/`, `human-labels/`, `interceptor/`, `v13/`. That is 15 folders. Each
+folder carries README.md, README.pl.md and its own SHA256SUMS, and
+SHA256SUMS at this root covers q0-experiment/ as a whole, except
+this root list itself and __pycache__ bytecode. The night
+and application files are copies of the article workspace
+originals, which stay where they were. Of the 124 copy-original
+pairs, 117 are byte-identical, 5 night files carry one `<home>`
+redaction each for the home-directory path, and the 2 application
+README files carry an appended folder note. check_copy_drift.py
+at this root, with test_check_copy_drift.py beside it, compares
+every pair and fails on any other difference, a missing original,
+or an original with no copy; it needs the article workspace
+originals, so a q0-only tree cannot pass it. Human labels
+remain 0.

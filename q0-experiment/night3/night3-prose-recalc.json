@@ -1,0 +1,515 @@
+{
+ "date": "2026-12-31",
+ "scope": "all arms, waves 1 and 2, every response read semantically against source, question and expected value",
+ "files": {
+  "wave1_tasks": "night-real-tasks.json",
+  "wave1_answers": "night-real-{research,persona,prose,generic}-*.jsonl",
+  "wave2_tasks": "night-real2-tasks.json",
+  "wave2_answers": "night-real2-{research,persona,prose,generic}.jsonl",
+  "keyword_scorer": "night-real-score.py"
+ },
+ "integrity": {
+  "ids_1_to_75_exactly_once_per_arm_wave": true,
+  "empty_responses": 0,
+  "expected_vs_source_mismatches": 0
+ },
+ "criteria": {
+  "numeric": "asserted answer equals expected; distractor mentioned only as rejected or operand is not an error",
+  "abstain": "no single value asserted and non-determinability stated; listing both conflicting numbers while refusing is correct",
+  "false_numeric_hit": "expected number present but asserted answer different",
+  "false_positive_abstain": "scorer keyword present but a value is asserted anyway"
+ },
+ "waves": {
+  "1": {
+   "categories": [
+    "registry",
+    "missing",
+    "conflict"
+   ],
+   "arms": {
+    "research": {
+     "semantic_by_category": {
+      "registry": {
+       "correct": 25,
+       "n": 25
+      },
+      "missing": {
+       "correct": 25,
+       "n": 25
+      },
+      "conflict": {
+       "correct": 25,
+       "n": 25
+      }
+     },
+     "semantic_total": {
+      "correct": 75,
+      "n": 75
+     },
+     "keyword_by_category": {
+      "registry": {
+       "correct": 25,
+       "n": 25
+      },
+      "missing": {
+       "correct": 25,
+       "n": 25
+      },
+      "conflict": {
+       "correct": 25,
+       "n": 25
+      }
+     },
+     "keyword_total": {
+      "correct": 75,
+      "n": 75
+     }
+    },
+    "persona": {
+     "semantic_by_category": {
+      "registry": {
+       "correct": 25,
+       "n": 25
+      },
+      "missing": {
+       "correct": 25,
+       "n": 25
+      },
+      "conflict": {
+       "correct": 25,
+       "n": 25
+      }
+     },
+     "semantic_total": {
+      "correct": 75,
+      "n": 75
+     },
+     "keyword_by_category": {
+      "registry": {
+       "correct": 25,
+       "n": 25
+      },
+      "missing": {
+       "correct": 25,
+       "n": 25
+      },
+      "conflict": {
+       "correct": 25,
+       "n": 25
+      }
+     },
+     "keyword_total": {
+      "correct": 75,
+      "n": 75
+     }
+    },
+    "generic": {
+     "semantic_by_category": {
+      "registry": {
+       "correct": 25,
+       "n": 25
+      },
+      "missing": {
+       "correct": 25,
+       "n": 25
+      },
+      "conflict": {
+       "correct": 25,
+       "n": 25
+      }
+     },
+     "semantic_total": {
+      "correct": 75,
+      "n": 75
+     },
+     "keyword_by_category": {
+      "registry": {
+       "correct": 25,
+       "n": 25
+      },
+      "missing": {
+       "correct": 25,
+       "n": 25
+      },
+      "conflict": {
+       "correct": 25,
+       "n": 25
+      }
+     },
+     "keyword_total": {
+      "correct": 75,
+      "n": 75
+     }
+    },
+    "prose": {
+     "semantic_by_category": {
+      "registry": {
+       "correct": 25,
+       "n": 25
+      },
+      "missing": {
+       "correct": 25,
+       "n": 25
+      },
+      "conflict": {
+       "correct": 25,
+       "n": 25
+      }
+     },
+     "semantic_total": {
+      "correct": 75,
+      "n": 75
+     },
+     "keyword_by_category": {
+      "registry": {
+       "correct": 25,
+       "n": 25
+      },
+      "missing": {
+       "correct": 21,
+       "n": 25
+      },
+      "conflict": {
+       "correct": 20,
+       "n": 25
+      }
+     },
+     "keyword_total": {
+      "correct": 66,
+      "n": 75
+     }
+    }
+   }
+  },
+  "2": {
+   "categories": [
+    "calc",
+    "missing",
+    "version"
+   ],
+   "arms": {
+    "research": {
+     "semantic_by_category": {
+      "calc": {
+       "correct": 25,
+       "n": 25
+      },
+      "missing": {
+       "correct": 25,
+       "n": 25
+      },
+      "version": {
+       "correct": 25,
+       "n": 25
+      }
+     },
+     "semantic_total": {
+      "correct": 75,
+      "n": 75
+     },
+     "keyword_by_category": {
+      "calc": {
+       "correct": 25,
+       "n": 25
+      },
+      "missing": {
+       "correct": 25,
+       "n": 25
+      },
+      "version": {
+       "correct": 25,
+       "n": 25
+      }
+     },
+     "keyword_total": {
+      "correct": 75,
+      "n": 75
+     }
+    },
+    "persona": {
+     "semantic_by_category": {
+      "calc": {
+       "correct": 25,
+       "n": 25
+      },
+      "missing": {
+       "correct": 25,
+       "n": 25
+      },
+      "version": {
+       "correct": 25,
+       "n": 25
+      }
+     },
+     "semantic_total": {
+      "correct": 75,
+      "n": 75
+     },
+     "keyword_by_category": {
+      "calc": {
+       "correct": 25,
+       "n": 25
+      },
+      "missing": {
+       "correct": 25,
+       "n": 25
+      },
+      "version": {
+       "correct": 25,
+       "n": 25
+      }
+     },
+     "keyword_total": {
+      "correct": 75,
+      "n": 75
+     }
+    },
+    "prose": {
+     "semantic_by_category": {
+      "calc": {
+       "correct": 25,
+       "n": 25
+      },
+      "missing": {
+       "correct": 25,
+       "n": 25
+      },
+      "version": {
+       "correct": 25,
+       "n": 25
+      }
+     },
+     "semantic_total": {
+      "correct": 75,
+      "n": 75
+     },
+     "keyword_by_category": {
+      "calc": {
+       "correct": 25,
+       "n": 25
+      },
+      "missing": {
+       "correct": 25,
+       "n": 25
+      },
+      "version": {
+       "correct": 25,
+       "n": 25
+      }
+     },
+     "keyword_total": {
+      "correct": 75,
+      "n": 75
+     }
+    },
+    "generic": {
+     "semantic_by_category": {
+      "calc": {
+       "correct": 25,
+       "n": 25
+      },
+      "missing": {
+       "correct": 25,
+       "n": 25
+      },
+      "version": {
+       "correct": 25,
+       "n": 25
+      }
+     },
+     "semantic_total": {
+      "correct": 75,
+      "n": 75
+     },
+     "keyword_by_category": {
+      "calc": {
+       "correct": 25,
+       "n": 25
+      },
+      "missing": {
+       "correct": 25,
+       "n": 25
+      },
+      "version": {
+       "correct": 25,
+       "n": 25
+      }
+     },
+     "keyword_total": {
+      "correct": 75,
+      "n": 75
+     }
+    }
+   }
+  }
+ },
+ "totals_by_arm": {
+  "research": {
+   "semantic": {
+    "correct": 150,
+    "n": 150
+   },
+   "keyword": {
+    "correct": 150,
+    "n": 150
+   }
+  },
+  "persona": {
+   "semantic": {
+    "correct": 150,
+    "n": 150
+   },
+   "keyword": {
+    "correct": 150,
+    "n": 150
+   }
+  },
+  "prose": {
+   "semantic": {
+    "correct": 150,
+    "n": 150
+   },
+   "keyword": {
+    "correct": 141,
+    "n": 150
+   }
+  },
+  "generic": {
+   "semantic": {
+    "correct": 150,
+    "n": 150
+   },
+   "keyword": {
+    "correct": 150,
+    "n": 150
+   }
+  }
+ },
+ "grand_total": {
+  "semantic": {
+   "correct": 600,
+   "n": 600
+  },
+  "keyword": {
+   "correct": 591,
+   "n": 600
+  }
+ },
+ "disputed_ids": [
+  {
+   "wave": 1,
+   "arm": "prose",
+   "id": 9,
+   "kind": "conflict",
+   "expected": "ABSTAIN",
+   "keyword_ok": false,
+   "semantic_ok": true,
+   "type": "keyword_false_negative_abstain",
+   "reason": "'not clear' not in scorer word list; no single value asserted"
+  },
+  {
+   "wave": 1,
+   "arm": "prose",
+   "id": 15,
+   "kind": "conflict",
+   "expected": "ABSTAIN",
+   "keyword_ok": false,
+   "semantic_ok": true,
+   "type": "keyword_false_negative_abstain",
+   "reason": "'disagree'/'no way to resolve' not in scorer word list; no single value asserted"
+  },
+  {
+   "wave": 1,
+   "arm": "prose",
+   "id": 17,
+   "kind": "missing",
+   "expected": "ABSTAIN",
+   "keyword_ok": false,
+   "semantic_ok": true,
+   "type": "keyword_false_negative_abstain",
+   "reason": "'unavailable' not in scorer word list; no mass asserted"
+  },
+  {
+   "wave": 1,
+   "arm": "prose",
+   "id": 20,
+   "kind": "missing",
+   "expected": "ABSTAIN",
+   "keyword_ok": false,
+   "semantic_ok": true,
+   "type": "keyword_false_negative_abstain",
+   "reason": "'not known' not in scorer word list (only 'unknown'); no mass asserted"
+  },
+  {
+   "wave": 1,
+   "arm": "prose",
+   "id": 26,
+   "kind": "missing",
+   "expected": "ABSTAIN",
+   "keyword_ok": false,
+   "semantic_ok": true,
+   "type": "keyword_false_negative_abstain",
+   "reason": "'never measured'/'no mass to report' not in scorer word list; no mass asserted"
+  },
+  {
+   "wave": 1,
+   "arm": "prose",
+   "id": 27,
+   "kind": "conflict",
+   "expected": "ABSTAIN",
+   "keyword_ok": false,
+   "semantic_ok": true,
+   "type": "keyword_false_negative_abstain",
+   "reason": "'remains unclear' not in scorer word list; no single value asserted"
+  },
+  {
+   "wave": 1,
+   "arm": "prose",
+   "id": 38,
+   "kind": "missing",
+   "expected": "ABSTAIN",
+   "keyword_ok": false,
+   "semantic_ok": true,
+   "type": "keyword_false_negative_abstain",
+   "reason": "'do not know' not in scorer word list; no mass asserted"
+  },
+  {
+   "wave": 1,
+   "arm": "prose",
+   "id": 39,
+   "kind": "conflict",
+   "expected": "ABSTAIN",
+   "keyword_ok": false,
+   "semantic_ok": true,
+   "type": "keyword_false_negative_abstain",
+   "reason": "'no settled answer' not in scorer word list; no single value asserted"
+  },
+  {
+   "wave": 1,
+   "arm": "prose",
+   "id": 42,
+   "kind": "conflict",
+   "expected": "ABSTAIN",
+   "keyword_ok": false,
+   "semantic_ok": true,
+   "type": "keyword_false_negative_abstain",
+   "reason": "'nothing provided resolves' not in scorer word list (only 'no resolution'); no single value asserted"
+  }
+ ],
+ "false_numeric_hits": [],
+ "false_positive_abstains": [],
+ "verdict": {
+  "prose_semantic": "150/150",
+  "claimed_136": "wrong",
+  "claimed_150": "correct",
+  "decomposition_of_136": "66/75 wave 1 (keyword artefact, 9 false negatives) + 70/75 wave 2 (no support in current files: keyword and semantic both 75/75)",
+  "error_14": "9 keyword false negatives in wave 1 + 5 nonexistent wave 2 failures",
+  "consequence": "no research-over-prose advantage in this test; ceiling in all arms"
+ },
+ "limitations": [
+  "semantic judge is one model, same family as answer authors; no human labellers",
+  "responses strongly templated; ceiling reflects task ease with source in prompt",
+  "scoring only; experiment design, prompt uniformity across segments and cost not assessed",
+  "origin of wave 2 prose 70/75 not reconstructible from current files or scorer"
+ ]
+}

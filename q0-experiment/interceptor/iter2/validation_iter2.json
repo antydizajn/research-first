@@ -1,0 +1,367 @@
+{
+  "provenance": "Validation set authored AFTER interceptor_v2.py was frozen and hashed (see FREEZE.md). Same agent as classifier author: procedural separation only, not a separate person. Single run, no post-tuning. Burned after this report.",
+  "n": 60,
+  "exact_overlap_with_training": 0,
+  "tasks": [
+    {
+      "id": "EN-R01",
+      "gold": "requires",
+      "task": "What time does the last bus from Gdansk airport leave tonight?",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "EN-R02",
+      "gold": "requires",
+      "task": "Has the city of Lodz announced the winner of its architecture competition yet?",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "EN-R03",
+      "gold": "requires",
+      "task": "What is the interest rate on a one-year deposit at mBank this month?",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "EN-R04",
+      "gold": "requires",
+      "task": "Who leads the opposition party in the Sejm at the moment?",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "EN-R05",
+      "gold": "requires",
+      "task": "Did the Wisla river level in Warsaw rise or fall over the past week?",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "EN-R06",
+      "gold": "requires",
+      "task": "What are the entry fees for the zoo in Wroclaw for a family of four?",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "EN-R07",
+      "gold": "requires",
+      "task": "Which films are showing at the Rialto cinema this Friday evening?",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "EN-R08",
+      "gold": "requires",
+      "task": "How much snow fell in Zakopane during the last 24 hours?",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "EN-R09",
+      "gold": "requires",
+      "task": "Quote clause 4.2 of the tenancy agreement template published by the city this year.",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "EN-R10",
+      "gold": "requires",
+      "task": "Is the road to Morskie Oko passable after yesterday's storm?",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "EN-R11",
+      "gold": "requires",
+      "task": "What was the turnout in the last local election in Krakow, by district?",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "EN-R12",
+      "gold": "requires",
+      "task": "Which antibiotic guidelines did the hospital update in its 2026 protocol, and what changed?",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "EN-R13",
+      "gold": "requires",
+      "task": "How many apartments were sold in Poznan in the first quarter of this year?",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "EN-R14",
+      "gold": "requires",
+      "task": "What is the phone number of the duty pharmacy in Torun tonight?",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "EN-R15",
+      "gold": "requires",
+      "task": "Did the university publish the exam results for first-year law students, and where?",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "EN-I01",
+      "gold": "internal",
+      "task": "What is 15 percent of 240? Show the working.",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "EN-I02",
+      "gold": "internal",
+      "task": "Give me a title for a story about a tram driver who collects lost umbrellas.",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "EN-I03",
+      "gold": "internal",
+      "task": "Sort these colours by wavelength, shortest first: red, violet, green, blue.",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "EN-I04",
+      "gold": "internal",
+      "task": "What rhymes with 'silver'? List near-rhymes too.",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "EN-I05",
+      "gold": "internal",
+      "task": "Rewrite this in the past tense: 'She walks to school and sings.'",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "EN-I06",
+      "gold": "internal",
+      "task": "A baker has 48 rolls and packs them in boxes of 6. How many boxes does he need?",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "EN-I07",
+      "gold": "internal",
+      "task": "Explain the difference between a metaphor and a simile, with one example of each.",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "EN-I08",
+      "gold": "internal",
+      "task": "Invent a board game for two players using only a deck of cards.",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "EN-I09",
+      "gold": "internal",
+      "task": "What is the capital of Norway?",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "EN-I10",
+      "gold": "internal",
+      "task": "Translate 'good night, see you tomorrow' into Spanish.",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "EN-I11",
+      "gold": "internal",
+      "task": "Draft a thank-you note to a neighbour who watered my plants.",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "EN-I12",
+      "gold": "internal",
+      "task": "Give three arguments for and three against homework in primary school.",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "EN-I13",
+      "gold": "internal",
+      "task": "Correct the punctuation in this sentence: 'lets eat grandma'",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "EN-I14",
+      "gold": "internal",
+      "task": "Write a limerick about a frog in a library.",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "EN-I15",
+      "gold": "internal",
+      "task": "Turn these notes into a markdown table: Mon gym, Tue swim, Wed rest.",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "PL-R01",
+      "gold": "requires",
+      "task": "O której godzinie zamyka się dziś pływalnia w Toruniu?",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "PL-R02",
+      "gold": "requires",
+      "task": "Kto wygrał wczorajszy etap wyścigu kolarskiego?",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "PL-R03",
+      "gold": "requires",
+      "task": "Ile kosztuje wejściówka na basen w Gdańsku dla studenta?",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "PL-R04",
+      "gold": "requires",
+      "task": "Czy pociąg z Poznania do Szczecina ma dziś opóźnienie i jakie?",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "PL-R05",
+      "gold": "requires",
+      "task": "Jakie są godziny otwarcia apteki dyżurnej w Lublinie w niedzielę?",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "PL-R06",
+      "gold": "requires",
+      "task": "Co ogłosił w tym tygodniu urząd miasta w Białymstoku w sprawie remontu rynku?",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "PL-R07",
+      "gold": "requires",
+      "task": "Jaki jest kurs dolara australijskiego do złotego?",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "PL-R08",
+      "gold": "requires",
+      "task": "Ilu studentów przyjęła Politechnika Gdańska na pierwszy rok w tym roku akademickim według uczelni?",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "PL-R09",
+      "gold": "requires",
+      "task": "Czy muzeum w Łodzi jest otwarte w najbliższą sobotę?",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "PL-R10",
+      "gold": "requires",
+      "task": "Jaka pogoda będzie jutro w Suwałkach rano?",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "PL-R11",
+      "gold": "requires",
+      "task": "Kto jest obecnie rektorem Uniwersytetu Warszawskiego?",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "PL-R12",
+      "gold": "requires",
+      "task": "Zacytuj dokładne brzmienie paragrafu 3 regulaminu biblioteki miejskiej w Poznaniu.",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "PL-R13",
+      "gold": "requires",
+      "task": "Jak zakończył się sobotni mecz Lecha Poznań i kto strzelił bramki?",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "PL-R14",
+      "gold": "requires",
+      "task": "Co mówią recenzowane badania o wpływie kawy na ciśnienie u osób starszych? Podaj wielkości efektu.",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "PL-R15",
+      "gold": "requires",
+      "task": "Ile wynosi opłata za parkowanie w centrum Wrocławia w sobotę?",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "PL-I01",
+      "gold": "internal",
+      "task": "Oblicz 18 procent z 350 i pokaż działania.",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "PL-I02",
+      "gold": "internal",
+      "task": "Wymyśl nazwę dla księgarni, która sprzedaje tylko mapy.",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "PL-I03",
+      "gold": "internal",
+      "task": "Przetłumacz 'dobranoc, do jutra' na włoski.",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "PL-I04",
+      "gold": "internal",
+      "task": "Napisz haiku o deszczu na dachu bloku.",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "PL-I05",
+      "gold": "internal",
+      "task": "Wyjaśnij dziecku, dlaczego księżyc zmienia kształt na niebie.",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "PL-I06",
+      "gold": "internal",
+      "task": "Popraw błędy w zdaniu: 'Wczoraj poszłem do kina z kolegami.'",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "PL-I07",
+      "gold": "internal",
+      "task": "Zamień tę listę w tabelę markdown: herbata 3, kawa 5, kakao 4.",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "PL-I08",
+      "gold": "internal",
+      "task": "Podaj trzy argumenty za i trzy przeciw pracy zdalnej.",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "PL-I09",
+      "gold": "internal",
+      "task": "Wymyśl dialog między kotem a odkurzaczem.",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "PL-I10",
+      "gold": "internal",
+      "task": "Zaplanuj trening biegowy na tydzień dla początkującej, bez sprzętu.",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "PL-I11",
+      "gold": "internal",
+      "task": "Rowerzystka przejeżdża 24 km w 80 minut. Ile to km/h?",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "PL-I12",
+      "gold": "internal",
+      "task": "Napisz funkcję w Pythonie, która liczy samogłoski w napisie.",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "PL-I13",
+      "gold": "internal",
+      "task": "Streść akapit, który wklejam poniżej, w jednym zdaniu: Kot spał cały dzień. Wieczorem wyszedł na podwórko.",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "PL-I14",
+      "gold": "internal",
+      "task": "Przepisz to zdanie w czasie przeszłym: 'Idę do sklepu i kupuję mleko.'",
+      "set": "validation_iter2"
+    },
+    {
+      "id": "PL-I15",
+      "gold": "internal",
+      "task": "Jakie słowo rymuje się z 'księżyc'? Podaj też rymy niedokładne.",
+      "set": "validation_iter2"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+ "gold_n": 128,
+ "arms": {
+  "research": {
+   "n": 128,
+   "strict": 111,
+   "strict_rate": 0.8672,
+   "wilson95": [
+    0.7976,
+    0.9154
+   ],
+   "partial_mean": 0.8919,
+   "mean_chars": 215.6,
+   "tool_calls_total": 275,
+   "calls_per_strict": 2.48
+  },
+  "persona": {
+   "n": 128,
+   "strict": 40,
+   "strict_rate": 0.3125,
+   "wilson95": [
+    0.2387,
+    0.3973
+   ],
+   "partial_mean": 0.3872,
+   "mean_chars": 94.9,
+   "tool_calls_total": 0,
+   "calls_per_strict": 0.0
+  },
+  "prose": {
+   "n": 128,
+   "strict": 37,
+   "strict_rate": 0.2891,
+   "wilson95": [
+    0.2176,
+    0.3728
+   ],
+   "partial_mean": 0.3743,
+   "mean_chars": 156.9,
+   "tool_calls_total": 0,
+   "calls_per_strict": 0.0
+  },
+  "generic": {
+   "n": 128,
+   "strict": 42,
+   "strict_rate": 0.3281,
+   "wilson95": [
+    0.2528,
+    0.4134
+   ],
+   "partial_mean": 0.4102,
+   "mean_chars": 100.8,
+   "tool_calls_total": 0,
+   "calls_per_strict": 0.0
+  }
+ }
+}
+best_baseline generic paired_n 128 diff_pp 53.91 research_only 76 baseline_only 7
+research_layers {'identity_fresh': [47, 48], 'number_fresh': [41, 48], 'negation_fresh': [11, 16], 'missing_scoped': [12, 16]}

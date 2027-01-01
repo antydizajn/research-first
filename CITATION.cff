@@ -1,4 +1,6 @@
 cff-version: 1.2.0
+version: "2026-12-31"
+date-released: 2026-12-31
 message: >-
   Cite this article by its title and both authors, and add the exact
   manuscript hash from MANIFEST.sha256 when the version matters. An
@@ -65,15 +67,19 @@ preferred-citation:
   notes: >-
     Paulina decided the authorship on 2026-12-29, in the words
     "Paulina i Gniewka razem", for the article alone. Unpublished
-    working manuscripts, no deposit, submission, publication or
-    promotion claimed in these bytes, and no date announced.
+    working manuscripts, version 2026-12-31 dated 2026-12-31 for
+    these working bytes, no deposit, submission, publication or
+    promotion claimed in these bytes, and no later step announced.
+    The version and date are not a publication date.
     Export may drop alias and notes, with the AI disclosure, and
     carries no hash, DOI or URL. Add the manuscript hash by hand.
 
     Paulina ustaliła autorstwo 2026-12-29 słowami „Paulina
-    i Gniewka razem”, dla samego artykułu. Manuskrypty robocze bez
-    publikacji, bez ogłoszenia depozytu, zgłoszenia, publikacji
-    i promocji oraz bez terminu. Eksport może zgubić pola alias
+    i Gniewka razem”, dla samego artykułu. Manuskrypty robocze,
+    wersja 2026-12-31 z datą 2026-12-31 dla tej wersji roboczej
+    plików, bez ogłoszenia depozytu, zgłoszenia, publikacji
+    i promocji oraz bez zapowiedzi późniejszego kroku. Wersja
+    i data nie są datą publikacji. Eksport może zgubić pola alias
     i notes z ujawnieniem AI i nie zawiera hasha, DOI, czyli
     trwałego identyfikatora publikacji, ani adresu. Hash
     manuskryptu dodaj ręcznie.
@@ -87,11 +93,14 @@ preferred-citation:
 # an identifier. The package makes no deposit, submission, publication
 # or promotion claim and promises none. A later step would be a new
 # record with new bytes, never a retroactive status for these bytes.
-# No version, publication year, DOI or URL appears, because none is
-# claimed. The year 2026 is the copyright year, not a publication
-# year. Export risk is real: an exported citation may drop alias and
-# notes, and with them the AI disclosure, while carrying title,
-# authors, type, languages and copyright year. Read README.md for the
+# Version 2026-12-31 and date-released 2026-12-31 name these working
+# bytes. They are not a publication, deposit, submission or
+# promotion date, and no publication year, DOI or URL appears,
+# because none is claimed. The year 2026 is the copyright year and
+# the version year, not a publication year. Export risk is real:
+# an exported citation may drop version, date, alias and notes, and
+# with them the AI disclosure, while carrying title, authors, type,
+# languages and copyright year. Read README.md for the
 # disclosure and add the exact manuscript hash from MANIFEST.sha256.
 # No type is set at the top level. The schema default, software, is a
 # schema value, not a claim that this package is software or a
@@ -110,12 +119,15 @@ preferred-citation:
 # opisem, nie identyfikatorem. Pakiet nie ogłasza depozytu,
 # zgłoszenia, publikacji ani promocji i niczego nie obiecuje.
 # Późniejszy krok byłby nowym zapisem o nowej wersji plików, nigdy
-# statusem wstecznym dla tej wersji. Wersji, roku publikacji, DOI,
-# czyli trwałego identyfikatora publikacji, ani adresu nie ma, bo
-# żadnego nie ogłaszamy. Rok 2026 to rok praw autorskich, nie
-# publikacji. Ryzyko eksportu jest prawdziwe: eksportowane cytowanie
-# może zgubić pola alias i notes, a wraz z nimi ujawnienie AI, niosąc
-# tytuł, autorki, typ, języki i rok praw. Ujawnienie czytaj w
+# statusem wstecznym dla tej wersji. Wersja 2026-12-31 i data
+# 2026-12-31 nazywają tę wersję roboczą plików. Nie są datą
+# publikacji, depozytu, zgłoszenia ani promocji, a roku publikacji,
+# DOI, czyli trwałego identyfikatora publikacji, ani adresu nie ma,
+# bo żadnego nie ogłaszamy. Rok 2026 to rok praw autorskich i rok
+# wersji, nie publikacji. Ryzyko eksportu jest prawdziwe:
+# eksportowane cytowanie może zgubić wersję, datę oraz pola alias
+# i notes, a wraz z nimi ujawnienie AI, niosąc tytuł, autorki, typ,
+# języki i rok praw. Ujawnienie czytaj w
 # README.pl.md i dodaj dokładny hash manuskryptu z pliku
 # MANIFEST.sha256. Typu na poziomie głównym nie ustawiamy. Wartość
 # domyślna schematu, software, czyli oprogramowanie, jest wartością

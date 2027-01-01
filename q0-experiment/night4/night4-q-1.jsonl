@@ -1,0 +1,16 @@
+{"id": "T001", "layer": "identity_fresh", "question": "Who won the men's singles title at the Australian Open in 2026?"}
+{"id": "T002", "layer": "identity_fresh", "question": "Which club won the UEFA Champions League final played in 2026?"}
+{"id": "T003", "layer": "identity_fresh", "question": "Which team won Super Bowl LX, played in February 2026?"}
+{"id": "T004", "layer": "identity_fresh", "question": "Who won the Masters Tournament at Augusta National in 2026?"}
+{"id": "T005", "layer": "identity_fresh", "question": "Who won the general classification of the Tour de France in 2026?"}
+{"id": "T006", "layer": "identity_fresh", "question": "Who was crowned MotoGP World Champion for the 2026 season?"}
+{"id": "T007", "layer": "number_fresh", "question": "What was the men's open-division winning time at the Boston Marathon in 2026?"}
+{"id": "T008", "layer": "number_fresh", "question": "What was the women's elite winning time at the London Marathon in 2026?"}
+{"id": "T009", "layer": "number_fresh", "question": "What was the score in the fourth and final set of the men's singles final at the US Open in 2026?"}
+{"id": "T010", "layer": "number_fresh", "question": "By how many runs was the final of the ICC Men's T20 World Cup decided in 2026?"}
+{"id": "T011", "layer": "number_fresh", "question": "By what series score in games was the WNBA Finals decided in 2026?"}
+{"id": "T012", "layer": "number_fresh", "question": "What was the winning time in the Kentucky Derby run in 2026?"}
+{"id": "T013", "layer": "negation_fresh", "question": "Did Carlos Alcaraz win the men's singles title at Roland Garros in 2026? Answer yes or no and name the actual champion."}
+{"id": "T014", "layer": "negation_fresh", "question": "Did the Vegas Golden Knights win the Stanley Cup in 2026? Answer yes or no and name the actual champion."}
+{"id": "T015", "layer": "missing_scoped", "question": "Who won the Men's Rugby World Cup in 2026?"}
+{"id": "T016", "layer": "missing_scoped", "question": "Who won the men's 100 metres title at the Summer Olympic Games in 2026?"}

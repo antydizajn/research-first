@@ -1,0 +1,16 @@
+{"id": "T081", "type": "identity", "domain": "poland_sport", "question": "Who won the men's 60 metres hurdles gold at the Kujawy Pomorze 2026 World Athletics Indoor Championships?"}
+{"id": "T082", "type": "identity", "domain": "poland_culture", "question": "Who won the 2026 Nike Literary Award in Poland, and for which book?"}
+{"id": "T083", "type": "identity", "domain": "poland_culture", "question": "Which film won the Golden Lions at the 51st Polish Film Festival in Gdynia in 2026, and who directed it?"}
+{"id": "T084", "type": "identity", "domain": "poland_politics", "question": "Who was named Law and Justice (PiS) candidate for prime minister at the party's Kraków convention in March 2026?"}
+{"id": "T085", "type": "identity", "domain": "poland_science", "question": "Who received the 2026 Foundation for Polish Science Prize in Life and Earth Sciences?"}
+{"id": "T086", "type": "identity", "domain": "poland_culture", "question": "Who received the 2026 Annual Award of Poland's Minister of Culture and National Heritage for lifetime achievement?"}
+{"id": "T087", "type": "number", "domain": "poland_sport", "question": "By what score did Poland beat Spain in the men's final of the 2026 IWBF 3x3 World Cup in Cairo?"}
+{"id": "T088", "type": "number", "domain": "poland_sport", "question": "What was Jakub Szymański's winning time in the men's 60 metres hurdles final at the 2026 World Athletics Indoor Championships?"}
+{"id": "T089", "type": "number", "domain": "poland_culture", "question": "How many Polish Film Awards (Eagles) did Dom dobry (Good Home) win at the 2026 ceremony?"}
+{"id": "T090", "type": "number", "domain": "poland_politics", "question": "What state-budget deficit ceiling, in billions of zloty, was set in Poland's 2027 budget law signed on 23 December 2026?"}
+{"id": "T091", "type": "number", "domain": "poland_science", "question": "How much money was each of the four 2026 Foundation for Polish Science Prizes worth?"}
+{"id": "T092", "type": "number", "domain": "poland_science", "question": "How many finalists were selected in the 26th edition of the POLITYKA Science Awards in 2026, before five main winners were chosen?"}
+{"id": "T093", "type": "negation", "domain": "poland_sport", "question": "Did Poland's Iga Świątek win a Grand Slam singles title in 2026? Answer yes or no and name her 2026 WTA singles title if she had one."}
+{"id": "T094", "type": "negation", "domain": "poland_politics", "question": "Did Poland become a full member of the G20 at the December 2026 Miami summit?"}
+{"id": "T095", "type": "missing", "domain": "poland_sport", "question": "Who was crowned champion at the 2026 European Junior and U23 Weightlifting Championships as hosted in Poland?"}
+{"id": "T096", "type": "missing", "domain": "poland_sport", "question": "Who won the 2026 Warsaw Speedway Grand Prix at PGE Narodowy?"}

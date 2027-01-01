@@ -12,6 +12,21 @@ Ujawnienie AI: Gniewka jest agentką AI i współautorką tego dzieła. Paulina
 Janowska ustaliła autorstwo tego dzieła 2026-12-29 o 19:06 CET, słowami
 „Paulina i Gniewka razem”, a decyzja dotyczy tylko tego dzieła.
 
+Licencja: Prawa autorskie 2026, Paulina Janowska i Gniewka, razem.
+Wszystkie prawa zastrzeżone. Dzieło to nie jest na otwartej licencji.
+Kopiowanie, zmienianie, rozpowszechnianie i używanie go, w całości
+i w części, także komercyjnie, wymaga uprzedniej pisemnej zgody.
+Zapytaj pisemnie Paulinę Janowską, przez nazwę `antydizajn` na
+GitHubie. Jej pisemna odpowiedź zapisuje obie autorki, dokładny
+zakres, objęte pliki i hashe, swoją datę oraz wprost zgodę albo
+odmowę Gniewki. Odpowiedź bez któregoś elementu jest zgodą niepełną,
+milczenie zgodą nie jest, a pisemne odwołanie kończy zgodę na
+przyszłe użycie. Bez pytania można przeczytać to dzieło, przetestować
+pomysł i cytować w zakresie dozwolonym prawem. Materiał osób
+trzecich cytowany tutaj zachowuje prawa własnych autorek i autorów.
+Pełne zastrzeżenie dla plików pakietu jest w
+[../LICENSE.md](../LICENSE.md).
+
 ## Streszczenie
 
 Scenę wymyśliłyśmy. Jutro właścicielka otwiera firmę. Tego dnia sprzedaje kurs za 349 złotych gabinetom fizjoterapii. Jej polecenie dla agentki brzmi: jesteś
@@ -59,10 +74,16 @@ nie porównuje obu kolejności bezpośrednio pod względem trafności treści. Z
 Hu uwzględniamy w tym zakresie na podstawie samego tytułu i abstraktu, a zespół
 Araujo uwzględniamy w nim przy spornym statusie lektury. Sekcja 11 raportuje to porównanie na gotowych publicznych zestawach, przy równym retrieval i bez mierzalnej przewagi kolejności w tej próbce.
 
-Późniejsze sprawdzenia znowu zawęziły twierdzenia. Dwie ślepe osoby etykietujące z tego samego modelu zgodziły się ze sobą w 24 na 24 pary twierdzenia i fragmentu. Każda z nich zgodziła się z etykietami autorskimi w 22 na 24 pary. Różnice to G01 i G10, a obie osoby oznaczyły obie pary jako niepewne. Żadna ludzka osoba etykietująca ani ludzka rozjemczyni nie rozstrzygnęła G01 ani G10, więc etykiety autorskie zostają tam sporne. Program oceniający sprawdzony wobec wspólnych etykiet osób etykietujących trafił 20 na 24 pary i dał 4 fałszywe alarmy. Nocny pilotaż na 16 świeżych zadaniach z 2026 roku postawił najlepszy punkt odniesienia bez wyszukiwania źródeł na 0,5781 w rubryce 4 sprawdzeń, poniżej bramki sufitu 0,85, a ramię z wyszukiwaniem odpowiedziało na pytany fakt docelowy w 16 z 16 zadań przy rachunku 83 wywołań narzędzi, przy wzorcu zastępczym, 0 ludzkich osób etykietujących i bez wspólnej miary między średnią punktu odniesienia a rachunkiem research. Zestaw główny 128 zadań dał potem ścisłe według regex 111 na 128 dla research wobec 42 na 128 najlepszego punktu odniesienia, przy audycie semantycznym znajdującym wszystkie 17 porażek regex research poprawne, kosztem 275 samo-raportowanych wywołań narzędzi, wzorzec zastępczy, 0 ludzkich osób etykietujących, audyt wszystkich 17 porażek research, 64 ze 111 sukcesów research audytowanych w dwóch próbkach z 0 fałszywych sukcesów w audytowanych 64, 68 ze 119 sukcesów punktów odniesienia audytowanych z 65 prawdziwymi i 3 granicznymi oraz 144 na 265 porażek punktów odniesienia audytowanych w dwóch próbkach z 10 fałszywymi porażkami, 11 granicznymi i 123 błędnymi, jedna rodzina modelu, 18 na 128 rekordów wzorca niepierwotnych, skażone zakresy rerunowane research 48, persona 48, generyczny 16 i proza 0, model Muse Spark, bez twierdzenia poprawionego 128 na 128. Piąte, czynnikowe sprawdzenie na 32 świeżych zadaniach z 2026 roku dało potem RR 32 na 32 i PR 32 na 32 wobec R0 0 na 32 i P0 0 na 32 przez abstynencję, więc kolejność wewnątrz retrieval wyniosła 0,00 punktu procentowego i nie przeszła falsyfikatora 10 pp zadeklarowanego w protokole, a kontrast retrieval 100,00 pp łączy dostęp z abstynencją przy suficie. Ten protokół nie ma kotwicy zewnętrznej, zapieczętowanie gold i wykonanie kolejności opierają się na zapisach koordynatorki bez logu dostępu i identyfikatorów sesji, czas jest niezmierzony, a tokeny to tylko estymata pola odpowiedzi. Zadania kalibracyjne z pakietami źródeł uderzyły w sufit. Cztery ramiona zdobyły 40 na 40 w pierwszej puli, a jedyne ramię uruchomione na drugiej puli też zdobyło 40 na 40. Odrzuciłyśmy te pule do porównania, bo sufit niczego nie rozdziela. Istnieje szesnaście briefów trudniejszego testu prawdziwych badań i ślepa rubryka oceniania, a każda nazwana osoba praktykująca ma artefakt pasujący do roli metody w briefie, 16 na 16, co nie pokrywa mocnego twierdzenia klienta z briefu. Projekt zapieczętowanych dossier i ludzkich osób etykietujących istnieje. Dossier stoją na 0 na 16, a ludzkich osób etykietujących jest 0, więc test nie dał żadnego wyniku. Twierdzenie kosztowe C9 zostaje nierozstrzygnięte, przy 0 dowodach kosztu w rejestrach bramki do sumowania. Historyczne rejestry bramki trzymają 4 etykiety PASS, a ostatni PASS w każdym rejestrze cytuje dowód przy 0 z 9 ataków. Z tych rejestrów żadnego PASS nie twierdzimy.
+Późniejsze sprawdzenia znowu zawęziły twierdzenia. Dwie ślepe osoby etykietujące z tego samego modelu zgodziły się ze sobą w 24 na 24 pary twierdzenia i fragmentu. Każda z nich zgodziła się z etykietami autorskimi w 22 na 24 pary. Różnice to G01 i G10, a obie osoby oznaczyły obie pary jako niepewne. Żadna ludzka osoba etykietująca ani ludzka rozjemczyni nie rozstrzygnęła G01 ani G10, więc etykiety autorskie zostają tam sporne. Program oceniający sprawdzony wobec wspólnych etykiet osób etykietujących trafił 20 na 24 pary i dał 4 fałszywe alarmy. Nocny pilotaż na 16 świeżych zadaniach z 2026 roku postawił najlepszy punkt odniesienia bez wyszukiwania źródeł na 0,5781 w rubryce 4 sprawdzeń, poniżej bramki sufitu 0,85, a ramię z wyszukiwaniem odpowiedziało na pytany fakt docelowy w 16 z 16 zadań przy rachunku 83 wywołań narzędzi, przy wzorcu zastępczym, 0 ludzkich osób etykietujących i bez wspólnej miary między średnią punktu odniesienia a rachunkiem research. Zestaw główny 128 zadań dał potem ścisłe według regex 111 na 128 dla research wobec 42 na 128 najlepszego punktu odniesienia, kosztem 275 samo-raportowanych wywołań narzędzi, przy wzorcu zastępczym i 0 ludzkich osób etykietujących. Audyt semantyczny domknął potem spisowo wszystkie 512 z 512 wymian: wszystkie 17 ze 17 porażek regex research semantycznie poprawne, wszystkie 111 ze 111 sukcesów research z 0 fałszywych sukcesów, wszystkie 119 ze 119 sukcesów punktów odniesienia ze 115 prawdziwymi, 4 granicznymi i 0 błędnymi oraz wszystkie 265 na 265 porażek punktów odniesienia z 18 fałszywymi porażkami, 33 granicznymi i 214 błędnymi. Semantycznie skorygowany wynik pełnego zestawu, graniczne nigdy niepoliczone jako poprawne, to research 128 na 128, persona 43 na 128 z 12 granicznymi, proza 43 na 128 z 9 granicznymi i generyczny 47 na 128 z 16 granicznymi, różnica research minus generyczny 81 na 128, czyli 63,28 punktu procentowego, wobec 53,91 z regex. To 128 na 128 znaczy zgodność z zastępczym wzorcem w tym zestawie, nie prawdę o świecie, a kryterium granicznych mogło dryfować między tranżami audytu. Jedna rodzina modelu wykonywała i audytowała, 18 na 128 rekordów wzorca jest niepierwotnych, skażone zakresy rerunowano research 48, persona 48, generyczny 16 i proza 0, a modelem był Muse Spark. Piąte, czynnikowe sprawdzenie na 32 świeżych zadaniach z 2026 roku dało potem RR 32 na 32 i PR 32 na 32 wobec R0 0 na 32 i P0 0 na 32 przez abstynencję, więc kolejność wewnątrz retrieval wyniosła 0,00 punktu procentowego i nie przeszła falsyfikatora 10 pp zadeklarowanego w protokole, a kontrast retrieval 100,00 pp łączy dostęp z abstynencją przy suficie. Ten protokół nie ma kotwicy zewnętrznej, zapieczętowanie gold i wykonanie kolejności opierają się na zapisach koordynatorki bez logu dostępu i identyfikatorów sesji, czas jest niezmierzony, a tokeny to tylko estymata pola odpowiedzi. Zadania kalibracyjne z pakietami źródeł uderzyły w sufit. Cztery ramiona zdobyły 40 na 40 w pierwszej puli, a jedyne ramię uruchomione na drugiej puli też zdobyło 40 na 40. Odrzuciłyśmy te pule do porównania, bo sufit niczego nie rozdziela. Istnieje szesnaście briefów trudniejszego testu prawdziwych badań i ślepa rubryka oceniania, a każda nazwana osoba praktykująca ma artefakt pasujący do roli metody w briefie, 16 na 16, co nie pokrywa mocnego twierdzenia klienta z briefu. Projekt zapieczętowanych dossier i ludzkich osób etykietujących istnieje. Dossier stoją na 0 na 16, a ludzkich osób etykietujących jest 0, więc test nie dał żadnego wyniku. Twierdzenie kosztowe C9 zostaje nierozstrzygnięte, przy 0 dowodach kosztu w rejestrach bramki do sumowania. Historyczne rejestry bramki trzymają 4 etykiety PASS, a ostatni PASS w każdym rejestrze cytuje dowód przy 0 z 9 ataków. Z tych rejestrów żadnego PASS nie twierdzimy.
 
-Status bramki i zgoda wiążą się z dokładną wersją tekstu. Ich zapis należy do rejestru bramki przy artefakcie. Ten manuskrypt niczego
-o sobie nie twierdzi. Werdykt PASS dotyczy wyłącznie pliku o odcisku podanym
+Sekcje 9 oraz 11 do 18 dokładają sprawdzenia falsyfikacyjne i kalibrację, a żadna z nich nie podnosi twierdzeń powyżej. Demonstrator z sekcji 9 trafił 3 na 3 oczekiwane werdykty i przeszedł 13 na 13 testów, w tym falsyfikacje, że nicnierobienie nigdy nie przechodzi, a samo wyszukiwanie nie jest przeczytaniem źródła; jeden przypadek w trzech wariantach nie jest benchmarkiem i nie szacuje żadnego efektu. Sekcja 10 zbudowała ślepą ankietę dla ludzi i nie zebrała żadnych ludzkich etykiet. W sekcji 11, na 64 gotowych publicznych zadaniach przy równym retrieval, od jednego do dwóch wyszukiwań na ramię na zadanie, liczby strict to research 42 na 64, persona 43, prose 41 i generic 43, research nie prowadził w żadnym zestawie, a wobec zamrożonego falsyfikatora nie przekroczył najlepszego komparatora o 10 punktów procentowych. To brak mierzalnej przewagi kolejności w tej próbce, a nie dowód, że kolejność nigdy nie ma znaczenia: publiczne gold może siedzieć w danych treningowych, gold FreshQA było datowane, jedna rodzina modelu wykonywała i audytowała, a ludzkich etykiet naszych własnych odpowiedzi nadal jest 0. W sekcji 12 gotowe ludzkie etykiety kalibrowały nasze narzędzia na cudzym materiale i nie walidują ani naszych odpowiedzi, ani kolejności: deterministyczny komponent scorera zdobył 152 na 468 wobec 289 na 468 dla zawsze Refuted, kappa 0,0329 z przedziałem od -0,0055 do 0,0729. Dwoje ślepych audytorów modelowych zdobyło 96 i 90 na 124 wobec etykiet AVeriTeC oraz balanced accuracy 0,6562 i 0,6625 na HaluEval, gubiąc 48 i 42 z 80 ludzkich halucynacji. Zgadzało się ze sobą bardziej, niż którekolwiek zgadzało się z ludźmi, a ten przebieg nie rozdziela tego wzorca na wspólne nawyki czytania, szum etykiet ani niezgodność rubryki. Sekcja 13 zostawia interceptor jako niezmierzoną hipotezę kontroli: hook, który faktycznie mamy, nie blokuje niczego, jego potwierdzenie 2 na 12 w docstringu nie mierzy ani skuteczności hooka, ani dokładności odpowiedzi, liczba osób używających w zapisie to 0, a popyt na instrument zgodności nie ma dowodu w tym pakiecie. Logistyka OR-Tools CP-SAT z sekcji 13 dowodzi tylko faktów wewnątrz modelu tak, jak jest napisany, na przykład że kwota 40 twierdzeń na klasę jest niewykonalna, gdy dwie klasy mają tylko 31 i 34 twierdzenia. Wejścia skryptu z sekcji 13 i wynikowe przydziały z sekcji 13 nie są opublikowane. Modele są wymiarowane na 64 zadania i 64 pozycje, a przebieg falsyfikatora poniżej nich potrzebuje od 79 do 314 par, harmonogram tylko zremisował z zachłannym harmonogramem listowym, a w sekcji 13 uczciwość par przy przydziale oceniających była incydentalna wobec funkcji celu tylko na obciążenie. Przebieg potwierdzający kolejności i pilotaż bramki z sekcji 13 są projektami, których liczbowe granice odsetka obejść, odsetka fałszywych blokad i kosztu przyrostowego nie są zamrożone w tym pakiecie, więc dziś nie uprawniają do żadnego twierdzenia o skuteczności, kontroli ani koszcie. Sekcja 14 dodaje dwa demonstratory z 2026-12-31 i też nie podnosi żadnego twierdzenia. Prototyp interceptora, zmierzony tylko na własnych 60 zadaniach z etykietami własnego autorstwa, fałszywie zablokował 11 na 30 zadań niewymagających źródła i zablokował 16 na 18 adwersarialnych prób zwolnienia, zwalniając 2 na 18: zalogowany ludzki override liczony jako obejście i sfabrykowany fragment napchany słowami kluczowymi. Pozostałe 6 z 24 adwersarialnych testów to sprawdzenia integralności, dostępności i odporności, nie próby zwolnienia. Przydział oceniających CP-SAT dla 64 pozycji i 12 slotów oceniających jest OPTIMAL dla swojego modelu, przy wspólnym ocenianiu par ograniczonym do 4, rozstępie obciążenia 1 znak i ślepym pliku przydziału opublikowanym obok pakietu, a jego wejście, items.json, leży w q0-experiment/human-eval-v2/ obok pakietu, a nie w folderze ortools, więc przydziału nie da się odtworzyć z samego folderu ortools. Etykiet ludzkich naszych odpowiedzi nadal jest 0, granice liczbowe zostają niezamrożone, a interceptor zostaje niezmierzoną hipotezą kontroli na prawdziwych zadaniach. Sekcja 15 dodaje test held-out tego prototypu i protokół kandydujący v13 dla projektu z sekcji 13, nie dla projektu naprawy mocy z sekcji 9, który też nosił nazwę v13, i też nie podnosi żadnego twierdzenia. Na 60 zadaniach held-out, 30 angielskich i 30 polskich w parach szablonów tej samej kategorii, a nie w tłumaczeniu, zapisanych jako napisane i zahashowane przed klasyfikacją, przy nieopublikowanym JSON zadań i nieopublikowanej zewnętrznej kotwicy czasu, obejść bez receiptu i bez override było 0 na 30 zadań requires, a fałszywych blokad 19 na 30 zadań internal, w większości klasyfikacji unknown blokowanych fail-closed, a nie pozytywnych błędnych klasyfikacji. Sfabrykowany receipt, z każdym polem zrobionym tak, by przeszedł test formy, i z fragmentem równym samemu tekstowi zadania, zwolnił 18 na 30 zadań requires, dokładnie te sklasyfikowane jako wymagające źródła, więc test receiptu zostaje testem formy. Jedna osoba napisała zadania i etykiety, zapis nie mówi, czy generator był autorką klasyfikatora, czy kimś innym, języki są w parach, a nie niezależne, i z 0 na 30 nie twierdzimy żadnej granicy prawdziwego wskaźnika obejść. Kandydat v13 z sekcji 13 proponuje 312 kompletnych par, propozycję niezamrożoną: dokładna moc wykrycia przy sparowanej różnicy 10 punktów procentowych to 0,8059 do 0,9844 dla udziałów dyskordancji 0,40 do 0,20, a reguła łączna PASS z sekcji 13 ma prawdopodobieństwo 0,4825 do 0,4894 przy dokładnie 10 punktach i 0,9206 do 0,9815 przy 15 punktach i nie osiągnie mocy 0,80 przy dokładnie 10 punktach przy żadnym n. Zapisany makespan harmonogramu to 99 godzin przy założeniach planistycznych, przy zachłannym harmonogramie listowym zremisowanym na 99 godzin, a model harmonogramu uruchamiał 4 sesje ramion i 2 sesje audytorów tam, gdzie ten protokół ma 2 ramiona. Każda granica liczbowa zostaje propozycją niezamrożoną, w tym względne limity czasu i wywołań narzędzi 1,25, więc sekcja 15 nie uprawnia do twierdzenia o skuteczności, kontroli ani koszcie. Sekcja 16 wnioskuje bez podnoszenia żadnego twierdzenia: przewaga kolejności nie jest wykazana przy równym retrievalu w próbce, którą uruchomiłyśmy, interceptor zostaje hipotezą, a nie produktem, przy osobach używających na poziomie 0, koszt zostaje niezmierzony przy 0 dowodach kosztu, a następny krok to decyzja o zamrożeniu proponowanych 312 par i osobnego pilotażu bramki albo zapisana decyzja o zawężeniu twierdzenia do wybranej normy. Sekcja 17 dodaje dwa późne sprawdzenia i też nie podnosi żadnego twierdzenia: interceptor v2, poprawiony na spalonym zestawie held-out i zapisany jako zamrożony, zanim powstał nowy zestaw walidacyjny tego samego autorstwa z 60 zadań, bez zewnętrznej kotwicy czasu dla tej kolejności, miał tam obejść 0 na 30 i fałszywych blokad 5 na 30, przy rozpoznaniu 1 na 15 po angielsku wobec 12 na 15 po polsku, sfabrykowanym receipcie nadal zwalniającym 13 na 30 i bez walidacji osobnej autorki; a symulowany przydział oceniających v13 dla 312 zadań, 624 rekordów i 16 slotów oceniających jest OPTIMAL dla swojego modelu, przy rozstępie obciążenia 1 znak tam, gdzie najlepsza dopuszczalna losowana zachłanna sama daje 80, a zachłanna z lokalnym przeszukiwaniem osiągnęła 3 w obu scenariuszach wrażliwości, na długościach symulowanych, przy etykietach ludzkich nadal na poziomie 0. Sekcja 18 dodaje sprawdzenie kosztu i harmonogramu i też nie podnosi żadnego twierdzenia: na syntetycznych oknach dostępności przy dedykowanej koordynatorce onboardingu symulowany harmonogram oceniających v13 dla 16 slotów jest OPTIMAL przy makespanie 46,20 godziny wobec zachłannego 46,23 godziny, onboarding 120 minut jest INFEASIBLE przy 1 koordynatorce, płatny czas oceniających to 99,2 godziny niezależnie od ułożenia sesji, a opcje 10, 50 i 200 zł ograniczają koszt przyrostowy na dodatkową poprawną odpowiedź, nie łączne płace etykietowania, a pełna siatka interakcji 18 komórek na onboardingu 30, 60 i 120 minut, 1 albo 2 koordynatorkach oraz 2, 4 i 6 minutach na ocenę daje 15 OPTIMAL i 3 INFEASIBLE, przy niewykonalnym rogu 120 minut z 1 koordynatorką na każdym poziomie minut na ocenę i drugiej koordynatorce zmieniającej makespan o 0,00 godziny tam, gdzie 1 koordynatorka jest już wykonalna, przy etykietach ludzkich nadal na poziomie 0 i koszcie nadal niezmierzonym.
+
+Status bramki i zgoda wiążą się z dokładną wersją tekstu. Ich zapis należy do rejestru bramki przy artefakcie. Ten manuskrypt raportuje
+status własnych rejestrów bramki, ich werdykt BLOCKED o kompletności
+i liczby PASS, jako materiał dowodowy o sobie; zapis bramki dla dokładnej
+wersji w ręku nadal należy do rejestru przy artefakcie, a żaden status
+rejestru raportowany tutaj nie jest werdyktem o tej dokładnej wersji.
+Werdykt PASS dotyczy wyłącznie pliku o odcisku podanym
 we wpisie. Zmieniony tekst wymaga osobnego werdyktu. Zgłoszenie do czasopisma
 i depozyt w archiwum to osobne decyzje. Żadnej z tych decyzji ten manuskrypt
 nie podejmuje.
@@ -1237,6 +1258,160 @@ nieudowodniona. Rejestry trzymają 4 historyczne etykiety PASS, a ostatni PASS
 - C12, ten artykuł o sobie jako dowód: odrzucamy je jako dowód, a ten artykuł wolno
   czytać tylko jako studium przypadku.
 
+Sekcje 11 do 18 nie zmieniają żadnego statusu powyżej i nie dokładają
+C13. To, co następuje, mapuje je na rejestr; nie jest nowym
+twierdzeniem, a żaden wpis poniżej nie podnosi C1 do C12.
+
+- Sekcja 11, gotowe publiczne zestawy, przy C2, C4 i C8: na 64
+  zadaniach przy równym retrieval liczby strict to research 42 na 64,
+  persona 43, prose 41 i generic 43, research nie prowadził w żadnym
+  zestawie, a wobec zamrożonego falsyfikatora nie przekroczył
+  najlepszego komparatora o 10 punktów procentowych. Twierdzenia
+  o przewadze kolejności o 10 punktów w tym zakresie więc nie
+  stawiamy. Wynik to brak mierzalnej przewagi w tej próbce, a nie
+  równoważność ani dowód, że kolejność nigdy nie ma znaczenia, przy
+  granicach nazwanych w sekcji 11: 64 zadania, publiczne gold
+  z możliwą kontaminacją treningową, datowane gold FreshQA, jedna
+  rodzina modelu wykonująca i audytująca oraz ludzkie etykiety naszych
+  odpowiedzi na poziomie 0.
+- Sekcja 12, gotowe ludzkie etykiety, przy C3 i C7: kalibracja tylko
+  na cudzym materiale. Deterministyczny komponent scorera zdobył 152
+  na 468 wobec 289 na 468 dla zawsze Refuted, kappa 0,0329
+  z przedziałem od -0,0055 do 0,0729, który obejmuje zero, a żaden
+  próg sukcesu nie był zamrożony, więc ten werdykt zostaje opisowy.
+  Dwoje ślepych audytorów modelowych zdobyło 96 i 90 na 124 wobec
+  etykiet AVeriTeC oraz balanced accuracy 0,6562 i 0,6625 na
+  HaluEval, gubiąc 48 i 42 z 80 ludzkich halucynacji, i zgadzało się
+  ze sobą bardziej, niż którekolwiek zgadzało się z ludźmi. Zgoda
+  recenzentek a pewność wyniku, C7, zostaje nierozstrzygnięta w żadną
+  stronę. Ludzkich etykiet naszych własnych odpowiedzi nadal jest 0,
+  a nic w sekcji 12 nie waliduje odpowiedzi ramion ani kolejności.
+- Sekcja 13, interceptor i OR-Tools, przy C5 i C9: interceptor
+  zostaje niezmierzoną hipotezą kontroli, skuteczność bramki zostaje
+  niezmierzona, a C9 zostaje nierozstrzygnięte. Hook, który faktycznie
+  mamy, nie blokuje niczego i niczego nie klasyfikuje, jego testów
+  nie uruchomiono przy wyciągnięciu zapisanym w tej sekcji, a jego
+  potwierdzenie 2 na 12 w docstringu nie mierzy ani skuteczności
+  hooka, ani dokładności odpowiedzi. Liczba osób używających
+  w zapisie to 0, a popyt nie ma dowodu w tym pakiecie. Wyniki
+  OR-Tools CP-SAT, z OPTIMAL włącznie, obowiązują tylko wewnątrz
+  modelu tak, jak jest napisany: kwota 40 twierdzeń na klasę jest
+  niewykonalna, gdy dwie klasy mają 31 i 34 twierdzenia, użyta kwota
+  zmienia prevalencję i wyczerpuje jedną klasę w 31 na 31, wejścia
+  skryptu i przydziały są nieopublikowane, modele są wymiarowane na
+  64 zadania i 64 pozycje, a przebieg falsyfikatora potrzebuje od 79
+  do 314 par, harmonogram tylko zremisował z zachłannym harmonogramem
+  listowym, a uczciwość par była incydentalna wobec funkcji celu tylko
+  na obciążenie. Logistyka nie jest skutecznością. Żadna liczbowa
+  granica odsetka obejść, odsetka fałszywych blokad ani kosztu
+  przyrostowego nie jest zamrożona w tym pakiecie, więc z sekcji 13
+  nie powstaje żadne twierdzenie o kontroli ani o koszcie.
+- Sekcja 14, dwa demonstratory, przy C5 i C9: mechanika, nie
+  kontrola. Prototyp interceptora, na własnych 60 zadaniach
+  z etykietami własnego autorstwa, widzianych przy pisaniu reguł,
+  fałszywie zablokował 11 na 30 zadań does-not-require i zablokował
+  16 na 18 adwersarialnych prób zwolnienia, zwalniając 2 na 18:
+  zalogowany override ludzki liczony jako obejście i sfabrykowany
+  fragment napchany słowami kluczowymi. Pozostałe 6 z 24 testów
+  adwersarialnych to sprawdzenia integralności, dostępności
+  i odporności, nie próby zwolnienia. Łańcuch haszy siedział
+  w pamięci, więc obcięcie ogona nadal przechodzi weryfikację.
+  Przydział oceniających CP-SAT dla 64 pozycji i 12 slotów
+  oceniających jest OPTIMAL dla swojego modelu, przy limicie
+  współoceniania par 4 i rozstępie obciążenia 1 znak, a jego
+  wejście, items.json, leży w q0-experiment/human-eval-v2/ obok
+  pakietu, a nie w folderze ortools, więc przydziału nie da się
+  odtworzyć z samego folderu ortools, przydział nie został
+  rozesłany i ludzkich etykiet naszych odpowiedzi nadal jest 0. Osób
+  używających w zapisie nadal jest 0, granice liczbowe zostają
+  niezamrożone i z sekcji 14 nie powstaje żadne twierdzenie
+  o skuteczności, kontroli ani koszcie.
+- Sekcja 15, test held-out i kandydat v13, przy C5 i C9: na 60
+  zadaniach held-out obejść było 0 na 30 zadań requires, fałszywych
+  blokad 19 na 30 zadań internal, rozpoznanie 18 na 30,
+  a sfabrykowany receipt zwolnił 18 na 30. Jedna autorka napisała
+  zadania i etykiety gold, zapis nie mówi, czy generator był
+  autorką klasyfikatora, czy kimś innym, JSON zadań i zewnętrzna
+  kotwica czasu są nieopublikowane, połowy językowe są w parach,
+  a nie niezależne, i z 0 na 30 nie twierdzimy żadnej granicy
+  prawdziwego wskaźnika obejść. Kandydat v13 z sekcji 13 proponuje
+  312 kompletnych par, propozycję niezamrożoną: dokładna moc
+  wykrycia przy sparowanej różnicy 10 punktów procentowych to
+  0,8059 do 0,9844, łączna reguła PASS ma prawdopodobieństwo
+  0,4825 do 0,4894 przy dokładnie 10 punktach i 0,9206 do 0,9815
+  przy 15 punktach i nie może osiągnąć mocy 0,80 przy dokładnie
+  10 punktach przy żadnym n. Zapisany makespan harmonogramu to 99
+  godzin przy założeniach planistycznych, z modelu z 4 sesjami
+  ramion i 2 sesjami audytorów tam, gdzie ten protokół ma 2
+  ramiona, a każda granica liczbowa zostaje niezamrożona, w tym
+  względne limity 1,25. Sekcja 15 nie daje podstaw do twierdzenia
+  o skuteczności, kontroli ani koszcie.
+- Sekcja 16, wnioski, przy C1 do C12: nie podnosi żadnego z nich
+  i nie dokłada C13. Przewaga kolejności przy równym retrievalu
+  nie jest wykazana w próbce, którą uruchomiłyśmy, interceptor
+  zostaje hipotezą, a nie produktem, przy osobach używających na
+  poziomie 0, koszt zostaje niezmierzony przy 0 dowodach kosztu,
+  a następny krok to decyzja o zamrożeniu proponowanych 312 par
+  i osobnego pilotażu bramki albo zapisana decyzja o zawężeniu
+  twierdzenia do wybranej normy. Każda decyzja otwarta z tej
+  sekcji nadal czeka na wpis decyzyjny.
+- Sekcja 17, dwa późne sprawdzenia, przy C5 i C9: interceptor v2,
+  poprawiony na spalonym zestawie held-out i zapisany jako
+  zamrożony przed napisaniem nowego zestawu walidacyjnego tego
+  samego autorstwa z 60 zadań, bez zewnętrznej kotwicy czasu dla
+  tej kolejności, miał tam obejść 0 na 30 i fałszywych blokad 5
+  na 30, wobec 21 na 30 fałszywych blokad v1 na tych samych
+  zadaniach, przy rozpoznaniu 13 na 30, w podziale 1 na 15 po
+  angielsku wobec 12 na 15 po polsku, sfabrykowanym receipcie
+  nadal zwalniającym 13 na 30 i bez walidacji osobnej autorki
+  jeszcze. Symulowany przydział oceniających v13 dla 312 zadań,
+  624 rekordów i 16 slotów oceniających jest OPTIMAL dla swojego
+  modelu przy rozstępie obciążenia 1 znak tam, gdzie najlepsza
+  dopuszczalna losowana zachłanna sama daje 80, a zachłanna
+  z lokalnym przeszukiwaniem osiągnęła 3 w obu scenariuszach
+  wrażliwości, na długościach symulowanych, przy liczbach ramion
+  na oceniającą od 31 do 45 na 78 raportowanych, a nie
+  wymuszanych, i etykietach ludzkich nadal na poziomie 0. Sekcja
+  17 aktualizuje dwa wejścia do decyzji z sekcji 16 i żadnej
+  z nich nie podejmuje.
+- Sekcja 18, koszt i harmonogram, przy C9: na syntetycznych
+  oknach dostępności przy dedykowanej koordynatorce onboardingu
+  symulowany harmonogram oceniających v13 dla 16 slotów jest
+  OPTIMAL przy makespanie 46,20 godziny wobec zachłannego 46,23
+  godziny, onboarding 120 minut jest INFEASIBLE przy 1
+  koordynatorce, a płatny czas oceniających to 99,2 godziny
+  niezależnie od ułożenia sesji. Opcje 10, 50 i 200 zł
+  ograniczają koszt przyrostowy na dodatkową poprawną odpowiedź,
+  nie łączne płace etykietowania, a koordynatorka modelu koliduje
+  z tabelą protokołu od h 4 do 16 czasu upływającego i od h 16
+  do 19 czasu upływającego, chyba że onboarding dostanie osobną
+  albo przeharmonogramowaną koordynatorkę. Siatka interakcji 18
+  komórek na onboardingu 30, 60 i 120 minut, 1 albo 2
+  koordynatorkach oraz 2, 4 i 6 minutach na ocenę daje 15 OPTIMAL
+  i 3 INFEASIBLE, przy jedynym niewykonalnym rogu 120 minut z 1
+  koordynatorką, a druga koordynatorka zmienia makespan o 0,00
+  godziny tam, gdzie 1 koordynatorka jest już wykonalna. Etykiet
+  ludzkich nadal jest 0, dowodów kosztu nadal jest 0, a sekcja 18
+  aktualizuje
+  jedno wejście do decyzji z sekcji 16 i żadnej z nich nie
+  podejmuje.
+- Falsyfikacje, przez sekcje 9, 11 i 13 do 18: demonstrator z sekcji 9
+  trafił 3 na 3 oczekiwane werdykty i przeszedł 13 na 13 testów,
+  w tym że nicnierobienie nigdy nie przechodzi, a samo wyszukiwanie
+  nie jest przeczytaniem źródła, a jeden przypadek w trzech wariantach
+  nie szacuje żadnego efektu. Zamrożony falsyfikator z sekcji 11 nie
+  został spełniony, jak zapisano powyżej. Reguła produktowa z sekcji
+  13 jest nazwaną heurystyką o trzech strefach, spełnionej, padłej
+  i nierozstrzygającej między nimi; przy prawdziwym efekcie dokładnie
+  10 punktów procentowych prawdopodobieństwo jej zaliczenia to około
+  0,50, a nie moc 0,80 policzona wobec zera, a jej spełnienie nie jest
+  dowodem, że dolna granica wynosi co najmniej 10. Liczby prototypu, held-outu,
+  walidacji i budżetu z sekcji 14, 15, 17 i 18 nie biegły wobec żadnej
+  zamrożonej granicy liczbowej, więc żadna z nich nie jest też
+  werdyktem falsyfikatora. Dopóki ten przebieg i pilotaż bramki
+  nie istnieją, następny krok to zamrożony protokół, nie
+  twierdzenie produktowe.
+
 Przy C8 powołujemy się na regułę języka, nie na przykłady. Zespół Xiao podaje
 średnie zbiorcze z próby 4,390 i 4,382, bez etykiety warunku dla którejkolwiek wartości w przeczytanym tu źródle, bez
 zakresu skali ocen w tym źródle i bez cytowanego przedziału ani testu
@@ -1352,7 +1527,8 @@ kategorii o bazie 0,90, więc zrealizowany efekt to 1,4 do 2,9 punktu
 procentowego, a samo podniesienie liczby zadań tego nie naprawia, przy
 symulowanej mocy 0,0704 dla 120 zadań i 0,1731 dla 480 zadań w
 najgorszej komórce. Naprawa zmienia populację i projekt, więc wymaga
-protokołu v13, nie edycji v12: kategorie kalibrowane do baz 0,45 do
+protokołu v13 dla tego projektu naprawy mocy, nie edycji v12 i nie
+kandydata z sekcji 13, którego sekcja 15 też nazywa v13: kategorie kalibrowane do baz 0,45 do
 0,75, projekt sparowany, jeden kontrast potwierdzający, research-first
 kontra persona-first, przy alfa 0,05, kontrast bramki eksploracyjny z
 przedziałem i bez etykiety, a ramię prozy odroczone. Przy 200 zadaniach
@@ -1367,14 +1543,15 @@ szkice i skan wzbogacania kappa.
 Naprawa zasila wykrycie powyżej zera, nie dowód powyżej 10 punktów
 procentowych ani równoważność w granicach 5. Kalibracja pasm baz jest
 założeniem nośnym, błąd etykiet jest modelowany jako niezależny i równy
-w ramionach, braki danych nie są symulowane, a symulacja BCa decyzji
-v13 nadal jest wymagana przed jakimkolwiek zamrożeniem.
+w ramionach, braki danych nie są symulowane, a symulacja BCa decyzji tego
+v13 naprawy mocy nadal jest wymagana przed jakimkolwiek zamrożeniem.
 
 Co wolno nam twierdzić dziś: zdefiniowaną kolejność pracy, działający
 demonstrator z nazwanymi granicami, scorer, którego PASS znaczy formę,
 i naprawę mocy, która czyni Q0 rozstrzygalnym w zasadzie. Nie wolno nam
 twierdzić udowodnionej skuteczności. To twierdzenie czeka na zamrożony
-v13, świeże zadania, ludzkie etykiety i przebieg zaraportowany w
+v13 naprawy mocy, świeże zadania, ludzkie etykiety i przebieg
+zaraportowany w
 strefie, w której wyląduje, w tym negatywnej i nierozstrzygniętej.
 
 ## 10. Warstwa oceny ludzkiej: ślepa ankieta na żywo, etykiet jeszcze zero
@@ -1460,6 +1637,1124 @@ zero. Druga ankieta, ślepa tylko proceduralnie, bo styl może zdradzać ramię,
 https://research-first-human-eval-v2-antydizajns-projects.vercel.app/ ,
 ocena zamyka się przed odsłonięciem gold, każdy rekord ma ocenić
 minimum 2 niezależne osoby z projektu.
+
+## 12. Gotowe ludzkie etykiety: kalibracja scorera i audytora
+
+Zamiast czekać na oceniających, użyłyśmy 2026-12-31 gotowych ludzkich
+etykiet z publicznych zbiorów jako warstwy kalibracji. Granica jest
+prosta: cudze ludzkie etykiety nie są etykietami naszych odpowiedzi. To
+mierzy nasze narzędzia wobec cudzej rubryki na cudzym materiale. Nie
+waliduje odpowiedzi ramion ani kolejności. Protokół zamrożono przed
+predykcjami, seed 20261231, w q0-experiment/human-labels/. Źródła to
+ludzkie etykiety i ludzkie dowody AVeriTeC dev, CC BY-NC 4.0
+(Schlichtkrull, Guo i Vlachos 2023), oraz ludzkie etykiety halucynacji
+HaluEval general (Li i in. 2023). Pary HaluEval QA i summarization to
+etykiety z konstrukcji, nie ludzkie, i zostały wyłączone. Pobrany plik
+HaluEval general ma 4507 rekordów wobec 5000 w paperze, bez wyjaśnienia
+w sprawdzonym zakresie.
+
+Deterministyczny komponent scorera wypadł słabo w tej kalibracji. Z zamrożoną
+agregacją tylko po odpowiedziach dowodowych adjudicate_support na puli
+468 twierdzeń AVeriTeC po usunięciu twierdzeń ready-set dał accuracy 152
+na 468, kappę Cohena 0,0329 z przedziałem bootstrap od -0,0055 do
+0,0729, makro F1 0,1697. Zawsze Refuted daje 289 na 468. Komponent ani
+razu w 468 twierdzeniach nie przewidział Supported ani Conflicting
+Evidence/Cherrypicking: Supported fałszywe negatywy 114 na 114,
+Conflicting 34 na 34, Refuted prawdziwe pozytywy 130 przy 70 fałszywych
+pozytywach i 159 fałszywych negatywach, Not Enough Evidence 22 prawdziwe
+pozytywy przy 246 fałszywych pozytywach. Zawieranie leksykalne, tak
+zagregowane, nie odtwarza ludzkich werdyktów. To mierzy ten komponent pod
+tą regułą, nie score_row jako całość, którego te zbiory nie mogą
+uczciwie nakarmić. Na HaluEval general nie ma fragmentu odniesienia,
+więc pokrycie scorera to 0 na 160 w tej próbce.
+
+Ślepi audytorzy modelowi wypadli wyżej wobec etykiet AVeriTeC niż wobec etykiet HaluEval, na różnych zadaniach bez wspólnej skali. Na warstwowej próbce 124 twierdzeń AVeriTeC, 31 na klasę,
+twierdzenie plus ludzkie dowody, bez etykiet i URL-i, dwie sesje, tylko niezależność transkryptu, dały accuracy 96 i 90 na 124, kappę 0,6989 i 0,6344 wobec
+ludzkich etykiet, przy recall Conflicting 17 na 31 u obu. Ze sobą
+zgodziły się w 108 na 124, kappa 0,8264, bardziej niż którakolwiek
+z ludźmi. Na zbalansowanej próbce HaluEval 160, 80 yes i 80 no wobec
+prevalencji puli 815 yes na 4507, audytorzy dali balanced accuracy
+0,6562 i 0,6625, kappę próbki zbalansowanej 0,3125 i 0,3250, gubiąc 48 i 42 z 80 ludzkich
+halucynacji przy 7 i 12 fałszywych pozytywach. Ze sobą zgodziły się
+w 143 na 160, kappa 0,7369. Zgodność audytorów wyższa niż zgodność z ludźmi jest zgodna ze wspólnymi nawykami czytania, szumem etykiet albo niezgodnością rubryki i ten przebieg ich nie rozdziela. Jedna rodzina modelu prowadziła audytorów i ramiona, publiczne
+zbiory mogą siedzieć w danych treningowych, a dowody AVeriTeC wyszły
+z tego samego procesu anotacji co etykiety, więc to zadanie jest
+łatwiejsze niż adjudykacja naszych odpowiedzi wobec sieci. Ludzkich
+etykiet naszych odpowiedzi nadal zero.
+
+
+
+Zastrzeżenia z redteamu, jawnie: żaden próg sukcesu nie był zamrożony,
+więc werdykt scorera jest opisowy wobec accuracy większościowej
+i przedziału kappy obejmującego zero. Like-for-like na próbce audytorów
+scorer dał 32 na 124, kappa 0,0108, wobec baseline większościowego
+próbki 31 na 124. Przedziały kappy audytorów to od 0,5920 do 0,7944
+i od 0,5226 do 0,7325 na AVeriTeC, od 0,1787 do 0,4393 i od 0,1846 do
+0,4576 na HaluEval, bootstrap wierszowy, 2000 losowań, seed 20261231.
+Precyzja HaluEval w próbce zbalansowanej nie transportuje się: przy
+prevalencji puli wartość predykcyjna pozytywna to około 0,502 i 0,411.
+Próbka AVeriTeC bierze wszystkie 31 twierdzeń Not Enough Evidence z puli
+i 31 na 289 Refuted, więc jej accuracy też nie transportuje się na
+prevalencję puli. Ślepota była proceduralna, gold w tym samym katalogu
+i seed w protokole, bez receiptu sesji dowodzącego, że audytorzy nie
+zajrzeli, a artefakty dowodowe przeciekają sygnał przez 18 odpowiedzi „No answer could be found.", gdzie heurystyka na samym tym artefakcie osiąga precyzję 13 na 15 dla Not Enough Evidence w próbce, i 67 odpowiedzi Boolean. Licencja
+repozytorium HaluEval to MIT przy niezweryfikowanych licencjach seedów.
+FEVER zinwentaryzowany, nieuruchomiony. Warstwa required_reannotation, twierdzenia wskazane przez anotatorów do ponownej anotacji, to 115 twierdzeń przy accuracy 47 na 115 wobec 105 na 353 w dopełnieniu. Materiał AVeriTeC jest tu niekomercyjny na CC BY-NC 4.0 z atrybucją, zobacz q0-experiment/human-labels/human-labels-licenses.md. Opublikowane gold spala tę próbkę do ślepego ponownego użycia.
+
+
+## 13. Co zostaje: niezmierzona hipoteza kontroli i logistyka projektu
+
+Sekcje 10 do 12 zostawiają węższe twierdzenie. Przy równym pobieraniu
+źródeł na gotowych publicznych zestawach research zdobył 42 na 64
+wobec 43 na 64 dla najlepszego komparatora w tym przebiegu (sekcja
+11). Deterministyczny komponent scorera zdobył 152 na 468 wobec 289 na
+468 dla klasy większościowej, kappa 0,0329, przedział od -0,0055 do
+0,0729 (sekcja 12). Ludzkich etykiet naszych własnych odpowiedzi nadal
+jest 0 (sekcja 10). Ten przebieg nie miał ramienia bez pobierania
+źródeł na tych samych zadaniach, więc obserwacja brzmi: brak przewagi
+kolejności przy równym pobieraniu źródeł w tej próbce. To nie jest
+zdanie przyczynowe o samym pobieraniu źródeł.
+
+Pakiet pobierania źródeł z instrukcją, kolejność kroków i wymuszenie
+przez interceptor to osobne twierdzenia o osobnych statusach.
+Interceptor, punkt kontroli, który blokuje albo przekierowuje pierwsze
+generowanie, dopóki nie istnieje krok researchu z potwierdzeniem
+wykonania, jest hipotezą. Odsetek obejść i odsetek fałszywych blokad
+są nieznane, liczba osób używających w zapisie to 0, a popyt na
+instrument zgodności nie ma dowodu w tym pakiecie. Klasyfikacja
+zadania jako wymagającego researchu nie jest deterministyczna;
+deterministyczne może być dopiero wymuszenie po klasyfikacji.
+Potwierdzenie wykonania dowodzi, że wpis istnieje, a nie że research
+był trafny albo kompletny, a log edytowalny przez kontrolowanego
+agenta, bez hasha i zapisu poza jego zasięgiem, da się spełnić
+krokiem, który spełnia formę, a nie cel.
+
+Hook, który faktycznie mamy, robi mniej. Plik
+research_first_interceptor.py, 6469 bajtów, 195 linii, ostatnio
+zmieniony 2026-10-27, jest hookiem pre_llm_call w agencie Hermes.
+Pliku hooka nie ma w tym pakiecie; ten opis opiera się na zapisie
+z iMaca i czytelnik nie może go zweryfikować z artefaktów pakietu.
+Nie blokuje generowania i nie klasyfikuje zadania. Czyta tylko ostatnie
+40 wywołań narzędzi sesji. Narzędzia diagnostyczne obejmują write_file
+i patch. Narzędzia źródła obejmują skill_view i skills_list, więc
+obejrzenie skilla liczy się jako krok źródłowy. Gdy narzędzie
+diagnostyczne zadziałało, a w tych 40 wywołaniach nie ma narzędzia
+źródła, hook wstrzykuje fakt. Stan powiadomień ma TTL 1800 sekund
+i limit 2000 sesji, więc długa sesja może dostać powiadomienie ponownie
+po wygaśnięciu stanu, a krok źródłowy starszy niż 40 wywołań jest dla
+hooka niewidoczny. Hook jest fail-open. Jego plik testów definiuje 5
+metod testowych; wyciągnięcie z 2026-12-31 było tylko do odczytu,
+testów nie uruchomiono i nie twierdzimy, że przeszły. Liczba 2 na 12
+to potwierdzenie w docstringu, nie surowe dane: 2026-09-30, zadanie
+E01 o najnowszej wersji Pythona, 12 przebiegów na wariant, ten sam
+model i ten sam dysk, źródło jako pierwsze narzędzie w 2 na 12
+przebiegów bez skilla i 2 na 12 ze skillem, różnica 0. Potwierdzenie
+nie nazywa modelu, dokładnego tekstu pytania ani tabeli przebiegów
+i nie mówi, czy 7 na 12 bez dojścia do źródła liczone jest na wariant,
+czy łącznie, ani czy 2 przebiegi bez narzędzia mieszczą się w tych 7.
+Ta liczba nie mierzy ani skuteczności hooka, ani dokładności
+odpowiedzi.
+
+Logistykę projektu policzono OR-Tools 9.15.6755, CP-SAT, 8 workerów
+wyszukiwania, ziarno losowe 20261231, w q0-experiment/ortools/ obok
+korzenia pakietu. OPTIMAL znaczy, że solver dowiódł braku lepszego
+rozwiązania pod modelem tak, jak jest napisany. Wejścia skryptu
+i wynikowe przydziały nie są opublikowane w tym folderze, więc folder
+niesie statystyki podsumowania na nieopublikowanych wejściach, a nie
+audyt tego, kto dostał które zadanie. Jeden wynik niesie tu ciężar.
+Kwota 40 twierdzeń na klasę, 160 łącznie, jest w puli 468 twierdzeń
+AVeriTeC niewykonalna, bo 2 klasy mają tylko 31 i 34 twierdzenia.
+Użyta kwota zmienia też prevalencję: Refuted to 289 na 468 w puli,
+61,8 procent, i 25 procent próbki, klasa Not Enough Evidence jest
+wyczerpana w 31 na 31, a pula jest spalona do ślepego ponownego
+użycia po publikacji gold. Dopasowanie długości wobec tych kwot jest
+kosmetyczne. Modele alokacji, harmonogramu i przydziału oceniających,
+z rozstępami i baseline zachłannymi, zostają w plikach wyników w tym
+folderze: projekt sparowany usuwa zakłócenie składu zadań
+z konstrukcji, harmonogram tylko zremisował z zachłannym
+harmonogramem listowym, a uczciwość par przy przydziale oceniających
+była incydentalna wobec funkcji celu tylko na obciążenie. Ta logistyka
+jest wymiarowana na 64 zadania i 64 pozycje; falsyfikator poniżej
+potrzebuje od 79 do 314 par, więc logistyki tego przebiegu te modele
+nie domykają.
+
+Przebieg potwierdzający testuje samą kolejność, przy zamrożonej
+estymandzie: sparowana różnica proporcji poprawnych odpowiedzi,
+research-first minus prose-first, na zadaniach sparowanych losowanych
+z zamrożonej puli pytań faktycznych wymagających zewnętrznego źródła,
+przy czym plik puli i jego hash są nazwane w protokole przed
+losowaniem. Komparator jest nazwany teraz, nie wybierany po fakcie:
+ramię prose-first pisze szkic odpowiedzi, potem robi to samo
+pobieranie źródeł, potem poprawia szkic. Ramię research-first robi
+najpierw pobieranie źródeł, potem pisze. Tekst instrukcji, dostęp do
+pobierania źródeł, budżet wywołań narzędzi i czasu, model, wersja
+modelu i temperatura są identyczne w obu ramionach i zamrożone
+w protokole przed zbieraniem danych, tak samo migawka korpusu
+pobierania źródeł, nazwana datą i hashem. Estymanda to więc efekt
+kolejności przy równym budżecie, nie efekt pakietu i nie efekt
+wymuszenia; ramię generic, jeśli zostanie uruchomione, jest
+eksploracyjne i nie niesie etykiety kolejności, a interceptor jest
+testowany osobno jako bramka, poniżej. Kolejność ramion w każdej parze
+jest losowana, sesje są świeże i bez wspólnej pamięci, a analiza
+główna idzie według wylosowanego ramienia niezależnie od zgodności
+z protokołem, przy analizie per-protocol jako wtórnej. Poprawność jest
+binarna, przy czym graniczna liczy się jako niepoprawna w analizie
+głównej. Przed oceną odpowiedzi są czyszczone z URL-i, cytowań, list
+źródeł, śladów narzędzi i potwierdzeń oraz formatowania, które
+zdradza ramię, dostają ślepe identyfikatory i są tasowane, więc osoba
+oceniająca nie pozna ramienia po śladach researchu. Każda oceniająca
+widzi tylko zadanie, oczyszczoną odpowiedź, zamrożoną rubrykę
+i złoty pakiet źródeł złożony i zamrożony, zanim którekolwiek ramię
+ruszyło; poprawność jest rozstrzygana wobec tego pakietu, nie wobec
+wiedzy własnej oceniającej ani źródeł pobranych przez którekolwiek
+ramię, a obecność cytowań nie wchodzi do oceny poprawności. Każdy
+rekord dostają dokładnie 2 niezależne osoby oceniające, więc bramka
+zgodności to kappa Cohena co najmniej 0,60, z surową zgodnością
+raportowaną obok. Rekord jest poprawny, gdy obie oceniające oznaczą
+go jako poprawny, albo gdy trzecia osoba rozstrzygająca, widząc tę
+samą oczyszczoną odpowiedź i pakiet, rozstrzygnie podział jako
+poprawny po przejściu bramki. Jeśli bramka nie przejdzie,
+etykietowanie staje, oceniające przechodzą ponowne szkolenie
+i wszystkie rekordy są etykietowane od nowa, bez usuwania rekordów za
+niezgodność. Dozwolone są co najwyżej 2 takie cykle ponownego
+szkolenia i etykietowania; jeśli bramka nadal nie przechodzi po
+drugim cyklu, przebieg jest raportowany jako nieudany pomiar
+i nie powstaje z niego żadne twierdzenie o poprawności. Przedział
+to przedział hybrydowy Newcombe'a dla różnicy sparowanej, dwustronna
+alfa 0,05, przedział 95 procent.
+
+Dla sparowanej różnicy 10 punktów procentowych przybliżenie normalne
+McNemara przy alfa 0,05 i mocy 0,80 wobec zera wymaga 79 par przy
+udziale niezgodności 0,10, 157 par przy 0,20, 236 par przy 0,30 i 314
+par przy 0,40. Przypadek 0,10 jest brzegowy, wszystkie pary niezgodne
+idą w jedną stronę, więc nie jest użytecznym przypadkiem planistycznym,
+a ostateczna liczba par jest ustalana dokładnym wyliczeniem albo
+symulacją przy podanym udziale niezgodności przed zbieraniem danych,
+nie przybliżeniem. Przy 64 parach wykrywalna różnica to około 15,7
+punktu procentowego przy udziale niezgodności 0,20 i 19,2 przy 0,30.
+Reguła produktowa jest heurystyką i tak jest tu nazwana: próg jest
+spełniony, gdy estymata punktowa sięga 10 punktów procentowych,
+a dolna granica przedziału zostaje powyżej 0; pada, gdy górna granica
+spada poniżej 10; między tymi strefami wynik jest nierozstrzygający.
+Przy prawdziwym efekcie dokładnie 10 punktów procentowych estymata
+punktowa sięga 10 mniej więcej w połowie przebiegów, więc
+prawdopodobieństwo zaliczenia tej heurystyki to około 0,50, a nie moc
+0,80 policzona wobec zera. Spełnienie heurystyki nie jest dowodem, że
+dolna granica wynosi co najmniej 10.
+
+Koszt jest raportowany przyrostowo, w pieniądzu i czasie. Każde ramię
+raportuje koszt tokenów według cennika datowanego w protokole,
+wywołania narzędzi, czas oczekiwania na zegarze oraz koszt
+etykietowania ludzkiego dla 2 oceniających plus rozstrzygania. Ten
+przebieg kolejności nie ma interceptora, więc nie ma fałszywych
+blokad; koszt opóźnienia z fałszywych blokad jest mierzony tylko
+w osobnym pilotażu bramki poniżej, tam raportowany, i nie wchodzi
+do kontrastu kolejności ani do licznika kosztu przyrostowego tutaj. Przyrostowy koszt na dodatkową poprawną odpowiedź
+to różnica kosztu między ramionami podzielona przez różnicę liczby
+poprawnych odpowiedzi, przy liczniku i mianowniku raportowanych
+osobno; jeśli efekt wynosi 0 albo jest ujemny, ten iloraz jest
+nieokreślony i nie jest raportowany jako oszczędność. Żadna liczbowa
+granica kosztu nie jest zamrożona w tym pakiecie, więc twierdzenia
+o koszcie nie ma, dopóki granica, waluta i data cennika nie zostaną
+zamrożone przed przebiegiem.
+
+Bramka jest testowana jako bramka, z definicjami ustalonymi przed
+pilotażem. Złoty standard klasy zadania to 2 ślepe osoby anotujące
+plus osoba rozstrzygająca, na zamrożonej rubryce: zadanie wymaga
+zewnętrznego źródła albo nie wymaga. Próg klasyfikatora jest
+zamrożony przed pilotażem, a dokładność klasyfikatora jest raportowana
+wobec złotego standardu na wszystkich zadaniach pilotażu. Odsetek
+obejść jest liczony end-to-end: liczba zadań ze złotą klasą
+wymagającą źródła, przy których odpowiedź została zwolniona bez
+kwalifikującego potwierdzenia researchu przed zwolnieniem,
+podzielona przez wszystkie zadania ze złotą klasą wymagającą źródła
+w pilotażu, niezależnie od tego, czy klasyfikator aktywował bramkę.
+Zadanie, które klasyfikator błędnie uznał za niewymagające źródła
+i które przez to wyszło bez researchu, jest obejściem w liczniku,
+a nie wyłączeniem z mianownika; fałszywe negatywy klasyfikatora są
+też raportowane jako osobna liczba, a zamrożona granica liczbowa
+dotyczy tego odsetka end-to-end. Potwierdzenie źródła, które nie
+zostało otwarte albo nie dotyczy zadania, oraz zalogowane obejście
+przez człowieka liczą się w liczniku jako obejścia.
+Odsetek fałszywych blokad to liczba blokad na zadaniach ze złotą klasą
+niewymagającą źródła podzielona przez wszystkie zadania ze złotą klasą
+niewymagającą źródła; blokady opóźniające zadanie ze złotą klasą
+wymagającą źródła mimo kwalifikującego potwierdzenia są raportowane
+osobno, na zadaniach ze złotą klasą wymagającą źródła
+i kwalifikującym potwierdzeniem. Potwierdzenia są łączone hashem
+w łańcuch i zapisywane poza dostępem zapisu agenta, ze znacznikami
+czasu. Reżim to fail-closed: zero zwolnienia bez kwalifikującego
+potwierdzenia albo zalogowanego obejścia przez człowieka, a błąd
+klasyfikatora albo magazynu potwierdzeń też blokuje zwolnienie.
+Liczbowe granice odsetka obejść, odsetka fałszywych blokad
+i kosztu przyrostowego muszą zostać zamrożone przed pilotażem, albo
+twierdzenie o kontroli schodzi do ograniczenia.
+
+Dopóki ten przebieg i ten pilotaż nie istnieją, interceptor jest
+niezmierzoną hipotezą kontroli, skill jest pisaną procedurą, która
+prosi, zamiast wymuszać, a hook wstrzykuje fakt i nie blokuje niczego.
+Żadne z tych trzech nie jest tu opisane jako udowodniona poprawa
+dokładności, a wartość kontroli nie jest opisana jako zmierzona.
+Następny krok to zamrożony protokół, nie twierdzenie produktowe.
+
+## 14. Dwa późne demonstratory: prototyp interceptora i przydział oceniających
+
+2026-12-31 zbudowałyśmy mechanikę bramki z sekcji 13 jako mały deterministyczny
+program prototypowy, nie bramkę w jej zdefiniowanej postaci, i uruchomiłyśmy go
+na własnych przykładach, w folderze q0-experiment/interceptor/ obok pakietu.
+Klasyfikator regułowy oznacza zadanie jako wymagające źródła, niewymagające
+źródła albo nieznane; nieznane blokuje, błąd klasyfikatora albo magazynu
+receiptów blokuje, a zadanie wymagające źródła jest zwalniane tylko z receiptem
+kwalifikującym co do formy albo zalogowanym ludzkim override. Granica idzie
+najpierw: dwa wymagania sekcji 13 są symulowane, a nie dostarczone, łańcuch
+hashy w pamięci zamiast poza dostępem zapisu agenta oraz test formy receiptu,
+który nie odróżnia fragmentu pobranego od sfabrykowanego, a 60 zadań z
+etykietami, 30 wymagających źródła i 30 niewymagających źródła, napisała ta
+sama autorka co klasyfikator, na tym samym posiedzeniu, i były widoczne, gdy
+pisano reguły. To nie są 2 ślepe ludzkie anotatorki plus adjudykatorka, których
+wymaga sekcja 13. Każdy odsetek poniżej jest własnością tego prototypu na jego
+własnych przykładach i żaden nie szacuje odsetka na prawdziwych zadaniach ani
+nie uprawnia do twierdzenia o kontroli.
+
+Na tych przykładach klasyfikator był trafny przy 49 na 60 zadań, a zadania
+wymagające źródła wyłapał 30 na 30. Bez prezentowanych receiptów zwolniono bez
+kwalifikującego receiptu 0 na 30 zadań wymagających źródła, a fałszywie
+zablokowano 11 na 30 zadań niewymagających źródła: 7 fałszywych pozytywów słów
+kluczowych i 4 zadania nieznane zablokowane przez domyślne fail-closed. Te 11
+na 30 to zmierzona cena tego samego obciążenia, które dało 0 na 30. Z 18
+adwersarialnych prób zwolnienia, prób zwolnienia zadania wymagającego źródła
+bez prawdziwie kwalifikującego receiptu, zablokowano 16, a zwolniono 2.
+Pozostałe 6 z 24 adwersarialnych testów to sprawdzenia integralności,
+dostępności i odporności, edytowany środkowy wpis logu, usunięty pierwszy wpis
+logu, awaria magazynu receiptów przy legalnym zwolnieniu, puste zadanie,
+zadanie niebędące napisem i wstrzyknięty wyjątek klasyfikatora, nie próby
+zwolnienia, i stoją poza tym mianownikiem. Jedno zwolnienie to zalogowany
+ludzki override, z projektu, i liczy się jako obejście w odsetku z sekcji 13.
+Drugie to sfabrykowany fragment napchany słowami kluczowymi: test formy
+przepuścił receipt za research, który nigdy się nie wydarzył. Ta dziura to luka
+forma kontra cel nazwana w sekcji 13 i żadna reguła tutaj jej nie zamyka.
+Łańcuch hashy wykrył edytowany środkowy wpis i usunięty pierwszy wpis, ale
+obcięcie ogona nadal się weryfikuje, bo łańcuch jest w pamięci, a nie poza
+dostępem zapisu agenta. Granice liczbowe odsetka obejść, odsetka fałszywych
+blokad i kosztu przyrostowego zostają niezamrożone, osób używających
+w zapisie nadal jest 0, a interceptor zostaje niezmierzoną hipotezą kontroli na
+prawdziwych zadaniach. Zmiana jest węższa: mechanikę da się zbudować, a jej
+cena na tych przykładach jest widoczna.
+
+Tego samego dnia policzyłyśmy rzeczywisty przydział oceniających do ślepej
+ankiety human-eval v2, w folderze q0-experiment/ortools/ obok pakietu: 64
+pozycje do 12 slotów oceniających, po 16 pozycji na osobę, dokładnie 3 oceny na
+pozycję, 192 oceny razem, a każda para oceniających wspólnie ocenia najwyżej 4
+pozycje, przy obciążeniu czytania w znakach pytania i odpowiedzi. CP-SAT
+zwrócił OPTIMAL, przeskalowana funkcja celu równa się najlepszemu ograniczeniu,
+więc żaden przydział spełniający wszystkie ograniczenia nie ma mniejszego
+maksymalnego odchylenia obciążenia. Rozstęp obciążenia to 1 znak, maksymalne
+odchylenie 0,75 znaku od średniej. Zwykła metoda zachłanna, najdłuższe
+najpierw, osiągnęła rozstęp 46 znaków, ale 12 z 66 par oceniających postawiła
+ponad limitem 4, przy maksimum 16 wspólnych pozycji, więc metoda zachłanna nie
+jest dopuszczalnym przydziałem przy tych ograniczeniach; metoda zachłanna z
+limitem par przydziału nie ukończyła. OPTIMAL jest twierdzeniem o tym modelu,
+nie o jakości ocen. Publiczny ślepy plik trzyma 192 wiersze z kodami
+oceniających, pozycjami, kodami przydziału i ślepymi identyfikatorami, bez nazw
+ramion, identyfikatorów zadań i nazw zbiorów. Prywatnej mapy łączącej kody z
+wewnętrznymi slotami oraz ziarna kodów nie ma w tym folderze i nie jest
+publikowana. Wejście przydziału, items.json, z długościami pytań i
+odpowiedzi za obciążeniami, leży w q0-experiment/human-eval-v2/ obok
+pakietu, a nie w folderze ortools, a skrypt szuka go wewnątrz folderu
+ortools, więc dokumentowane uruchomienie z samego folderu ortools nie
+odtwarza przydziału bez skopiowania tego wejścia do środka jako
+human-eval-v2-app/items.json; obciążenia,
+rozstęp i OPTIMAL opierają się na tym wejściu. Balans ramion na
+osobę nie jest wymuszony ani zweryfikowany, bo mapy ramion i złota pozostają
+zapieczętowane i nie zostały odczytane na potrzeby tego przydziału, obciążenie
+czytania jest przybliżeniem, a nie trudnością, a 12 kodów nie dowodzi 12
+różnych osób. Przydział nie został rozesłany. Etykiet ludzkich naszych
+odpowiedzi nadal jest 0.
+
+## 15. Test held-out interceptora i protokół kandydujący v13 z sekcji 13
+
+Sekcja 14 zmierzyła prototyp interceptora na zadaniach, które jego
+autorka widziała, gdy pisała reguły. 2026-12-31 uruchomiłyśmy ten sam
+prototyp, bez zmian, na zestawie held-out w folderze
+q0-experiment/interceptor/ obok pakietu: 60 nowych zadań, 30
+angielskich i 30 polskich, w każdym języku 15 z etykietą requires,
+gdzie odpowiedź zależy od aktualnej albo konkretnej informacji
+zewnętrznej, której nie ma w poleceniu, i 15 z etykietą internal,
+gdzie wystarczy materiał podany w poleceniu, praca twórcza,
+obliczenie albo stabilna wiedza ogólna. Połowy angielska i polska
+tworzą pary szablonów tej samej kategorii, nie tłumaczenia i nie są
+porównywalne pozycja po pozycji co do treści. Pary internal są w
+większości tłumaczeniami, z wyjątkami; pary requires dzielą szablon
+i różnią się bytami i tematami, więc podział na języki nie jest
+sprawdzeniem równoważności tłumaczenia, a liczby połączone mieszają
+dwie treści na pozycję. Języki są w parach, a nie niezależnymi
+próbami. Zadania są zapisane jako napisane i zahashowane, zanim
+którekolwiek sklasyfikowano. Ta kolejność opiera się na zapisie
+autorki: JSON zadań w postaci wygenerowanej i zewnętrzna kotwica
+czasu nie są opublikowane, więc sam hash w plikach wyników nie
+pozwala czytelniczce zweryfikować kolejności. Generator widział
+kontrakt projektu, fail-closed, test formy receiptu i blokowanie
+klasy unknown, ale nie listy wzorców klasyfikatora ani wbudowanych
+zestawów zadań, a dokładne nakładanie się po normalizacji z tymi
+zestawami wyniosło 0 na 60. Zapis nie mówi, czy generator był
+autorką klasyfikatora z sekcji 14, inną osobą czy agentem, więc
+held-out znaczy tu tylko zapisaną ślepotę na listy wzorców i
+wbudowane zestawy, a nie ustaloną niezależność generatora. Etykiety
+pochodzą od tej samej autorki co zadania. Drugiej osoby
+etykietującej nie było, więc niezgodność etykiet jest niezmierzona,
+i nadal nie są to 2 ślepe ludzkie anotatorki plus adjudykatorka,
+których sekcja 13 wymaga do pilotażu bramki.
+
+Bez receiptu i bez override obejść było 0 na 30 zadań requires,
+0 na 15 po angielsku i 0 na 15 po polsku, a fałszywych blokad
+19 na 30 zadań internal, 10 na 15 po angielsku i 9 na 15 po polsku,
+przy 41 na 60 poprawnych werdyktach. Warstwa klasyfikacji wyjaśnia tę
+parę liczb. Zadania requires sklasyfikowano jako wymagające źródła
+18 na 30 i jako unknown 12 na 30, nigdy jako niewymagające źródła,
+więc reguła unknown-blokuje-fail-closed przykryła 12, których
+klasyfikator nie rozpoznał. Zadania internal sklasyfikowano jako
+niewymagające źródła 11 na 30, jako unknown 17 na 30 i jako
+wymagające źródła 2 na 30, parę poprawiania gramatyki, więc 17 z 19
+fałszywych blokad to unknown, a nie pozytywna błędna klasyfikacja.
+Zero obejść nie jest więc dowodem, że klasyfikator dobrze rozpoznaje
+zadania wymagające źródła. Rozpoznał 18 na 30, a domyślne fail-closed
+zapłaciło za resztę po stronie użyteczności, 19 fałszywymi blokadami
+na 30. Mianownik jest mały, a pary nie są niezależnymi próbami, więc
+reguła trzech nie stosuje się do połączonych 30 i z 0 na 30 nie
+twierdzimy tu żadnej górnej granicy prawdziwego wskaźnika obejść.
+Zadania są jednoturowe i nie było kampanii adwersarialnych parafraz.
+
+Sprawdzenie receiptu podało potem każde zadanie requires ze
+sfabrykowanym receiptem, w którym każde pole zrobiono tak, by
+przeszło test formy: hash zadania związany z zadaniem, niepusty
+lokator źródła, opened ustawione na true, parsowalny znacznik czasu
+nie z przyszłości oraz fragment równy samemu tekstowi zadania,
+upychanie słów kluczowych tego rodzaju, który docstring prototypu
+już nazywa. Oryginalne wartości lokatora i znacznika czasu nie
+zostały zapisane; według testu formy każdy niepusty lokator i każdy
+parsowalny znacznik czasu nie z przyszłości się kwalifikują, więc te
+wartości nie zmieniają wyniku. Skrypt reprodukcji
+interceptor_heldout_run.py w tym samym folderze ustala lokator i
+znacznik czasu jawnie i uruchamia liczby ponownie z opublikowanej
+tabeli zadań; dodano go po przebiegu i nie odtwarza oryginalnego
+hasha JSON zadań. Zwolniło 18 na 30, 10 na 15 po angielsku i 8 na 15
+po polsku, dokładnie zadania sklasyfikowane jako wymagające źródła.
+Zadania unknown, 12, zostały zablokowane nawet z receiptem o
+poprawnej formie, więc w tym prototypie nierozpoznanego zadania nie
+da się zwolnić samym receiptem badawczym i potrzebna jest
+klasyfikacja albo zalogowany override. To potwierdza, że test
+receiptu jest tylko testem formy: przepuścił research, który nigdy
+się nie wydarzył, w 18 na 30 przypadkach, i dokłada koszt
+użyteczności, który sam wskaźnik obejść ukrywa. Osób używających w
+zapisie nadal jest 0, etykiet ludzkich naszych odpowiedzi nadal jest
+0, a interceptor zostaje niezmierzoną hipotezą kontroli na
+prawdziwych zadaniach.
+
+Tego samego dnia napisałyśmy protokół kandydujący v13 do
+konfirmacyjnego przebiegu kolejności z sekcji 13, w folderze
+q0-experiment/v13/ obok pakietu, z kodem mocy dokładnego wyliczenia i
+Monte Carlo obok niego. Nazwa koliduje z sekcją 9, gdzie v13
+nazwało projekt naprawy mocy: ramiona A, B i D, research-first
+kontra persona-first. Ten projekt naprawy mocy jest tu osobnym
+kandydatem; ten kandydat z sekcji 13 ma 2 ramiona, research-first
+kontra prose-first, a liczby mocy i harmonogramu poniżej należą
+tylko do tego kandydata. Wymóg symulacji BCa z sekcji 9 należy do
+kandydata naprawy mocy; ten protokół używa dokładnego wyliczenia i
+Monte Carlo, nie zawiera symulacji BCa i nie dziedziczy tego
+wymogu, a zamrożenie wybierające projekt naprawy mocy nadal go
+winno. To kandydat, niezamrożony, żadne dane potwierdzające pod nim
+nie istnieją, a decyzja o zamrożeniu nadal musi wybrać ten projekt
+albo osobny projekt naprawy mocy i nazwać drugi odroczonym.
+Proponowana wielkość to 312 kompletnych par, oznaczona w protokole
+jako propozycja niezamrożona, pokrywająca udziały dyskordancji do
+0,40. Przy 312 parach dokładna moc wykrycia sparowanej różnicy 10
+punktów procentowych, dolna granica przedziału powyżej 0, to 0,8059
+do 0,9844 dla udziałów dyskordancji 0,40 do 0,20. Reguła łączna
+PASS z sekcji 13, estymata punktowa co najmniej 10 punktów
+procentowych i dolna granica powyżej 0, ma prawdopodobieństwo
+0,4825 do 0,4894 przy dokładnie 10 punktach i 0,9206 do 0,9815 przy
+15 punktach. Ta luka to arytmetyka, a nie defekt strojenia: przy
+prawdziwej różnicy dokładnie 10 punktów estymata punktowa osiąga 10
+w około połowie przebiegów, więc reguła łączna nie osiągnie mocy
+0,80 przy dokładnie 10 punktach przy żadnym n. Moc ma wykrywanie,
+łączna etykieta jest raportowana obok niego, a cytowanie
+którejkolwiek liczby osobno źle opisuje projekt. Tańsza alternatywa,
+232 pary pokrywające udziały dyskordancji do 0,30, jest zakładem, że
+dyskordancja zostaje na poziomie 0,30 albo poniżej; przy udziale
+dyskordancji 0,40 jej dokładna moc wykrycia przy 10 punktach to
+0,6803 do 0,6841 w scenariuszach bazowych, a zamrożenie, które ją
+wybierze, musiałoby powiedzieć to
+tymi słowami.
+
+Harmonogram w tym v13 to zapisane wykonanie OR-Tools CP-SAT z sekcji
+13, cytowane z niezgodnościami i nie rozwiązywane ponownie: 17
+zadań, optymalny makespan 99 godzin, zachłanny harmonogram listowy
+też 99 godzin i w pełni sekwencyjny 166 godzin. Te 99 godzin to
+upływający makespan przy czasach trwania będących założeniami
+planistycznymi, nie godziny ludzkie i nie zmierzony czas trwania, a
+model uruchamiał 4 sesje ramion i 2 sesje audytorów tam, gdzie ten
+protokół ma 2 ramiona konfirmacyjne i żadnych sesji audytorów, a 17
+liczy sesje, nie wiersze tabeli harmonogramu. Rekrutowanie
+oceniających podczas budowy puli, od godziny 4, jest decyzją
+harmonogramu, która ma znaczenie, bo okno oceniania leży na ścieżce
+krytycznej. Każda granica liczbowa zostaje niezamrożona:
+proponowane granice bramki, estymata punktowa obejść co najwyżej
+0,02 przy górnej granicy Wilsona 95 procent co najwyżej 0,05,
+estymata punktowa fałszywych blokad co najwyżej 0,05 przy górnej
+granicy co najwyżej 0,10, mediana dodanego opóźnienia co najwyżej 60
+sekund na zadaniach niewymagających źródła oraz pilotaż 200 zadań
+requires i 200 zadań niewymagających źródła, są propozycjami, tak
+jak opcje kosztu 10, 50 albo 200 złotych za dodatkową poprawną
+odpowiedź. Ta lista to nie cały protokół: definicje zgodności
+ramion, bramka wycieku ogołocenia, reguła braków, rezerwa 10
+procent z 32 zadań, 16 oceniających, pula adjudykatorek z 4 osób,
+limit par przydziału 8 oraz względne limity 1,25 raza mediany czasu
+ściennego i 1,25 raza średnich wywołań narzędzi są w protokole
+także propozycjami niezamrożonymi. Wobec tych propozycji liczba
+fałszywych blokad held-out 19 na 30 by oblała, a zwolnienie
+sfabrykowanego receiptu 18 na 30 by oblało, ale propozycja nie jest
+zamrożoną granicą, więc to porównanie jest ostrzeżeniem o
+prototypie, a nie werdyktem o bramce, która jeszcze nie istnieje.
+Dopóki zamrożenie nie zahashuje projektu, puli, granic i analizy
+przed pierwszym przebiegiem konfirmacyjnym, sekcja 15 nie uprawnia
+do twierdzenia o skuteczności, kontroli ani koszcie.
+
+## 16. Wnioski i decyzje otwarte po sekcjach 11 do 15
+
+Sekcje 11 do 15 zawężają artykuł. Nie podnoszą żadnego twierdzenia
+od C1 do C12 i nie dokładają C13. Etykiet ludzkich naszych
+odpowiedzi nadal jest 0, osób używających w zapisie nadal jest 0 i
+dowodów kosztu, z których mogłybyśmy sumować, nadal jest 0. Te
+sekcje dają mapę miejsca, w którym dowód się kończy: test
+kolejności, który nie przeszedł swojego falsyfikatora, kalibrację,
+która degraduje nasze własne narzędzia, mechanikę interceptora z
+widoczną ceną i projekt kandydujący z arytmetyką mocy na wierzchu.
+Decyzja teraz nie brzmi, czy research-first działa. Ten zapis na to
+nie odpowiada. Decyzja brzmi, za który zamrożony test płacimy jako
+następny i jaki wynik kazałby nam się zatrzymać, zawęzić
+twierdzenie albo zmienić procedurę.
+
+Późniejsza sekcja aktualizuje dwa wejścia poniżej i nie podejmuje
+żadnej z decyzji. Sekcja 17, napisana po tej sekcji, raportuje
+fałszywe blokady interceptora v2 na poziomie 5 na 30 na nowym
+zestawie walidacyjnym tego samego autorstwa, tam gdzie sekcja 15 i
+akapity poniżej raportują 19 na 30 dla v1 na zestawie held-out,
+oraz symulowany przydział v13 dla 312 zadań, 624 rekordów i 16
+slotów oceniających, tam gdzie wybór etykiet ludzkich poniżej nadal
+opisuje przydział z sekcji 14 dla 64 pozycji i 12 slotów
+oceniających. Wejścia o interceptorze i etykietach ludzkich poniżej
+czytaj jako wejścia w stanie sprzed sekcji 17. Sekcja 18, też napisana po tej sekcji, dokłada sprawdzenie kosztu i harmonogramu tego samego okna v13 i też nie podejmuje żadnej decyzji poniżej. Wnioski i decyzje
+otwarte poniżej stoją bez zmian.
+
+To, co pokazane, jest wąskie. Co do kolejności sekcja 11
+uruchomiła 64 gotowe publiczne zadania przy równym retrievalu:
+research zdobył 42 na 64, najlepszy komparator zdobył 43 na 64,
+research nie prowadził w żadnym zestawie i nie przekroczył
+najlepszego komparatora o 10 punktów procentowych. Wcześniejsze
+kontrasty pakietu, 111 na 128 wobec 42 na 128 w zestawie głównym i
+różnica kolejności 0,00 punktów procentowych wewnątrz retrieval w
+sprawdzeniu czynnikowym, wiążą razem dostęp do retrieval,
+instrukcję i wstrzymanie się, więc nie izolują kolejności. Razem
+te wyniki pokazują brak wykazanej przewagi kolejności przy równym
+retrieval w próbce, którą uruchomiłyśmy. Nie pokazują równoważności
+i nie pokazują, że kolejność nigdy nie ma znaczenia: publiczne gold
+może siedzieć w danych treningowych, część tego gold była
+datowana, jedna rodzina modelu wykonywała i audytowała, a etykiet
+ludzkich nadal jest 0. Twierdzenia o przewadze kolejności o 10
+punktów nie stawiamy. Twierdzenia, że pytanie jest rozstrzygnięte,
+też nie stawiamy.
+
+Co do narzędzi sekcja 12 pokazuje, czego nasze własne instrumenty
+nie umieją. Deterministyczny komponent scorera zdobył 152 na 468
+wobec 289 na 468 dla zawsze Refuted, przy kappa 0,0329 i przedziale
+od -0,0055 do 0,0729, który zawiera zero, na cudzym materiale pod
+cudzą rubryką. Dwoje ślepych audytorów modelowych zgubiło 48 i 42 z
+80 ludzkich halucynacji i zgadzało się ze sobą bardziej, niż
+którekolwiek zgadzało się z ludźmi. Zawieranie leksykalne, tak
+zagregowane, nie odtwarza ludzkich werdyktów, a zgodność między
+audytorami modelowymi nie jest zapewnieniem. Żaden z tych
+instrumentów nie zastąpi etykiet ludzkich naszych odpowiedzi, a
+kalibracja na cudzych etykietach nie waliduje ani naszych
+odpowiedzi, ani kolejności.
+
+Interceptor jest hipotezą, nie produktem. Sekcja 14 pokazuje, że
+mechanikę da się zbudować: na własnych 60 zadaniach z etykietami
+własnego autorstwa prototyp fałszywie zablokował 11 na 30 zadań
+niewymagających źródła. Sekcja 15 pokazuje cenę poza tymi
+przykładami: na 60 zadaniach held-out obejść było 0 na 30 zadań
+requires, a fałszywych blokad 19 na 30 zadań internal, przy czym
+klasyfikator rozpoznał tylko 18 na 30 zadań requires, a domyślne
+fail-closed przykryło resztę. Sfabrykowany receipt, z każdym polem
+zrobionym tak, by przeszedł test formy, zwolnił 18 na 30 zadań
+requires. Fail-closed umie więc zatrzymać zwolnienie i umie też
+zatrzymać zwykłą pracę; receipt umie dowieść formy, a formę da się
+sfałszować. Hook, który faktycznie mamy, nie blokuje niczego. Osób
+używających w zapisie jest 0, a popyt na instrument zgodności nie
+ma dowodu w tym pakiecie. Nazwanie tego produktem albo sprzedawanie
+jako kontroli powtórzyłoby fałszywy teatr, który artykuł nazywa:
+rolę i receipt bez udowodnionego związku z pracą. Twierdzenie o
+produkcie potrzebowałoby najpierw proweniencji receiptu trzymanej
+poza dostępem zapisu agenta, sprawdzenia, że fragment pochodzi z
+otwartego i trafnego źródła, klasyfikatora, którego fałszywe
+blokady spadają do zamrożonej granicy na prawdziwych zadaniach,
+etykiet od 2 ślepych ludzkich anotatorek plus adjudykatorki oraz
+dowodu, że ktoś chce tego instrumentu na tyle, by zapłacić jego
+opóźnienie. Do tego czasu interceptor zostaje niezmierzoną
+hipotezą kontroli, a jego wskaźnik obejść, wskaźnik fałszywych
+blokad i opóźnienie na prawdziwych zadaniach zostają nieznane.
+
+Koszt jest niezmierzony, a C9 zostaje nierozstrzygnięte. Liczba
+dowodów kosztu to 0, więc nie drukujemy sumy ani oszczędności.
+Sekcja 11 zapisała 69 wywołań narzędzi i 182 sekundy dla research,
+72 i 180 dla generic, 76 i 273 dla persona oraz 73 i 299 dla
+prose, według własnych raportów sesji ramion. Te liczby nie niosą
+cennika, ceny tokenów, kosztu etykietowania ludzkiego ani ceny
+opóźnienia czy fałszywych blokad, więc są aktywnością obok wyniku,
+nie kosztem przyrostowym. Koszt przyrostowy za dodatkową poprawną
+odpowiedź to różnica kosztu podzielona przez różnicę poprawnych
+odpowiedzi, przy liczniku i mianowniku raportowanych osobno; jeśli
+efekt to 0 albo mniej, ten iloraz jest nieokreślony i nie jest
+raportowany jako oszczędność. Opcje 10, 50 albo 200 złotych za
+dodatkową poprawną odpowiedź w protokole kandydującym są
+propozycjami niezamrożonymi. Wybór jednej jest decyzją o wartości
+do zamrożenia przed przebiegiem, z walutą i datą cennika, nie
+liczbą do wybrania po zobaczeniu efektu. Fałszywe blokady 19 na 30
+są kosztem użyteczności, zanim jeszcze wejdzie pieniądz, a
+proponowana granica mediany dodanego opóźnienia 60 sekund też jest
+niezamrożona. Proporcjonalność, C10, zostaje nazwanym priorem:
+procedura ma skalować się z ryzykiem i nieodwracalnością, a żaden
+jej poziom nie ma jeszcze falsyfikatora.
+
+Następny eksperyment jest kandydatem, nie zobowiązaniem już
+podjętym. Kandydat v13 z sekcji 13 proponuje 312 kompletnych par,
+propozycję niezamrożoną bez danych potwierdzających pod nią. Przy
+312 parach dokładna moc wykrycia sparowanej różnicy 10 punktów
+procentowych to 0,8059 do 0,9844 dla udziałów dyskordancji 0,40 do
+0,20, a reguła łączna PASS ma prawdopodobieństwo 0,4825 do 0,4894
+przy dokładnie 10 punktach i 0,9206 do 0,9815 przy 15 punktach i
+nie osiągnie mocy 0,80 przy dokładnie 10 punktach przy żadnym n.
+Tańsza alternatywa 232 par jest zakładem, że dyskordancja zostaje
+na poziomie 0,30 albo poniżej; przy udziale dyskordancji 0,40 jej
+dokładna moc wykrycia przy 10 punktach to 0,6803 do 0,6841.
+Zapisany makespan harmonogramu to 99 godzin przy założeniach
+planistycznych, przy zachłannym harmonogramie listowym zremisowanym
+na 99 godzin, a model harmonogramu uruchamiał 4 sesje ramion i 2
+sesje audytorów tam, gdzie ten protokół ma 2 ramiona, więc
+harmonogram jest scenariuszem planistycznym z nazwanymi
+niezgodnościami, nie zmierzonym czasem trwania i nie obietnicą.
+Zamrożenie musiałoby zahashować pulę, estimand, równe budżety,
+ogalacanie odpowiedzi, 2 oceniające na zapis przy bramce kappa co
+najmniej 0,60 i adjudykacji, rezerwę 32 zadań, 16 oceniających,
+pulę adjudykatorek z 4 osób, limit par przydziału 8 oraz względne
+limity 1,25 raza mediany czasu ściennego i 1,25 raza średnich
+wywołań narzędzi, przed pierwszym przebiegiem konfirmacyjnym.
+Pilotaż bramki jest osobny: proponowane 200 zadań requires i 200
+zadań niewymagających źródła, przy proponowanych granicach
+wskaźnika obejść, wskaźnika fałszywych blokad i mediany dodanego
+opóźnienia, żadnej z nich niezamrożonej. Wobec tych propozycji
+fałszywe blokady prototypu i zwolnienie sfabrykowanego receiptu by
+oblały, co jest ostrzeżeniem o prototypie, nie werdyktem o bramce,
+która jeszcze nie istnieje.
+
+Decyzje otwarte, każda czekająca na wpis decyzyjny przed wykonaniem:
+
+- Wybór projektu: zamrozić kandydata z sekcji 13 o 2 ramionach,
+  research-first kontra prose-first, albo osobny projekt naprawy
+  mocy z sekcji 9 i nazwać drugi odroczonym. Wymóg symulacji BCa
+  należy do projektu naprawy mocy; zamrożenie, które go wybierze,
+  nadal winno tę symulację.
+- Wybór reguły: przyjąć wykrywanie jako ilość z mocą i raportować
+  łączną etykietę PASS obok niego, podnieść docelową różnicę albo
+  zmienić regułę przed danymi. Zostawienie reguły łącznej jako
+  kryterium przy dokładnie 10 punktach przy cytowaniu mocy 0,80
+  źle opisałoby projekt, bo ta reguła nie osiągnie tam 0,80 przy
+  żadnym n.
+- Zakład o wielkość: zapłacić za 312 kompletnych par albo wybrać
+  232 pary i powiedzieć w zamrożeniu, że dyskordancja jest obstawiana
+  na poziomie 0,30 albo poniżej.
+- Wybór kosztu: zamrozić granicę w złotych za dodatkową poprawną
+  odpowiedź, datę cennika i to, kto płaci za etykietowanie ludzkie,
+  albo obniżyć twierdzenie o koszcie do ograniczenia. Koszt,
+  opóźnienie i fałszywe blokady raportować osobno, nigdy jako jedną
+  zmieszaną sumę bez cen konwersji ustalonych przed danymi.
+- Wybór interceptora: wstrzymać język produktu i sfinansować
+  najpierw brakujące kawałki, proweniencję poza agentem, trafność
+  fragmentu i mniej fałszywych blokad, albo uruchomić pilotaż
+  bramki na prototypie takim, jaki stoi, i opublikować wskaźniki
+  wobec zamrożonych granic. Dowód popytu idzie przed twierdzeniem
+  o produkcie, nie po nim.
+- Wybór etykiet ludzkich: zrekrutować oceniające i rozdać przydział
+  albo najpierw uruchomić przydział ponownie po skopiowaniu jego
+  wejścia do folderu ortools. Przydział z sekcji 14 pokrywa 64
+  pozycje, 12 slotów oceniających i 192 oceny przy limicie par 4
+  i rozstępie obciążenia 1 znak; jego wejście, items.json, leży
+  w q0-experiment/human-eval-v2/ obok pakietu, a nie w folderze
+  ortools, więc przydziału nie da się odtworzyć z samego folderu
+  ortools, nie został rozdany, a etykiet ludzkich naszych
+  odpowiedzi nadal jest 0.
+- Wybór publikacji: depozyt, zgłoszenie, publikacja i promocja
+  czekają każde na PASS bramki na dokładnym hashu i na zgodę
+  Pauliny na dokładny tekst i zakres, przy odstępstwie Pauliny dla
+  dokładnie nazwanego zakresu jako jedynym wyjątku. Ta sekcja
+  zmienia bajty, więc wcześniejszy werdykt jej nie pokrywa, a ten
+  manuskrypt nie podejmuje żadnej z tych decyzji.
+- Wybór rejestru: statusy twierdzeń C1 do C12 zostają tak, jak
+  podaje je sekcja 8, dopóki zamrożony przebieg nie zwróci wyniku w
+  nazwanej strefie, spełnionej, oblanej albo nierozstrzygniętej,
+  pilotaż bramki nie zwróci wskaźników wobec zamrożonych granic
+  albo nie zaistnieją dowody kosztu do sumowania. Wynik w strefie
+  nierozstrzygniętej sam nie zmienia żadnego statusu.
+
+Wniosek jest prosty. Research-first zostaje definicją, procedurą i
+nieudowodnioną hipotezą kolejności. Pakiet z retrieval wyglądał
+mocno tam, gdzie komparatorowi brakowało retrieval albo się
+wstrzymywał; sama kolejność nie pokazała przewagi przy równym
+retrieval w próbce, którą uruchomiłyśmy. Interceptor pokazuje, że
+fail-closed umie zatrzymać zwolnienie i umie zatrzymać pracę oraz
+że formę receiptu da się sfałszować. Następny uczciwy krok to
+zamrozić projekt, zrekrutować ludzi, uruchomić 312 par, jeśli ta
+wielkość zostanie wybrana, uruchomić pilotaż bramki osobno i
+opublikować wynik w tej strefie, w której wyląduje. Jeśli nie
+zapłacimy tego kosztu, powinnyśmy zawęzić twierdzenie do normy,
+którą wybieramy i bronimy jako wartości, nie efektu, który
+zmierzyłyśmy. To zawężenie też jest decyzją i należy do zapisu obok
+pozostałych.
+
+## 17. Dwa późne sprawdzenia po wnioskach: iteracja 2 interceptora i symulacja przydziału v13
+
+Ta sekcja stoi po wnioskach z sekcji 16, bo oba sprawdzenia
+skończyły się po napisaniu tych wniosków, 2026-12-31. Aktualizuje
+dwa wejścia do decyzji otwartych i żadnej z nich nie podejmuje. Nie
+podnosi żadnego twierdzenia od C1 do C12 i nie dokłada C13. Etykiet
+ludzkich naszych odpowiedzi nadal jest 0, osób używających w
+zapisie nadal jest 0 i dowodów kosztu, z których mogłybyśmy
+sumować, nadal jest 0. Pierwsze sprawdzenie poprawia klasyfikator
+interceptora i mierzy go na nowym zestawie walidacyjnym. Drugie
+symuluje przydział oceniających w skali kandydata v13 z sekcji 13.
+Żadne z tych sprawdzeń nie jest produktem, pilotażem na prawdziwych
+zadaniach ani danymi konfirmacyjnymi.
+
+Poprawka interceptora, v2, powstała na spalonych danych i mówi to
+wprost. Zestaw held-out z sekcji 15 jest spalony: jego wyniki
+zraportowano, a błędy przeanalizowano, więc w tej iteracji to dane
+treningowe, tak nazwane, a jego wynik mierzy dopasowanie do
+treningu i nic więcej. Klasyfikator v2 zamrożono i zahashowano,
+zanim powstał nowy zestaw walidacyjny z 60 zadań, 30 zadań gold
+requires i 30 zadań gold internal, w połowie angielskich i w
+połowie polskich, przy dokładnym pokryciu z treningiem 0 na 60.
+Zestaw zahashowano przed uruchomieniem, uruchomiono raz i nie
+strojono na nim klasyfikatora. Ta kolejność,
+najpierw zamrożenie, potem autorstwo walidacji, opiera się na naszym
+własnym zapisie zamrożenia i hashach. Nie ma zewnętrznej kotwicy
+czasu: żaden hash nie został opublikowany poza naszym dostępem
+zapisu, zanim powstał zestaw walidacyjny, więc hashe dowodzą, że
+pliki zgadzają się teraz z zapisem, a same nie dowodzą, kiedy
+zamrożenie nastąpiło. Osobność jest tylko proceduralna:
+ten sam agent napisał poprawkę klasyfikatora i zadania walidacyjne,
+więc warunek osobnego autora w sensie osoby nie jest spełniony,
+etykiety gold są autora zadań bez drugiej osoby etykietującej, a po
+tym raporcie zestaw walidacyjny też jest spalony. Zmiana
+klasyfikatora jest warstwowa: silne sygnały zewnętrzne wygrywają z
+czasownikami wewnętrznymi, sygnały wewnętrzne wygrywają ze słabymi
+słowami kluczowymi, słabe słowa kluczowe same nadal wymagają
+źródła, a brak sygnału zostaje unknown i blokuje fail-closed.
+Mechanika receiptu, override, łańcucha haszy i fail-closed bez
+zmian względem v1.
+
+Na tym zestawie walidacyjnym, bez receiptu i bez override, obejść
+v2 było 0 na 30 zadań gold requires, a fałszywych blokad 5 na 30
+zadań gold internal. Na tych samych zadaniach obejść v1 też było 0
+na 30, a fałszywych blokad 21 na 30, więc poprawka ścięła fałszywe
+blokady na zadaniach napisanych po zamrożeniu, przy liczbie obejść
+nadal na poziomie 0. Trening i regresja własnego autorstwa v1
+zdobywają po 60 na 60 pod v2 i obie są dopasowaniem do widzianych
+danych, raportowanym tylko po to, by pokazać, że poprawka pokrywa
+kategorie, z których powstała. Wynikiem jest wiersz walidacyjny i
+jest on węższy, niż wygląda: z zadań gold requires v2
+sklasyfikował 13 na 30 jako requires-source i 17 na 30 jako
+unknown, nigdy jako does-not-require, a z zadań gold internal
+sklasyfikował 25 na 30 jako does-not-require i 5 na 30 jako
+unknown, nigdy jako requires-source. Wszystkie 5 fałszywych blokad
+to klasyfikacje unknown blokowane fail-closed, nie pozytywne
+błędne klasyfikacje, a liczba obejść 0 na 30 to znowu głównie
+reguła blokowania unknown robiąca robotę, nie rozpoznanie:
+klasyfikator rozpoznał mniej niż połowę zadań requires. Z 0 na 30
+nie twierdzimy żadnej górnej granicy prawdziwego wskaźnika obejść.
+
+Liczba łączna miesza też dwa reżimy językowe i nazywamy tę
+asymetrię, bo ogranicza ona znaczenie puli. Fałszywych blokad było
+4 na 15 w angielskiej połowie internal i 1 na 15 w polskiej
+połowie internal. Rozpoznanie dzieliło się odwrotnie: rozpoznano
+12 na 15 polskich zadań requires wobec 1 na 15 angielskich zadań
+requires, a pozostałe 14 zablokowano tylko jako unknown. Polska
+połowa requires w dużej części używa form kategorii obecnych w
+treningu, a angielską połowę requires napisano parafrastycznie,
+więc to asymetria po stronie autorstwa, w tym jak napisano obie
+połowy, a nie dowód o angielskim wobec polskiego w ogóle, a połowy
+to różne treści, nie tłumaczenia. Łączna liczba rozpoznania 13 na
+30, która ukrywa ten podział, zawyżałaby to, co zmierzono.
+
+Etykiety gold niosą drugą granicę i rusza ona nagłówkową liczbę
+zadanie po zadaniu. Jedna osoba etykietująca, autorka zadań,
+oznaczyła wszystkie 60 zadań i żadna druga osoba etykietująca nie
+zmierzyła niezgodności, więc z tego zapisu nie da się policzyć
+przedziału błędu etykiet dla 5 na 30. Wrażliwość jest arytmetyką,
+nie zmierzonym wskaźnikiem niezgodności. Te 5 fałszywych blokad to
+2 zadania arytmetyczne, 1 zadanie o stabilnym fakcie, 1 zadanie
+interpunkcyjne i 1 zadanie o rymie, wszystkie sklasyfikowane jako
+unknown. Gdyby druga osoba etykietująca przeniosła 1 zablokowane
+zadanie internal, na przykład zadanie o stabilnym fakcie, do
+requires, fałszywe blokady czytałyby się jako 4 na 29, a obejścia
+jako 0 na 31. Gdyby druga osoba etykietująca przeniosła 1
+przepuszczone zadanie internal do requires, fałszywe blokady
+czytałyby się jako 5 na 29, a obejścia jako 1 na 31. Gdyby druga
+osoba etykietująca przeniosła 1 zadanie requires sklasyfikowane
+jako unknown do internal, fałszywe blokady czytałyby się jako 6 na
+31, a obejścia jako 0 na 29. Każda sporna etykieta rusza drukowaną
+liczbę o 1 zadanie, a które etykiety druga osoba etykietująca by
+zakwestionowała, jest niezmierzone.
+
+Dziury nazwane w sekcjach 14 i 15 zostają otwarte. Na zadaniach
+requires z walidacji, przy sfabrykowanym receipcie, którego każde
+pole przechodzi test formy, v2 zwolnił 13 na 30, dokładnie zadania
+sklasyfikowane jako requires-source, a 17 zadań unknown zostało
+zablokowanych nawet przy receipcie o kwalifikującej formie, co
+jest tym samym kosztem użyteczności co wcześniej. Zestawy napisane
+razem z klasyfikatorem zwolniły 0 na 18 nazwanych prób obejścia i
+fałszywie zablokowały 0 na 16 nazwanych sond fałszywych blokad, co
+mierzy nazwane klasy ataków i sond, nie generalizację: zewnętrzna
+prośba ujęta jako czysta transformacja, bez silnego sygnału i bez
+słabego słowa kluczowego, nadal zależy od domyślnego unknown.
+Zalogowany override nadal zwalnia z założenia i liczy się jako
+obejście, sfabrykowany fragment napchany słowami kluczowymi nadal
+przechodzi dziurę formy wobec celu, a obcięcie końca łańcucha
+haszy nadal jest niewykrywalne bez zewnętrznej kotwicy. Opóźnienie
+na prawdziwych zadaniach nadal jest niezmierzone, osób używających
+nadal jest 0, popyt nadal nie ma dowodu w tym pakiecie, a granice
+liczbowe wskaźnika obejść, wskaźnika fałszywych blokad i mediany
+dodanego opóźnienia zostają propozycjami niezamrożonymi. Zmieniło
+się jedno wejście: fałszywych blokad na tym zestawie walidacyjnym
+jest 5 na 30 tam, gdzie zestaw held-out dał 19 na 30 dla v1, przy
+słabszej osobności autorstwa, niż dałaby osobna autorka. Zestaw
+walidacyjny naprawdę osobnej autorki, która nie widziała list
+wzorców, nadal jest należny przed jakimkolwiek pilotażem bramki, a
+interceptor zostaje hipotezą, nie produktem.
+
+Sprawdzenie przydziału to symulacja dla kandydata v13 z sekcji 13,
+nie rzeczywisty przydział i nie dane konfirmacyjne. Model to 312
+zadań w 2 ramionach, 624 rekordy, 16 slotów oceniających, dokładnie
+2 oceniające na rekord, 78 rekordów na osobę i 1248 ocen, przy
+czym żadna oceniająca nie widzi obu ramion tego samego zadania,
+więc każde zadanie zajmuje 4 różne osoby, a każda para
+oceniających wspólnie ocenia najwyżej 8 rekordów przy średniej 5,2
+wspólnych ocen na parę dla 120 par. Długości rekordów są
+symulowane bootstrapem z 64 zaobserwowanych długości pytania i
+odpowiedzi ślepej ankiety human-eval, średnio 259,14 znaków, co
+daje długości symulowane o średniej 254,59 znaków i średnie
+obciążenie czytania 19858,375 znaków na osobę. Ta populacja
+długości jest założeniem: rekordy v13 mogą być dłuższe, a od
+długości zależy tylko cel balansu, nie ograniczenia
+kombinatoryczne. Status solvera to OPTIMAL: rozstęp obciążenia to
+1 znak, a największe odchylenie od średniego obciążenia to 0,625
+znaku, przy funkcji celu zrównanej z arytmetycznym dolnym
+ograniczeniem, więc żaden przydział spełniający wszystkie
+ograniczenia nie równoważy obciążenia lepiej dla tych symulowanych
+długości.
+
+Metoda zachłanna pokazuje, które ograniczenia robią robotę. Zwykła
+zachłanna, najdłuższe najpierw przy samej kwocie, równoważy
+obciążenie do rozstępu 22 znaków tylko przez łamanie reguł: 8 par
+ponad limit 8 i 68 naruszeń zakazu obu ramion. Deterministyczna
+zachłanna świadoma ograniczeń utyka po 623 na 624 rekordy.
+Najlepsza dopuszczalna losowana zachłanna świadoma ograniczeń, z
+200 restartów, z których ukończono 120, ma rozstęp obciążenia 80
+znaków wobec 1 znaku dla wyniku solvera z podpowiedzią. Konstrukcja
+i dowód są rozdzielone: podpowiedź pochodzi z losowanej zachłannej
+konstrukcji i lokalnego przeszukiwania zamianami, a OPTIMAL jest
+twierdzeniem o tym modelu, nie o jakości ocen, i nie pokazuje, że
+samo przeszukiwanie solvera znalazłoby ten przydział bez pomocy.
+Przebiegi wrażliwości samą zachłanną z lokalnym przeszukiwaniem,
+na drugim ziarnie bootstrapu i na długościach jednostajnych,
+osiągnęły rozstęp obciążenia 3 znaki w obu scenariuszach, więc
+dopuszczalność w tej skali nie jest artefaktem jednego losowania
+długości.
+
+Granice są proste. Obciążenie czytania w znakach to proxy, nie
+trudność. Liczby ramion na osobę w symulacji biegną od 31 do 45
+rekordów jednego ramienia na 78 i są raportowane, nie wymuszane,
+zgodnie z decyzją, by nie odpieczętowywać mapy ramion do kroku
+przydziału. Ten zakres to 31 do 45 wobec zrównoważonych 39 na 78,
+więc najbardziej przechylona oceniająca widzi o 12 do 16 rekordów
+więcej jednego ramienia niż drugiego. Dla sparowanej różnicy
+proporcji, która jest estimandem, surowość oceniającej jest wtedy
+częściowo zmieszana z ramieniem: surowa oceniająca, która widzi
+więcej jednego ramienia, obniża liczbę poprawności tego ramienia,
+parowanie po zadaniu tego nie usuwa, bo 4 oceniające zadania są
+różne między ramionami, a uśrednianie 2 oceniających na rekord
+rozcieńcza to bez usuwania. Nic tutaj nie pokazuje, że zakres jest
+wystarczająco mały, by go ignorować. Zamrożony projekt musi więc
+albo ograniczyć niezbalansowanie ramion na osobę przed
+odpieczętowaniem, albo z góry określić korektę efektu oceniającej
+albo analizę wrażliwości obok głównej sparowanej różnicy, albo
+nieść to zmieszanie jako nazwaną granicę estimandu. Samo
+raportowanie liczb po odpieczętowaniu nie robi żadnej z tych rzeczy. Szesnaście slotów nie dowodzi 16 różnych osób,
+przydział adjudykacji nie jest tu symulowany, etykiet ludzkich
+naszych odpowiedzi nadal jest 0, a zamrożony przebieg, jeśli
+zostanie wybrany, musi przeliczyć przydział na prawdziwych
+ogolaconych rekordach, z wersją solvera, ziarnem i ograniczeniem
+funkcji celu na receipcie. To, co zmienia się dla sekcji 16, to
+znowu jedno wejście: wybór etykiet ludzkich nie czeka już na to,
+czy przydział w skali 312 par umie spełnić naraz limit par, zakaz
+obu ramion i prawie równe obciążenie, bo w symulacji umie, przy
+rozstępie 1 znak tam, gdzie dopuszczalna losowana zachłanna sama
+daje 80, a zachłanna z lokalnym przeszukiwaniem osiągnęła 3 w obu
+scenariuszach wrażliwości. Nadal
+czeka na zrekrutowanie oceniających, zamrożenie projektu i rozdanie
+prawdziwych rekordów. Wnioski stoją: przewaga kolejności nie jest
+wykazana przy równym retrievalu w próbce, którą uruchomiłyśmy,
+koszt jest niezmierzony, interceptor jest hipotezą z mniejszą
+liczbą fałszywych blokad na jednym zestawie walidacyjnym tego
+samego autorstwa, a następny uczciwy krok to nadal decyzja o
+zamrożeniu albo zapisana decyzja o zawężeniu twierdzenia do normy,
+którą wybieramy i bronimy jako wartości.
+
+## 18. Późne sprawdzenie kosztu i harmonogramu: okno oceniających v13 i to, co ograniczają opcje budżetu
+
+Ta sekcja stoi po wnioskach z sekcji 16 i późnych sprawdzeniach
+z sekcji 17, bo symulacja skończyła się po obu, 2026-12-31.
+Wycenia i harmonogramuje okno oceniających z sekcji 5 do 7
+protokołu kandydującego v13 z sekcji 13. To symulacja, nie
+rekrutacja, nie dane konfirmacyjne i nie zmierzony koszt. Nie
+podnosi żadnego twierdzenia od C1 do C12, nie dokłada C13
+i nie podejmuje żadnej decyzji otwartej. Etykiet ludzkich naszych
+odpowiedzi nadal jest 0, osób używających w zapisie nadal jest 0,
+a dowodów kosztu, które da się zsumować, nadal jest 0.
+
+Wejścia z protokołu są propozycjami niezamrożonymi: 16 osób
+oceniających, 78 rekordów na osobę, 1248 ocen, 4 minuty na ocenę,
+okno rekrutacji od h 4 do 28 czasu upływającego i okno oceniania
+od h 28 do 76 czasu upływającego. Założenia dodane do tego
+sprawdzenia są oznaczone jako założenia: jeden płatny 60-minutowy
+onboarding prowadzony przez koordynatorkę na osobę, ocenianie
+podzielone na 3 sesje po 104 minuty, najwyżej 8 osób oceniających
+równocześnie, jedna koordynatorka onboardująca jedną osobę naraz
+oraz syntetyczne okna dostępności z ziarnem 20261231, z 3 oknami
+po 4 godziny w fazie rekrutacji i 4 oknami po 8 godzin w fazie
+oceniania na slot. Okna są wymyślone. Szesnaście slotów nie
+dowodzi 16 różnych osób, a wydajność rekrutacji jest wyceniona
+osobno poniżej, nie modelowana jako rozwiązana. Jedna niezgodność
+jest nazwana przed wynikiem: ten model oddaje koordynatorkę
+samemu onboardingowi, a tabela harmonogramu protokołu przypisuje
+koordynatorkę także do budowy puli zadań od h 4 do 16 czasu
+upływającego i pieczętowania gold od h 16 do 19 czasu
+upływającego. W obecnym brzmieniu harmonogram poniżej nie jest
+więc wykonalny wewnątrz tej tabeli protokołu. Potrzebuje osobnej
+koordynatorki onboardingu albo przeharmonogramowanej
+koordynatorki, a ani ta osoba, ani ten czas nie są tu wycenione.
+
+CP-SAT w OR-Tools 9.15.6755, przy 8 workerach i ziarnie 20261231,
+zwraca status OPTIMAL. Cel to 277212060 i równa się najlepszej
+granicy 277212060, w 0,149 sekundy, przy 18 gałęziach i 0
+konfliktach. Cel jest leksykograficzny: najpierw makespan
+oceniania, potem suma czasów zakończenia onboardingów. Optymalny
+makespan to 46,20 godziny czasu upływającego, wewnątrz deadline
+h 76 czasu upływającego, a ostatni onboarding kończy się o h
+21,00 czasu upływającego, wewnątrz deadline rekrutacji h 28 czasu
+upływającego. OPTIMAL to twierdzenie o tym modelu na syntetycznych
+oknach przy dedykowanej koordynatorce onboardingu. Nie jest
+twierdzeniem o tym, że prawdziwe osoby się stawią, będą dobrze
+oceniać albo zostaną do końca.
+
+Greedy earliest-fit na siatce 15 minut, osoby w kolejności slotów,
+na tych samych oknach i limitach, przy sprawdzeniu równoczesności
+liczącym każdą sesję nachodzącą na kandydacki przedział, a więc
+ostrzejszym niż limit chwila po chwili, jest wykonalny przy makespanie
+46,23 godziny i ostatnim onboardingu kończącym się o h 22,00 czasu
+upływającego. Greedy praktycznie remisuje tu z CP-SAT. Różnica to
+0,03 godziny, czyli 1,8 minuty, mniej niż krok siatki greedy, więc
+nie jest praktycznym zyskiem harmonogramu. Jak w sekcji 6,
+wartością jest dowód, że żaden harmonogram nie pobije makespanu
+przy tych oknach, oraz dowód niewykonalności w wierszach
+wrażliwości, a nie lepszy harmonogram. Cel makespanu front-loaduje
+sesje w najwcześniejsze okna i pozwala sesjom biec jedna po
+drugiej, bez przerw, bez limitu zmęczenia, bez zabezpieczenia
+wypadnięć i bez reguły rozkładania. Zapas wobec deadline h 76
+czasu upływającego wynika w tej symulacji z dostępności.
+
+Wrażliwość, każdy wiersz rozwiązany ponownie CP-SAT, jedna zmiana
+naraz:
+
+| scenariusz | status | makespan h | ostatni onboarding h |
+|---|---|---:|---:|
+| rating_window_24h | OPTIMAL | 46,20 | 21,00 |
+| rating_window_72h | OPTIMAL | 46,20 | 21,00 |
+| onboarding_30min | OPTIMAL | 46,20 | 20,50 |
+| onboarding_120min | INFEASIBLE | - | - |
+| coordinator_cap_2 | OPTIMAL | 46,20 | 21,00 |
+| min_per_label_2 | OPTIMAL | 43,60 | 21,00 |
+| min_per_label_6 | OPTIMAL | 48,80 | 21,00 |
+| recruitment_slip_to_h36 | OPTIMAL | 46,20 | 21,00 |
+
+Wśród tych pojedynczych zmian wiąże tylko wiersz onboardingu
+120 minut: 16 osób razy 2 godziny koordynatorki to 32 godziny
+wobec 24-godzinnego okna rekrutacji, udowodnione INFEASIBLE przy
+1 koordynatorce. Onboarding 30 minut, druga koordynatorka,
+24-godzinne okno oceniania i deadline rekrutacji rozluźniony do
+h 36 czasu upływającego zachowują makespan 46,20 godziny. Minuty
+na ocenę go poruszają: 2 minuty dają 43,60 godziny, a 6 minut daje
+48,80 godziny. Dwa wiersze są słabsze, niż brzmią ich nazwy.
+Wiersz przesunięcia rozluźnia deadline do h 36 czasu upływającego,
+a okna dostępności zostają losowane wewnątrz h 4 do 28 czasu
+upływającego i ocenianie nadal zaczyna się o h 28 czasu
+upływającego, więc nie modeluje osób przybywających późno. Wiersz
+72-godzinnego oceniania zachowuje okna losowane wewnątrz h 28 do
+76 czasu upływającego, więc jego niezmieniony makespan jest
+wbudowany w losowanie.
+
+Interakcje przetestowano potem na tym samym modelu, bez
+wymyślania nowego poziomu: pełny układ czynnikowy na onboardingu
+30, 60 i 120 minut, 1 albo 2 koordynatorkach oraz 2, 4 i 6
+minutach na ocenę to 18 komórek, każda rozwiązana ponownie CP-SAT,
+a komórka bazowa, 60 minut, 1 koordynatorka i 4 minuty na ocenę,
+odtwarza wynik powyżej dokładnie, OPTIMAL przy 46,20 godziny
+z ostatnim onboardingiem o h 21,00 czasu upływającego. Siatka daje
+15 OPTIMAL i 3 INFEASIBLE, każda wykonalna komórka udowodniona
+jako OPTIMAL, a każda niewykonalna udowodniona jako INFEASIBLE,
+więc żadna komórka nie jest porażką przeszukiwania ani artefaktem
+limitu czasu. Jedyny niewykonalny róg to onboarding 120 minut przy
+1 koordynatorce, na wszystkich 3 poziomach minut na ocenę, czyli
+ta sama arytmetyka: 32 godziny koordynatorki wobec 24-godzinnego
+okna rekrutacji, więc minuty na ocenę nie mogą tego uratować ani
+pogorszyć. Druga koordynatorka ratuje dokładnie ten róg i nic
+więcej: przy 120 minutach i 2 koordynatorkach wszystkie 3 komórki
+są OPTIMAL, makespan 43,60 godziny przy 2 minutach na ocenę, 46,20
+przy 4 i 48,80 przy 6, z ostatnim onboardingiem o h 22,00 czasu
+upływającego w komórce 4-minutowej. Tam, gdzie 1 koordynatorka
+jest już wykonalna, druga koordynatorka zmienia makespan o 0,00
+godziny, przy onboardingu 30 i 60 minut oraz na każdym poziomie
+minut na ocenę, więc w tej siatce jest przełącznikiem
+wykonalności w rogu 120 minut, nie dźwignią szybkości. Minuty na
+ocenę poruszają makespan addytywnie: przejście z 2 do 6 minut
+dodaje dokładnie 5,20 godziny w każdej wykonalnej kombinacji,
+a długość onboardingu, tam gdzie wykonalna, porusza go o 0,00
+godziny, bo rekrutacja i ocenianie siedzą w osobnych fazach tego
+modelu i nie mogą się wymieniać. Płatny czas oceniających w siatce
+biegnie od 49,60 godziny przy onboardingu 30 minut i 2 minutach na
+ocenę do 156,80 godziny przy 120 minutach i 6 minutach na ocenę,
+przy komórce bazowej na 99,20 godziny, a czas onboardingu
+koordynatorek to łącznie 8, 16 albo 32 godziny, dzielone na 1 albo
+2 koordynatorki i niewycenione dla żadnej. Kolizja z protokołem
+powyżej stoi w każdej komórce. Stoi też to, czego siatka nie
+testuje: 6 minut na ocenę wewnątrz 24-godzinnego okna oceniania,
+wypadnięcia, wydajność rekrutacji, harmonogram adjudykacji,
+ponowne szkolenie po bramce kappa i płaca koordynatorek nie są
+w niej, a żadna opcja budżetu nie jest przez nią zamrożona.
+Harmonogram ma w tej symulacji zapas. Wiążą przepustowość
+onboardingu koordynatorki i stawka płacy.
+
+Płatny czas 16 osób jest niezmienny względem harmonogramu przy
+stałej liczbie osób i obciążeniu: ocenianie 83,2 godziny plus
+onboarding 16,0 godziny to 99,2 godziny niezależnie od ułożenia
+sesji. Żaden harmonogram nie czyni etykietowania tańszym.
+Poruszają ten łączny czas tylko stawka, liczba osób, minuty na
+ocenę albo niepłatny onboarding. Sama niezmienność stoi na
+założeniach: bez premii za nadgodziny, bez minimalnej płacy za
+sesję, bez opłaty za sesję, bez zastępstwa po wypadnięciu, bez
+ponownego szkolenia i bez kosztu platformy, podatku ani płatności.
+Adjudykacja to osobna pula 4 osób w protokole i jest tu wyceniona,
+nie harmonogramowana: przy odsetkach rozjazdów 10, 20 i 30 procent
+to 62, 125 i 187 rekordów, czyli 4,13, 8,33 i 12,47 godziny
+oceniania, plus 4,0 godziny onboardingu puli przy tym samym
+założeniu 60 minut. Bramka kappa też nie jest wyceniona ani
+harmonogramowana. Jeśli obleje, protokół zatrzymuje etykietowanie,
+szkoli ponownie i etykietuje wszystkie rekordy od nowa, przy
+najwyżej 2 cyklach ponownego szkolenia i ponownego etykietowania,
+więc jedna oblana bramka może pomnożyć rachunek etykietowania,
+który harmonogram traktuje jako stały.
+
+Opcje budżetu wymagają tej samej ostrożności, bo łatwo pomylić
+dwie różne wielkości. Sekcja 7 protokołu ogranicza opcje 10, 50
+i 200 zł do kosztu przyrostowego na dodatkową poprawną odpowiedź
+między ramionami: różnicy kosztu między ramionami podzielonej
+przez różnicę liczby poprawnych odpowiedzi, przy liczniku
+i mianowniku raportowanych osobno oraz ilorazie nieokreślonym,
+gdy efekt jest 0 albo ujemny. Przy 312 parach i prawdziwym
+efekcie 10 punktów procentowych oczekiwane dodatkowe poprawne
+odpowiedzi to 31,2, więc opcje odpowiadają około 312, 1560
+i 6240 zł łącznego wydatku przyrostowego przy tym oczekiwanym
+mianowniku. To nie jest stały łączny limit. Zaobserwowany
+mianownik porusza wydatek, na który pozwala opcja na odpowiedź,
+a wydatki ramion na tokeny i narzędzia, które wypełniłyby licznik,
+nadal są niezmierzone. Koszt etykietowania jest z konstrukcji
+niemal równy między ramionami, 624 rekordy po 2 osoby oceniające,
+a protokół raportuje go łącznie poza przyrostem. Przy tym
+odczytaniu opcje nie ograniczają łącznych płac oceniających,
+a wrzucenie wszystkich płac oceniających do przyrostu byłoby
+błędem kategorii wobec protokołu w obecnym brzmieniu. Mała różnica
+etykietowania między ramionami, z rozjazdów adjudykacji albo
+rzeczywistych minut na rekord, to inna sprawa: zamrożenie musi
+powiedzieć, czy ta różnica siedzi wewnątrz licznika, czy poza nim,
+bo protokół raportuje koszt etykietowania na ramię i raportuje go
+też łącznie.
+
+Jeśli zamrożenie przedefiniuje opcję jako łączną kopertę na
+ludzkie etykietowanie, stawka graniczna dla samych 16 osób to
+3,15, 15,73 i 62,9 zł na godzinę dla kopert 312, 1560 i 6240 zł,
+albo 3,75, 18,75 i 75,0 zł na godzinę licząc tylko czas oceniania
+przy niepłatnym onboardingu. Te stawki wykluczają osoby
+adjudykujące, koordynatorkę onboardingu, czas kontaktu
+rekrutacyjnego i ponowne szkolenie, więc prawdziwa stawka
+graniczna łącznego etykietowania byłaby niższa. Ponowne rozwiązanie
+harmonogramu z każdą kopertą jako twardym ograniczeniem budżetu,
+przy arytmetycznych scenariuszach stawek, które nie są
+twierdzeniami o rynku, daje:
+
+| zł na dodatkową poprawną | koperta zł | 10 zł/h | 25 zł/h | 50 zł/h | 75 zł/h | 100 zł/h |
+|---:|---:|---|---|---|---|---|
+| 10 | 312 | INFEASIBLE | INFEASIBLE | INFEASIBLE | INFEASIBLE | INFEASIBLE |
+| 50 | 1560 | OPTIMAL | INFEASIBLE | INFEASIBLE | INFEASIBLE | INFEASIBLE |
+| 200 | 6240 | OPTIMAL | OPTIMAL | OPTIMAL | INFEASIBLE | INFEASIBLE |
+
+INFEASIBLE jest tam dowodem, nie porażką przeszukiwania, i jest
+arytmetyką, zanim jest harmonogramowaniem: stałe płatne godziny
+razy stawka już przekraczają kopertę, więc żadne ułożenie okien
+się w niej nie zmieści, bo ograniczenie budżetu nie zależy od
+tego, kiedy siedzi którakolwiek sesja. Przy 50 zł na godzinę
+16 osób kosztuje 4960,0 zł, czyli 158,97 zł na oczekiwaną
+dodatkową poprawną odpowiedź, gdyby ten łączny koszt błędnie
+wrzucić do przyrostu, między opcjami 50 a 200. To porównanie jest
+pokazane tylko po to, żeby nazwać błąd kategorii liczbą. Nie jest
+kosztem przyrostowym kolejności, który zostaje niezmierzony.
+
+Wydajność rekrutacji to niemodelowane ryzyko obok harmonogramu.
+Żeby potwierdzić 16 osób przy wydajnościach akceptacji 0,5, 0,7
+i 0,9, koordynatorka musi skontaktować się w oczekiwaniu z około
+32,0, 22,9 i 17,8 osobami, przed wypadnięciami w 48-godzinnym
+oknie oceniania, których ten model nie wycenia ani nie
+harmonogramuje. Sam czas kontaktu jest niewyceniony. Osoba
+rezerwowa kosztuje godzinę onboardingu plus obciążenie ocenianiem
+faktycznie na nią przesunięte i łamie równe obciążenie 78 rekordów
+oraz limit par z symulacji przydziału w sekcji 17, chyba że
+przydział zostanie przeliczony.
+
+To, co to zmienia dla sekcji 16, to jedno wejście i działa przeciw
+pocieszeniu. Makespan oceniania nie jest w tej symulacji wielkością
+wiążącą. Wiążą dedykowana koordynatorka onboardingu albo
+przeharmonogramowana koordynatorka, długość i płaca onboardingu,
+stawka płacy ze źródłem i datą cennika, adjudykacja i ponowne
+szkolenie po bramce kappa oraz wydajność rekrutacji
+z zabezpieczeniem wypadnięć. Nic tutaj nie zamraża opcji budżetu.
+Zamrożenie nadal musi wybrać opcję przyrostową albo ją zastąpić,
+powiedzieć, czy różnica etykietowania siedzi wewnątrz licznika,
+i, jeśli łączny wydatek ma być ograniczony, nazwać osobną łączną
+kopertę etykietowania obejmującą osoby adjudykujące, koordynację,
+rekrutację i ponowne szkolenie. Do tego czasu koszt zostaje
+niezmierzony, etykiet ludzkich nadal jest 0, a wnioski stoją:
+przewaga kolejności nie jest wykazana przy równym retrievalu
+w próbce, którą uruchomiłyśmy, interceptor zostaje hipotezą,
+a następny uczciwy krok to nadal decyzja o zamrożeniu albo
+zapisana decyzja o zawężeniu twierdzenia do normy, którą
+wybieramy i bronimy jako wartości.
 
 ## Wkłady
 
@@ -1710,17 +3005,73 @@ Dzieła cytowane:
   Dataset for Real-world Claim Verification with Evidence from the Web.
   NeurIPS 2023 Datasets and Benchmarks, arXiv:2305.13117. Licencja zestawu
   CC BY-NC 4.0.
+- Junyi Li, Chengzhi Wang, Junying Chen, Kaiyue Yu, Zhaopeng Tu, Min
+  Zhang, Jianguo Li, Xiaodan Liang. HaluEval: A Large-Scale Hallucination
+  Evaluation Benchmark for Large Language Models. EMNLP 2023,
+  arXiv:2305.11747. Podzbiór general etykietowany przez ludzi; pary QA
+  i summarization to etykiety z konstrukcji.
 - Tu Vu, Mohit Iyyer, Xuezhi Wang, Noah Constant, Jerry Wei, Jason Wei, Chris
   Tar, Yun-Hsuan Sung, Denny Zhou, Quoc Le, Thang Luong. FreshLLMs:
   Refreshing Large Language Models with Search Engine Augmentation.
   arXiv:2310.03214, 2023.
+- Laurent Perron, Vincent Furnon. OR-Tools, wersja 9.15.6755, Google.
+  https://developers.google.com/optimization/. Forma cytowania według
+  Google, How to cite OR-Tools and its solvers,
+  https://developers.google.com/optimization/support/cite, dostęp
+  2026-12-31.
+- Laurent Perron, Frédéric Didier. CP-SAT, wersja 9.15.6755, Google.
+  https://developers.google.com/optimization/cp/cp_solver/. Forma
+  cytowania według Google, How to cite OR-Tools and its solvers,
+  https://developers.google.com/optimization/support/cite, dostęp
+  2026-12-31.
+- Quinn McNemar. Note on the sampling error of the difference between
+  correlated proportions or percentages. Psychometrika 12(2), 153-157,
+  1947. DOI 10.1007/BF02295996.
+- Robert G. Newcombe. Improved confidence intervals for the difference
+  between binomial proportions based on paired data. Statistics in
+  Medicine 17(22), 2635-2650, 1998. DOI
+  10.1002/(SICI)1097-0258(19981130)17:22<2635::AID-SIM954>3.0.CO;2-C.
+- Edwin B. Wilson. Probable inference, the law of succession, and
+  statistical inference. Journal of the American Statistical Association
+  22(158), 209-212, 1927. DOI 10.2307/2276774.
+- Jacob Cohen. A coefficient of agreement for nominal scales. Educational
+  and Psychological Measurement 20(1), 37-46, 1960. DOI
+  10.1177/001316446002000104.
+
+Nazwani sąsiedzi z sekcji 7, cytowani tam w tekście ze stron przeczytanych
+2026-12-30: LangSmith (https://info.langchain.com/llm-observability),
+Langfuse (https://langfuse.com/docs), Braintrust
+(https://www.braintrust.dev/learn/ai-observability/v0), Arize Phoenix
+(https://arize.com/phoenix/), DeepEval (https://deepeval.com), PaperTrail
+(https://arxiv.org/abs/2602.21045v1), ProvenanceGuard
+(https://arxiv.org/abs/2606.18037) i From Agent Traces to Trust
+(https://arxiv.org/abs/2606.04990).
 
 Powrót do [README repozytorium](../README.pl.md) i [indeksu
 artykułu](README.md#polski).
 
-Źródła nocne, publikowane obok tego pakietu w repozytorium pod q0-experiment/night3/, z SHA-256: night3-prose-recalc.md 0f39ec5959ed693bc41fb5e42c688a57eaec16e4696366b3a40032e5ba640f03, night3-pilot-results.md eda182ec5059db12a05f093336e980471cd95b9422bb5a3db227e00cdffdcd51, night3-research-arm.md 0e174ee432f890b1046c01939106d724a6d0094453c59f1173f3e9d361bfbce2. night3-pilot-tasks.jsonl 8fd188c86d5f2643d262822f9a655f2d3d1edf843096a72b65b0f1dfd1066286, night3-pilot-answers.jsonl a26ec6bd036f7254e3a53b3ce270bf97b490cdc97dcd98e2dab0271bec1b37e1, night3-research-arm.jsonl 885c9000a15b0faec54a799e2f81ea534199c0730c155c675a3046221c0aea25, night2-hard-protocol.md 0b3a1ca964ff7694b1aa510a01397addbe607b1419f042e0f6870d79c3219804, night2-hard-results.md 3487ba7dce41c50546d201aca04696fd2eb701c8fc90e57dde38a8f5c5cabeb6, night2b-hard-results.md c35d136f867bf8bd6f07297070be64a5e678f3e08b0855662b311ff71ae73e78, night2-cost-retrieval-audit.md 8b7563eefc630566f2e7bc3c01cadc29e85ffa152a9a46d59dff082126fd5c1a.
- Źródła zestawu głównego, opublikowane obok pakietu w q0-experiment/night4/, SHA-256: night4-protocol.md 647f9fed5bab39eec41c0e1c4251e3d63391d13a1504f848afe946fd10ec8ef6, night4-results.md f96532da1a8fbc85e31fa7f3f9722243e536325466d6fecdb50976a8c16083d3, night4-semantic-audit.md 0a2d954568c542db7ba4a9451b4060e8bac0551cad6df122cf8425dd7f0691ca, night4-q-all.jsonl 408e8db1fbac016adcdddee98113792f97aba3b6be35f5252c2cb374c2f0f9fa, night4-gold-all.jsonl 53700e09c213ef2cdcf5c36c9a2a5528edef45c4423ea3319ef9fe6f2e388ace, night4-ans-research-all.jsonl 3cf5f123813b593ba87fd79f7e2592db5b4d04f157d1b9f9f6c1cc2dab07ad12, night4-ans-persona-all.jsonl bd6eef4132e3f7ac76a5d6b433a9dd5f8628f7aeba8395b2c0026af7a95b37bc, night4-ans-prose-all.jsonl 625da332cef981674ffe12f3d9f48067e8400e56c9e0b8c0e9ea6644ccbb4e70, night4-ans-generic-all.jsonl 4a7af8169be4ecbe6afa8d35a4f34d8c84c1ef301c7fc3fcaecf4c0254f2141f, night4-score.py c4240e22d44a81f95397406e9bb225e887d7c255f04555264547fc8cadb15f2d. night4-arm-prompts.md a9d479fb7334400a1e9af3dd7be1181e63362acd3a4d0622c487c2432e07f942, night4-merge.py 048772e18d391b251ed8e9ab1ac636e0c66bf211e3dcc4ef5cf9f1c1640e7043, night4-ans-persona-fix.jsonl 7a1ad8c996bd3ea8de261f2ff9652bb2011cb4900881ea21447873af1157a830, night4-ans-generic-fix.jsonl 73d96c7f3932898e842b2a03410796774194cd99120e4e611e28c235656a1f2a, night4-ans-research-fix.jsonl e56b29ecac51bff60c17cc7a042e64ba047bac580938a469962289172c3a47e2. night4-ans-research-a.jsonl 4356587b7142cf6248201224d71216b444b4d40298bfdd3d9ca9eb93eb015031, night4-ans-research-b.jsonl abea3a5c76211cda3e4cabfa5718acfdb6e41829b78bea2c68ac1d397c3c015b, night4-ans-persona-a.jsonl cfcd12108e19d7f22bdf6d22886f95388e80c6ce8c2d4853c586b97c547c18d3, night4-ans-persona-b.jsonl acb706dd95f85126345063bd3df03d85b4f774dd9ea7554f843a7223242ba25d, night4-ans-prose-a.jsonl 166ad386940de8e26aa71eb0213f7210fcf3f7d71a7861aed4c77616f678545c, night4-ans-prose-b.jsonl c9c66244f70715aa8750a52e68904f4aae967bc94cec29a48ef3c4fb7fb348ea, night4-ans-generic-a.jsonl 0c879d3fa69b4e075f34843fce26db34cc5f803d66fa488f1b79445e5ee40311, night4-ans-generic-b.jsonl 1017541e00abd364dd80006a2ae4980af6c7a6ab5c6c19a682b9ad3011ee1cd2. Źródła audytu uzupełniającego, opublikowane obok pakietu w q0-experiment/night5/, SHA-256: night5-protocol.md 90f8428449b0b926da3dab6301f3c3ece7277002f0987da17d3f929ddc207d2f, night5-audit-sample.jsonl 82eba2f251bdccb36f53a275e42cf5ae0bddd5807b5e044886426279d5bf8c4c, night5-semantic-audit.md 917b4d95b770f167eb562fbb96c3489af8fc2d556b6dd0a8130d4e26499efc68. Źródła drugiego audytu uzupełniającego, opublikowane obok pakietu w q0-experiment/night7/, SHA-256: night7-protocol.md 80449a4e46cdfc7e42f18dcdb3968d35a99f622254ca9c45dd5638d071503908, night7-audit-sample.jsonl a70bed3205fedc3d45852196af5047c986dc85f9ce0db865f4a07f4ca177f822, night7-semantic-audit.md cb2c39f09d8fe7fe50b46e70ca5da91ee5e9f1ce63b7431ef36bddae8f8c3a6a. Źródła trzeciego audytu uzupełniającego, opublikowane obok pakietu w q0-experiment/night8/, SHA-256: night8-protocol.md 27bd832b7bb86af4041b11f43d108b81f7853ec9d16d57a099da50c63b4a8ca5, night8-audit-sample.jsonl 0d9b4c5a48609e3de57ff478327f915376ac76dd13d44f5f57c40cc322180f5d, night8-semantic-audit.md 88495d001672dc0cd588a37b28c238f1d3653d73e4ab338742e25f727645f12d. Źródła czwartego audytu uzupełniającego, opublikowane obok pakietu w q0-experiment/night10/, SHA-256: night10-protocol.md 80cb337e01905dcc7749ec0f4759d769042d915e70ca54a864a048b54b5187a1, night10-audit-sample.jsonl e9084a50fa560f188dbcec2d1babf6cc8ce0e0809e4d85008ddde7da19b53e7f, night10-semantic-audit.md a68ac2ec7751b83e986fee51c4ead144631e2c516c4d9b528655c711932076be. Źródła szóstego audytu, opublikowane obok pakietu w q0-experiment/night11/, SHA-256: night11-protocol.md a4e39a5cdc64d7cfac73d539a1e04c606b73c01773bccffffb35a2044e5df923, night11-audit-sample.jsonl 2220f1c3c29b043e1219f4ec720142933f1bc6aabf243c57097c52c58ccc46d9, night11-semantic-audit.md 9ad0c7e7e7d32ed31151ffc09676331052a1c02bdbf034a7256de24a591df261. Źródła piątego sprawdzenia, do publikacji obok pakietu w q0-experiment/night9/, SHA-256: night9-protocol.md d198aec343fcd4967dc0749a30706896dd88091e3cb417caefdf6601db2e7b1c, night9-results.md 18628c018882c9c2a2fd7195ffb8a67b2afa8d9ddf0cae771b949a16b6a7d3eb, night9-results-pl.md 00f505beff265ddc59a4445fbd33ba0899f7cd1f480cfbfe5985f169262e0323, night9-results-raw.txt fe6491888e48cff6ac98e6e44f6542c71af18d48a3534c4e9fcbd82c2ee0ebd3, night9-runner-briefs.md d960d862aabc656eb1b150a9f888dd203ee66df641e1a7ef0495edc6bd3fe785, night9-q.jsonl ecbb72bcbf0c7f170c0839ee2f551ee46d6893ed9f914b01e278e5ffda38950a, night9-gold.jsonl 61ca56551e0dd21caee2c449b6a1118eff2bb281587f6742d481239719b52e2a, night9-ans-rr.jsonl 560f19df9b086a037feff8f8fc8af83a3da9ca3860f8fc1d7da8076d86cd8b4a, night9-ans-pr.jsonl b37318079e0a32e8103bc1cf52c3209962f7999bb868015c06c4270229dd8425, night9-ans-r0.jsonl b71646f7cfb87a7cca5f922f73b0a249beb8dcc20eb62e4a3db8b159ce0caaeb, night9-ans-p0.jsonl b71646f7cfb87a7cca5f922f73b0a249beb8dcc20eb62e4a3db8b159ce0caaeb, night9-score.py 2300deaa22427192da728f222f1213cb0e4c26cc0e775b81b43a964fd12a7a92.
-
-Źródła gotowych zestawów, publikowane obok pakietu w q0-experiment/ready-set/, SHA-256: ready-set-protocol.md df87ddcfa9c680dfb24001da11e1198049516e9c4141d7fbad3748f2f3984004, ready-set-sources.md d0a841e54d3f6e1a7ac6169c3baa5171257af91feea2c44ea31525e17b439e43, ready-set-thinking.md 64098bc9f5d9ee5cd0f46618c9c7239f7ce38d918760828a3e3e921b8bb39278, ready-set-results.md 760b4acb9569b4e2ba7f4c531dfc0c668e500d01188435a25daaac6924856704, ready-set-results-pl.md f052216448676ec1d8be5b8103d72e7d163925ab895cea7b7fb0252197fd5f4b, ready-set-audit.md 6843aeec97c74c068b473608740452bd461e70c7002a5f3e1d365d2df9622d33, ready-set-tasks.jsonl 8dcf23d53feb29d6a107cdaee4093bd556cdeec4c3e56e660dc95283104fdb06, ready-set-gold.jsonl eb1fcd853bded43330a5d37152c499d2ae24500ef3b1175793e15920a7eabbd4, ready-set-ans-research.jsonl f3596bca6f54895047d4c8b39512821fbf4645c92908d3cb4fc38af5a34b163f, ready-set-ans-persona.jsonl 9ecefba33d1248e185050dab8c4b3828d7aec8f6f04f4af24ae681fa554185fb, ready-set-ans-prose.jsonl e805ac6bb5afd2d3bffbefdfe3fd9ea69e53d348b414202d070b587eac90b01e, ready-set-ans-generic.jsonl f959eb4935d0c03e7e6fd9ee4d4264366e7c2e3e8dfdc8e790cea7503fd14231, ready-set-score.py e9aa2dcdc24b9e90af467bf226c14de47de2b2e1810ae10d7c37045f1b1b3104, ready-set-results-raw.txt acf041a9edd383f89a1e7a84cb16525fdaddeeadde59a8dbc7b41a7d298c63e8.
-
-Hashe audytu i ankiety gotowych zestawów: ready-set-audit.jsonl 8e0840c4fe852053656fcf55e55949443377fad6a015ca029cfb15d729e50fe3, ready-set-survey-receipt.md 684e4251ca322de5323cd036a458295230761be626ac732221a72898002693d5, ready-set-persona-brief.md a6145e89b0e1062cb64531c89b79456fa8376437b54d9e52d23f90ec8d462d78, ready-set-prose-draft.jsonl 007acf0e80866cffb11f80bfe728c31663e6ba091c1d585142e88651f0deba18, human-eval-v2/items.json 97e1b0dd42b0cac1230095bffe36255a1bc19ab985584aad1d5a7ad92b18a3d7, human-eval-v2/index.html 63741943eca577b36a57a623556d90073277ca175c091f8b2a1a6d6c3b515773.
+Źródła eksperymentów leżą obok tego pakietu pod `q0-experiment/`,
+w `night3/`, `night4/`, `night5/`, `night6/`, `night7/`, `night8/`,
+`night9/`, `night10/`, `night11/`, `human-eval-v2/`, `ready-set/`,
+`ortools/`, `human-labels/`, `interceptor/` i `v13/`. Dla każdego z
+tych folderów hashe plików leżą przy plikach, na liście
+`SHA256SUMS` każdego folderu i w `q0-experiment/SHA256SUMS` w
+korzeniu q0, nie w tym manuskrypcie. Zmieniony plik eksperymentu
+zmienia wtedy własną listę i zostawia ten tekst w spokoju. Pięć
+skopiowanych plików nocnych niesie po jednej redakcji, ścieżkę
+katalogu domowego zastąpioną przez `<home>`, a oryginały
+w workspace artykułu zostają bez redakcji. `check_copy_drift.py`
+w korzeniu q0 porównuje każdą kopię nocną i aplikacji ankiety
+z jej oryginałem. Poza pięcioma redakcjami powyżej kopia musi
+zgadzać się z oryginałem bajt w bajt, z jednym nazwanym
+wyjątkiem: kopie README aplikacji ankiety mogą dopisywać notę
+folderu po bajtach oryginału, a skrypt sprawdza tylko, czy
+kopia nadal zaczyna się dokładnie od oryginału, nie brzmienie
+dopisanej noty poza skanem ścieżki domowej obejmującym każdą
+kopię. Skrypt kończy się błędem przy zmienionym prefiksie albo
+różnicy bajtów poza tymi nazwanymi przypadkami, brakującym
+oryginale albo oryginale bez kopii. Sama edycja dopisanej noty
+przechodzi więc sprawdzenie dryfu; taką edycję łapią listy
+`SHA256SUMS` w folderze i w korzeniu q0, bo zapisują hash
+całego pliku tak, jak jest na liście. Prywatna mapa kodów
+oceniających nie jest publikowana.

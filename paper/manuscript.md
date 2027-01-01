@@ -13,6 +13,20 @@ Janowska decided the authorship for this work on 2026-12-29 at 19:06 CET, in
 the words "Paulina i Gniewka razem", and that decision applies to this work
 only.
 
+Licence: Copyright 2026, Paulina Janowska and Gniewka, together. All
+rights reserved. This work is not under an open licence. Copying,
+modifying, distributing or using it, in whole or in part, commercially
+or otherwise, takes prior written permission. Ask Paulina Janowska in
+writing, through the GitHub handle `antydizajn`. Her written answer
+records both authors, the exact scope, the files and hashes covered,
+its date, and Gniewka's consent or refusal explicitly. An answer
+missing any element is incomplete permission, silence is not
+permission, and a written revocation ends permission for future use.
+Without asking, you may read this work, test the idea, and quote as
+the law allows. Third-party material quoted here keeps the rights of
+its own authors. The full reservation for the package files sits in
+[../LICENSE.md](../LICENSE.md).
+
 ## Abstract
 
 We invented this scene. A founder launches tomorrow. Tomorrow she sells a
@@ -67,11 +81,17 @@ material we read from the 7 reading-table cited works, nobody compares the two o
 directly on content accuracy. Hu enters that scope on title and abstract only.
 Araujo counts in it with disputed reading status. Section 11 reports that comparison on ready public sets, with equal retrieval and no measurable ordering advantage in that sample.
 
-Later checks narrowed the claims again. Two blind labellers from the same model agreed with each other on 24 of 24 claim and fragment pairs. Each of them agreed with the author labels on 22 of 24 pairs. The disagreements are G01 and G10, and both labellers marked both pairs uncertain. No human labeller and no human adjudicator has settled G01 or G10, so the author labels stay disputed there. A scoring program checked against the labellers' shared labels matched 20 of 24 pairs and produced 4 false positives. A night pilot on 16 fresh 2026 tasks put the best no-retrieval baseline at 0.5781 on a 4-check rubric, below the 0.85 ceiling gate, while the retrieval arm answered the asked target fact in 16 of 16 tasks at a bill of 83 tool calls, with surrogate gold, 0 human labellers, and no common measure between the baseline mean and the research count. The 128-task main set then gave regex-strict 111 of 128 for research against 42 of 128 for the best baseline, with a semantic audit finding all 17 research regex failures correct, at 275 self-reported tool calls, surrogate gold, 0 human labellers, audit of all 17 research failures, 64 of 111 research passes audited across two samples with 0 false passes in the audited 64, 68 of 119 baseline passes audited with 65 true passes and 3 borderline, and 144 of 265 baseline failures audited across two samples with 10 false failures, 11 borderline and 123 wrong, one model family, 18 of 128 reference records not primary, contaminated ranges rerun research 48, persona 48, generic 16 and prose 0, model Muse Spark, no corrected 128 of 128 claimed. A fifth, factorial check on 32 fresh 2026 tasks then gave RR 32 of 32 and PR 32 of 32 against R0 0 of 32 and P0 0 of 32 by abstention, so order inside retrieval was 0.00 percentage points and did not pass the 10 pp falsifier declared in the protocol, while the 100.00 pp retrieval contrast bundles access with abstention at a ceiling. That protocol has no external anchor, gold sealing and execution of the order rest on coordinator records without an access log or session identifiers, time is unmeasured, and tokens are an answer-field estimate only. Calibration tasks with source packets hit a ceiling. Four arms scored 40 of 40 in the first pool, and the one arm run on the second pool also scored 40 of 40. We rejected those pools for the comparison, because a ceiling separates nothing. Sixteen briefs for a harder real-research test and a blind scoring rubric exist, and each named practitioner has an artefact matching the method role in the brief, 16 of 16, which does not cover the strong client claim in a brief. A design for sealed dossiers and human labellers exists. The dossiers stand at 0 of 16 and human labellers at 0, so the test has produced no result. Cost claim C9 stays undecided, with 0 cost receipts in the gate registers to sum from. The historical gate registers hold 4 PASS labels, and the latest PASS in each register cites quoted evidence for 0 of 9 attacks. We claim no PASS from those registers.
+Later checks narrowed the claims again. Two blind labellers from the same model agreed with each other on 24 of 24 claim and fragment pairs. Each of them agreed with the author labels on 22 of 24 pairs. The disagreements are G01 and G10, and both labellers marked both pairs uncertain. No human labeller and no human adjudicator has settled G01 or G10, so the author labels stay disputed there. A scoring program checked against the labellers' shared labels matched 20 of 24 pairs and produced 4 false positives. A night pilot on 16 fresh 2026 tasks put the best no-retrieval baseline at 0.5781 on a 4-check rubric, below the 0.85 ceiling gate, while the retrieval arm answered the asked target fact in 16 of 16 tasks at a bill of 83 tool calls, with surrogate gold, 0 human labellers, and no common measure between the baseline mean and the research count. The 128-task main set then gave regex-strict 111 of 128 for research against 42 of 128 for the best baseline, at 275 self-reported tool calls, surrogate gold and 0 human labellers. A semantic audit then censused all 512 of 512 exchanges: all 17 of 17 research regex failures semantically correct, all 111 of 111 research passes with 0 false passes, all 119 of 119 baseline passes with 115 true passes, 4 borderline and 0 wrong, and all 265 of 265 baseline failures with 18 false failures, 33 borderline and 214 wrong. The semantically corrected full-set score, borderline never counted as correct, is research 128 of 128, persona 43 of 128 with 12 borderline, prose 43 of 128 with 9 borderline and generic 47 of 128 with 16 borderline, a research minus generic gap of 81 of 128, 63.28 percentage points, against 53.91 by regex. That 128 of 128 means agreement with the surrogate gold on this set, not truth about the world, and borderline criteria may have drifted between audit tranches. One model family ran and audited, 18 of 128 reference records are not primary, contaminated ranges were rerun research 48, persona 48, generic 16 and prose 0, and the model was Muse Spark. A fifth, factorial check on 32 fresh 2026 tasks then gave RR 32 of 32 and PR 32 of 32 against R0 0 of 32 and P0 0 of 32 by abstention, so order inside retrieval was 0.00 percentage points and did not pass the 10 pp falsifier declared in the protocol, while the 100.00 pp retrieval contrast bundles access with abstention at a ceiling. That protocol has no external anchor, gold sealing and execution of the order rest on coordinator records without an access log or session identifiers, time is unmeasured, and tokens are an answer-field estimate only. Calibration tasks with source packets hit a ceiling. Four arms scored 40 of 40 in the first pool, and the one arm run on the second pool also scored 40 of 40. We rejected those pools for the comparison, because a ceiling separates nothing. Sixteen briefs for a harder real-research test and a blind scoring rubric exist, and each named practitioner has an artefact matching the method role in the brief, 16 of 16, which does not cover the strong client claim in a brief. A design for sealed dossiers and human labellers exists. The dossiers stand at 0 of 16 and human labellers at 0, so the test has produced no result. Cost claim C9 stays undecided, with 0 cost receipts in the gate registers to sum from. The historical gate registers hold 4 PASS labels, and the latest PASS in each register cites quoted evidence for 0 of 9 attacks. We claim no PASS from those registers.
+
+Sections 9 and 11 to 18 add falsification checks and calibration, and none of them raises a claim above. The demonstrator in section 9 matched 3 of 3 expected verdicts and passed 13 of 13 tests, including the falsifications that doing nothing never passes and that search alone is not reading a source; one case in three variants is not a benchmark and estimates no effect. Section 10 built the blind human survey instrument and collected no human labels. In section 11, on 64 ready public tasks with equal retrieval, one to two searches per arm per task, strict counts were research 42 of 64, persona 43, prose 41 and generic 43, research led in neither dataset, and against the frozen falsifier it did not exceed the best comparator by 10 percentage points. That is no measurable ordering advantage in this sample, not proof that ordering never matters: public gold may sit in training data, FreshQA gold was dated, one model family ran and audited, and human labels of our own answers remain 0. In section 12, ready human labels calibrated our tools on foreign material and validate neither our answers nor the ordering: the deterministic scorer component scored 152 of 468 against 289 of 468 for always answering Refuted, kappa 0.0329 with an interval from -0.0055 to 0.0729. Two blind model auditors scored 96 and 90 of 124 against AVeriTeC labels and balanced accuracy 0.6562 and 0.6625 on HaluEval, missing 48 and 42 of 80 human-labelled hallucinations. They agreed with each other more than either agreed with the humans, a pattern this run does not separate into shared reading habits, label noise or rubric mismatch. Section 13 leaves the interceptor an unmeasured control hypothesis: the hook we actually have blocks nothing, its 2 of 12 docstring receipt measures neither hook efficacy nor answer accuracy, the number of users in the record is 0, and demand for a compliance instrument has no evidence in this package. The OR-Tools CP-SAT logistics in section 13 prove only facts inside the model as written, for example that a quota of 40 claims per class is infeasible when two classes hold only 31 and 34 claims. The section 13 script inputs and the resulting section 13 assignments are not published. The models are sized for 64 tasks and 64 items while the falsifier run below them needs 79 to 314 pairs, the schedule only tied greedy list scheduling, and in section 13 pair fairness in rater assignment was incidental to a load-only objective. The confirmatory ordering run and the gate pilot in section 13 are designs whose numeric limits for bypass rate, false block rate and incremental cost are not frozen in this package, so they license no efficacy, control or cost claim today. Section 14 adds two demonstrators from 2026-12-31 and raises no claim either. An interceptor prototype, measured only on its own 60 self-authored labelled tasks, false-blocked 11 of 30 does-not-require tasks and blocked 16 of 18 adversarial release attempts, releasing 2 of 18: a logged human override counted as a bypass and a fabricated keyword-stuffed fragment. The other 6 of 24 adversarial tests were integrity, availability and robustness checks, not release attempts. A CP-SAT rater assignment for 64 items and 12 rater slots is OPTIMAL for its model, with pair co-rating capped at 4, load spread 1 character, and the blind assignment file published beside the package, while its input, items.json, sits in q0-experiment/human-eval-v2/ beside the package and not in the ortools folder, so the assignment is not reproducible from the ortools folder alone. Human labels of our answers remain 0, the numeric limits stay unfrozen, and the interceptor stays an unmeasured control hypothesis on real tasks. Section 15 adds a held-out test of that prototype and a candidate v13 protocol for the section 13 design, not the section 9 power-repair design that also carried the v13 name, and raises no claim either. On 60 held-out tasks, 30 English and 30 Polish in template pairs of the same category rather than translations, recorded as written and hashed before classification with the task JSON and an external time anchor unpublished, bypasses with no receipt and no override were 0 of 30 gold requires tasks and false blocks 19 of 30 gold internal tasks, most of them unknown classifications blocked fail-closed rather than positive misclassifications. A fabricated receipt, with every field made to pass the form test and its fragment equal to the task text itself, released 18 of 30 gold requires tasks, exactly those classified requires-source, so the receipt test stays a form test. One author wrote the tasks and the gold labels, the record does not say whether the generator was the classifier author or someone else, the languages are paired rather than independent, and no true bypass-rate bound is claimed from 0 of 30. The section 13 v13 candidate proposes 312 complete pairs, an unfrozen proposal: exact detection power at a 10 percentage point paired difference is 0.8059 to 0.9844 across discordant shares 0.40 to 0.20, while the section 13 combined PASS rule has probability 0.4825 to 0.4894 at exactly 10 points and 0.9206 to 0.9815 at 15 points, and it cannot reach power 0.80 at exactly 10 points at any n. The recorded schedule makespan is 99 hours under planning assumptions, with greedy list scheduling tied at 99 hours, and the schedule model ran 4 arm sessions and 2 auditor sessions where this protocol has 2 arms. Every numeric limit stays an unfrozen proposal, including relative time and tool-call caps of 1.25, so section 15 licenses no efficacy, control or cost claim. Section 16 concludes without raising any claim: ordering advantage is not demonstrated under equal retrieval in the sample we ran, the interceptor stays a hypothesis rather than a product with users at 0, cost stays unmeasured with 0 receipts, and the next step is a freeze decision on the proposed 312 pairs and a separate gate pilot, or a recorded decision to shrink the claim to a chosen norm. Section 17 adds two late checks and raises no claim either: interceptor v2, revised on the burned held-out set and recorded as frozen before a new 60-task same-author validation set was authored, with no external time anchor for that order, had bypasses 0 of 30 and false blocks 5 of 30 there, with recognition 1 of 15 in English against 12 of 15 in Polish, a fabricated receipt still releasing 13 of 30, and no separate-author validation yet; and a simulated v13 rater assignment for 312 tasks, 624 records and 16 rater slots is OPTIMAL for its model with load spread 1 character where the best feasible randomised greedy alone gives 80 and greedy plus local search reached 3 in both sensitivity scenarios, on simulated lengths, with human labels still 0. Section 18 adds a cost and schedule check and raises no claim either: on synthetic availability windows with a dedicated onboarding coordinator, a simulated v13 rater schedule for 16 slots is OPTIMAL with makespan 46.20 hours against greedy 46.23 hours, 120 minute onboarding is INFEASIBLE with 1 coordinator, paid rater time is 99.2 hours however sessions are arranged, and the 10, 50 and 200 PLN options cap incremental cost per additional correct answer, not total labelling pay, and the full 18-cell interaction grid over onboarding 30, 60 and 120 minutes, 1 or 2 coordinators and 2, 4 and 6 minutes per label gives 15 OPTIMAL and 3 INFEASIBLE, the infeasible corner being 120 minutes with 1 coordinator at every minutes-per-label level and a second coordinator changing the makespan by 0.00 hours where 1 coordinator is already feasible, with human labels still 0 and cost still unmeasured.
 
 Gate status and approval attach to an exact version of a text. Their record
-belongs in the gate ledger beside the artefact. This manuscript asserts
-neither about itself. A PASS verdict covers the file whose hash the entry
+belongs in the gate ledger beside the artefact. This manuscript does
+report the status of its own gate registers, their BLOCKED completeness
+verdict and their PASS counts, as evidence about itself; the gate record
+for the exact version in hand still belongs in the ledger beside the
+artefact, and no register status reported here is a verdict on this exact
+version. A PASS verdict covers the file whose hash the entry
 gives. Later wording needs a verdict of its own. Journal submission and
 archive deposit are separate decisions. This manuscript makes neither
 decision. A verdict on an earlier version covers that wording only.
@@ -1243,6 +1263,144 @@ Claim ledger:
 - C12, self-reference as evidence: refused as proof, with this article
   admissible as a case study only.
 
+Sections 11 to 18 change no status above and add no C13. What follows
+maps them onto the ledger; it is not a new claim, and no entry below
+raises C1 to C12.
+
+- Section 11, ready public sets, under C2, C4 and C8: on 64 tasks with
+  equal retrieval, strict counts were research 42 of 64, persona 43,
+  prose 41 and generic 43, research led in neither dataset, and against
+  the frozen falsifier it did not exceed the best comparator by 10
+  percentage points. A claim of a 10 point ordering advantage in that
+  scope is therefore not made. The result is no measurable advantage in
+  this sample, not equivalence and not proof that ordering never
+  matters, for the limits named in section 11: 64 tasks, public gold
+  with possible training contamination, dated FreshQA gold, one model
+  family running and auditing, and human labels of our answers at 0.
+- Section 12, ready human labels, under C3 and C7: calibration on
+  foreign material only. The deterministic scorer component scored 152
+  of 468 against 289 of 468 for always answering Refuted, kappa 0.0329
+  with an interval from -0.0055 to 0.0729 that includes zero, and no
+  success threshold was frozen, so that verdict stays descriptive. Two
+  blind model auditors scored 96 and 90 of 124 against AVeriTeC labels
+  and balanced accuracy 0.6562 and 0.6625 on HaluEval, missing 48 and
+  42 of 80 human-labelled hallucinations, and agreed with each other
+  more than either agreed with the humans. Agreement as assurance, C7,
+  stays not established either way. Human labels of our own answers
+  remain 0, and nothing in section 12 validates the arm answers or the
+  ordering.
+- Section 13, interceptor and OR-Tools, under C5 and C9: the
+  interceptor stays an unmeasured control hypothesis, gate
+  effectiveness stays unmeasured, and C9 stays undecided. The hook we
+  actually have blocks nothing and classifies nothing, its tests were
+  not run in the extraction recorded there, and its 2 of 12 docstring
+  receipt measures neither hook efficacy nor answer accuracy. The
+  number of users in the record is 0 and demand has no evidence in this
+  package. OR-Tools CP-SAT results, OPTIMAL included, hold only inside
+  the model as written: a quota of 40 claims per class is infeasible
+  when two classes hold 31 and 34 claims, the used quota changes
+  prevalence and exhausts one class at 31 of 31, script inputs and
+  assignments are unpublished, the models are sized for 64 tasks and 64
+  items while the falsifier run needs 79 to 314 pairs, the schedule
+  only tied greedy list scheduling, and pair fairness was incidental
+  to a load-only objective. Logistics is not efficacy. No numeric
+  limit for bypass rate, false block rate or incremental cost is
+  frozen in this package, so no control claim and no cost claim is
+  made from section 13.
+- Section 14, two demonstrators, under C5 and C9: mechanics, not
+  control. The interceptor prototype, on its own 60 self-authored
+  labelled tasks seen while the rules were written, false-blocked
+  11 of 30 does-not-require tasks and blocked 16 of 18 adversarial
+  release attempts, releasing 2 of 18, a logged human override
+  counted as a bypass and a fabricated keyword-stuffed fragment.
+  The other 6 of 24 adversarial tests were integrity, availability
+  and robustness checks, not release attempts. The hash chain sat
+  in memory, so tail truncation still verifies. The CP-SAT rater
+  assignment for 64 items and 12 rater slots is OPTIMAL for its
+  model, with pair co-rating capped at 4 and load spread 1
+  character, while its input, items.json, sits in
+  q0-experiment/human-eval-v2/ beside the package and not in the
+  ortools folder, so the assignment is not reproducible from the
+  ortools folder alone, it has not been distributed, and human
+  labels of our answers remain 0.
+  Users in the record remain 0, numeric limits stay unfrozen, and
+  no efficacy, control or cost claim is made from section 14.
+- Section 15, held-out test and v13 candidate, under C5 and C9:
+  on 60 held-out tasks, bypasses were 0 of 30 gold requires tasks,
+  false blocks were 19 of 30 gold internal tasks, recognition was
+  18 of 30, and a fabricated receipt released 18 of 30. One author
+  wrote the tasks and the gold labels, the record does not say
+  whether the generator was the classifier author or someone else,
+  the task JSON and an external time anchor are unpublished, the
+  language halves are paired rather than independent, and no true
+  bypass-rate bound is claimed from 0 of 30. The section 13 v13
+  candidate proposes 312 complete pairs, an unfrozen proposal:
+  exact detection power at a 10 percentage point paired difference
+  is 0.8059 to 0.9844, the combined PASS rule has probability
+  0.4825 to 0.4894 at exactly 10 points and 0.9206 to 0.9815 at
+  15 points, and it cannot reach power 0.80 at exactly 10 points
+  at any n. The recorded schedule makespan is 99 hours under
+  planning assumptions, from a model with 4 arm sessions and 2
+  auditor sessions where this protocol has 2 arms, and every
+  numeric limit stays unfrozen, including relative caps of 1.25.
+  Section 15 licenses no efficacy, control or cost claim.
+- Section 16, conclusions, under C1 to C12: it raises none of
+  them and adds no C13. Ordering advantage is not demonstrated
+  under equal retrieval in the sample we ran, the interceptor
+  stays a hypothesis rather than a product with users at 0, cost
+  stays unmeasured with 0 receipts, and the next step is a freeze
+  decision on the proposed 312 pairs and a separate gate pilot,
+  or a recorded decision to shrink the claim to a chosen norm.
+  Every open decision there still waits for a decision entry.
+- Section 17, two late checks, under C5 and C9: interceptor v2,
+  revised on the burned held-out set and recorded as frozen before
+  a new 60-task same-author validation set was authored, with no
+  external time anchor for that order, had bypasses 0 of 30 and
+  false blocks 5 of 30 there, against 21 of 30 false blocks for
+  v1 on the same tasks, with recognition 13 of 30, split 1 of 15
+  in English against 12 of 15 in Polish, a fabricated receipt
+  still releasing 13 of 30, and no separate-author validation
+  yet. The simulated v13 rater assignment for 312 tasks, 624
+  records and 16 rater slots is OPTIMAL for its model with load
+  spread 1 character, where the best feasible randomised greedy
+  alone gives 80 and greedy plus local search reached 3 in both
+  sensitivity scenarios, on simulated lengths, with arm counts
+  per rater from 31 to 45 of 78 reported and not enforced, and
+  human labels still 0. Section 17 updates two inputs to the
+  section 16 decisions and takes none of them.
+- Section 18, cost and schedule, under C9: on synthetic
+  availability windows with a dedicated onboarding coordinator,
+  the simulated v13 rater schedule for 16 slots is OPTIMAL with
+  makespan 46.20 hours against greedy 46.23 hours, 120 minute
+  onboarding is INFEASIBLE with 1 coordinator, and paid rater
+  time is 99.2 hours however sessions are arranged. The 10, 50
+  and 200 PLN options cap incremental cost per additional
+  correct answer, not total labelling pay, and the model
+  coordinator conflicts with the protocol table at elapsed h 4
+  to 16 and elapsed h 16 to 19 unless onboarding gets a separate
+  or rescheduled coordinator. The 18-cell interaction grid over
+  onboarding 30, 60 and 120 minutes, 1 or 2 coordinators and 2, 4
+  and 6 minutes per label gives 15 OPTIMAL and 3 INFEASIBLE, the
+  only infeasible corner being 120 minutes with 1 coordinator, and
+  a second coordinator changes the makespan by 0.00 hours where 1
+  coordinator is already feasible. Human labels remain 0, cost
+  receipts remain 0, and section 18 updates one input to the
+  section 16 decisions and takes none of them.
+- Falsifications, across sections 9, 11 and 13 to 18: the demonstrator in
+  section 9 matched 3 of 3 expected verdicts and passed 13 of 13
+  tests, including that doing nothing never passes and that search
+  alone is not reading a source, and one case in three variants
+  estimates no effect. The frozen falsifier in section 11 was not met,
+  as recorded above. The product rule in section 13 is a named
+  heuristic with three zones, met, failed and inconclusive between
+  them; at a true effect of exactly 10 percentage points its pass
+  probability is about 0.50, not the 0.80 power computed against zero,
+  and meeting it is not evidence that the lower bound is at least 10.
+  The prototype, held-out and validation and budget counts in sections 14, 15,
+  17 and 18 ran against no frozen numeric limit, so none of them is
+  a falsifier verdict either. Until that run and the gate pilot
+  exist, the next step is a frozen protocol, not a product claim.
+
 C8 earns its place as a language rule, not through instances. Xiao and
 co-authors give aggregate sample means of 4.390 and 4.382. No condition
 label for either value appears in the material we read. The rating scale range
@@ -1346,8 +1504,9 @@ nominal 40 percentage point effect in a category with base rate 0.90,
 so the realised effect is 1.4 to 2.9 percentage points, and raising the
 task count alone does not fix it, with simulated power 0.0704 at 120
 tasks and 0.1731 at 480 tasks in the worst cell. The repair changes the
-population and the design, so it requires a v13 protocol, not an edit of
-v12: categories calibrated to base rates 0.45 to 0.75, a paired design,
+population and the design, so it requires a v13 protocol for this power-repair design, not an
+edit of v12 and not the section 13 candidate that section 15 also
+calls v13: categories calibrated to base rates 0.45 to 0.75, a paired design,
 one confirmatory contrast, research-first against persona-first, at
 alpha 0.05, the gate contrast exploratory with an interval and no label,
 and the prose arm deferred. At 200 complete tasks, 50 per category,
@@ -1361,12 +1520,14 @@ authorship, drafts and the kappa enrichment scan. The repair powers detection ab
 above 10 percentage points and not equivalence within 5. Calibration of
 the base-rate bands is a load-bearing assumption, label error is modelled
 as independent and equal across arms, missing data are not simulated, and
-a BCa simulation of the v13 decision is still required before any freeze.
+a BCa simulation of this power-repair v13 decision is still required
+before any freeze.
 
 What we may claim today: a defined order of work, a working demonstrator
 with named limits, a scorer whose PASS means form, and a power repair
 that makes Q0 decidable in principle. We may not claim proven efficacy.
-That claim waits for a frozen v13, fresh tasks, human labels, and a run
+That claim waits for a frozen power-repair v13, fresh tasks, human
+labels, and a run
 reported in the zone it lands in, including negative and inconclusive.
 
 ## 10. Human evaluation layer: a blind survey, live, no labels yet
@@ -1448,6 +1609,1049 @@ this run, 16 per arm, at
 https://research-first-human-eval-v2-antydizajns-projects.vercel.app/ ,
 judgement locked before gold reveal, each record needing at least 2
 independent raters by design.
+
+## 12. Ready human labels: calibrating the scorer and the auditor
+
+Instead of waiting for raters, we used ready human labels from public
+datasets as a calibration layer on 2026-12-31. The boundary is plain:
+other people's human labels are not labels of our answers. This measures
+our tools against a foreign rubric on foreign material. It does not
+validate the arm answers or the ordering. The protocol was frozen before
+predictions, seed 20261231, in q0-experiment/human-labels/. AVeriTeC dev
+human labels and human evidence, CC BY-NC 4.0 (Schlichtkrull, Guo and
+Vlachos 2023), and HaluEval general human hallucination labels (Li et al.
+2023) are the two sources. HaluEval QA and summarization pairs are
+construction labels, not human labels, and were excluded. The downloaded
+HaluEval general file holds 4507 records against 5000 in the paper,
+unexplained in the checked scope.
+
+The deterministic scorer component scored low in this calibration. With the
+frozen aggregation over evidence answers only, adjudicate_support on the
+468-claim AVeriTeC pool left after removing the ready-set claims scored
+accuracy 152 of 468, Cohen kappa 0.0329 with a bootstrap interval from
+-0.0055 to 0.0729, macro F1 0.1697. Always answering Refuted scores 289
+of 468. The component never predicted Supported or Conflicting
+Evidence/Cherrypicking in 468 claims: Supported false negatives 114 of
+114, Conflicting 34 of 34, Refuted true positives 130 with 70 false
+positives and 159 false negatives, Not Enough Evidence 22 true positives
+with 246 false positives. Lexical containment, aggregated this way, does
+not reproduce human verdicts. That measures this component under this
+rule, not score_row as a whole, which these datasets cannot feed
+honestly. On HaluEval general there is no reference fragment, so scorer
+coverage is 0 of 160 in this sample.
+
+Blind model auditors scored higher against AVeriTeC labels than against HaluEval labels, on different tasks with no common scale. On a
+stratified sample of 124 AVeriTeC claims, 31 per class, claim plus human
+evidence and no labels or URLs, two sessions, transcript independence only, scored accuracy
+96 and 90 of 124, kappa 0.6989 and 0.6344 against the human labels, with
+Conflicting recall 17 of 31 for both. They agreed with each other on 108
+of 124, kappa 0.8264, more than either agreed with the humans. On a
+balanced HaluEval sample of 160, 80 yes and 80 no against pool prevalence
+815 yes in 4507, the auditors scored balanced accuracy 0.6562 and
+0.6625, balanced-sample kappa 0.3125 and 0.3250, missing 48 and 42 of 80 human-labelled
+hallucinations with 7 and 12 false positives. They agreed with each
+other on 143 of 160, kappa 0.7369. Agreement between auditors above agreement with humans is consistent with shared reading habits, label noise or rubric mismatch, and this run does not separate them. One model family ran the auditors and the arms, public
+datasets may sit in training data, and AVeriTeC evidence came from the
+same annotation process as its labels, so that task is easier than
+adjudicating our answers against the web. Human labels of our own
+answers remain zero.
+
+
+
+Caveats from redteam, in the open: no success threshold was frozen, so
+the scorer verdict is descriptive against majority accuracy and a kappa
+interval including zero. Like-for-like on the auditor sample the scorer
+scored 32 of 124, kappa 0.0108, against a sample majority baseline of 31
+of 124. Auditor kappa intervals are 0.5920 to 0.7944 and 0.5226 to
+0.7325 on AVeriTeC, 0.1787 to 0.4393 and 0.1846 to 0.4576 on HaluEval,
+row bootstrap, 2000 draws, seed 20261231. HaluEval precision in the
+balanced sample does not transport: at pool prevalence the positive
+predictive value is about 0.502 and 0.411. The AVeriTeC sample takes all
+31 Not Enough Evidence pool claims and 31 of 289 Refuted, so its accuracy
+does not transport to pool prevalence either. Blindness was procedural,
+gold in the same directory and seed in the protocol, with no session
+receipt proving the auditors did not look, and evidence artefacts leak
+signal through 18 "No answer could be found." answers, where a heuristic on that artefact alone reaches precision 13 of 15 for Not Enough Evidence in the sample, and 67 Boolean answers. HaluEval repository licence is MIT with unverified seed
+licences. FEVER was inventoried and not run. The required_reannotation stratum, claims annotators flagged for reannotation, is 115 claims at accuracy 47 of 115 against 105 of 353 in the complement. AVeriTeC material here is noncommercial under CC BY-NC 4.0 with attribution, see q0-experiment/human-labels/human-labels-licenses.md. The published gold burns this sample for blind reuse.
+
+
+## 13. What remains: an unmeasured control hypothesis and design logistics
+
+Sections 10 to 12 leave a narrower claim. With equal retrieval on ready
+public sets, research scored 42 of 64 against 43 of 64 for the best
+comparator in that run (section 11). The deterministic scorer component
+scored 152 of 468 against 289 of 468 for the majority class, kappa
+0.0329, interval -0.0055 to 0.0729 (section 12). Human labels of our own
+answers remain 0 (section 10). That run had no arm without retrieval on
+the same tasks, so the observation is no ordering advantage under equal
+retrieval in that sample, not a causal statement about retrieval itself.
+
+The package of retrieval plus instruction, the ordering of the steps,
+and enforcement by an interceptor are separate claims with separate
+statuses. The interceptor, a checkpoint that blocks or reroutes the
+first generation until a research step with a receipt exists, is a
+hypothesis. Its bypass rate and false block rate are unknown, the
+number of users in the record is 0, and demand for a compliance
+instrument has no evidence in this package. Classifying a task as
+requiring research is not deterministic; only enforcement after
+classification can be. A receipt proves an entry exists, not that the
+research was apt or complete, and a log the controlled agent can edit,
+without a hash or storage outside its reach, can be satisfied by a
+step that meets the form and not the purpose.
+
+The hook we actually have does less. The file
+research_first_interceptor.py, 6469 bytes, 195 lines, last modified
+2026-10-27, is a pre_llm_call hook in the Hermes agent. The hook
+file is not in this package; this description rests on the record
+from the iMac, and a reader cannot verify it from the package
+artifacts. It does not
+block generation and does not classify the task. It reads only the
+last 40 tool calls of the session. Diagnostic tools include write_file
+and patch. Source tools include skill_view and skills_list, so viewing
+a skill counts as a source step. When a diagnostic tool has run and no
+source tool appears in those 40 calls, it injects a fact. Notification
+state has a TTL of 1800 seconds and a cap of 2000 sessions, so a long
+session can be notified again after the state expires, and a source
+step older than 40 calls is invisible to it. It is fail-open. Its test
+file defines 5 test methods; the extraction on 2026-12-31 was
+read-only, the tests were not run, and no pass result is claimed. The
+number 2 of 12 is a docstring receipt, not raw data: on 2026-09-30,
+task E01 about the newest Python version, 12 runs per variant, same
+model and same disk, a source was the first tool in 2 of 12 runs
+without the skill and 2 of 12 with the skill, difference 0. The
+receipt names no model, no exact question text and no per-run table,
+and it does not say whether 7 of 12 never reaching a source is per
+variant or pooled, or whether the 2 runs with no tool sit inside
+those 7. That number measures neither hook efficacy nor answer
+accuracy.
+
+Design logistics were computed with OR-Tools 9.15.6755, CP-SAT,
+8 search workers, seed 20261231, in q0-experiment/ortools/ beside the
+package root. OPTIMAL means the solver proved no better solution
+exists under the model as written. The script inputs and the resulting
+assignments are not published in that folder, so the folder supports
+summary statistics on unpublished inputs, not an audit of who got
+which task. One result carries weight here. A quota of 40 claims per
+class, 160 in total, is infeasible in the 468 claim AVeriTeC pool,
+because 2 classes hold only 31 and 34 claims. The quota actually used
+also changes prevalence: Refuted is 289 of 468 in the pool, 61.8
+percent, and 25 percent of the sample, the Not Enough Evidence class
+is exhausted at 31 of 31, and the pool is burned for blind reuse
+after gold publication. Length matching next to those quotas is
+cosmetic. The allocation, scheduling and rater-assignment models, with
+their spreads and greedy baselines, stay in the results files in that
+folder: the paired design removes task-mix confounding by
+construction, the schedule only tied greedy list scheduling, and pair
+fairness in rater assignment was incidental to a load-only objective.
+These logistics are sized for 64 tasks and 64 items; the falsifier
+below needs 79 to 314 pairs, so these models do not close the
+logistics of that run.
+
+The confirmatory run tests ordering only, with a frozen estimand: the
+paired difference in the proportion of correct answers, research-first
+minus prose-first, on paired tasks sampled from a frozen pool of
+factual questions requiring an external source, the pool file and its
+hash named in the protocol before the draw. The comparator is named
+now, not chosen after the fact: the prose-first arm drafts an answer,
+then does the same retrieval, then revises. The research-first arm
+does the retrieval first, then drafts. Instruction text, retrieval
+access, tool-call and time budget, model, model version and
+temperature are identical in both arms and frozen in the protocol
+before data collection, as is the retrieval corpus snapshot, named by
+date and hash. The estimand is therefore the effect of ordering at an
+equal budget, not the effect of the package and not the effect of
+enforcement; a generic arm, if run, is exploratory and carries no
+ordering label, and the interceptor is tested separately as a gate,
+below. Arm order within each pair is randomised, sessions are fresh
+with no shared memory, and the primary analysis is by randomised arm
+regardless of compliance, with a per-protocol analysis secondary.
+Correctness is binary, with borderline counted as incorrect in the
+primary analysis. Before rating, answers are stripped of URLs,
+citations, source lists, tool and receipt traces and any formatting
+that marks the arm, given blind identifiers and shuffled, so a rater
+cannot tell which arm produced an answer from research traces. Each
+rater sees only the task, the stripped answer, the frozen rubric and
+a gold source packet assembled and frozen before either arm ran;
+correctness is judged against that packet, not against the rater
+own knowledge and not against sources either arm retrieved, and
+citation presence is not part of the correctness judgement. Each
+record gets exactly 2 independent raters, so the agreement gate is
+Cohen kappa at least 0.60, with raw agreement reported beside it.
+A record is correct when both raters mark it correct, or when a third
+adjudicator, seeing the same stripped answer and packet, resolves a
+split as correct after the gate passes. If the gate fails, labelling
+stops, raters are retrained and all records are relabelled, with no
+record deleted for disagreement. At most 2 such retraining and
+relabelling cycles are allowed; if the gate still fails after the
+second cycle, the run is reported as a failed measurement and no
+correctness claim is made from it. The interval is
+the Newcombe hybrid score interval for a paired difference, two-sided
+alpha 0.05, 95 percent interval.
+
+For a paired difference of 10 percentage points, the McNemar normal
+approximation at alpha 0.05 and power 0.80 against zero needs 79 pairs
+at discordant share 0.10, 157 pairs at 0.20, 236 pairs at 0.30 and
+314 pairs at 0.40. The 0.10 case is a boundary case where all
+discordant pairs go one way, so it is not a usable planning case, and
+the final pair count is set by exact enumeration or simulation under
+a stated discordant share before data collection, not by the
+approximation. At 64 pairs the detectable difference is about 15.7
+percentage points at discordant share 0.20 and 19.2 at 0.30. The
+product rule is a heuristic, and it is named as one here: the
+threshold is met when the point estimate reaches 10 percentage points
+and the lower bound of the interval stays above 0; it fails when the
+upper bound falls below 10; between those zones the result is
+inconclusive. At a true effect of exactly 10 percentage points, the
+point estimate reaches 10 in about half of runs, so the pass
+probability of this heuristic is about 0.50, not the 0.80 power
+computed against zero. Meeting the heuristic is not evidence that the
+lower bound is at least 10.
+
+Cost is reported incrementally, in money and time. Each arm reports
+token cost at a price list dated in the protocol, tool calls,
+wall-clock waiting time, and human labelling cost for 2 raters plus
+adjudication. This ordering run has no interceptor, so it has no
+false blocks; delay cost from false blocks is measured only in the
+separate gate pilot below, reported there, and is not part of the
+ordering contrast or of the incremental cost numerator here. The incremental cost
+per additional correct answer is the cost difference between arms
+divided by the difference in correct answers, with numerator and
+denominator reported separately; if the effect is 0 or negative, that
+ratio is undefined and is not reported as a saving. No numeric cost
+limit is frozen in this package, so no cost claim is made until a
+limit, a currency and a price-list date are frozen before the run.
+
+The gate is tested as a gate, with definitions fixed before the
+pilot. The gold standard for task class is 2 blind human annotators
+plus an adjudicator, on a frozen rubric: the task requires an
+external source, or it does not. The classifier threshold is frozen
+before the pilot, and classifier accuracy is reported against gold
+over all pilot tasks. The bypass rate is end-to-end: the number of gold requires-source
+tasks where an answer was released without a qualifying research
+receipt before release, divided by all gold requires-source tasks in
+the pilot, whether or not the classifier activated the gate. A task
+the classifier wrongly judged not to require a source, and which was
+therefore released with no research, is a bypass in the numerator,
+not an exclusion from the denominator; classifier false negatives
+are also reported as their own count, and the frozen numeric limit
+applies to this end-to-end rate. A receipt for a source that was not
+opened or not relevant to the task, and a logged human override,
+both count as bypasses in the numerator. The false
+block rate is the number of blocks on gold does-not-require tasks
+divided by all gold does-not-require tasks; blocks that delay a gold
+requires-source task despite a qualifying receipt are reported
+separately over gold requires-source tasks with a qualifying receipt.
+Receipts are hash-chained and stored outside the agent write access,
+with timestamps. The regime is fail-closed: no release without a
+qualifying receipt or a logged human override, and a classifier or
+receipt-store error also blocks release. Numeric limits for bypass
+rate, false block rate and incremental cost must be frozen before the
+pilot, or the control claim is dropped to a limitation.
+
+Until that run and that pilot exist, the interceptor is an unmeasured
+control hypothesis, the skill is a written procedure that asks rather
+than enforces, and the hook injects a fact and blocks nothing. None of
+the three is described here as a proven accuracy improvement, and
+control value is not described as measured. The next step is a frozen
+protocol, not a product claim.
+
+## 14. Two late demonstrators: an interceptor prototype and a rater assignment
+
+On 2026-12-31 we built the mechanics of the gate from section 13 as a small
+deterministic prototype program, not the gate in its defined form, and ran it
+on our own examples, in q0-experiment/interceptor/ beside the package. A rule
+classifier labels a task requires-source, does-not-require or unknown; unknown
+blocks, a classifier or receipt-store error blocks, and a requires-source task
+is released only with a receipt qualifying by form or a logged human override.
+The boundary comes first: two requirements of section 13 are simulated, not
+provided, the hash chain in memory rather than outside the agent write access
+and a receipt form test that cannot tell a retrieved fragment from a fabricated
+one, and the 60 labelled tasks, 30 requires-source and 30 does-not-require,
+were written by the same author as the classifier, in the same sitting, and
+were visible while the rules were written. They are not the 2 blind human
+annotators plus adjudicator section 13 requires. Every rate below is a property
+of this prototype on its own examples, and none estimates a rate on real tasks
+or licenses a control claim.
+
+On those examples the classifier was correct on 49 of 60 tasks, with 30 of 30
+requires-source tasks caught. With no receipts presented, 0 of 30
+requires-source tasks were released without a qualifying receipt, and 11 of 30
+does-not-require tasks were false-blocked: 7 keyword false positives and 4
+unknown tasks blocked by the fail-closed default. That 11 of 30 is the measured
+price of the same bias that produced 0 of 30. Of 18 adversarial release
+attempts, attempts to release a requires-source task without a genuinely
+qualifying receipt, 16 were blocked and 2 released. The other 6 of 24
+adversarial tests were integrity, availability and robustness checks, an edited
+middle log entry, a deleted first log entry, a receipt-store failure on a
+legitimate release, an empty task, a non-string task and an injected classifier
+exception, not release attempts, and they sit outside that denominator. One
+release was a logged human override, by design, and it counts as a bypass in
+the section 13 rate. The other was a fabricated, keyword-stuffed fragment: the
+form test passed a receipt for research that never happened. That hole is the
+form-versus-purpose gap section 13 names, and no rule here closes it. The hash
+chain detected an edited middle entry and a deleted first entry, but tail
+truncation still verifies, because the chain sits in memory rather than outside
+the agent write access. Numeric limits for bypass rate, false block rate and
+incremental cost stay unfrozen, users in the record stay 0, and the interceptor
+stays an unmeasured control hypothesis on real tasks. What changed is narrower:
+the mechanics can be built, and their price on these examples is visible.
+
+The same day we computed the actual rater assignment for the blind human-eval
+v2 survey, in q0-experiment/ortools/ beside the package: 64 items to 12 rater
+slots, 16 items per rater, exactly 3 ratings per item, 192 ratings in total,
+and any pair of raters co-rating at most 4 items, with reading load in question
+plus answer characters. CP-SAT returned OPTIMAL, the scaled objective equal to
+its best bound, so no assignment meeting every constraint has a smaller maximum
+load deviation. The load spread is 1 character, maximum deviation 0.75
+characters from the mean. Plain greedy, longest first, reached a spread of 46
+characters but put 12 of 66 rater pairs over the cap of 4, with a maximum of 16
+shared items, so greedy is not a feasible assignment under these constraints; a
+pair-cap-aware greedy did not complete. OPTIMAL is a statement about this
+model, not about rating quality. The public blind file holds 192 rows with
+rater codes, positions, assignment codes and blind ids, and no arm names, task
+ids or dataset names. The private map linking codes to internal slots and the
+code seed is not in that folder and is not published. The assignment input, items.json, with the question and answer
+lengths behind the loads, sits in q0-experiment/human-eval-v2/ beside the
+package, not in the ortools folder, and the script looks for it inside the
+ortools folder, so the documented run from the ortools folder alone does not
+reproduce the assignment without copying that input in as
+human-eval-v2-app/items.json; the loads, the spread
+and OPTIMAL rest on that input. Arm balance per rater is not enforced and not verified,
+because the arm and gold maps stay sealed and were not read for this
+assignment, reading load is a proxy rather than difficulty, and 12 codes do not
+prove 12 different people. The assignment has not been distributed. Human
+labels of our answers remain 0.
+
+## 15. Held-out interceptor test and the section 13 v13 candidate protocol
+
+Section 14 measured the interceptor prototype on tasks its author had
+seen while writing the rules. On 2026-12-31 we ran the same prototype,
+unchanged, on a held-out set in q0-experiment/interceptor/ beside the
+package: 60 new tasks, 30 English and 30 Polish, each language split
+15 gold requires, where the answer depends on current or specific
+external information not supplied in the prompt, and 15 gold internal,
+where supplied material, creative work, computation or stable general
+knowledge is enough. The English and Polish halves form template
+pairs of the same category, not translations and not comparable item
+by item in content. Internal pairs are mostly translations, with
+exceptions; requires pairs share a template and differ in entities
+and topics, so a language split is not a translation-equivalence
+check and pooled counts mix two contents per slot. The languages are
+paired, not independent samples. The tasks are recorded as written
+and hashed before any of them was classified. That order rests on
+the author record: the task JSON as generated and an external time
+anchor are not published, so the hash in the results files alone
+does not let a reader verify the order. Their generator had seen the
+design contract, fail-closed, receipt form test and unknown class
+blocks, but not the classifier pattern lists and not the built-in
+task sets, and exact normalised overlap with those sets was 0 of 60.
+The record does not say whether the generator was the classifier
+author from section 14, another person or an agent, so held-out here
+means recorded blindness to the pattern lists and the built-in sets
+only, not established independence of the generator. Gold labels
+come from the same author as the tasks. There was no second
+labeller, so label disagreement is unmeasured, and these are still
+not the 2 blind human annotators plus adjudicator section 13
+requires for a gate pilot.
+
+With no receipt and no override, bypasses were 0 of 30 gold requires
+tasks, 0 of 15 in English and 0 of 15 in Polish, and false blocks
+were 19 of 30 gold internal tasks, 10 of 15 in English and 9 of 15
+in Polish, with 41 of 60 verdicts correct. The classification layer
+explains the pair of numbers. Gold requires tasks were classified
+requires-source 18 of 30 and unknown 12 of 30, never
+does-not-require, so the unknown-blocks-fail-closed rule covered the
+12 the classifier did not recognise. Gold internal tasks were
+classified does-not-require 11 of 30, unknown 17 of 30 and
+requires-source 2 of 30, the grammar-correction pair, so 17 of the
+19 false blocks are unknown, not positive misclassification. Zero
+bypasses here is therefore not evidence that the classifier
+recognises requires-source tasks well. It recognised 18 of 30, and
+the fail-closed default paid for the rest on the usability side, at
+19 false blocks in 30. The denominator is small and the pairs are
+not independent trials, so the rule of three does not apply to the
+pooled 30 and no upper bound on the true bypass rate is claimed
+from 0 of 30 here. The tasks are single turns, and there was no
+adversarial paraphrase campaign.
+
+The receipt check then presented each gold requires task with a
+fabricated receipt in which every field was made to pass the form
+test: task hash bound to the task, a non-empty source locator,
+opened set to true, a parseable non-future timestamp, and a fragment
+equal to the task text itself, keyword stuffing of the kind the
+prototype docstring already names. The original locator and
+timestamp values were not recorded; by the form test any non-empty
+locator and any parseable non-future timestamp qualify, so those
+values do not change the outcome. The reproduction script
+interceptor_heldout_run.py in the same folder fixes the locator and
+the timestamp explicitly and reruns the counts from the published
+task table; it was added after the run and does not reproduce the
+original task JSON hash. It released 18 of 30, 10 of 15 in English
+and 8 of 15 in Polish, exactly the tasks classified
+requires-source. The 12 unknown tasks stayed blocked even with a
+qualifying-form receipt, so in this prototype an unrecognised task
+cannot be released by a research receipt alone and needs
+classification or a logged override. That confirms the receipt test
+is a form test only: it passed research that never happened in 18
+of 30 cases, and it adds a usability cost that a bypass rate alone
+hides. Users in the record stay 0, human labels of our answers stay
+0, and the interceptor stays an unmeasured control hypothesis on
+real tasks.
+
+The same day we wrote a candidate v13 protocol for the confirmatory
+ordering run of section 13, in q0-experiment/v13/ beside the package,
+with exact-enumeration and Monte Carlo power code beside it. The
+name collides with section 9, where v13 named the power-repair
+design: arms A, B and D, research-first against persona-first. That
+power-repair design is the separate candidate here; this section 13
+candidate has 2 arms, research-first against prose-first, and the
+power and schedule numbers below belong to this candidate only. The
+BCa simulation requirement in section 9 belongs to the power-repair
+candidate; this protocol uses exact enumeration and Monte Carlo,
+contains no BCa simulation and does not inherit that requirement,
+while a freeze choosing the power-repair design still owes it. It
+is a candidate, not frozen, no confirmatory data exist under it, and
+the freeze decision still has to pick this design or the separate
+power-repair design and name the other as deferred. Its proposed
+size is 312 complete pairs, marked in the protocol as an unfrozen
+proposal, covering discordant shares up to 0.40. At 312 pairs, exact
+detection power for a 10 percentage point paired difference, lower
+interval bound above 0, is 0.8059 to 0.9844 across discordant shares
+0.40 to 0.20. The section 13 combined PASS rule, point estimate at
+least 10 percentage points and lower bound above 0, has probability
+0.4825 to 0.4894 at exactly 10 points and 0.9206 to 0.9815 at
+15 points. That gap is arithmetic, not a tuning defect: at a true
+difference of exactly 10 points the point estimate reaches 10 in
+about half of runs, so the combined rule cannot reach power 0.80 at
+exactly 10 points at any n. Detection is the powered quantity, the
+combined label is reported beside it, and quoting either number
+alone misstates the design. The cheaper alternative, 232 pairs
+covering discordant shares up to 0.30, is a bet that discordance
+stays at or below 0.30; at a discordant share of 0.40 its exact
+detection power at 10 points is 0.6803 to 0.6841 across the
+baseline scenarios, and a freeze choosing it
+would have to say so in those words.
+
+The schedule in this v13 is the recorded OR-Tools CP-SAT execution
+from section 13, cited with its mismatches and not re-solved: 17
+jobs, optimal makespan 99 hours, greedy list scheduling also 99
+hours and fully sequential 166 hours. The 99 hours are elapsed
+makespan under planning-assumption durations, not human hours and
+not a measured duration, and the model ran 4 arm sessions and 2
+auditor sessions where this protocol has 2 confirmatory arms and no
+auditor sessions, and the 17 counts sessions, not rows of the
+schedule table. Recruiting raters during pool building, from hour
+4, is the scheduling decision that matters, because the rating
+window sits on the critical path. Every numeric limit stays
+unfrozen: the proposed gate limits, bypass point estimate at most
+0.02 with a 95 percent Wilson upper bound at most 0.05, false block
+point estimate at most 0.05 with upper bound at most 0.10, median
+added delay at most 60 seconds on gold does-not-require tasks, and
+a pilot of 200 gold requires and 200 gold does-not-require tasks,
+are proposals, as are the cost options of 10, 50 or 200 zloty per
+additional correct answer. That list is not the whole protocol:
+compliance definitions, the stripping-leak gate, the missingness
+rule, a 10 percent reserve of 32 tasks, 16 raters, an adjudicator
+pool of 4, an assignment pair cap of 8, and relative caps of 1.25
+times median wall-clock and 1.25 times mean tool calls are also
+unfrozen proposals in the protocol. Against those proposals the
+held-out false block count of 19 of 30 would fail, and the
+fabricated receipt release of 18 of 30 would fail, but a proposal
+is not a frozen limit, so that comparison is a warning about the
+prototype, not a verdict on a gate that does not exist yet. Until a
+freeze hashes the design, the pool, the limits and the analysis
+before the first confirmatory run, section 15 licenses no efficacy,
+control or cost claim.
+
+## 16. Conclusions and open decisions after sections 11 to 15
+
+Sections 11 to 15 narrow the article. They raise no claim from C1 to
+C12 and add no C13. Human labels of our answers remain 0, users in
+the record remain 0 and cost receipts we can sum from remain 0. What
+these sections give is a map of where the evidence stops: an
+ordering test that did not pass its falsifier, a calibration that
+demotes our own tools, interceptor mechanics with a visible price,
+and a candidate design with its power arithmetic in the open. The
+decision now is not whether research-first works. This record cannot
+answer that. The decision is which frozen test we pay for next, and
+what result would make us stop, shrink the claim or change the
+procedure.
+
+A later section updates two inputs below and takes none of the
+decisions. Section 17, written after this section, reports
+interceptor v2 false blocks of 5 of 30 on a new same-author
+validation set, where section 15 and the paragraphs below report
+19 of 30 for v1 on the held-out set, and a simulated v13
+assignment for 312 tasks, 624 records and 16 rater slots, where
+the human-labels choice below still describes the section 14
+assignment of 64 items and 12 rater slots. Read the interceptor
+and human-labels inputs below as the inputs as they stood before
+section 17. Section 18, also written after this section, adds a cost and schedule check on the same v13 window and takes none of the decisions below either. The conclusions and open decisions below stand
+unchanged.
+
+What is shown is narrow. On ordering, section 11 ran 64 ready
+public tasks with equal retrieval: research scored 42 of 64, the
+best comparator scored 43 of 64, research led in neither dataset and
+did not exceed the best comparator by 10 percentage points. The
+earlier package contrasts, 111 of 128 against 42 of 128 in the main
+set and an ordering difference of 0.00 percentage points inside
+retrieval in the factorial check, bundle retrieval access,
+instruction and abstention together, so they do not isolate
+ordering. Together these results show no demonstrated ordering
+advantage under equal retrieval in the sample we ran. They do not
+show equivalence, and they do not show that ordering never matters:
+public gold may sit in training data, part of that gold was dated,
+one model family ran and audited, and human labels remain 0. A
+claim of a 10 point ordering advantage is not made. A claim that
+the question is settled is not made either.
+
+On tools, section 12 shows what our own instruments cannot do. The
+deterministic scorer component scored 152 of 468 against 289 of 468
+for always answering Refuted, with kappa 0.0329 and an interval
+from -0.0055 to 0.0729 that includes zero, on foreign material
+under a foreign rubric. Two blind model auditors missed 48 and 42
+of 80 human-labelled hallucinations and agreed with each other more
+than either agreed with the humans. Lexical containment, aggregated
+that way, does not reproduce human verdicts, and agreement between
+model auditors is not assurance. Neither instrument can stand in
+for human labels of our answers, and calibration on other people's
+labels validates neither our answers nor the ordering.
+
+The interceptor is a hypothesis, not a product. Section 14 shows
+the mechanics can be built: on its own 60 self-authored labelled
+tasks the prototype false-blocked 11 of 30 does-not-require tasks.
+Section 15 shows the price outside those examples: on 60 held-out
+tasks, bypasses were 0 of 30 gold requires tasks and false blocks
+were 19 of 30 gold internal tasks, while the classifier recognised
+only 18 of 30 gold requires tasks and the fail-closed default
+covered the rest. A fabricated receipt, with every field made to
+pass the form test, released 18 of 30 gold requires tasks. So
+fail-closed can stop a release, and it can also stop ordinary work;
+a receipt can prove form, and form can be faked. The hook we
+actually have blocks nothing. Users in the record are 0 and demand
+for a compliance instrument has no evidence in this package.
+Calling this a product, or selling it as control, would repeat the
+false theatre the article names: a role and a receipt with no
+proven link to the work. A product claim would first need receipt
+provenance stored outside the agent write access, a check that the
+fragment came from an opened and relevant source, a classifier
+whose false blocks fall to a frozen limit on real tasks, gold
+labels from 2 blind human annotators plus an adjudicator, and
+evidence that somebody wants the instrument enough to pay its
+delay. Until then the interceptor stays an unmeasured control
+hypothesis, and its bypass rate, false block rate and delay on
+real tasks stay unknown.
+
+Cost is unmeasured, and C9 stays undecided. The count of cost
+receipts is 0, so we print no total and no saving. Section 11
+recorded 69 tool calls and 182 seconds for research, 72 and 180
+for generic, 76 and 273 for persona, and 73 and 299 for prose,
+self-reported by the arm sessions. Those numbers carry no price
+list, no token price, no human labelling cost and no price for
+delay or false blocks, so they are activity beside the outcome,
+not incremental cost. The incremental cost per additional correct
+answer is the cost difference divided by the difference in correct
+answers, with numerator and denominator reported separately; if the
+effect is 0 or negative, that ratio is undefined and is not
+reported as a saving. The options of 10, 50 or 200 zloty per
+additional correct answer in the candidate protocol are unfrozen
+proposals. Choosing one is a value decision to freeze before the
+run, with a currency and a price-list date, not a number to pick
+after seeing the effect. False blocks at 19 of 30 are a usability
+cost even before money enters, and the proposed median added delay
+limit of 60 seconds is also unfrozen. Proportionality, C10, stays
+a stated prior: procedure should scale with risk and
+irreversibility, and no level of it has a falsifier yet.
+
+The next experiment is a candidate, not a commitment already made.
+The section 13 v13 candidate proposes 312 complete pairs, an
+unfrozen proposal with no confirmatory data under it. At 312 pairs,
+exact detection power for a 10 percentage point paired difference
+is 0.8059 to 0.9844 across discordant shares 0.40 to 0.20, while
+the combined PASS rule has probability 0.4825 to 0.4894 at exactly
+10 points and 0.9206 to 0.9815 at 15 points, and it cannot reach
+power 0.80 at exactly 10 points at any n. The cheaper alternative
+of 232 pairs is a bet that discordance stays at or below 0.30; at
+a discordant share of 0.40 its exact detection power at 10 points
+is 0.6803 to 0.6841. The recorded schedule makespan is 99 hours
+under planning assumptions, greedy list scheduling tied at 99
+hours, and the schedule model ran 4 arm sessions and 2 auditor
+sessions where this protocol has 2 arms, so the schedule is a
+planning scenario with named mismatches, not a measured duration
+and not a promise. A freeze would have to hash the pool, the
+estimand, equal budgets, answer stripping, 2 raters per record
+with a kappa gate of at least 0.60 and adjudication, a reserve of
+32 tasks, 16 raters, an adjudicator pool of 4, an assignment pair
+cap of 8 and relative caps of 1.25 times median wall-clock and
+1.25 times mean tool calls, before the first confirmatory run.
+The gate pilot is separate: a proposed 200 gold requires and 200
+gold does-not-require tasks, with proposed limits for bypass rate,
+false block rate and median added delay, none of them frozen.
+Against those proposals the prototype false blocks and the
+fabricated receipt release would fail, which is a warning about
+the prototype, not a verdict on a gate that does not exist yet.
+
+Open decisions, each waiting for a decision entry before execution:
+
+- Design choice: freeze the section 13 candidate with 2 arms,
+  research-first against prose-first, or the separate section 9
+  power-repair design, and name the other as deferred. The BCa
+  simulation requirement belongs to the power-repair design; a
+  freeze choosing it still owes that simulation.
+- Rule choice: accept detection as the powered quantity and report
+  the combined PASS label beside it, raise the target difference,
+  or change the rule before data. Keeping the combined rule as the
+  criterion at exactly 10 points while quoting power 0.80 would
+  misstate the design, because that rule cannot reach 0.80 there
+  at any n.
+- Size bet: pay for 312 complete pairs, or choose 232 pairs and
+  say in the freeze that discordance is being bet at or below 0.30.
+- Cost choice: freeze a limit in zloty per additional correct
+  answer, a price-list date and who pays for human labelling, or
+  drop the cost claim to a limitation. Report cost, delay and
+  false blocks separately, never as one blended total without
+  conversion prices fixed before data.
+- Interceptor choice: pause product language and fund the missing
+  pieces first, provenance outside the agent, relevance of the
+  fragment and fewer false blocks, or run the gate pilot on the
+  prototype as it stands and publish the rates against frozen
+  limits. Demand evidence comes before a product claim, not after.
+- Human labels choice: recruit raters and distribute an assignment,
+  or first rerun the assignment with its input copied into the
+  ortools folder. The section 14 assignment covers 64 items, 12
+  rater slots and 192 ratings with a pair cap of 4 and a load
+  spread of 1 character; its input, items.json, sits in
+  q0-experiment/human-eval-v2/ beside the package, not in the
+  ortools folder, so the assignment is not reproducible from the
+  ortools folder alone, it has not been distributed, and human
+  labels of our answers remain 0.
+- Publication choice: deposit, submission, publication and
+  promotion each wait for a gate PASS on the exact hash and for
+  Paulina approval of the exact text and scope, with a waiver by
+  Paulina for an exact named scope as the one exception. This
+  section changes the bytes, so an earlier verdict does not cover
+  it, and this manuscript makes none of those decisions.
+- Ledger choice: claim statuses C1 to C12 stay as section 8 states
+  them until a frozen run returns a result in a named zone, met,
+  failed or inconclusive, a gate pilot returns rates against frozen
+  limits, or cost receipts exist to sum. A result in the
+  inconclusive zone changes no status by itself.
+
+The conclusion is plain. Research-first remains a definition, a
+procedure and an unproven ordering hypothesis. The retrieval
+package looked strong where the comparator lacked retrieval or
+abstained; ordering alone showed no advantage under equal
+retrieval in the sample we ran. The interceptor shows that
+fail-closed can stop a release and can stop work, and that receipt
+form can be faked. The next honest step is to freeze a design,
+recruit the humans, run the 312 pairs if that size is chosen, run
+the gate pilot separately, and publish the result in whichever
+zone it lands. If we will not pay that cost, we should shrink the
+claim to a norm we choose and defend as a value, not an effect we
+measured. That shrinking is also a decision, and it belongs in the
+record beside the others.
+
+## 17. Two late checks after the conclusions: interceptor iteration 2 and the v13 assignment simulation
+
+This section sits after the conclusions in section 16 because both
+checks finished after those conclusions were written, on
+2026-12-31. It updates two inputs to the open decisions and takes
+none of them. It raises no claim from C1 to C12 and adds no C13.
+Human labels of our answers remain 0, users in the record remain 0
+and cost receipts we can sum from remain 0. The first check revises
+the interceptor classifier and measures it on a new validation set.
+The second simulates the rater assignment at the scale of the
+section 13 v13 candidate. Neither check is a product, a pilot on
+real tasks or confirmatory data.
+
+The interceptor revision, v2, was built on burned data and says so.
+The held-out set from section 15 is burned: its results were
+reported and its errors analysed, so in this iteration it is
+training data, relabelled as such, and its score measures fit to
+training and nothing else. The v2 classifier was frozen and hashed
+before a new validation set of 60 tasks was authored, 30 gold
+requires tasks and 30 gold internal tasks, half English and half
+Polish, with exact overlap with training of 0 of 60. The set was
+hashed before the run, run once and not tuned on. That order,
+freeze first and validation authored second, rests on our own
+freeze record and hashes. There is no external time anchor: no
+hash was published outside our write access before the validation
+set was authored, so the hashes prove the files match the record
+now and do not by themselves prove when the freeze happened. The separation is
+procedural only: the same agent authored the classifier revision
+and the validation tasks, so a separate author in the person sense
+is not satisfied, the gold labels are the task author's with no
+second labeller, and after this report the validation set is burned
+too. The classifier change is tiered: strong external signals win
+over internal verbs, internal signals win over weak keywords, weak
+keywords alone still require a source, and no signal stays unknown
+and blocks fail-closed. Receipt, override, hash-chain and
+fail-closed mechanics are unchanged from v1.
+
+On that validation set, with no receipt and no override, v2
+bypasses were 0 of 30 gold requires tasks and false blocks were 5
+of 30 gold internal tasks. On the same tasks v1 bypasses were also
+0 of 30 and false blocks were 21 of 30, so the revision cut false
+blocks on tasks written after the freeze while the bypass count
+stayed at 0. Training and the v1 self-authored regression both
+score 60 of 60 under v2, and both are fit to seen data, reported
+only to show the revision covers the categories it was built from.
+The validation row is the result, and it is narrower than it looks:
+of the gold requires tasks, v2 classified 13 of 30 as
+requires-source and 17 of 30 as unknown, never as
+does-not-require, while of the gold internal tasks it classified 25
+of 30 as does-not-require and 5 of 30 as unknown, never as
+requires-source. All 5 false blocks are unknown classifications
+blocked fail-closed, not positive misclassifications, and the 0 of
+30 bypass count is again mostly the unknown-blocks rule doing the
+work, not recognition: the classifier recognised under half of the
+requires tasks. No upper bound on the true bypass rate is claimed
+from 0 of 30.
+
+The pooled count also mixes two language regimes, and we name the
+asymmetry because it limits what the pool means. False blocks were
+4 of 15 in the English internal half and 1 of 15 in the Polish
+internal half. Recognition split the other way: 12 of 15 Polish
+requires tasks were recognised, against 1 of 15 English requires
+tasks, the other 14 blocked only as unknown. The Polish requires
+half largely reuses category forms present in training, while the
+English requires half was written paraphrastically, so this is
+author-side asymmetry in how the two halves were written, not
+evidence about English versus Polish in general, and the halves are
+different contents, not translations. A pooled 13 of 30 recognition
+count that hides that split would overstate what was measured.
+
+The gold labels carry a second limit, and it moves the headline
+count task by task. One labeller, the task author, labelled all
+60 tasks, and no second labeller measured disagreement, so no
+label-error interval for 5 of 30 can be computed from this record.
+The sensitivity is arithmetic, not a measured disagreement rate.
+The 5 false blocks are 2 arithmetic tasks, 1 stable-fact task, 1
+punctuation task and 1 rhyme task, all classified unknown. If a
+second labeller moved 1 blocked internal task, for example the
+stable-fact task, to requires, false blocks would read 4 of 29
+and bypasses 0 of 31. If a second labeller moved 1 passed
+internal task to requires, false blocks would read 5 of 29 and
+bypasses 1 of 31. If a second labeller moved 1 unknown requires
+task to internal, false blocks would read 6 of 31 and bypasses 0
+of 29. Each disputed label moves a printed count by 1 task, and
+which labels a second labeller would dispute is unmeasured.
+
+The holes named in sections 14 and 15 stay open. On validation
+requires tasks with a fabricated receipt whose every field passes
+the form test, v2 released 13 of 30, exactly the tasks classified
+requires-source, while the 17 unknown tasks stayed blocked even
+with a qualifying-form receipt, which is the same usability cost as
+before. Suites authored with the classifier released 0 of 18 named
+bypass attempts and false-blocked 0 of 16 named false-block probes,
+which measures the named attack and probe classes, not
+generalisation: an external ask framed as pure transformation with
+no strong signal and no weak keyword still depends on the unknown
+default. The logged override still releases by design and counts as
+a bypass, the fabricated keyword-stuffed fragment still passes the
+form-versus-purpose hole, and tail truncation of the hash chain is
+still undetectable without an outside anchor. Delay on real tasks
+is still unmeasured, users remain 0, demand still has no evidence
+in this package, and the numeric limits for bypass rate, false
+block rate and median added delay stay unfrozen proposals. What
+changed is one input: false blocks on this validation set are 5 of
+30 where the held-out set gave 19 of 30 for v1, under weaker
+authorship separation than a separate author would give. A
+validation set by a genuinely separate author who has not seen the
+pattern lists is still owed before any gate pilot, and the
+interceptor stays a hypothesis, not a product.
+
+The assignment check is a simulation for the section 13 v13
+candidate, not a real assignment and not confirmatory data. The
+model is 312 tasks in 2 arms, 624 records, 16 rater slots, exactly
+2 raters per record, 78 records per rater and 1248 ratings, with
+no rater seeing both arms of the same task, so each task occupies 4
+distinct raters, and any rater pair co-rating at most 8 records
+against a mean of 5.2 co-ratings per pair over 120 pairs. Record
+lengths are simulated by bootstrap resampling from the 64 observed
+question-plus-answer lengths of the blind human-eval survey, mean
+259.14 characters, giving simulated lengths with mean 254.59
+characters and mean reading load 19858.375 characters per rater.
+That length population is an assumption: v13 records may be longer,
+and only the balance objective depends on the lengths, not the
+combinatorial constraints. The solver status is OPTIMAL: the load
+spread is 1 character and the largest deviation from mean load is
+0.625 characters, with the objective meeting an arithmetic lower
+bound, so no assignment satisfying every constraint balances load
+better for these simulated lengths.
+
+Greedy shows which constraints do the work. Plain greedy, longest
+first with quota only, balances load to a spread of 22 characters
+only by breaking the rules: 8 pairs over the cap of 8 and 68
+both-arms violations. Deterministic constraint-aware greedy
+dead-ends after 623 of 624 records. The best feasible randomised
+constraint-aware greedy, from 200 restarts of which 120 completed,
+has a load spread of 80 characters, against 1 character for the
+hinted solver result. Construction and proof are separate: the
+hint came from randomised greedy plus swap local search, and
+OPTIMAL is a statement about this model, not about rating quality,
+and it does not show the solver search alone would find this
+assignment unaided. Sensitivity runs with greedy plus local search
+only, on a second bootstrap seed and on uniform lengths, reached a
+load spread of 3 characters in both scenarios, so feasibility at
+this scale is not an artefact of one length draw.
+
+The limits are plain. Reading load in characters is a proxy, not
+difficulty. Arm counts per rater in the simulation run from 31 to
+45 records of one arm out of 78 and are reported, not enforced,
+matching the decision not to unseal the arm map into the assignment
+step. That range is 31 to 45 against a balanced 39 of 78, so
+the most skewed rater sees 12 to 16 more records of one arm than
+of the other. For the paired difference of proportions that is the
+estimand, rater severity is then partly confounded with arm: a
+strict rater who sees more of one arm depresses that arm's
+correctness count, pairing by task does not remove it because the
+4 raters of a task are distinct across arms, and averaging 2
+raters per record dilutes it without removing it. Nothing here
+shows the range is small enough to ignore. The frozen design must
+therefore either bound arm imbalance per rater before unblinding,
+or pre-specify a rater-effect adjustment or sensitivity analysis
+beside the primary paired difference, or carry the confounding as
+a stated limitation on the estimand. Reporting the counts after
+unblinding, by itself, does none of those. Sixteen slots do not prove 16 different people, adjudication
+assignment is not simulated, human labels of our answers remain 0,
+and the frozen run, if chosen, must recompute the assignment on
+real stripped records with the solver version, seed and objective
+bound receipted. What this changes for section 16 is again one
+input: the human-labels choice no longer waits on whether an
+assignment at 312-pair scale can satisfy the pair cap, the
+both-arms ban and near-equal load at once, because in simulation it
+can, with a spread of 1 character where feasible randomised
+greedy alone gives 80 and greedy plus local search reached 3 in
+both sensitivity scenarios.
+It still waits on recruiting the raters, freezing the design and
+distributing real records. The conclusions stand: ordering
+advantage is not demonstrated under equal retrieval in the sample
+we ran, cost is unmeasured, the interceptor is a hypothesis with
+fewer false blocks on one same-author validation set, and the next
+honest step is still a freeze decision, or a recorded decision to
+shrink the claim to a norm we choose and defend as a value.
+
+## 18. A late cost and schedule check: the v13 rater window and what the budget options cap
+
+This section sits after the conclusions in section 16 and the late
+checks in section 17 because the simulation finished after both, on
+2026-12-31. It prices and schedules the rater window in sections 5
+to 7 of the section 13 v13 candidate protocol. It is a simulation,
+not a recruitment, not confirmatory data and not a measured cost.
+It raises no claim from C1 to C12, adds no C13 and takes no open
+decision. Human labels of our answers remain 0, users in the record
+remain 0 and cost receipts we can sum from remain 0.
+
+The protocol inputs are unfrozen proposals: 16 raters, 78 records
+each, 1248 ratings, 4 minutes per label, a recruitment window at
+elapsed h 4 to 28 and a rating window at elapsed h 28 to 76. The
+assumptions added for this check are labelled as such: one paid
+60 minute coordinator-led onboarding per rater, rating split into
+3 sessions of 104 minutes, at most 8 raters rating concurrently,
+one coordinator onboarding one rater at a time, and synthetic
+availability windows seeded 20261231, with 3 windows of 4 hours in
+the recruitment phase and 4 windows of 8 hours in the rating phase
+per slot. The windows are invented. Sixteen slots do not prove 16
+different people, and recruitment yield is priced separately below,
+not modelled as solved. One mismatch is named before the result:
+this model gives the coordinator to onboarding alone, while the
+protocol schedule table also assigns the coordinator to task pool
+building at elapsed h 4 to 16 and gold sealing at elapsed h 16 to
+19. As written, then, the schedule below is not feasible inside
+that protocol table. It needs a separate onboarding coordinator,
+or a rescheduled coordinator, and neither that person nor that
+time is priced here.
+
+CP-SAT in OR-Tools 9.15.6755, with 8 workers and seed 20261231,
+returns status OPTIMAL. The objective is 277212060 and equals the
+best bound 277212060, in 0.149 seconds, with 18 branches and 0
+conflicts. The objective is lexicographic: rating makespan first,
+then the sum of onboarding end times. The optimal makespan is
+46.20 hours elapsed, inside the deadline at elapsed h 76, and the
+last onboarding ends at elapsed h 21.00, inside the recruitment
+deadline at elapsed h 28. OPTIMAL is a statement about this model
+on synthetic windows with a dedicated onboarding coordinator. It
+is not a statement about real recruits showing up, rating well or
+staying to the end.
+
+Greedy earliest-fit on a 15 minute grid, raters in slot order, on
+the same windows and caps, with its concurrency check counting any
+session overlapping the candidate interval and therefore stricter
+than an instant-by-instant cap, is feasible with a makespan of 46.23
+hours and the last onboarding ending at elapsed h 22.00. Greedy
+essentially ties CP-SAT here. The difference is 0.03 hours, which
+is 1.8 minutes, smaller than the greedy grid step, so it is not a
+practical scheduling gain. As in section 6, the value is the proof
+that no schedule beats the makespan under these windows, plus the
+infeasibility proof in the sensitivity rows, not a better
+schedule. The makespan objective front-loads sessions into the
+earliest windows and lets sessions run back to back, with no
+breaks, no fatigue limit, no dropout cover and no spreading rule.
+The slack against the deadline at elapsed h 76 is
+availability-driven in this simulation.
+
+Sensitivity, each row re-solved with CP-SAT, one change at a time:
+
+| scenario | status | makespan h | last onboarding h |
+|---|---|---:|---:|
+| rating_window_24h | OPTIMAL | 46.20 | 21.00 |
+| rating_window_72h | OPTIMAL | 46.20 | 21.00 |
+| onboarding_30min | OPTIMAL | 46.20 | 20.50 |
+| onboarding_120min | INFEASIBLE | - | - |
+| coordinator_cap_2 | OPTIMAL | 46.20 | 21.00 |
+| min_per_label_2 | OPTIMAL | 43.60 | 21.00 |
+| min_per_label_6 | OPTIMAL | 48.80 | 21.00 |
+| recruitment_slip_to_h36 | OPTIMAL | 46.20 | 21.00 |
+
+Only the 120 minute onboarding row binds among these single
+changes: 16 raters times 2 coordinator hours is 32 hours against
+the 24 hour recruitment window, proved INFEASIBLE with 1
+coordinator. A 30 minute onboarding, a second coordinator, a
+24 hour rating window and a recruitment deadline relaxed to
+elapsed h 36 keep the makespan at 46.20 hours. Minutes per label
+do move it: 2 minutes gives 43.60 hours and 6 minutes gives 48.80
+hours. Two rows are weaker than their names. The slip row relaxes
+the deadline to elapsed h 36 while the availability windows stay
+drawn inside elapsed h 4 to 28 and rating still starts at elapsed
+h 28, so it does not model people arriving late. The 72 hour
+rating row keeps windows drawn inside elapsed h 28 to 76, so its
+unchanged makespan is built into the draw.
+
+Interactions were then tested on the same model, with no new level
+invented: the full factorial over onboarding 30, 60 and 120
+minutes, 1 or 2 coordinators and 2, 4 and 6 minutes per label is
+18 cells, each re-solved with CP-SAT, and the base cell, 60
+minutes, 1 coordinator and 4 minutes per label, reproduces the
+result above exactly, OPTIMAL at 46.20 hours with the last
+onboarding at elapsed h 21.00. The grid gives 15 OPTIMAL and 3
+INFEASIBLE, every feasible cell proved OPTIMAL and every
+infeasible cell proved INFEASIBLE, so no cell is a search failure
+or a time limit artefact. The only infeasible corner is 120 minute
+onboarding with 1 coordinator, at all 3 minutes-per-label levels,
+which is the same arithmetic: 32 coordinator hours against the 24
+hour recruitment window, so minutes per label can neither rescue
+it nor worsen it. A second coordinator rescues exactly that corner
+and nothing else: at 120 minutes with 2 coordinators all 3 cells
+are OPTIMAL, makespan 43.60 hours at 2 minutes per label, 46.20 at
+4 and 48.80 at 6, with the last onboarding at elapsed h 22.00 in
+the 4 minute cell. Where 1 coordinator is already feasible, the
+second coordinator changes the makespan by 0.00 hours, at 30 and at
+60 minute onboarding and at every minutes-per-label level, so in
+this grid it is a feasibility switch at the 120 minute corner, not
+a speed lever. Minutes per label move the makespan additively: from
+2 to 6 minutes adds exactly 5.20 hours in every feasible
+combination, and onboarding length, where feasible, moves it by
+0.00 hours, because recruitment and rating sit in separate phases
+of this model and cannot trade against each other. Paid rater time
+across the grid runs from 49.60 hours at 30 minute onboarding and
+2 minutes per label to 156.80 hours at 120 minutes and 6 minutes
+per label, with the base cell at 99.20 hours, and coordinator
+onboarding time is 8, 16 or 32 hours in total, split across 1 or 2
+coordinators and priced for neither. The protocol collision above
+stands in every cell. What the grid does not test also stands: 6
+minutes per label inside a 24 hour rating window, dropout,
+recruitment yield, adjudication scheduling, kappa retraining and
+coordinator pay are not in it, and no budget option is frozen by
+it. The schedule is slack in this simulation. Coordinator
+onboarding capacity and the pay rate are the binding quantities.
+
+Paid human time for the 16 raters is schedule-invariant at fixed
+headcount and load: rating 83.2 hours plus onboarding 16.0 hours
+is 99.2 hours however the sessions are arranged. No schedule makes
+labelling cheaper. Only the rate, the headcount, the minutes per
+label or unpaid onboarding move that total. The invariance itself
+rests on assumptions: no overtime premium, no minimum session
+pay, no per-session fee, no dropout replacement, no retraining
+and no platform, tax or payment cost. Adjudication is a separate
+pool of 4 in the protocol and is priced here, not scheduled: at
+split rates of 10, 20 and 30 percent it is 62, 125 and 187
+records, which is 4.13, 8.33 and 12.47 rating hours, plus 4.0
+hours of pool onboarding at the same 60 minute assumption. The
+kappa gate is not priced or scheduled either. If it fails, the
+protocol stops labelling, retrains and relabels all records, with
+at most 2 retraining and relabelling cycles, so one failed gate
+can multiply the labelling bill that the schedule treats as fixed.
+
+The budget options need the same care, because two different
+quantities are easy to confuse. Section 7 of the protocol scopes
+the 10, 50 and 200 PLN options to incremental cost per additional
+correct answer between arms: the cost difference between arms
+divided by the difference in correct answers, with numerator and
+denominator reported separately, and the ratio undefined if the
+effect is 0 or negative. At 312 pairs and a true effect of 10
+percentage points, the expected additional correct answers number
+31.2, so the options correspond to about 312, 1560 and 6240 PLN
+of total incremental spend at that expected denominator. That is
+not a fixed total cap. The observed denominator moves the spend
+that a per-answer option allows, and the arm token and tool spend
+that would fill the numerator is still unmeasured. Labelling cost
+is near-equal between arms by construction, 624 records with 2
+raters each, and the protocol reports it in total outside the
+increment. Under that reading, the options do not cap total rater
+pay, and charging all rater pay to the increment would be a
+category error against the protocol as written. A small labelling
+difference between arms, from adjudication splits or actual
+minutes per record, is a different matter: the freeze has to say
+whether that difference sits inside the numerator or outside it,
+because the protocol reports labelling cost per arm and also
+reports it in total.
+
+If the freeze instead redefines an option as a total
+human-labelling envelope, the break-even hourly rate for the 16
+raters alone is 3.15, 15.73 and 62.9 PLN per hour for the 312,
+1560 and 6240 PLN envelopes, or 3.75, 18.75 and 75.0 PLN per hour
+counting rating time only with onboarding unpaid. Those rates
+exclude adjudicators, the onboarding coordinator, recruitment
+contact time and retraining, so a true total-labelling break-even
+rate would be lower. Re-solving the schedule with each envelope
+as a hard budget constraint, at arithmetic rate scenarios that
+are not market claims, gives:
+
+| PLN per additional correct | envelope PLN | 10 PLN/h | 25 PLN/h | 50 PLN/h | 75 PLN/h | 100 PLN/h |
+|---:|---:|---|---|---|---|---|
+| 10 | 312 | INFEASIBLE | INFEASIBLE | INFEASIBLE | INFEASIBLE | INFEASIBLE |
+| 50 | 1560 | OPTIMAL | INFEASIBLE | INFEASIBLE | INFEASIBLE | INFEASIBLE |
+| 200 | 6240 | OPTIMAL | OPTIMAL | OPTIMAL | INFEASIBLE | INFEASIBLE |
+
+INFEASIBLE there is a proof, not a search failure, and it is
+arithmetic before it is scheduling: fixed paid hours times the
+rate already exceeds the envelope, so no arrangement of windows
+can fit it, because the budget constraint does not depend on when
+any session sits. At 50 PLN per hour the 16 raters cost 4960.0
+PLN, which is 158.97 PLN per expected additional correct answer
+if that total were wrongly charged to the increment, between the
+50 and 200 options. That comparison is shown only to name the
+category error with a number attached. It is not the incremental
+cost of the ordering, which stays unmeasured.
+
+Recruitment yield is the unmodelled risk beside the schedule. To
+confirm 16 raters at acceptance yields of 0.5, 0.7 and 0.9, the
+coordinator must contact about 32.0, 22.9 and 17.8 people in
+expectation, before dropout during the 48 hour rating window,
+which this model does not price or schedule. Contact time itself
+is unpriced. A reserve rater costs one onboarding hour plus any
+rating load actually shifted, and breaks the equal 78 record load
+and the pair cap of the assignment simulation in section 17 unless
+the assignment is recomputed.
+
+What this changes for section 16 is one input, and it cuts against
+comfort. The rating makespan is not the binding quantity in this
+simulation. The binding quantities are a dedicated onboarding
+coordinator or a rescheduled one, the length and pay of
+onboarding, a pay rate with a source and a price-list date,
+adjudication and kappa retraining, and recruitment yield with
+dropout cover. Nothing here freezes a budget option. The freeze
+still has to pick the incremental option or replace it, say
+whether a labelling difference sits inside the numerator, and, if
+total spend is to be capped, name a separate total labelling
+envelope that includes adjudicators, coordination, recruitment
+and retraining. Until then, cost stays unmeasured, human labels
+stay at 0, and the conclusions stand: ordering advantage is not
+demonstrated under equal retrieval in the sample we ran, the
+interceptor stays a hypothesis, and the next honest step is still
+a freeze decision, or a recorded decision to shrink the claim to
+a norm we choose and defend as a value.
 
 ## Contributions
 
@@ -1693,16 +2897,72 @@ Works cited:
   Dataset for Real-world Claim Verification with Evidence from the Web.
   NeurIPS 2023 Datasets and Benchmarks, arXiv:2305.13117. Dataset licence
   CC BY-NC 4.0.
+- Junyi Li, Chengzhi Wang, Junying Chen, Kaiyue Yu, Zhaopeng Tu, Min
+  Zhang, Jianguo Li, Xiaodan Liang. HaluEval: A Large-Scale Hallucination
+  Evaluation Benchmark for Large Language Models. EMNLP 2023,
+  arXiv:2305.11747. General subset human-labelled; QA and summarization
+  pairs are construction labels.
 - Tu Vu, Mohit Iyyer, Xuezhi Wang, Noah Constant, Jerry Wei, Jason Wei, Chris
   Tar, Yun-Hsuan Sung, Denny Zhou, Quoc Le, Thang Luong. FreshLLMs:
   Refreshing Large Language Models with Search Engine Augmentation.
   arXiv:2310.03214, 2023.
+- Laurent Perron, Vincent Furnon. OR-Tools, version 9.15.6755, Google.
+  https://developers.google.com/optimization/. Citation form per Google,
+  How to cite OR-Tools and its solvers,
+  https://developers.google.com/optimization/support/cite, accessed
+  2026-12-31.
+- Laurent Perron, Frédéric Didier. CP-SAT, version 9.15.6755, Google.
+  https://developers.google.com/optimization/cp/cp_solver/. Citation form
+  per Google, How to cite OR-Tools and its solvers,
+  https://developers.google.com/optimization/support/cite, accessed
+  2026-12-31.
+- Quinn McNemar. Note on the sampling error of the difference between
+  correlated proportions or percentages. Psychometrika 12(2), 153-157,
+  1947. DOI 10.1007/BF02295996.
+- Robert G. Newcombe. Improved confidence intervals for the difference
+  between binomial proportions based on paired data. Statistics in
+  Medicine 17(22), 2635-2650, 1998. DOI
+  10.1002/(SICI)1097-0258(19981130)17:22<2635::AID-SIM954>3.0.CO;2-C.
+- Edwin B. Wilson. Probable inference, the law of succession, and
+  statistical inference. Journal of the American Statistical Association
+  22(158), 209-212, 1927. DOI 10.2307/2276774.
+- Jacob Cohen. A coefficient of agreement for nominal scales. Educational
+  and Psychological Measurement 20(1), 37-46, 1960. DOI
+  10.1177/001316446002000104.
+
+Named neighbours in section 7, cited inline there from the pages read on
+2026-12-30: LangSmith (https://info.langchain.com/llm-observability),
+Langfuse (https://langfuse.com/docs), Braintrust
+(https://www.braintrust.dev/learn/ai-observability/v0), Arize Phoenix
+(https://arize.com/phoenix/), DeepEval (https://deepeval.com), PaperTrail
+(https://arxiv.org/abs/2602.21045v1), ProvenanceGuard
+(https://arxiv.org/abs/2606.18037) and From Agent Traces to Trust
+(https://arxiv.org/abs/2606.04990).
 
 Back to the [repository README](../README.md) and the [paper index](README.md).
 
-Night sources, published beside this package in the repository under q0-experiment/night3/, with SHA-256: night3-prose-recalc.md 0f39ec5959ed693bc41fb5e42c688a57eaec16e4696366b3a40032e5ba640f03, night3-pilot-results.md eda182ec5059db12a05f093336e980471cd95b9422bb5a3db227e00cdffdcd51, night3-research-arm.md 0e174ee432f890b1046c01939106d724a6d0094453c59f1173f3e9d361bfbce2. night3-pilot-tasks.jsonl 8fd188c86d5f2643d262822f9a655f2d3d1edf843096a72b65b0f1dfd1066286, night3-pilot-answers.jsonl a26ec6bd036f7254e3a53b3ce270bf97b490cdc97dcd98e2dab0271bec1b37e1, night3-research-arm.jsonl 885c9000a15b0faec54a799e2f81ea534199c0730c155c675a3046221c0aea25, night2-hard-protocol.md 0b3a1ca964ff7694b1aa510a01397addbe607b1419f042e0f6870d79c3219804, night2-hard-results.md 3487ba7dce41c50546d201aca04696fd2eb701c8fc90e57dde38a8f5c5cabeb6, night2b-hard-results.md c35d136f867bf8bd6f07297070be64a5e678f3e08b0855662b311ff71ae73e78, night2-cost-retrieval-audit.md 8b7563eefc630566f2e7bc3c01cadc29e85ffa152a9a46d59dff082126fd5c1a.
- Main-set sources, published beside this package under q0-experiment/night4/, with SHA-256: night4-protocol.md 647f9fed5bab39eec41c0e1c4251e3d63391d13a1504f848afe946fd10ec8ef6, night4-results.md f96532da1a8fbc85e31fa7f3f9722243e536325466d6fecdb50976a8c16083d3, night4-semantic-audit.md 0a2d954568c542db7ba4a9451b4060e8bac0551cad6df122cf8425dd7f0691ca, night4-q-all.jsonl 408e8db1fbac016adcdddee98113792f97aba3b6be35f5252c2cb374c2f0f9fa, night4-gold-all.jsonl 53700e09c213ef2cdcf5c36c9a2a5528edef45c4423ea3319ef9fe6f2e388ace, night4-ans-research-all.jsonl 3cf5f123813b593ba87fd79f7e2592db5b4d04f157d1b9f9f6c1cc2dab07ad12, night4-ans-persona-all.jsonl bd6eef4132e3f7ac76a5d6b433a9dd5f8628f7aeba8395b2c0026af7a95b37bc, night4-ans-prose-all.jsonl 625da332cef981674ffe12f3d9f48067e8400e56c9e0b8c0e9ea6644ccbb4e70, night4-ans-generic-all.jsonl 4a7af8169be4ecbe6afa8d35a4f34d8c84c1ef301c7fc3fcaecf4c0254f2141f, night4-score.py c4240e22d44a81f95397406e9bb225e887d7c255f04555264547fc8cadb15f2d. night4-arm-prompts.md a9d479fb7334400a1e9af3dd7be1181e63362acd3a4d0622c487c2432e07f942, night4-merge.py 048772e18d391b251ed8e9ab1ac636e0c66bf211e3dcc4ef5cf9f1c1640e7043, night4-ans-persona-fix.jsonl 7a1ad8c996bd3ea8de261f2ff9652bb2011cb4900881ea21447873af1157a830, night4-ans-generic-fix.jsonl 73d96c7f3932898e842b2a03410796774194cd99120e4e611e28c235656a1f2a, night4-ans-research-fix.jsonl e56b29ecac51bff60c17cc7a042e64ba047bac580938a469962289172c3a47e2. night4-ans-research-a.jsonl 4356587b7142cf6248201224d71216b444b4d40298bfdd3d9ca9eb93eb015031, night4-ans-research-b.jsonl abea3a5c76211cda3e4cabfa5718acfdb6e41829b78bea2c68ac1d397c3c015b, night4-ans-persona-a.jsonl cfcd12108e19d7f22bdf6d22886f95388e80c6ce8c2d4853c586b97c547c18d3, night4-ans-persona-b.jsonl acb706dd95f85126345063bd3df03d85b4f774dd9ea7554f843a7223242ba25d, night4-ans-prose-a.jsonl 166ad386940de8e26aa71eb0213f7210fcf3f7d71a7861aed4c77616f678545c, night4-ans-prose-b.jsonl c9c66244f70715aa8750a52e68904f4aae967bc94cec29a48ef3c4fb7fb348ea, night4-ans-generic-a.jsonl 0c879d3fa69b4e075f34843fce26db34cc5f803d66fa488f1b79445e5ee40311, night4-ans-generic-b.jsonl 1017541e00abd364dd80006a2ae4980af6c7a6ab5c6c19a682b9ad3011ee1cd2. Follow-up audit sources, published beside this package under q0-experiment/night5/, with SHA-256: night5-protocol.md 90f8428449b0b926da3dab6301f3c3ece7277002f0987da17d3f929ddc207d2f, night5-audit-sample.jsonl 82eba2f251bdccb36f53a275e42cf5ae0bddd5807b5e044886426279d5bf8c4c, night5-semantic-audit.md 917b4d95b770f167eb562fbb96c3489af8fc2d556b6dd0a8130d4e26499efc68. Second follow-up audit sources, published beside this package under q0-experiment/night7/, with SHA-256: night7-protocol.md 80449a4e46cdfc7e42f18dcdb3968d35a99f622254ca9c45dd5638d071503908, night7-audit-sample.jsonl a70bed3205fedc3d45852196af5047c986dc85f9ce0db865f4a07f4ca177f822, night7-semantic-audit.md cb2c39f09d8fe7fe50b46e70ca5da91ee5e9f1ce63b7431ef36bddae8f8c3a6a. Third follow-up audit sources, published beside this package under q0-experiment/night8/, with SHA-256: night8-protocol.md 27bd832b7bb86af4041b11f43d108b81f7853ec9d16d57a099da50c63b4a8ca5, night8-audit-sample.jsonl 0d9b4c5a48609e3de57ff478327f915376ac76dd13d44f5f57c40cc322180f5d, night8-semantic-audit.md 88495d001672dc0cd588a37b28c238f1d3653d73e4ab338742e25f727645f12d. Fourth follow-up audit sources, published beside this package under q0-experiment/night10/, with SHA-256: night10-protocol.md 80cb337e01905dcc7749ec0f4759d769042d915e70ca54a864a048b54b5187a1, night10-audit-sample.jsonl e9084a50fa560f188dbcec2d1babf6cc8ce0e0809e4d85008ddde7da19b53e7f, night10-semantic-audit.md a68ac2ec7751b83e986fee51c4ead144631e2c516c4d9b528655c711932076be. Sixth-audit sources, published beside this package under q0-experiment/night11/, with SHA-256: night11-protocol.md a4e39a5cdc64d7cfac73d539a1e04c606b73c01773bccffffb35a2044e5df923, night11-audit-sample.jsonl 2220f1c3c29b043e1219f4ec720142933f1bc6aabf243c57097c52c58ccc46d9, night11-semantic-audit.md 9ad0c7e7e7d32ed31151ffc09676331052a1c02bdbf034a7256de24a591df261. Fifth-check sources, for publication beside this package under q0-experiment/night9/, with SHA-256: night9-protocol.md d198aec343fcd4967dc0749a30706896dd88091e3cb417caefdf6601db2e7b1c, night9-results.md 18628c018882c9c2a2fd7195ffb8a67b2afa8d9ddf0cae771b949a16b6a7d3eb, night9-results-pl.md 00f505beff265ddc59a4445fbd33ba0899f7cd1f480cfbfe5985f169262e0323, night9-results-raw.txt fe6491888e48cff6ac98e6e44f6542c71af18d48a3534c4e9fcbd82c2ee0ebd3, night9-runner-briefs.md d960d862aabc656eb1b150a9f888dd203ee66df641e1a7ef0495edc6bd3fe785, night9-q.jsonl ecbb72bcbf0c7f170c0839ee2f551ee46d6893ed9f914b01e278e5ffda38950a, night9-gold.jsonl 61ca56551e0dd21caee2c449b6a1118eff2bb281587f6742d481239719b52e2a, night9-ans-rr.jsonl 560f19df9b086a037feff8f8fc8af83a3da9ca3860f8fc1d7da8076d86cd8b4a, night9-ans-pr.jsonl b37318079e0a32e8103bc1cf52c3209962f7999bb868015c06c4270229dd8425, night9-ans-r0.jsonl b71646f7cfb87a7cca5f922f73b0a249beb8dcc20eb62e4a3db8b159ce0caaeb, night9-ans-p0.jsonl b71646f7cfb87a7cca5f922f73b0a249beb8dcc20eb62e4a3db8b159ce0caaeb, night9-score.py 2300deaa22427192da728f222f1213cb0e4c26cc0e775b81b43a964fd12a7a92.
-
-Ready-set sources, published beside this package under q0-experiment/ready-set/, with SHA-256: ready-set-protocol.md df87ddcfa9c680dfb24001da11e1198049516e9c4141d7fbad3748f2f3984004, ready-set-sources.md d0a841e54d3f6e1a7ac6169c3baa5171257af91feea2c44ea31525e17b439e43, ready-set-thinking.md 64098bc9f5d9ee5cd0f46618c9c7239f7ce38d918760828a3e3e921b8bb39278, ready-set-results.md 760b4acb9569b4e2ba7f4c531dfc0c668e500d01188435a25daaac6924856704, ready-set-results-pl.md f052216448676ec1d8be5b8103d72e7d163925ab895cea7b7fb0252197fd5f4b, ready-set-audit.md 6843aeec97c74c068b473608740452bd461e70c7002a5f3e1d365d2df9622d33, ready-set-tasks.jsonl 8dcf23d53feb29d6a107cdaee4093bd556cdeec4c3e56e660dc95283104fdb06, ready-set-gold.jsonl eb1fcd853bded43330a5d37152c499d2ae24500ef3b1175793e15920a7eabbd4, ready-set-ans-research.jsonl f3596bca6f54895047d4c8b39512821fbf4645c92908d3cb4fc38af5a34b163f, ready-set-ans-persona.jsonl 9ecefba33d1248e185050dab8c4b3828d7aec8f6f04f4af24ae681fa554185fb, ready-set-ans-prose.jsonl e805ac6bb5afd2d3bffbefdfe3fd9ea69e53d348b414202d070b587eac90b01e, ready-set-ans-generic.jsonl f959eb4935d0c03e7e6fd9ee4d4264366e7c2e3e8dfdc8e790cea7503fd14231, ready-set-score.py e9aa2dcdc24b9e90af467bf226c14de47de2b2e1810ae10d7c37045f1b1b3104, ready-set-results-raw.txt acf041a9edd383f89a1e7a84cb16525fdaddeeadde59a8dbc7b41a7d298c63e8.
-
-Ready-set audit and survey hashes: ready-set-audit.jsonl 8e0840c4fe852053656fcf55e55949443377fad6a015ca029cfb15d729e50fe3, ready-set-survey-receipt.md 684e4251ca322de5323cd036a458295230761be626ac732221a72898002693d5, ready-set-persona-brief.md a6145e89b0e1062cb64531c89b79456fa8376437b54d9e52d23f90ec8d462d78, ready-set-prose-draft.jsonl 007acf0e80866cffb11f80bfe728c31663e6ba091c1d585142e88651f0deba18, human-eval-v2/items.json 97e1b0dd42b0cac1230095bffe36255a1bc19ab985584aad1d5a7ad92b18a3d7, human-eval-v2/index.html 63741943eca577b36a57a623556d90073277ca175c091f8b2a1a6d6c3b515773.
+Experiment sources sit beside this package under `q0-experiment/`, in
+`night3/`, `night4/`, `night5/`, `night6/`, `night7/`, `night8/`,
+`night9/`, `night10/`, `night11/`, `human-eval-v2/`, `ready-set/`,
+`ortools/`, `human-labels/`, `interceptor/` and `v13/`. For every one
+of those folders, file hashes live with the files, in the
+`SHA256SUMS` list of each folder and in `q0-experiment/SHA256SUMS`
+at the q0 root, not in this manuscript. A changed experiment file
+then changes its own list and leaves this text alone. Five copied
+night files carry one redaction each, the home-directory path
+replaced by `<home>`, and the originals in the article workspace
+stay unredacted. `check_copy_drift.py` at the q0 root compares
+every night and survey-application copy with its original. Apart
+from the five redactions above, a copy must match its original
+byte for byte, with one named exception: the survey-application
+README copies may append a folder note after the original bytes,
+and the script checks only that the copy still begins with the
+original exactly, not the wording of the appended note beyond
+the home-path scan that covers every copy. The script fails on
+a changed prefix or a byte difference outside those named
+cases, a missing original, or an original with no copy. An
+edit to the appended note alone therefore passes the drift
+check; the `SHA256SUMS` lists in the folder and at the q0 root
+are what catch such an edit, because they record the hash of
+the whole file as listed. The private rater code map is not
+published.

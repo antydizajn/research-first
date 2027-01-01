@@ -1,0 +1,83 @@
+majority baseline pool: Refuted 289/468 = 0.6175
+
+== scorer adjudicate_support AVeriTeC pool 468 n=468 accuracy=0.3248 kappa=0.0329 boot95=[-0.0055,0.0729] pe=0.3018
+confusion human->pred:
+  Supported {'Supported': 0, 'Refuted': 39, 'Conflicting Evidence/Cherrypicking': 0, 'Not Enough Evidence': 75}
+  Refuted {'Supported': 0, 'Refuted': 130, 'Conflicting Evidence/Cherrypicking': 0, 'Not Enough Evidence': 159}
+  Conflicting Evidence/Cherrypicking {'Supported': 0, 'Refuted': 22, 'Conflicting Evidence/Cherrypicking': 0, 'Not Enough Evidence': 12}
+  Not Enough Evidence {'Supported': 0, 'Refuted': 9, 'Conflicting Evidence/Cherrypicking': 0, 'Not Enough Evidence': 22}
+  Supported: TP=0 FP=0 FN=114 P=0.000 R=0.000 F1=0.000
+  Refuted: TP=130 FP=70 FN=159 P=0.650 R=0.450 F1=0.532
+  Conflicting Evidence/Cherrypicking: TP=0 FP=0 FN=34 P=0.000 R=0.000 F1=0.000
+  Not Enough Evidence: TP=22 FP=246 FN=9 P=0.082 R=0.710 F1=0.147
+  macroF1=0.1697 balanced_acc=0.2899
+
+== scorer adjudicate_support AVeriTeC sample 124 n=124 accuracy=0.2581 kappa=0.0108 boot95=[-0.0646,0.0891] pe=0.2500
+confusion human->pred:
+  Supported {'Supported': 0, 'Refuted': 10, 'Conflicting Evidence/Cherrypicking': 0, 'Not Enough Evidence': 21}
+  Refuted {'Supported': 0, 'Refuted': 10, 'Conflicting Evidence/Cherrypicking': 0, 'Not Enough Evidence': 21}
+  Conflicting Evidence/Cherrypicking {'Supported': 0, 'Refuted': 19, 'Conflicting Evidence/Cherrypicking': 0, 'Not Enough Evidence': 12}
+  Not Enough Evidence {'Supported': 0, 'Refuted': 9, 'Conflicting Evidence/Cherrypicking': 0, 'Not Enough Evidence': 22}
+  Supported: TP=0 FP=0 FN=31 P=0.000 R=0.000 F1=0.000
+  Refuted: TP=10 FP=38 FN=21 P=0.208 R=0.323 F1=0.253
+  Conflicting Evidence/Cherrypicking: TP=0 FP=0 FN=31 P=0.000 R=0.000 F1=0.000
+  Not Enough Evidence: TP=22 FP=54 FN=9 P=0.289 R=0.710 F1=0.411
+  macroF1=0.1661 balanced_acc=0.2581
+
+== scorer required_reannotation=true stratum n=115 accuracy=0.4087 kappa=0.0188 boot95=[-0.0838,0.1211] pe=0.3974
+confusion human->pred:
+  Supported {'Supported': 0, 'Refuted': 12, 'Conflicting Evidence/Cherrypicking': 0, 'Not Enough Evidence': 9}
+  Refuted {'Supported': 0, 'Refuted': 40, 'Conflicting Evidence/Cherrypicking': 0, 'Not Enough Evidence': 28}
+  Conflicting Evidence/Cherrypicking {'Supported': 0, 'Refuted': 14, 'Conflicting Evidence/Cherrypicking': 0, 'Not Enough Evidence': 1}
+  Not Enough Evidence {'Supported': 0, 'Refuted': 4, 'Conflicting Evidence/Cherrypicking': 0, 'Not Enough Evidence': 7}
+  Supported: TP=0 FP=0 FN=21 P=0.000 R=0.000 F1=0.000
+  Refuted: TP=40 FP=30 FN=28 P=0.571 R=0.588 F1=0.580
+  Conflicting Evidence/Cherrypicking: TP=0 FP=0 FN=15 P=0.000 R=0.000 F1=0.000
+  Not Enough Evidence: TP=7 FP=38 FN=4 P=0.156 R=0.636 F1=0.250
+  macroF1=0.2074 balanced_acc=0.3061
+
+== auditor human-labels-pred-averitec-a1.jsonl n=124 accuracy=0.7742 kappa=0.6989 boot95=[0.5920,0.7944] pe=0.2500
+confusion human->pred:
+  Supported {'Supported': 30, 'Refuted': 0, 'Conflicting Evidence/Cherrypicking': 1, 'Not Enough Evidence': 0}
+  Refuted {'Supported': 0, 'Refuted': 27, 'Conflicting Evidence/Cherrypicking': 2, 'Not Enough Evidence': 2}
+  Conflicting Evidence/Cherrypicking {'Supported': 3, 'Refuted': 8, 'Conflicting Evidence/Cherrypicking': 17, 'Not Enough Evidence': 3}
+  Not Enough Evidence {'Supported': 4, 'Refuted': 3, 'Conflicting Evidence/Cherrypicking': 2, 'Not Enough Evidence': 22}
+  Supported: TP=30 FP=7 FN=1 P=0.811 R=0.968 F1=0.882
+  Refuted: TP=27 FP=11 FN=4 P=0.711 R=0.871 F1=0.783
+  Conflicting Evidence/Cherrypicking: TP=17 FP=5 FN=14 P=0.773 R=0.548 F1=0.642
+  Not Enough Evidence: TP=22 FP=5 FN=9 P=0.815 R=0.710 F1=0.759
+  macroF1=0.7663 balanced_acc=0.7742
+
+== auditor human-labels-pred-averitec-a2.jsonl n=124 accuracy=0.7258 kappa=0.6344 boot95=[0.5226,0.7325] pe=0.2500
+confusion human->pred:
+  Supported {'Supported': 29, 'Refuted': 0, 'Conflicting Evidence/Cherrypicking': 2, 'Not Enough Evidence': 0}
+  Refuted {'Supported': 0, 'Refuted': 24, 'Conflicting Evidence/Cherrypicking': 4, 'Not Enough Evidence': 3}
+  Conflicting Evidence/Cherrypicking {'Supported': 4, 'Refuted': 9, 'Conflicting Evidence/Cherrypicking': 17, 'Not Enough Evidence': 1}
+  Not Enough Evidence {'Supported': 1, 'Refuted': 4, 'Conflicting Evidence/Cherrypicking': 6, 'Not Enough Evidence': 20}
+  Supported: TP=29 FP=5 FN=2 P=0.853 R=0.935 F1=0.892
+  Refuted: TP=24 FP=13 FN=7 P=0.649 R=0.774 F1=0.706
+  Conflicting Evidence/Cherrypicking: TP=17 FP=12 FN=14 P=0.586 R=0.548 F1=0.567
+  Not Enough Evidence: TP=20 FP=4 FN=11 P=0.833 R=0.645 F1=0.727
+  macroF1=0.7230 balanced_acc=0.7258
+
+inter-auditor averitec: agreement=0.8710 kappa=0.8264 n=124
+
+== auditor human-labels-pred-halueval-h1.jsonl n=160 accuracy=0.6562 kappa=0.3125 boot95=[0.1787,0.4393] pe=0.5000
+confusion human->pred:
+  yes {'yes': 32, 'no': 48}
+  no {'yes': 7, 'no': 73}
+  yes: TP=32 FP=7 FN=48 P=0.821 R=0.400 F1=0.538
+  no: TP=73 FP=48 FN=7 P=0.603 R=0.912 F1=0.726
+  macroF1=0.6321 balanced_acc=0.6562
+
+== auditor human-labels-pred-halueval-h2.jsonl n=160 accuracy=0.6625 kappa=0.3250 boot95=[0.1846,0.4576] pe=0.5000
+confusion human->pred:
+  yes {'yes': 38, 'no': 42}
+  no {'yes': 12, 'no': 68}
+  yes: TP=38 FP=12 FN=42 P=0.760 R=0.475 F1=0.585
+  no: TP=68 FP=42 FN=12 P=0.618 R=0.850 F1=0.716
+  macroF1=0.6502 balanced_acc=0.6625
+
+inter-auditor halueval: agreement=0.8938 kappa=0.7369 n=160
+prevalence-weighted accuracy human-labels-pred-halueval-h1.jsonl: 0.8198 at prevalence 0.1808
+prevalence-weighted accuracy human-labels-pred-halueval-h2.jsonl: 0.7822 at prevalence 0.1808

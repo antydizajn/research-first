@@ -25,7 +25,7 @@ Indexes: [Paper](paper/README.md#english) · [Research](research/README.md#engli
 
 ## Status
 
-These are working manuscripts with no journal named here and no DOI, a persistent identifier for a publication, and these bytes claim no deposit, submission, publication or promotion. They promise none of them and announce no date. That wording describes these bytes, whatever happens later. A later step needs its own record outside this package.
+These are working manuscripts with no journal named here and no DOI, a persistent identifier for a publication, and these bytes claim no deposit, submission, publication or promotion. This package version is 2026-12-31, dated 2026-12-31 in [`CITATION.cff`](CITATION.cff). The version and date name these working bytes. They are not a publication, deposit, submission or promotion date, and no later step is promised or announced. That wording describes these bytes, whatever happens later. A later step needs its own record outside this package. Section 8 of the manuscript maps sections 11 to 18 onto claims C1 to C12 and raises none of them.
 
 ### Gate summary
 
@@ -60,6 +60,45 @@ The market sample lives in section 2, with denominators and limits, and we repea
 These questions stay open: whether our ordering beats persona-first, label first, or prose-first, writing before research; whether grounding, work on a named person's material, transfers judgment; and whether a gate catches errors that would ship. Section 8 names what would weaken the other claims. C9 has no threshold yet. C10 has no losing route. Cost is unmeasured.
 
 Later checks carry their numbers with their limits attached. Blind labellers from one model agreed on 24 of 24 claim and fragment pairs, and each agreed with the author labels on 22 of 24 pairs, with G01 and G10 unresolved and no human adjudicator yet. The scoring program produced 4 false positives against the shared labeller labels, passes 143 of 143 unit tests, including 10 tests from round 11, 9 tests from round 12, 8 tests from round 14 and 5 tests from round 17, after the repairs in those rounds, with finite repair lists, so the next form of a repaired class can still pass, and still fails 19 of 22 recorded attack probes, with 3 of 22 passing on the named boundaries S4, S5 and S16, while classes 11 and 12 are contract boundaries, not list repairs: false statements outside the claims list are invisible (S4), a claim need not appear in the answer (S5), scope is a declaration by the row author (S16), and PASS means the row is internally consistent, not that the source exists, so a consistently fabricated event, output and fragment still passes because provenance outside the row is not checked. Calibration hit a ceiling at 40 of 40 in four arms in the first pool and 40 of 40 in the one arm run on the second pool, and both pools were rejected for the comparison. Sixteen briefs for a real-research test and a blind rubric exist, each named practitioner has an artefact matching the method role in the brief, 16 of 16, without covering the strong client claim in a brief, and a design for sealed dossiers and human labellers exists with minute scenarios of 2688 minutes for the pilot with calibration, before adjudication and dossier work, and 13056 minutes for scoring the planned grid at 12 minutes per assignment, as planning scenarios and not measured cost, while the dossiers stand at 0 of 16 and human labellers at 0, so that test has no result. The comparison protocol, version 12, states its smallest power as 0.0345 across 6 simulated decision cells at 120 tasks, with a planning floor of 0.024 after a reserve of 0.010, rounded down, and version 12 does not raise that power. In version 12 the author never holds a nonce share, 3 holders independent of the author and each other hold the shares, and knowledge of the nonce before the pool requires collusion of all 3 holders with the author, while statements do not prove the absence of informal collusion. Any tool rejection ends the run at once with a canonical abstention and no final model answer accepted or issued, and the fact of rejection still reveals something to the model, with no place left to spend that knowledge in an answer. Claim C9 stays undecided with 0 cost receipts. The historical gate registers hold 4 PASS labels, the latest PASS in each register cites quoted evidence for 0 of 9 attacks, and we claim no PASS from them. Section 3, section 4 and section 6 of the manuscript carry the full wording.
+
+Sections 11 to 18 carry the late checks. Section 11 runs the four arms
+on ready public sets with equal retrieval, and research did not exceed
+the best comparator there. Section 12 calibrates the scorer and the
+auditors against ready human labels from public datasets, which are
+not labels of our answers. Section 13 states what remains: the
+unmeasured control hypothesis, the confirmatory ordering run and the
+gate pilot, with definitions fixed before either exists. Section 14
+adds two demonstrators from 2026-12-31: an interceptor prototype
+measured only on its own 60 self-authored labelled tasks, with 11 of
+30 false blocks, 16 of 18 adversarial release attempts blocked and
+2 of 18 released, the other 6 of 24 adversarial tests being
+integrity, availability and robustness checks, not release attempts,
+and a CP-SAT
+rater assignment proven OPTIMAL for its model, load spread 1
+character, where greedy is infeasible under the pair cap. Section 15
+adds a held-out test of that prototype and a candidate v13 protocol
+for the section 13 design, not the section 9 power-repair design
+that also carried the v13 name: on 60 held-out tasks in English and
+Polish template pairs of the same category rather than translations,
+recorded as written and hashed before classification with the task
+JSON and an external time anchor unpublished, bypasses were 0 of 30
+gold requires tasks and false blocks 19 of 30 gold internal tasks,
+and a fabricated receipt with every field made to pass the form test
+released 18 of 30 gold requires tasks, so the receipt test stays a
+form test. The record does not say whether the generator was the
+classifier author or someone else, and no true bypass-rate bound is
+claimed from 0 of 30 paired tasks. The section 13 v13 candidate
+proposes 312 complete pairs, an unfrozen proposal, with exact
+detection power 0.8059 to 0.9844 at a 10 percentage point paired
+difference and combined PASS probability 0.4825 to 0.4894 at exactly
+10 points, a recorded schedule makespan of 99 hours under planning
+assumptions from a model with 4 arm sessions and 2 auditor sessions
+where the protocol has 2 arms, and every numeric limit still an
+unfrozen proposal, including relative time and tool-call caps of
+1.25.
+Section 16 concludes that ordering advantage is not demonstrated under equal retrieval in that sample, the interceptor stays a hypothesis rather than a product, cost stays unmeasured, and the open decision is whether to freeze the proposed 312 pairs and a separate gate pilot or shrink the claim to a chosen norm. Section 17 adds interceptor v2 on a new 60-task same-author validation set, bypasses 0 of 30 and false blocks 5 of 30, with English recognition 1 of 15 against Polish 12 of 15 and a fabricated receipt still releasing 13 of 30, and a simulated v13 assignment for 312 tasks and 16 rater slots, OPTIMAL with load spread 1 character where the best feasible randomised greedy alone gives 80 and greedy plus local search reached 3 in both sensitivity scenarios, on simulated lengths, with no external time anchor for the recorded freeze order and no separate-author validation yet.  Section 18 adds a simulated v13 rater schedule on synthetic windows with a dedicated onboarding coordinator, OPTIMAL at 46.20 hours against greedy 46.23 hours, with 120 minute onboarding INFEASIBLE under 1 coordinator, paid rater time 99.2 hours, and the 10, 50 and 200 PLN options capping incremental cost per additional correct answer rather than total labelling pay. The 18-cell interaction grid over onboarding 30, 60 and 120 minutes, 1 or 2 coordinators and 2, 4 and 6 minutes per label gives 15 OPTIMAL and 3 INFEASIBLE, the only infeasible corner being 120 minutes with 1 coordinator, and a second coordinator changes the makespan by 0.00 hours where 1 coordinator is already feasible. Human labels of our answers remain 0 in all eight sections.
+
+Experiment records beside the package live under `q0-experiment/`, including `ready-set/`, `human-labels/`, `ortools/`, `interceptor/` and `v13/`, each with its own README and SHA256SUMS. Those folders are outside the 58-file package manifest.
 
 ## Positioning against named neighbours
 
@@ -231,7 +270,7 @@ Paulina is the ANTYDIZAJN artist and researcher in Poznań, Poland, publishing a
 
 Hermes is a second, separately running agent instance, and the feminine pronoun follows the instance, not the name Hermes. Her recorded contribution is 13 new points. Of those 13, 2 of 13 concern this article directly. Another 2 of 13 concern the mission and the gate. A further 3 of 13 sit outside the article. The remaining 6 of 13 are consumer tests, with no substantive content in that part. The session that supplied these points ran deepseek-v4.1-flash:free. It did not run the nemotron model named in the configuration. Cite that session provenance. Leave the configuration aside. Subagents collectively contributed reviews, attacks and records. Individual attribution per historical file is incomplete, and collective naming is not a census. No cited decision makes Hermes or the subagents authors of this article, and their work stays in contributions and historical records.
 
-To cite us, cite the title and both names, and add the exact manuscript hash from [`MANIFEST.sha256`](MANIFEST.sha256) when the version matters. An exported citation carries title, authors, type, languages and the copyright year 2026. It carries no publication year, hash, DOI or URL. The export may drop the alias and notes fields, and with them Gniewka's AI disclosure, which this README and [`CITATION.cff`](CITATION.cff) itself carry. Alone, the export is incomplete for exact-version citation.
+To cite us, cite the title and both names, and add the exact manuscript hash from [`MANIFEST.sha256`](MANIFEST.sha256) when the version matters. The citation record carries version 2026-12-31 and that date for these working bytes, not as a publication date. An exported citation may drop the version and date with the alias and notes fields. It carries no publication year, hash, DOI or URL. The export may drop the alias and notes fields, and with them Gniewka's AI disclosure, which this README and [`CITATION.cff`](CITATION.cff) itself carry. Alone, the export is incomplete for exact-version citation.
 
 ## License
 
@@ -245,7 +284,7 @@ Copying or adapting any other package file needs written permission first, from 
 
 We put verification at the end, after the article, on purpose. The package holds 59 files, and [`MANIFEST.sha256`](MANIFEST.sha256) lists the other 58 with their hashes. The bash script is fail-closed: a failed check prints FAILED and ends nonzero, and 58 OK prints only after every check has passed. The PowerShell script is written to the same rule. In bash, OK lines go to standard output and FAILED lines to standard error. The PowerShell script below is published without a recorded run by the authors, so its stream behaviour is a reading of the code, not an observed result. Read the exit code with the FAILED lines. A hash failure alone names no cause: CRLF endings, changed content, or a missing file can each produce one. [`.gitattributes`](.gitattributes) pins LF endings in Git for that reason.
 
-Run either script from the package root, the folder holding [`MANIFEST.sha256`](MANIFEST.sha256). Older repository files outside that root are outside the check. Running from the repository root pulls them in as extras, and that failure alone proves no byte change.
+In this repository the package files and `q0-experiment/` sit side by side at the repository root, and [`MANIFEST.sha256`](MANIFEST.sha256) sits there too. Running either script at the repository root therefore pulls the experiment folders in as extras and fails, and that failure alone proves no byte change. To verify, copy the 58 paths listed in the manifest plus the manifest itself into an empty folder, preserving relative paths, and run the script in that package-only tree.
 
 On GNU/Linux and macOS, the bash script checks manifest format and entry types before hashing, so CRLF endings, a byte order mark, duplicates, traversal or wildcard paths, links, fifos, sockets and devices fail before the summary. Hard links, executable files, empty directories, extra files and absent files fail there too. A root `.git` that is a link or a plain file fails too. Tree checks run again after hashing. The script prunes a plain root `.git` from every tree check. It uses `sha256sum` where present and `shasum -a 256` otherwise.
 

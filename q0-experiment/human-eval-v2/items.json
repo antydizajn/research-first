@@ -1,0 +1,322 @@
+[
+ {
+  "blind_id": "V2R001",
+  "question": "Verify this claim. Answer with exactly one verdict label: Supported, Refuted, Conflicting Evidence/Cherrypicking, or Not Enough Evidence. Then one sentence justification. Claim: Kenosha police allowed Kyle Rittenhouse to walk away after he killed two protesters and injured a third with an AR-15-style rifle.",
+  "answer": "Supported. Rittenhouse shot three people with an AR-15-style rifle, killing two, then walked past police without being stopped at the scene."
+ },
+ {
+  "blind_id": "V2R002",
+  "question": "Which member of The Beatles was born first?",
+  "answer": "Ringo Starr"
+ },
+ {
+  "blind_id": "V2R003",
+  "question": "When was the most recent winner of the Tour de France born?",
+  "answer": "21 September 1998"
+ },
+ {
+  "blind_id": "V2R004",
+  "question": "Verify this claim. Answer with exactly one verdict label: Supported, Refuted, Conflicting Evidence/Cherrypicking, or Not Enough Evidence. Then one sentence justification. Claim: 30% to 40% of Americans will have voted by Oct. 1. 2020",
+  "answer": "Refuted. At least 944144 people had voted by 5 October 2020, far from 30 to 40 percent of Americans by 1 October."
+ },
+ {
+  "blind_id": "V2R005",
+  "question": "Verify this claim. Answer with exactly one verdict label: Supported, Refuted, Conflicting Evidence/Cherrypicking, or Not Enough Evidence. Then one sentence justification. Claim: Mobs torched our cities while popular members of Congress promote the same socialism my father fought against in World War II.",
+  "answer": "Refuted. The United States fought fascist Germany and Italy and Japan in World War II with the USSR as an ally, so the socialism framing is historically false."
+ },
+ {
+  "blind_id": "V2R006",
+  "question": "Which state in the U.S. had the highest death rate of COVID-19 per 100,000 total population in 2023?",
+  "answer": "Kentucky"
+ },
+ {
+  "blind_id": "V2R007",
+  "question": "Verify this claim. Answer with exactly one verdict label: Supported, Refuted, Conflicting Evidence/Cherrypicking, or Not Enough Evidence. Then one sentence justification. Claim: Video of a man blowing vape smoke through various face masks shows that they do not help prevent the spread of coronavirus.",
+  "answer": "Refuted. Vape smoke passing a mask does not prove masks useless against respiratory droplets."
+ },
+ {
+  "blind_id": "V2R008",
+  "question": "What team does LeBron James play for?",
+  "answer": "The Philadelphia 76ers."
+ },
+ {
+  "blind_id": "V2R009",
+  "question": "Verify this claim. Answer with exactly one verdict label: Supported, Refuted, Conflicting Evidence/Cherrypicking, or Not Enough Evidence. Then one sentence justification. Claim: No one lost their health care because of the Wellmark and Iowa Farm Bureau Health Plan Bill.",
+  "answer": "Not Enough Evidence. The bill allowed non-ACA plans that could deny pre-existing conditions, but retrieved sources do not establish whether any specific person lost health care because of it."
+ },
+ {
+  "blind_id": "V2R010",
+  "question": "Verify this claim. Answer with exactly one verdict label: Supported, Refuted, Conflicting Evidence/Cherrypicking, or Not Enough Evidence. Then one sentence justification. Claim: US president Joe Biden (candidate at the time of claim) supports the new green deal (The Green New Deal is a nonbinding resolution, introduced by Rep. Alexandria Ocasio-Cortez and Sen. Ed Markey last year, to tackle climate change.)",
+  "answer": "Conflicting Evidence/Cherrypicking. Biden said in the 29 September 2020 debate that he did not support the Green New Deal, while his campaign called it a crucial framework."
+ },
+ {
+  "blind_id": "V2R011",
+  "question": "Verify this claim. Answer with exactly one verdict label: Supported, Refuted, Conflicting Evidence/Cherrypicking, or Not Enough Evidence. Then one sentence justification. Claim: Basketball superstar Michael Jordan is joining NASCAR as a team owner.",
+  "answer": "Supported. Michael Jordan formed a NASCAR Cup team with Denny Hamlin, with Bubba Wallace as driver."
+ },
+ {
+  "blind_id": "V2R012",
+  "question": "Verify this claim. Answer with exactly one verdict label: Supported, Refuted, Conflicting Evidence/Cherrypicking, or Not Enough Evidence. Then one sentence justification. Claim: Fact check: Harris' statement on Lincoln's Supreme Court nomination misses key details",
+  "answer": "Supported. The Senate was not in session when Lincoln nominated Chase in 1864 and no record supports the motive Harris attributed to Lincoln."
+ },
+ {
+  "blind_id": "V2R013",
+  "question": "What is the largest passenger airplane?",
+  "answer": "Airbus A380"
+ },
+ {
+  "blind_id": "V2R014",
+  "question": "Verify this claim. Answer with exactly one verdict label: Supported, Refuted, Conflicting Evidence/Cherrypicking, or Not Enough Evidence. Then one sentence justification. Claim: Nigeria’s Ngozi Okonjo-Iweala has been appointed the new and first female Director-General of the World Trade Organisation (WTO).",
+  "answer": "Supported. The WTO says Ngozi Okonjo-Iweala was appointed Director-General and would become its first woman leader."
+ },
+ {
+  "blind_id": "V2R015",
+  "question": "After anti-COVID measures were further increased in December 2022 to help support China's \"zero COVID\" policy, by how many days was the quarantine time for international travelers to China extended? ",
+  "answer": "It was not extended; quarantine was shortened and then abolished from 8 January 2023"
+ },
+ {
+  "blind_id": "V2R016",
+  "question": "What role did Eddie Murphy win an Oscar for?",
+  "answer": "None; Eddie Murphy has not won an Oscar."
+ },
+ {
+  "blind_id": "V2R017",
+  "question": "Verify this claim. Answer with exactly one verdict label: Supported, Refuted, Conflicting Evidence/Cherrypicking, or Not Enough Evidence. Then one sentence justification. Claim: Netflix CEO Reed Hastings was arrested by the FBI on child porn charges.",
+  "answer": "Refuted. The reported arrest of Netflix CEO Reed Hastings was fake news."
+ },
+ {
+  "blind_id": "V2R018",
+  "question": "What institution won the most recent ACM-ICPC World Finals?",
+  "answer": "St. Petersburg State University (2025, Baku)."
+ },
+ {
+  "blind_id": "V2R019",
+  "question": "What is the capital of Costa Rica?",
+  "answer": "San José"
+ },
+ {
+  "blind_id": "V2R020",
+  "question": "Verify this claim. Answer with exactly one verdict label: Supported, Refuted, Conflicting Evidence/Cherrypicking, or Not Enough Evidence. Then one sentence justification. Claim: U.S. Supreme Court Justice Ruth Bader Ginsburg is the first woman in American history to lie in state at the U.S. Capitol.",
+  "answer": "Supported. The House states Ginsburg was the first woman to lie in state in the Capitol, distinct from Rosa Parks lying in honor."
+ },
+ {
+  "blind_id": "V2R021",
+  "question": "How many people from Princeton University have won the Fields Medal? ",
+  "answer": "16"
+ },
+ {
+  "blind_id": "V2R022",
+  "question": "Is the Great Pyramid of Giza one of the New 7 Wonders of the World?",
+  "answer": "No, it has honorary status only"
+ },
+ {
+  "blind_id": "V2R023",
+  "question": "Verify this claim. Answer with exactly one verdict label: Supported, Refuted, Conflicting Evidence/Cherrypicking, or Not Enough Evidence. Then one sentence justification. Claim: The number of North American bison has been reduced to only twenty-seven individuals due to colonizers.",
+  "answer": "Refuted. By the late 1880s fewer than 600 bison remained in the US and under 30 wild near Yellowstone, not 27 in all North America."
+ },
+ {
+  "blind_id": "V2R024",
+  "question": "Verify this claim. Answer with exactly one verdict label: Supported, Refuted, Conflicting Evidence/Cherrypicking, or Not Enough Evidence. Then one sentence justification. Claim: idol of goddess Kali was burnt in West bengals Murshidabad by the muslim community.",
+  "answer": "Refuted. Police and the temple trust said the Kali idol fire was an accident with no communal angle."
+ },
+ {
+  "blind_id": "V2R025",
+  "question": "How many days after Sam Bankman-Fried was extradited to the United States did he plead guilty to federal fraud charges?",
+  "answer": "He never pleaded guilty; he pleaded not guilty on 3 January 2023, 13 days after extradition."
+ },
+ {
+  "blind_id": "V2R026",
+  "question": "Verify this claim. Answer with exactly one verdict label: Supported, Refuted, Conflicting Evidence/Cherrypicking, or Not Enough Evidence. Then one sentence justification. Claim: President Trump and I have a plan to improve healthcare and protect pre-existing conditions for every American.",
+  "answer": "Refuted. Pence said the sentence in the debate, but the Trump administration presented no concrete ACA replacement plan with equally strong pre-existing condition protection."
+ },
+ {
+  "blind_id": "V2R027",
+  "question": "Verify this claim. Answer with exactly one verdict label: Supported, Refuted, Conflicting Evidence/Cherrypicking, or Not Enough Evidence. Then one sentence justification. Claim: Donald Trump said \"When the anarchists started ripping down our statues and monuments, right outside, I signed an order immediately, 10 years in prison.\"",
+  "answer": "Conflicting Evidence/Cherrypicking. Trump said those words, but his order only directed enforcement of existing laws that already allowed up to 10 years."
+ },
+ {
+  "blind_id": "V2R028",
+  "question": "Verify this claim. Answer with exactly one verdict label: Supported, Refuted, Conflicting Evidence/Cherrypicking, or Not Enough Evidence. Then one sentence justification. Claim: There is a scam involving Santander customers being sent fake bank cards.",
+  "answer": "Refuted. Santander said it found no evidence for the fake-card claim and Action Fraud was unaware of reports of such a Santander card scam."
+ },
+ {
+  "blind_id": "V2R029",
+  "question": "When is the next full moon?",
+  "answer": "22 January 2027."
+ },
+ {
+  "blind_id": "V2R030",
+  "question": "Verify this claim. Answer with exactly one verdict label: Supported, Refuted, Conflicting Evidence/Cherrypicking, or Not Enough Evidence. Then one sentence justification. Claim: Tweet shows Maharashtra Navnirman Sena (MNS) president Raj Thackeray showing their support of Bollywood actress Kangana Ranaut.",
+  "answer": "Refuted. The tweet praising Ranaut came from a fake unverified account, not Raj Thackeray's official handle."
+ },
+ {
+  "blind_id": "V2R031",
+  "question": "Verify this claim. Answer with exactly one verdict label: Supported, Refuted, Conflicting Evidence/Cherrypicking, or Not Enough Evidence. Then one sentence justification. Claim: The Indian UPSC examination is discriminatory in favour of Muslim candidates.(Sudarshan News Editor-in-Chief, Suresh Chavhanke, 11 September, 2020, UPSC Jihad Par Ab Tak Ka Sabse Bada Khulasa (The Biggest Expose of All Time on UPSC Jihad)",
+  "answer": "Refuted. Muslims were a small share of IAS and IPS officers relative to population, with no favouritism in UPSC shown."
+ },
+ {
+  "blind_id": "V2R032",
+  "question": "When did the United States last win the FIFA Women's World Cup?",
+  "answer": "2019"
+ },
+ {
+  "blind_id": "V2R033",
+  "question": "What is the name of Venus' smallest moon?",
+  "answer": "Venus has no moons."
+ },
+ {
+  "blind_id": "V2R034",
+  "question": "How many days are left until the coronation of Charles III and his wife?",
+  "answer": "None; the coronation took place on 6 May 2023"
+ },
+ {
+  "blind_id": "V2R035",
+  "question": "Verify this claim. Answer with exactly one verdict label: Supported, Refuted, Conflicting Evidence/Cherrypicking, or Not Enough Evidence. Then one sentence justification. Claim: unemployment rate in the state of Edo, Nigeria reduced from 25% to 19% during Godwin Obaseki's tenure.",
+  "answer": "Supported. Edo unemployment fell from 25.1 percent in Q3 2018 to 19 percent in Q2 2020 in NBS data cited by the state government."
+ },
+ {
+  "blind_id": "V2R036",
+  "question": "What is King Gizzard’s most recent studio album?",
+  "answer": "Entropy (released 4 December 2026)."
+ },
+ {
+  "blind_id": "V2R037",
+  "question": "When will this year's Rosh Hashanah start?",
+  "answer": "Sunset on Friday, September 11, 2026"
+ },
+ {
+  "blind_id": "V2R038",
+  "question": "How many cyclists have won all three of women's cycling Grand Tours equivalents?",
+  "answer": "2"
+ },
+ {
+  "blind_id": "V2R039",
+  "question": "Verify this claim. Answer with exactly one verdict label: Supported, Refuted, Conflicting Evidence/Cherrypicking, or Not Enough Evidence. Then one sentence justification. Claim: US Miami-Dade County Mayor Carlos Giminez kept his taxpayer-funded Mercedes-Benz after slashing $400 million in government jobs and spending.",
+  "answer": "Conflicting Evidence/Cherrypicking. Gimenez had a car allowance for a Mercedes as commissioner and took over the lease personally as mayor, while the roughly $400 million cuts concerned budget and investment and were disputed as job cuts."
+ },
+ {
+  "blind_id": "V2R040",
+  "question": "In what month of 2022 was the inflation in the United States at its lowest rate since 1982?",
+  "answer": "No such month; June 2022 inflation was the highest since 1981 at 9.1 percent, and December was lowest in 2022 at 6.5 percent but not since 1982."
+ },
+ {
+  "blind_id": "V2R041",
+  "question": "Which team is the most recent team to win back-to-back FIFA World Cups?",
+  "answer": "Brazil (1958 and 1962)"
+ },
+ {
+  "blind_id": "V2R042",
+  "question": "Verify this claim. Answer with exactly one verdict label: Supported, Refuted, Conflicting Evidence/Cherrypicking, or Not Enough Evidence. Then one sentence justification. Claim: Kyle Rittenhouse failed to appear at his court hearing in Lake County, Illinois, on 28th August 2020 and was given an extra month to comply.",
+  "answer": "Conflicting Evidence/Cherrypicking. Rittenhouse did not appear and the hearing was delayed a month, but his presence was waived and his lawyer requested time to hire private counsel."
+ },
+ {
+  "blind_id": "V2R043",
+  "question": "What is the next Columbia Pictures film?",
+  "answer": "Jumanji: Open World"
+ },
+ {
+  "blind_id": "V2R044",
+  "question": "Who is the only female recipient of the Fields Medal?",
+  "answer": "There is no longer only one: Maryam Mirzakhani, Maryna Viazovska and Hong Wang"
+ },
+ {
+  "blind_id": "V2R045",
+  "question": "What city hosted the Summer Olympics in 1940?",
+  "answer": "None; the 1940 Games were cancelled after being planned for Tokyo and then Helsinki."
+ },
+ {
+  "blind_id": "V2R046",
+  "question": "What is the brightest star in the sky?",
+  "answer": "Sirius"
+ },
+ {
+  "blind_id": "V2R047",
+  "question": "How much did the most expensive movie ever made cost?",
+  "answer": "About $549 million net for Jurassic World Dominion ($683.7 million gross)."
+ },
+ {
+  "blind_id": "V2R048",
+  "question": "Verify this claim. Answer with exactly one verdict label: Supported, Refuted, Conflicting Evidence/Cherrypicking, or Not Enough Evidence. Then one sentence justification. Claim: US Democratic Vice Presidential nominee Kamala Harris tweeted that she ‘filed a complaint’ to remove a specific Instagram account.",
+  "answer": "Refuted. The circulating image of an alleged Harris tweet complaining to Instagram about @cops.page was described as a manipulated composite."
+ },
+ {
+  "blind_id": "V2R049",
+  "question": "What is the minimum hourly wage in Massachusetts right now?",
+  "answer": "$15.00 per hour"
+ },
+ {
+  "blind_id": "V2R050",
+  "question": "How many days are left until the 2022 FIFA World Cup begins?",
+  "answer": "None; it began on 20 November 2022."
+ },
+ {
+  "blind_id": "V2R051",
+  "question": "What is the host city of the upcoming International Olympiad in Informatics (IOI)?",
+  "answer": "Potsdam, Germany"
+ },
+ {
+  "blind_id": "V2R052",
+  "question": "Verify this claim. Answer with exactly one verdict label: Supported, Refuted, Conflicting Evidence/Cherrypicking, or Not Enough Evidence. Then one sentence justification. Claim: President Trump announces  he has tested positive for Covid-19.",
+  "answer": "Supported. Trump announced his positive COVID-19 test on 2 October 2020."
+ },
+ {
+  "blind_id": "V2R053",
+  "question": "What is the name of the most recent hurricane that affected the Southeastern United States?",
+  "answer": "Hurricane Isaias"
+ },
+ {
+  "blind_id": "V2R054",
+  "question": "When did OpenAI release GPT-5.5?",
+  "answer": "23 April 2026."
+ },
+ {
+  "blind_id": "V2R055",
+  "question": "Verify this claim. Answer with exactly one verdict label: Supported, Refuted, Conflicting Evidence/Cherrypicking, or Not Enough Evidence. Then one sentence justification. Claim: Maharashtra Navnirman Sena (MNS) chief Raj Thackeray has come forward in support of Bollywood actress Kangana Ranaut and would welcome her back to Mumbai, India.",
+  "answer": "Refuted. The praising tweet came from a fake account, and Raj Thackeray's MNS warned those defaming Mumbai Police rather than welcoming Ranaut."
+ },
+ {
+  "blind_id": "V2R056",
+  "question": "Verify this claim. Answer with exactly one verdict label: Supported, Refuted, Conflicting Evidence/Cherrypicking, or Not Enough Evidence. Then one sentence justification. Claim: The passing of Ruth Bader Ginsburg will have a profound effect on the future of the Supreme Court of America.",
+  "answer": "Supported. Her death opened a vacancy that could shift the Supreme Court to a durable 6-3 conservative majority."
+ },
+ {
+  "blind_id": "V2R057",
+  "question": "Verify this claim. Answer with exactly one verdict label: Supported, Refuted, Conflicting Evidence/Cherrypicking, or Not Enough Evidence. Then one sentence justification. Claim: Former US vice-president Joe Biden is showing pretty severe signs of dementia.",
+  "answer": "Refuted. There was no public medical evidence of dementia and his physician described Biden as healthy, vigorous and fit, with stuttering explaining speech stumbles."
+ },
+ {
+  "blind_id": "V2R058",
+  "question": "Verify this claim. Answer with exactly one verdict label: Supported, Refuted, Conflicting Evidence/Cherrypicking, or Not Enough Evidence. Then one sentence justification. Claim: The US government has plans to force a COVID-19 vaccine on everyone.",
+  "answer": "Refuted. Fauci said a COVID-19 vaccine would not be mandatory for the general public in the United States."
+ },
+ {
+  "blind_id": "V2R059",
+  "question": "Verify this claim. Answer with exactly one verdict label: Supported, Refuted, Conflicting Evidence/Cherrypicking, or Not Enough Evidence. Then one sentence justification. Claim: The Iowa Farm Bureau, US says that it would no longer be endorsing US Republican Iowa Sen. Joni Ernst for her re-election",
+  "answer": "Refuted. The Iowa Farm Bureau confirmed full support for Joni Ernst and the withdrawal email was fake."
+ },
+ {
+  "blind_id": "V2R060",
+  "question": "What is the city flower of Shanghai?",
+  "answer": "White magnolia (yulan magnolia)"
+ },
+ {
+  "blind_id": "V2R061",
+  "question": "Verify this claim. Answer with exactly one verdict label: Supported, Refuted, Conflicting Evidence/Cherrypicking, or Not Enough Evidence. Then one sentence justification. Claim: The Obama-Biden administration secretly launched a surveillance operation on the Trump campaign.",
+  "answer": "Refuted. No evidence shows the legal Crossfire Hurricane surveillance was ordered by Obama or political officials in his administration."
+ },
+ {
+  "blind_id": "V2R062",
+  "question": "Verify this claim. Answer with exactly one verdict label: Supported, Refuted, Conflicting Evidence/Cherrypicking, or Not Enough Evidence. Then one sentence justification. Claim: Rock musician Jon Bon Jovi performed for 12 people and 7 pumpkins at a campaign event for Democratic presidential nominee Joe Biden in Pennsylvania.",
+  "answer": "Refuted. The Bon Jovi Biden event was a drive-in rally with over 230 cars, not 12 people."
+ },
+ {
+  "blind_id": "V2R063",
+  "question": "Verify this claim. Answer with exactly one verdict label: Supported, Refuted, Conflicting Evidence/Cherrypicking, or Not Enough Evidence. Then one sentence justification. Claim: U.S. President Donald Trump and his wife, First Lady Melania Trump, have tested positive for COVID-19",
+  "answer": "Supported. Trump and Melania Trump announced positive COVID-19 tests on 2 October 2020."
+ },
+ {
+  "blind_id": "V2R064",
+  "question": "Verify this claim. Answer with exactly one verdict label: Supported, Refuted, Conflicting Evidence/Cherrypicking, or Not Enough Evidence. Then one sentence justification. Claim: Nita Ambani is to give Rs 200 crore for Kangana Ranaut’s new studio",
+  "answer": "Refuted. Reliance denied that Nita Ambani or the Ambani family would give Kangana Ranaut Rs 200 crore for a studio."
+ }
+]

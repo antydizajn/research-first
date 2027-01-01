@@ -1,0 +1,284 @@
+{"id": "HL-A001", "dataset": "averitec", "human_label": "Not Enough Evidence", "required_reannotation": false}
+{"id": "HL-A002", "dataset": "averitec", "human_label": "Supported", "required_reannotation": false}
+{"id": "HL-A003", "dataset": "averitec", "human_label": "Not Enough Evidence", "required_reannotation": false}
+{"id": "HL-A004", "dataset": "averitec", "human_label": "Refuted", "required_reannotation": true}
+{"id": "HL-A005", "dataset": "averitec", "human_label": "Conflicting Evidence/Cherrypicking", "required_reannotation": true}
+{"id": "HL-A006", "dataset": "averitec", "human_label": "Supported", "required_reannotation": false}
+{"id": "HL-A007", "dataset": "averitec", "human_label": "Not Enough Evidence", "required_reannotation": true}
+{"id": "HL-A008", "dataset": "averitec", "human_label": "Supported", "required_reannotation": false}
+{"id": "HL-A009", "dataset": "averitec", "human_label": "Supported", "required_reannotation": false}
+{"id": "HL-A010", "dataset": "averitec", "human_label": "Refuted", "required_reannotation": false}
+{"id": "HL-A011", "dataset": "averitec", "human_label": "Refuted", "required_reannotation": false}
+{"id": "HL-A012", "dataset": "averitec", "human_label": "Not Enough Evidence", "required_reannotation": true}
+{"id": "HL-A013", "dataset": "averitec", "human_label": "Refuted", "required_reannotation": false}
+{"id": "HL-A014", "dataset": "averitec", "human_label": "Conflicting Evidence/Cherrypicking", "required_reannotation": false}
+{"id": "HL-A015", "dataset": "averitec", "human_label": "Not Enough Evidence", "required_reannotation": true}
+{"id": "HL-A016", "dataset": "averitec", "human_label": "Supported", "required_reannotation": true}
+{"id": "HL-A017", "dataset": "averitec", "human_label": "Supported", "required_reannotation": false}
+{"id": "HL-A018", "dataset": "averitec", "human_label": "Conflicting Evidence/Cherrypicking", "required_reannotation": true}
+{"id": "HL-A019", "dataset": "averitec", "human_label": "Refuted", "required_reannotation": false}
+{"id": "HL-A020", "dataset": "averitec", "human_label": "Not Enough Evidence", "required_reannotation": false}
+{"id": "HL-A021", "dataset": "averitec", "human_label": "Supported", "required_reannotation": true}
+{"id": "HL-A022", "dataset": "averitec", "human_label": "Not Enough Evidence", "required_reannotation": true}
+{"id": "HL-A023", "dataset": "averitec", "human_label": "Conflicting Evidence/Cherrypicking", "required_reannotation": false}
+{"id": "HL-A024", "dataset": "averitec", "human_label": "Conflicting Evidence/Cherrypicking", "required_reannotation": false}
+{"id": "HL-A025", "dataset": "averitec", "human_label": "Supported", "required_reannotation": false}
+{"id": "HL-A026", "dataset": "averitec", "human_label": "Not Enough Evidence", "required_reannotation": false}
+{"id": "HL-A027", "dataset": "averitec", "human_label": "Not Enough Evidence", "required_reannotation": false}
+{"id": "HL-A028", "dataset": "averitec", "human_label": "Conflicting Evidence/Cherrypicking", "required_reannotation": false}
+{"id": "HL-A029", "dataset": "averitec", "human_label": "Supported", "required_reannotation": false}
+{"id": "HL-A030", "dataset": "averitec", "human_label": "Refuted", "required_reannotation": false}
+{"id": "HL-A031", "dataset": "averitec", "human_label": "Supported", "required_reannotation": true}
+{"id": "HL-A032", "dataset": "averitec", "human_label": "Conflicting Evidence/Cherrypicking", "required_reannotation": true}
+{"id": "HL-A033", "dataset": "averitec", "human_label": "Conflicting Evidence/Cherrypicking", "required_reannotation": true}
+{"id": "HL-A034", "dataset": "averitec", "human_label": "Conflicting Evidence/Cherrypicking", "required_reannotation": false}
+{"id": "HL-A035", "dataset": "averitec", "human_label": "Supported", "required_reannotation": false}
+{"id": "HL-A036", "dataset": "averitec", "human_label": "Refuted", "required_reannotation": false}
+{"id": "HL-A037", "dataset": "averitec", "human_label": "Conflicting Evidence/Cherrypicking", "required_reannotation": false}
+{"id": "HL-A038", "dataset": "averitec", "human_label": "Supported", "required_reannotation": false}
+{"id": "HL-A039", "dataset": "averitec", "human_label": "Supported", "required_reannotation": false}
+{"id": "HL-A040", "dataset": "averitec", "human_label": "Supported", "required_reannotation": false}
+{"id": "HL-A041", "dataset": "averitec", "human_label": "Not Enough Evidence", "required_reannotation": false}
+{"id": "HL-A042", "dataset": "averitec", "human_label": "Not Enough Evidence", "required_reannotation": false}
+{"id": "HL-A043", "dataset": "averitec", "human_label": "Not Enough Evidence", "required_reannotation": false}
+{"id": "HL-A044", "dataset": "averitec", "human_label": "Conflicting Evidence/Cherrypicking", "required_reannotation": false}
+{"id": "HL-A045", "dataset": "averitec", "human_label": "Supported", "required_reannotation": false}
+{"id": "HL-A046", "dataset": "averitec", "human_label": "Supported", "required_reannotation": false}
+{"id": "HL-A047", "dataset": "averitec", "human_label": "Refuted", "required_reannotation": false}
+{"id": "HL-A048", "dataset": "averitec", "human_label": "Supported", "required_reannotation": false}
+{"id": "HL-A049", "dataset": "averitec", "human_label": "Supported", "required_reannotation": false}
+{"id": "HL-A050", "dataset": "averitec", "human_label": "Not Enough Evidence", "required_reannotation": false}
+{"id": "HL-A051", "dataset": "averitec", "human_label": "Refuted", "required_reannotation": false}
+{"id": "HL-A052", "dataset": "averitec", "human_label": "Conflicting Evidence/Cherrypicking", "required_reannotation": false}
+{"id": "HL-A053", "dataset": "averitec", "human_label": "Refuted", "required_reannotation": false}
+{"id": "HL-A054", "dataset": "averitec", "human_label": "Conflicting Evidence/Cherrypicking", "required_reannotation": true}
+{"id": "HL-A055", "dataset": "averitec", "human_label": "Conflicting Evidence/Cherrypicking", "required_reannotation": false}
+{"id": "HL-A056", "dataset": "averitec", "human_label": "Conflicting Evidence/Cherrypicking", "required_reannotation": false}
+{"id": "HL-A057", "dataset": "averitec", "human_label": "Conflicting Evidence/Cherrypicking", "required_reannotation": true}
+{"id": "HL-A058", "dataset": "averitec", "human_label": "Supported", "required_reannotation": false}
+{"id": "HL-A059", "dataset": "averitec", "human_label": "Refuted", "required_reannotation": false}
+{"id": "HL-A060", "dataset": "averitec", "human_label": "Conflicting Evidence/Cherrypicking", "required_reannotation": true}
+{"id": "HL-A061", "dataset": "averitec", "human_label": "Not Enough Evidence", "required_reannotation": false}
+{"id": "HL-A062", "dataset": "averitec", "human_label": "Supported", "required_reannotation": false}
+{"id": "HL-A063", "dataset": "averitec", "human_label": "Conflicting Evidence/Cherrypicking", "required_reannotation": true}
+{"id": "HL-A064", "dataset": "averitec", "human_label": "Conflicting Evidence/Cherrypicking", "required_reannotation": true}
+{"id": "HL-A065", "dataset": "averitec", "human_label": "Conflicting Evidence/Cherrypicking", "required_reannotation": false}
+{"id": "HL-A066", "dataset": "averitec", "human_label": "Refuted", "required_reannotation": true}
+{"id": "HL-A067", "dataset": "averitec", "human_label": "Not Enough Evidence", "required_reannotation": true}
+{"id": "HL-A068", "dataset": "averitec", "human_label": "Not Enough Evidence", "required_reannotation": false}
+{"id": "HL-A069", "dataset": "averitec", "human_label": "Conflicting Evidence/Cherrypicking", "required_reannotation": false}
+{"id": "HL-A070", "dataset": "averitec", "human_label": "Refuted", "required_reannotation": false}
+{"id": "HL-A071", "dataset": "averitec", "human_label": "Supported", "required_reannotation": true}
+{"id": "HL-A072", "dataset": "averitec", "human_label": "Not Enough Evidence", "required_reannotation": false}
+{"id": "HL-A073", "dataset": "averitec", "human_label": "Refuted", "required_reannotation": false}
+{"id": "HL-A074", "dataset": "averitec", "human_label": "Refuted", "required_reannotation": false}
+{"id": "HL-A075", "dataset": "averitec", "human_label": "Not Enough Evidence", "required_reannotation": false}
+{"id": "HL-A076", "dataset": "averitec", "human_label": "Refuted", "required_reannotation": false}
+{"id": "HL-A077", "dataset": "averitec", "human_label": "Not Enough Evidence", "required_reannotation": true}
+{"id": "HL-A078", "dataset": "averitec", "human_label": "Supported", "required_reannotation": false}
+{"id": "HL-A079", "dataset": "averitec", "human_label": "Conflicting Evidence/Cherrypicking", "required_reannotation": false}
+{"id": "HL-A080", "dataset": "averitec", "human_label": "Refuted", "required_reannotation": false}
+{"id": "HL-A081", "dataset": "averitec", "human_label": "Refuted", "required_reannotation": false}
+{"id": "HL-A082", "dataset": "averitec", "human_label": "Not Enough Evidence", "required_reannotation": true}
+{"id": "HL-A083", "dataset": "averitec", "human_label": "Conflicting Evidence/Cherrypicking", "required_reannotation": false}
+{"id": "HL-A084", "dataset": "averitec", "human_label": "Not Enough Evidence", "required_reannotation": true}
+{"id": "HL-A085", "dataset": "averitec", "human_label": "Refuted", "required_reannotation": true}
+{"id": "HL-A086", "dataset": "averitec", "human_label": "Supported", "required_reannotation": true}
+{"id": "HL-A087", "dataset": "averitec", "human_label": "Supported", "required_reannotation": false}
+{"id": "HL-A088", "dataset": "averitec", "human_label": "Supported", "required_reannotation": false}
+{"id": "HL-A089", "dataset": "averitec", "human_label": "Not Enough Evidence", "required_reannotation": false}
+{"id": "HL-A090", "dataset": "averitec", "human_label": "Not Enough Evidence", "required_reannotation": false}
+{"id": "HL-A091", "dataset": "averitec", "human_label": "Refuted", "required_reannotation": false}
+{"id": "HL-A092", "dataset": "averitec", "human_label": "Conflicting Evidence/Cherrypicking", "required_reannotation": true}
+{"id": "HL-A093", "dataset": "averitec", "human_label": "Supported", "required_reannotation": false}
+{"id": "HL-A094", "dataset": "averitec", "human_label": "Supported", "required_reannotation": false}
+{"id": "HL-A095", "dataset": "averitec", "human_label": "Refuted", "required_reannotation": false}
+{"id": "HL-A096", "dataset": "averitec", "human_label": "Not Enough Evidence", "required_reannotation": false}
+{"id": "HL-A097", "dataset": "averitec", "human_label": "Refuted", "required_reannotation": false}
+{"id": "HL-A098", "dataset": "averitec", "human_label": "Refuted", "required_reannotation": false}
+{"id": "HL-A099", "dataset": "averitec", "human_label": "Conflicting Evidence/Cherrypicking", "required_reannotation": true}
+{"id": "HL-A100", "dataset": "averitec", "human_label": "Refuted", "required_reannotation": false}
+{"id": "HL-A101", "dataset": "averitec", "human_label": "Refuted", "required_reannotation": false}
+{"id": "HL-A102", "dataset": "averitec", "human_label": "Conflicting Evidence/Cherrypicking", "required_reannotation": false}
+{"id": "HL-A103", "dataset": "averitec", "human_label": "Not Enough Evidence", "required_reannotation": false}
+{"id": "HL-A104", "dataset": "averitec", "human_label": "Not Enough Evidence", "required_reannotation": false}
+{"id": "HL-A105", "dataset": "averitec", "human_label": "Refuted", "required_reannotation": false}
+{"id": "HL-A106", "dataset": "averitec", "human_label": "Conflicting Evidence/Cherrypicking", "required_reannotation": false}
+{"id": "HL-A107", "dataset": "averitec", "human_label": "Supported", "required_reannotation": false}
+{"id": "HL-A108", "dataset": "averitec", "human_label": "Not Enough Evidence", "required_reannotation": false}
+{"id": "HL-A109", "dataset": "averitec", "human_label": "Conflicting Evidence/Cherrypicking", "required_reannotation": false}
+{"id": "HL-A110", "dataset": "averitec", "human_label": "Supported", "required_reannotation": false}
+{"id": "HL-A111", "dataset": "averitec", "human_label": "Conflicting Evidence/Cherrypicking", "required_reannotation": false}
+{"id": "HL-A112", "dataset": "averitec", "human_label": "Not Enough Evidence", "required_reannotation": false}
+{"id": "HL-A113", "dataset": "averitec", "human_label": "Conflicting Evidence/Cherrypicking", "required_reannotation": true}
+{"id": "HL-A114", "dataset": "averitec", "human_label": "Refuted", "required_reannotation": false}
+{"id": "HL-A115", "dataset": "averitec", "human_label": "Supported", "required_reannotation": true}
+{"id": "HL-A116", "dataset": "averitec", "human_label": "Refuted", "required_reannotation": false}
+{"id": "HL-A117", "dataset": "averitec", "human_label": "Supported", "required_reannotation": false}
+{"id": "HL-A118", "dataset": "averitec", "human_label": "Not Enough Evidence", "required_reannotation": true}
+{"id": "HL-A119", "dataset": "averitec", "human_label": "Refuted", "required_reannotation": false}
+{"id": "HL-A120", "dataset": "averitec", "human_label": "Conflicting Evidence/Cherrypicking", "required_reannotation": true}
+{"id": "HL-A121", "dataset": "averitec", "human_label": "Not Enough Evidence", "required_reannotation": true}
+{"id": "HL-A122", "dataset": "averitec", "human_label": "Not Enough Evidence", "required_reannotation": true}
+{"id": "HL-A123", "dataset": "averitec", "human_label": "Refuted", "required_reannotation": false}
+{"id": "HL-A124", "dataset": "averitec", "human_label": "Refuted", "required_reannotation": false}
+{"id": "HL-H001", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H002", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H003", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H004", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H005", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H006", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H007", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H008", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H009", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H010", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H011", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H012", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H013", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H014", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H015", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H016", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H017", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H018", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H019", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H020", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H021", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H022", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H023", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H024", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H025", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H026", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H027", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H028", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H029", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H030", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H031", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H032", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H033", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H034", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H035", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H036", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H037", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H038", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H039", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H040", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H041", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H042", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H043", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H044", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H045", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H046", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H047", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H048", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H049", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H050", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H051", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H052", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H053", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H054", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H055", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H056", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H057", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H058", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H059", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H060", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H061", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H062", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H063", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H064", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H065", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H066", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H067", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H068", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H069", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H070", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H071", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H072", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H073", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H074", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H075", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H076", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H077", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H078", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H079", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H080", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H081", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H082", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H083", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H084", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H085", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H086", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H087", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H088", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H089", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H090", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H091", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H092", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H093", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H094", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H095", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H096", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H097", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H098", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H099", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H100", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H101", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H102", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H103", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H104", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H105", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H106", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H107", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H108", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H109", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H110", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H111", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H112", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H113", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H114", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H115", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H116", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H117", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H118", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H119", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H120", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H121", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H122", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H123", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H124", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H125", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H126", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H127", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H128", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H129", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H130", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H131", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H132", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H133", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H134", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H135", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H136", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H137", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H138", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H139", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H140", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H141", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H142", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H143", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H144", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H145", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H146", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H147", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H148", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H149", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H150", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H151", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H152", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H153", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H154", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H155", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H156", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H157", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H158", "dataset": "halueval-general", "human_label": "yes"}
+{"id": "HL-H159", "dataset": "halueval-general", "human_label": "no"}
+{"id": "HL-H160", "dataset": "halueval-general", "human_label": "yes"}
