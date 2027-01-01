@@ -1,0 +1,336 @@
+[
+  {
+    "name": "tractatus_thinking",
+    "arguments": {
+      "operation": "start",
+      "concept": "Z czego składa się ocena GPT 4,8/10 dla research-first (commit f2df8f8, bridge PR3) i które jej uwagi da się zamknąć do 11:00 CET 2027-01-01 bez rekrutacji ludzi i bez fałszowania?",
+      "style": "analytical",
+      "depth_limit": 4
+    }
+  },
+  {
+    "name": "tractatus_thinking",
+    "arguments": {
+      "operation": "add",
+      "session_id": "$session_id",
+      "content": "Ocena 4,8/10 nie jest jedną uwagą: SPEC rozkłada ją na 8 kryteriów przyjęcia, a misja jest zamknięta tylko, gdy każde kryterium jest albo spełnione z receiptem narzędzia, albo nazwane otwarte z mianownikiem.",
+      "is_atomic": false,
+      "decomposition_type": "analysis",
+      "confidence": 0.9
+    }
+  },
+  {
+    "name": "tractatus_thinking",
+    "arguments": {
+      "operation": "add",
+      "session_id": "$session_id",
+      "content": "Kryterium 1: projekt potwierdzający nie istnieje jako jeden zamrożony protokół, więc przyszły wynik można by dopasować po fakcie.",
+      "is_atomic": false,
+      "decomposition_type": "analysis",
+      "confidence": 0.9,
+      "parent_number": "1"
+    }
+  },
+  {
+    "name": "tractatus_thinking",
+    "arguments": {
+      "operation": "add",
+      "session_id": "$session_id",
+      "content": "Spełnienie 1 znaczy: jeden protokół z hashami plików, kotwicą poza repo research-first z receiptem live, falsyfikatorem, mocą i przydziałem OR-Tools; zamrożenie znaczy zero edycji po hashu.",
+      "is_atomic": true,
+      "decomposition_type": "analysis",
+      "confidence": 0.9,
+      "parent_number": "1.1"
+    }
+  },
+  {
+    "name": "tractatus_thinking",
+    "arguments": {
+      "operation": "add",
+      "session_id": "$session_id",
+      "content": "Kryterium 1 jest zamykalne dziś bez ludzi: zamraża projekt, nie wykonuje badania i nie tworzy dowodu skuteczności.",
+      "is_atomic": true,
+      "decomposition_type": "analysis",
+      "confidence": 0.9,
+      "parent_number": "1.1"
+    }
+  },
+  {
+    "name": "tractatus_thinking",
+    "arguments": {
+      "operation": "add",
+      "session_id": "$session_id",
+      "content": "Kryterium 2: ludzkich etykiet własnych odpowiedzi jest 0, więc odpowiedzi ramion nie mają walidacji ludzkiej.",
+      "is_atomic": false,
+      "decomposition_type": "analysis",
+      "confidence": 0.9,
+      "parent_number": "1"
+    }
+  },
+  {
+    "name": "tractatus_thinking",
+    "arguments": {
+      "operation": "add",
+      "session_id": "$session_id",
+      "content": "Spełnienie 2 dziś znaczy tylko: gotowe zestawy dalej, kalibracja narzędzi na cudzym materiale i jawna granica, że cudze etykiety nie walidują naszych odpowiedzi.",
+      "is_atomic": true,
+      "decomposition_type": "analysis",
+      "confidence": 0.9,
+      "parent_number": "1.2"
+    }
+  },
+  {
+    "name": "tractatus_thinking",
+    "arguments": {
+      "operation": "add",
+      "session_id": "$session_id",
+      "content": "Część ludzka kryterium 2 zostaje otwarta z mianownikiem 0: bez rekrutacji nie da się jej zamknąć i nie wolno jej zamalować etykietami modelowymi.",
+      "is_atomic": true,
+      "decomposition_type": "analysis",
+      "confidence": 0.9,
+      "parent_number": "1.2"
+    }
+  },
+  {
+    "name": "tractatus_thinking",
+    "arguments": {
+      "operation": "add",
+      "session_id": "$session_id",
+      "content": "Kryterium 3: bramka i rejestry nie mają cited evidence per atak we wszystkich rundach ani kotwic zewnętrznych dla każdego wpisu.",
+      "is_atomic": false,
+      "decomposition_type": "analysis",
+      "confidence": 0.9,
+      "parent_number": "1"
+    }
+  },
+  {
+    "name": "tractatus_thinking",
+    "arguments": {
+      "operation": "add",
+      "session_id": "$session_id",
+      "content": "Spełnienie 3 znaczy: nowe rundy mają cited evidence per atak i kotwice zewnętrzne, a historyczne braki są nazwane wprost.",
+      "is_atomic": true,
+      "decomposition_type": "analysis",
+      "confidence": 0.9,
+      "parent_number": "1.3"
+    }
+  },
+  {
+    "name": "tractatus_thinking",
+    "arguments": {
+      "operation": "add",
+      "session_id": "$session_id",
+      "content": "Historycznych braków kryterium 3 nie wolno dopisać wstecz: dopisanie po fakcie byłoby fałszowaniem rejestru, nie naprawą.",
+      "is_atomic": true,
+      "decomposition_type": "analysis",
+      "confidence": 0.9,
+      "parent_number": "1.3"
+    }
+  },
+  {
+    "name": "tractatus_thinking",
+    "arguments": {
+      "operation": "add",
+      "session_id": "$session_id",
+      "content": "Kryterium 4: scorer twierdzi w kodzie i README więcej, niż mierzy jego kappa, więc nazwa narzędzia zawyża jego status.",
+      "is_atomic": false,
+      "decomposition_type": "analysis",
+      "confidence": 0.9,
+      "parent_number": "1"
+    }
+  },
+  {
+    "name": "tractatus_thinking",
+    "arguments": {
+      "operation": "add",
+      "session_id": "$session_id",
+      "content": "Spełnienie 4 znaczy: scorer zawężony do walidatora struktury, twierdzenia w kodzie i README zgodne z pomiarem kappa, testy przechodzą z receiptem.",
+      "is_atomic": true,
+      "decomposition_type": "analysis",
+      "confidence": 0.9,
+      "parent_number": "1.4"
+    }
+  },
+  {
+    "name": "tractatus_thinking",
+    "arguments": {
+      "operation": "add",
+      "session_id": "$session_id",
+      "content": "Kryterium 4 jest zamykalne dziś: to naprawa twierdzeń i kodu, nie nowy dowód skuteczności research-first.",
+      "is_atomic": true,
+      "decomposition_type": "analysis",
+      "confidence": 0.9,
+      "parent_number": "1.4"
+    }
+  },
+  {
+    "name": "tractatus_thinking",
+    "arguments": {
+      "operation": "add",
+      "session_id": "$session_id",
+      "content": "Kryterium 5: interceptor był strojony i mierzony na tych samych danych, więc jego skuteczność jest zawyżona przez dopasowanie.",
+      "is_atomic": false,
+      "decomposition_type": "analysis",
+      "confidence": 0.9,
+      "parent_number": "1"
+    }
+  },
+  {
+    "name": "tractatus_thinking",
+    "arguments": {
+      "operation": "add",
+      "session_id": "$session_id",
+      "content": "Spełnienie 5 znaczy: test na danych niezależnych od strojenia, z fałszywymi blokadami i przepuszczeniami podanymi z mianownikiem.",
+      "is_atomic": true,
+      "decomposition_type": "analysis",
+      "confidence": 0.9,
+      "parent_number": "1.5"
+    }
+  },
+  {
+    "name": "tractatus_thinking",
+    "arguments": {
+      "operation": "add",
+      "session_id": "$session_id",
+      "content": "Wynik kryterium 5 może być gorszy od strojonego i taki wynik też zamyka uwagę: liczy się pomiar niezależny, nie ładna liczba.",
+      "is_atomic": true,
+      "decomposition_type": "analysis",
+      "confidence": 0.9,
+      "parent_number": "1.5"
+    }
+  },
+  {
+    "name": "tractatus_thinking",
+    "arguments": {
+      "operation": "add",
+      "session_id": "$session_id",
+      "content": "Kryterium 6: koszt research-first i popyt na niego nie są zmierzone, więc twierdzenia praktyczne wiszą bez liczb.",
+      "is_atomic": false,
+      "decomposition_type": "analysis",
+      "confidence": 0.9,
+      "parent_number": "1"
+    }
+  },
+  {
+    "name": "tractatus_thinking",
+    "arguments": {
+      "operation": "add",
+      "session_id": "$session_id",
+      "content": "Spełnienie 6 znaczy: zmierzony czas, wywołania i znaki lub tokeny gdzie dostępne, z receiptem, oraz sygnały rynkowe ze źródeł.",
+      "is_atomic": true,
+      "decomposition_type": "analysis",
+      "confidence": 0.9,
+      "parent_number": "1.6"
+    }
+  },
+  {
+    "name": "tractatus_thinking",
+    "arguments": {
+      "operation": "add",
+      "session_id": "$session_id",
+      "content": "Zero wymyślonego popytu: brak sygnału rynkowego w sprawdzonym zakresie jest wynikiem i ma być tak nazwany.",
+      "is_atomic": true,
+      "decomposition_type": "analysis",
+      "confidence": 0.9,
+      "parent_number": "1.6"
+    }
+  },
+  {
+    "name": "tractatus_thinking",
+    "arguments": {
+      "operation": "add",
+      "session_id": "$session_id",
+      "content": "Kryterium 7: powierzchnia publiczna README EN/PL ma więcej niż jedną drogę wejścia i liczby niezgodne z manuskryptem.",
+      "is_atomic": false,
+      "decomposition_type": "analysis",
+      "confidence": 0.9,
+      "parent_number": "1"
+    }
+  },
+  {
+    "name": "tractatus_thinking",
+    "arguments": {
+      "operation": "add",
+      "session_id": "$session_id",
+      "content": "Spełnienie 7 znaczy jedną drogę wejścia w README.",
+      "is_atomic": true,
+      "decomposition_type": "analysis",
+      "confidence": 0.9,
+      "parent_number": "1.7"
+    }
+  },
+  {
+    "name": "tractatus_thinking",
+    "arguments": {
+      "operation": "add",
+      "session_id": "$session_id",
+      "content": "Liczby w README mają być zgodne z manuskryptem po integracji.",
+      "is_atomic": true,
+      "decomposition_type": "analysis",
+      "confidence": 0.9,
+      "parent_number": "1.7"
+    }
+  },
+  {
+    "name": "tractatus_thinking",
+    "arguments": {
+      "operation": "add",
+      "session_id": "$session_id",
+      "content": "Kryterium 8: artykuł EN/PL nie ma sekcji naprawczej domykającej uwagi, a parytet liczb EN/PL nie jest zweryfikowany na dokładny hash.",
+      "is_atomic": false,
+      "decomposition_type": "analysis",
+      "confidence": 0.9,
+      "parent_number": "1"
+    }
+  },
+  {
+    "name": "tractatus_thinking",
+    "arguments": {
+      "operation": "add",
+      "session_id": "$session_id",
+      "content": "Spełnienie 8 znaczy: sekcja naprawcza, parytet liczb, mimicry-lab na końcu, redteam niezależnymi soczewkami PASS przy zero FAIL na dokładny hash.",
+      "is_atomic": true,
+      "decomposition_type": "analysis",
+      "confidence": 0.9,
+      "parent_number": "1.8"
+    }
+  },
+  {
+    "name": "tractatus_thinking",
+    "arguments": {
+      "operation": "add",
+      "session_id": "$session_id",
+      "content": "Push i ponowna ocena GPT przez bridge PR następują dopiero po PASS redteamu; ocena przed PASS byłaby oceną wersji, która jeszcze się zmieni.",
+      "is_atomic": true,
+      "decomposition_type": "analysis",
+      "confidence": 0.9,
+      "parent_number": "1.8"
+    }
+  },
+  {
+    "name": "tractatus_thinking",
+    "arguments": {
+      "operation": "add",
+      "session_id": "$session_id",
+      "content": "Granica całości: żaden wynik solvera, redteamu ani ponownej oceny GPT nie podnosi statusu dowodowego twierdzenia o skuteczności; podnosi go tylko zamrożony projekt potwierdzający wykonany na ludziach.",
+      "is_atomic": true,
+      "decomposition_type": "analysis",
+      "confidence": 0.9,
+      "parent_number": "1"
+    }
+  },
+  {
+    "name": "tractatus_thinking",
+    "arguments": {
+      "operation": "analyze",
+      "session_id": "$session_id"
+    }
+  },
+  {
+    "name": "tractatus_thinking",
+    "arguments": {
+      "operation": "export",
+      "session_id": "$session_id"
+    }
+  }
+]

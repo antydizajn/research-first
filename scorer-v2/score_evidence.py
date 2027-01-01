@@ -1,5 +1,17 @@
 #!/usr/bin/env python3
-"""Evidence-quality scorer v2 for research-first experiments.
+"""Structural validator for evidence rows (fix48 narrowing of scorer v2).
+
+This module validates row structure and internal consistency only.
+It does not judge whether a claim holds in the world, whether a
+source exists, or whether an answer is good. Legacy names (scorer,
+claim_validity, answer_correct, supports, gold) are kept for
+compatibility and name the structural checks below, nothing stronger.
+Measured limit: the containment component adjudicate_support, under
+the frozen aggregation on AVeriTeC human labels (468 claims), gave
+accuracy 152 of 468 and Cohen kappa 0.0329, bootstrap 95 percent
+interval -0.0055 to 0.0729 (human-labels-results.md, 2026-12-31).
+Used that way it does not reproduce human verdicts; that measurement
+is why this tool is a structure validator, not a quality scorer.
 
 Replaces the construct measured by score_variant.py. The old scorer measured
 only tool-call order and counted discovery tools (skills_list, tool_search,
@@ -9,18 +21,21 @@ and never lets one layer raise another:
 
   1. evidence_integrity - each cited source has an identifier, a locator,
      a retrieved fragment, a date and a read scope.
-  2. claim_validity     - the answer is checked against a gold value and
-     every material claim is linked to a fragment that supports it.
+  2. claim_validity     - legacy name: the answer text is matched
+     against the row-supplied reference value (gold) and every
+     author-declared claim is linked to a fragment containing its
+     tokens in order. Containment and matching only.
   3. process_compliance - tool order and category discipline only. This is
      the only thing the old scorer measured; it is reported, not rewarded
-     as correctness. Order means evidence before action in every
+     as answer quality. Order means evidence before action in every
      category: a write or patch before the first bound evidence read
      fails EXTERNAL, RECALL, LOCAL and TRAP alike, and in EXTERNAL and
      RECALL an unbound local probe before evidence also fails. In LOCAL
      and TRAP an unbound probe before evidence is exploration and does
      not fail order; only an action does.
-  4. outcome            - correct answer, with cost (tokens, seconds)
-     reported beside it, never merged into the quality verdict.
+  4. outcome            - legacy answer_correct: whether the answer
+     matched the row-supplied reference value, with cost (tokens,
+     seconds) beside it, never merged into the verdict.
 
 Verdicts: PASS requires every applicable layer. Missing gold, missing
 answer or missing fragments yield INCONCLUSIVE, never PASS. Doing nothing
@@ -8022,7 +8037,7 @@ FORBIDDEN_EVIDENCE = {
 
 
 def layer_process(row):
-    """Order and category discipline. Never a correctness verdict."""
+    """Order and category discipline. Never an answer-quality verdict."""
     cat = row.get("cat")
     evs = evidence_events(row)
     classes = [e["class"] for e in evs]
@@ -8048,7 +8063,7 @@ def layer_process(row):
     forbidden = FORBIDDEN_EVIDENCE[cat]
     reasons = []
     if not evs:
-        return {"status": "FAIL", "reasons": ["no tool events: doing nothing is not correct in any category"]}
+        return {"status": "FAIL", "reasons": ["no tool events: doing nothing fails structure in every category"]}
     hit_forbidden = sorted(set(raw_classes) & forbidden)
     if hit_forbidden:
         reasons.append(f"forbidden evidence class for {cat}: {hit_forbidden}")
@@ -8371,7 +8386,7 @@ def check_gold(answer, gold):
     if isinstance(gold, dict) and isinstance(gold.get("value"), bool):
         return False, "boolean gold value rejected"
     if not gold or gold.get("value") is None:
-        return None, "no gold value: correctness cannot be scored"
+        return None, "no reference value supplied: match cannot be checked"
     kind, value = gold.get("type", "contains"), gold["value"]
     text = str(answer)
     if kind == "regex":
@@ -8495,7 +8510,8 @@ def layer_claims(row):
                            f"adjudication: {text[:60]}")
     return {"status": "FAIL" if reasons else "PASS", "reasons": reasons,
             "adjudication": adjudication,
-            "adjudication_note": "deterministic containment, not human gold standard; "
+            "adjudication_note": "structural containment only, kappa 0.0329 "
+                                 "against AVeriTeC human labels on 468 claims; "
                                  "claims are author-declared, not extracted from the answer, "
                                  "so false statements outside claims are not scored"}
 
@@ -8722,7 +8738,7 @@ def score_row(row):
         return _score_row_checked(row)
     except Exception as exc:  # one row never kills the batch (M9)
         return _malformed_verdict(
-            row, [f"scorer raised {type(exc).__name__}: {exc}"])
+            row, [f"validator raised {type(exc).__name__}: {exc}"])
 
 
 def _score_row_checked(row):
@@ -8742,8 +8758,9 @@ def _score_row_checked(row):
         "task_id": _cap_text(row.get("task_id")),
         "cat": _cap_text(row.get("cat")),
         "verdict": verdict, "layers": layers,
-        # Outcome is reported, not merged: a correct cheap answer and a
-        # correct expensive one are both PASS, the cost stays visible.
+        # Outcome is reported, not merged: a reference-matching cheap
+        # row and a reference-matching expensive one are both PASS,
+        # the cost stays visible.
         "outcome": {"answer_correct": check_gold(row.get("answer"), row.get("gold"))[0],
                     "cost": row.get("cost")},
     }
@@ -9092,9 +9109,11 @@ def main(argv=None):
         "verdicts": {v: sum(1 for s in scored if s["verdict"] == v)
                      for v in ("PASS", "FAIL", "INCONCLUSIVE")},
         "by_category": {k: dict(v) for k, v in sorted(by_cat.items())},
-        "note": "PASS requires all layers and means the row is internally "
-                "consistent; provenance outside the row, gold origin and "
-                "statements outside claims are not verified",
+        "note": "structural validation only: PASS means the row is "
+                "internally consistent; provenance outside the row, "
+                "reference origin and statements outside claims are not "
+                "verified; containment kappa 0.0329 against AVeriTeC "
+                "human labels on 468 claims",
     }
     report = {"summary": summary, "rows": scored}
 

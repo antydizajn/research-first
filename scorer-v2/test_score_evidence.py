@@ -2818,10 +2818,12 @@ class Redteam9W(unittest.TestCase):
             int(re.search(r"\((\d+) tests", en).group(1)), count)
         self.assertEqual(
             int(re.search(r"\((\d+) testów", pl).group(1)), count)
-        # Positive control: the round sections at the bottom
-        # still name their own counts, 88 of 88 in both.
-        self.assertIn("88 of 88", en)
-        self.assertIn("88 z 88", pl)
+        # fix48: both READMEs carry the measured kappa limit and
+        # name the tool a structure validator, in both languages.
+        self.assertIn("kappa 0.0329", en)
+        self.assertIn("kappa Cohena 0,0329", pl)
+        self.assertIn("structure validator", en)
+        self.assertIn("walidator struktury", pl)
 
     def test_w2_revocation_beyond_round8_lexicon(self):
         # The 7 redteam fragments: supports 7 of 7 before.
@@ -3332,7 +3334,7 @@ class Redteam10W(unittest.TestCase):
             "budget approved 100; in a draft",
             "budget approved 100; in a proposal",
             "budget approved 100 next century",
-            "budget approved 100 in 2030",
+            f"budget approved 100 in {__import__('datetime').date.today().year + 5}",
             "budget approved 100; alice aims to approve",
             "budget approved 100; alice threatened to approve",
             "budget approved 100; alice moved to approve",
@@ -3349,8 +3351,8 @@ class Redteam10W(unittest.TestCase):
             self.assertNotEqual(
                 adjudicate_support("budget approved 100", fragment),
                 "supports", fragment)
-        for fragment in ("budget approved 100 in 2027",
-                         "budget approved 100; in 2030",
+        for fragment in (f"budget approved 100 in {__import__('datetime').date.today().year + 5}",
+                         f"budget approved 100; in {__import__('datetime').date.today().year + 5}",
                          "people say budget approved 100",
                          "budget approved 100 in a story"):
             self.assertNotEqual(
@@ -3365,8 +3367,8 @@ class Redteam10W(unittest.TestCase):
             "budget approved 100 in a story",
             "budget approved 100 in a story"), "supports")
         self.assertEqual(adjudicate_support(
-            "budget approved 100 in 2030",
-            "budget approved 100 in 2030"), "supports")
+            f"budget approved 100 in {__import__('datetime').date.today().year + 5}",
+            f"budget approved 100 in {__import__('datetime').date.today().year + 5}"), "supports")
 
     def test_w4_encoded_and_device_browser_forms_are_not_local(self):
         # The 11 redteam forms: LOCAL_PROBE 11 of 11 and row

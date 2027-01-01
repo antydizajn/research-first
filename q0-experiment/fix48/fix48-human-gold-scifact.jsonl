@@ -1,0 +1,90 @@
+{"id": "F48-S001", "scifact_claim_id": 1385, "claim": "cSMAC formation enhances weak ligand signalling.", "human_label": "SUPPORT"}
+{"id": "F48-S002", "scifact_claim_id": 768, "claim": "Mercaptopurine is anabolized into the inactive methylmercaptopurine by thiopurine methyltrasnferase (TPMT).", "human_label": "NEI"}
+{"id": "F48-S003", "scifact_claim_id": 507, "claim": "Helminths interfere with immune system control of macrophages activated by IL-4 favor Mycobacterium tuberculosis replication.", "human_label": "NEI"}
+{"id": "F48-S004", "scifact_claim_id": 218, "claim": "CX3CR1 on the Th2 cells promotes airway inflammation.", "human_label": "SUPPORT"}
+{"id": "F48-S005", "scifact_claim_id": 1271, "claim": "The severity of cardiac involvement in amyloidosis can be described by the degree of transmurality of late gadolinium enhancement in MRI.", "human_label": "SUPPORT"}
+{"id": "F48-S006", "scifact_claim_id": 1185, "claim": "The US health care system can save up to $750 million if 7% of patients waiting for kidney transplants participate in the optimized national kidney paired donation program.", "human_label": "SUPPORT"}
+{"id": "F48-S007", "scifact_claim_id": 784, "claim": "MicroRNA is involved in the regulation of Neural Stem Cell (NSC) differentiation and proliferation dynamic homeostasis", "human_label": "SUPPORT"}
+{"id": "F48-S008", "scifact_claim_id": 847, "claim": "New drugs for tuberculosis often do not penetrate the necrotic portion of a tuberculosis lesion in high concentrations.", "human_label": "CONTRADICT"}
+{"id": "F48-S009", "scifact_claim_id": 613, "claim": "Increased microtubule acetylation repairs LRRK2 Roc-COR domain mutation induced locomotor deficits.", "human_label": "SUPPORT"}
+{"id": "F48-S010", "scifact_claim_id": 1029, "claim": "Reduced responsiveness to interleukin-2 in regulatory T cells is associated with greater resistance to autoimmune diseases such as Type 1 Diabetes.", "human_label": "CONTRADICT"}
+{"id": "F48-S011", "scifact_claim_id": 1282, "claim": "Therapeutic use of the drug Dapsone to treat pyoderma gangrenous is based on anecdotal evidence.", "human_label": "NEI"}
+{"id": "F48-S012", "scifact_claim_id": 513, "claim": "High cardiopulmonary fitness causes increased mortality rate.", "human_label": "CONTRADICT"}
+{"id": "F48-S013", "scifact_claim_id": 216, "claim": "CX3CR1 on the Th2 cells impairs T cell survival", "human_label": "CONTRADICT"}
+{"id": "F48-S014", "scifact_claim_id": 237, "claim": "Cells lacking clpC have a defect in sporulation efficiency in Bacillus subtilis.", "human_label": "NEI"}
+{"id": "F48-S015", "scifact_claim_id": 212, "claim": "CR is associated with higher methylation age.", "human_label": "CONTRADICT"}
+{"id": "F48-S016", "scifact_claim_id": 956, "claim": "Pleiotropic coupling of GLP-1R to intracellular effectors promotes distinct profiles of cellular signaling.", "human_label": "NEI"}
+{"id": "F48-S017", "scifact_claim_id": 132, "claim": "Aspirin inhibits the production of PGE2.", "human_label": "NEI"}
+{"id": "F48-S018", "scifact_claim_id": 1280, "claim": "The ureABIEFGH gene cluster encodes urease maturation proteins : UreD/UreH, UreE, UreF, and UreG.", "human_label": "NEI"}
+{"id": "F48-S019", "scifact_claim_id": 1225, "claim": "The locus rs647161 is associated with colorectal carcinoma.", "human_label": "SUPPORT"}
+{"id": "F48-S020", "scifact_claim_id": 873, "claim": "Obesity is determined solely by environmental factors.", "human_label": "CONTRADICT"}
+{"id": "F48-S021", "scifact_claim_id": 42, "claim": "A high microerythrocyte count raises vulnerability to severe anemia in homozygous alpha (+)- thalassemia trait subjects.", "human_label": "CONTRADICT"}
+{"id": "F48-S022", "scifact_claim_id": 921, "claim": "Participating in six months of physical activity improves cognitive functioning.", "human_label": "SUPPORT"}
+{"id": "F48-S023", "scifact_claim_id": 728, "claim": "Ly6C hi monocytes have a lower inflammatory capacity than Ly6C lo monocytes.", "human_label": "CONTRADICT"}
+{"id": "F48-S024", "scifact_claim_id": 1144, "claim": "Taxation of sugar-sweetened beverages had no effect on the incidence rate of type II diabetes in India.", "human_label": "CONTRADICT"}
+{"id": "F48-S025", "scifact_claim_id": 993, "claim": "Pyridostatin destabilizes the G - quadruplex in the telomeric region.", "human_label": "CONTRADICT"}
+{"id": "F48-S026", "scifact_claim_id": 1088, "claim": "Silencing of Bcl2 is important for the maintenance and progression of tumors.", "human_label": "CONTRADICT"}
+{"id": "F48-S027", "scifact_claim_id": 922, "claim": "Patients in stable partnerships have a faster progression from HIV to AIDS.", "human_label": "CONTRADICT"}
+{"id": "F48-S028", "scifact_claim_id": 3, "claim": "1,000 genomes project enables mapping of genetic sequence variation consisting of rare variants with larger penetrance effects than common variants.", "human_label": "SUPPORT"}
+{"id": "F48-S029", "scifact_claim_id": 143, "claim": "Autologous transplantation of mesenchymal stem cells causes fewer opportunistic infections than induction therapy with anti-interleukin-2 receptor antibodies.", "human_label": "SUPPORT"}
+{"id": "F48-S030", "scifact_claim_id": 439, "claim": "Fz/PCP-dependent Pk localizes to the anterior membrane of neuroectoderm cells during zebrafish neuralation", "human_label": "NEI"}
+{"id": "F48-S031", "scifact_claim_id": 1221, "claim": "The genomic aberrations found in matasteses are very similar to those found in the primary tumor.", "human_label": "CONTRADICT"}
+{"id": "F48-S032", "scifact_claim_id": 279, "claim": "Commelina yellow mottle virus' (ComYMV) genome consists of 7489 baise pairs.", "human_label": "SUPPORT"}
+{"id": "F48-S033", "scifact_claim_id": 721, "claim": "Lupus-prone mice infected with curliproducing bacteria have higher autoantibody titers compared to controls.", "human_label": "SUPPORT"}
+{"id": "F48-S034", "scifact_claim_id": 440, "claim": "Fz/PCP-dependent Pk localizes to the anterior membrane of notochord cells during zebrafish neuralation.", "human_label": "NEI"}
+{"id": "F48-S035", "scifact_claim_id": 478, "claim": "Golli-deficient T-cells prefer to differentiate into an anergic phenotype in the adaptive immune response when there are increased levels of Ca2+ in the cytosol.", "human_label": "NEI"}
+{"id": "F48-S036", "scifact_claim_id": 552, "claim": "IgA plasma cells that are specific for transglutaminase 2 accumulate in the duodenal mucosa on commencement of a gluten-free diet.", "human_label": "NEI"}
+{"id": "F48-S037", "scifact_claim_id": 1319, "claim": "Transplanted human glial cells can differentiate within the host animal.", "human_label": "SUPPORT"}
+{"id": "F48-S038", "scifact_claim_id": 180, "claim": "Blocking the interaction between TDP-43 and respiratory complex I proteins ND3 and ND6 leads to increased TDP-43-induced neuronal loss.", "human_label": "CONTRADICT"}
+{"id": "F48-S039", "scifact_claim_id": 723, "claim": "Ly49Q directs the organization of neutrophil migration to inflammation sites by regulating membrane raft functions.", "human_label": "SUPPORT"}
+{"id": "F48-S040", "scifact_claim_id": 327, "claim": "Deletion of αvβ8 does not result in a spontaneous inflammatory phenotype.", "human_label": "SUPPORT"}
+{"id": "F48-S041", "scifact_claim_id": 415, "claim": "Female carriers of the Apolipoprotein E4 (APOE4) allele have increased risk for dementia.", "human_label": "SUPPORT"}
+{"id": "F48-S042", "scifact_claim_id": 1272, "claim": "The single flash-evoked ERG b-wave is generated by activity of ON-bipolar cells.", "human_label": "NEI"}
+{"id": "F48-S043", "scifact_claim_id": 1196, "claim": "The availability of safe places to study is effective at decreasing homelessness.", "human_label": "NEI"}
+{"id": "F48-S044", "scifact_claim_id": 1199, "claim": "The benefits of colchicine were achieved with effective widespread use of secondary prevention strategies such as high-dose statins.", "human_label": "NEI"}
+{"id": "F48-S045", "scifact_claim_id": 598, "claim": "Incidence rates of cervical cancer have increased due to nationwide screening programs based primarily on cytology to detect uterine cervical cancer.", "human_label": "CONTRADICT"}
+{"id": "F48-S046", "scifact_claim_id": 1359, "claim": "Varenicline monotherapy is more effective after 12 weeks of treatment compared to combination nicotine replacement therapies with varenicline or bupropion.", "human_label": "CONTRADICT"}
+{"id": "F48-S047", "scifact_claim_id": 388, "claim": "Ethanol stress decreases the expression of IBP in bacteria.", "human_label": "NEI"}
+{"id": "F48-S048", "scifact_claim_id": 903, "claim": "PD-1 triggering on monocytes reduces IL-10 production by monocytes.", "human_label": "CONTRADICT"}
+{"id": "F48-S049", "scifact_claim_id": 785, "claim": "Microarray results from culture-amplified mixtures of serotypes correlate poorly with microarray results from uncultured mixtures.", "human_label": "NEI"}
+{"id": "F48-S050", "scifact_claim_id": 1121, "claim": "Synaptic activity enhances local release of brain derived neurotrophic factor from postsynaptic dendrites.", "human_label": "SUPPORT"}
+{"id": "F48-S051", "scifact_claim_id": 759, "claim": "Mathematical models predict that using Artemisinin-based combination therapy over nongametocytocidal drugs have a dramatic impact in reducing malaria transmission.", "human_label": "CONTRADICT"}
+{"id": "F48-S052", "scifact_claim_id": 1278, "claim": "The treatment of cancer patients with co-IR blockade does not cause any adverse autoimmune events.", "human_label": "NEI"}
+{"id": "F48-S053", "scifact_claim_id": 410, "claim": "Febrile seizures increase the threshold for development of epilepsy.", "human_label": "NEI"}
+{"id": "F48-S054", "scifact_claim_id": 692, "claim": "Leuko-increased blood increases infectious complications in red blood cell transfusion.", "human_label": "CONTRADICT"}
+{"id": "F48-S055", "scifact_claim_id": 54, "claim": "AMP-activated protein kinase (AMPK) activation increases inflammation-related fibrosis in the lungs.", "human_label": "CONTRADICT"}
+{"id": "F48-S056", "scifact_claim_id": 298, "claim": "Cytochrome c is released from the mitochondrial intermembrane space to cytosol during apoptosis.", "human_label": "SUPPORT"}
+{"id": "F48-S057", "scifact_claim_id": 1290, "claim": "There is an inverse relationship between hip fractures and statin use.", "human_label": "SUPPORT"}
+{"id": "F48-S058", "scifact_claim_id": 185, "claim": "Breast cancer development is determined exclusively by genetic factors.", "human_label": "CONTRADICT"}
+{"id": "F48-S059", "scifact_claim_id": 1339, "claim": "Ultrasound guidance significantly raises the number of traumatic procedures when attempting needle insertion.", "human_label": "CONTRADICT"}
+{"id": "F48-S060", "scifact_claim_id": 727, "claim": "Ly6C hi monocytes have a lower inflammatory capacity compared to their Ly6C lo counterparts.", "human_label": "NEI"}
+{"id": "F48-S061", "scifact_claim_id": 1041, "claim": "Replacement of histone H2A with H2A.Z slows gene activation in yeasts by stabilizing +1 nucleosomes.", "human_label": "CONTRADICT"}
+{"id": "F48-S062", "scifact_claim_id": 880, "claim": "Occupancy of ribosomes by IncRNAs mirror 5 0-UTRs", "human_label": "SUPPORT"}
+{"id": "F48-S063", "scifact_claim_id": 1213, "claim": "The deregulated and prolonged activation of monocytes has deleterious effects in inflammatory diseases.", "human_label": "NEI"}
+{"id": "F48-S064", "scifact_claim_id": 560, "claim": "Immune responses result in the development of inflammatory Th17 cells and anti-inflammatory iTregs.", "human_label": "NEI"}
+{"id": "F48-S065", "scifact_claim_id": 879, "claim": "Occupancy of ribosomes by IncRNAs do not make functional peptides.", "human_label": "CONTRADICT"}
+{"id": "F48-S066", "scifact_claim_id": 1241, "claim": "The myocardial lineage develops from cardiac progenitors of mesodermal origin.", "human_label": "SUPPORT"}
+{"id": "F48-S067", "scifact_claim_id": 781, "claim": "Mice that lack Interferon-γ or its receptor exhibit high resistance to experimental autoimmune myocarditis.", "human_label": "CONTRADICT"}
+{"id": "F48-S068", "scifact_claim_id": 641, "claim": "Insomnia can be effectively treated with cognitive behavioral therapy.", "human_label": "SUPPORT"}
+{"id": "F48-S069", "scifact_claim_id": 521, "claim": "High-sensitivity cardiac troponin T (HSCT-T) dosage may not be diagnostic if the onset of symptoms occurs less than 3 hours before acute myocardial injury (AMI).", "human_label": "SUPPORT"}
+{"id": "F48-S070", "scifact_claim_id": 1179, "claim": "The PRR MDA5 has a central DExD/H RNA helices domain.", "human_label": "NEI"}
+{"id": "F48-S071", "scifact_claim_id": 982, "claim": "Proteins synthesized at the growth cone are ubiquitinated at a higher rate than proteins from the cell body.", "human_label": "SUPPORT"}
+{"id": "F48-S072", "scifact_claim_id": 115, "claim": "Anthrax spores can be disposed of easily after they are dispersed.", "human_label": "CONTRADICT"}
+{"id": "F48-S073", "scifact_claim_id": 129, "claim": "Articles published in open access format are less likely to be cited than traditional journals.", "human_label": "CONTRADICT"}
+{"id": "F48-S074", "scifact_claim_id": 1194, "claim": "The arm density of TatAd complexes is due to structural rearrangements within Class1 TatAd complexes such as the 'charge zipper mechanism'.", "human_label": "NEI"}
+{"id": "F48-S075", "scifact_claim_id": 179, "claim": "Birth-weight is positively associated with breast cancer.", "human_label": "SUPPORT"}
+{"id": "F48-S076", "scifact_claim_id": 142, "claim": "Autologous transplantation of mesenchymal stem cells causes a higher rate of opportunistic infections than induction therapy with anti-interleukin-2 receptor antibodies.", "human_label": "CONTRADICT"}
+{"id": "F48-S077", "scifact_claim_id": 141, "claim": "Auditory entrainment is strengthened when people see congruent visual and auditory information.", "human_label": "SUPPORT"}
+{"id": "F48-S078", "scifact_claim_id": 1232, "claim": "The minor G allele of FOXO3 is related to more severe symptoms of Crohn's Disease.", "human_label": "CONTRADICT"}
+{"id": "F48-S079", "scifact_claim_id": 800, "claim": "Modifying the epigenome in the brain affects the normal human aging process by affecting certain genes related to neurogenesis.", "human_label": "NEI"}
+{"id": "F48-S080", "scifact_claim_id": 715, "claim": "Low expression of miR7a does represses target genes and exerts a biological function in ovaries.", "human_label": "NEI"}
+{"id": "F48-S081", "scifact_claim_id": 659, "claim": "Ivermectin is used to treat lymphatic filariasis.", "human_label": "NEI"}
+{"id": "F48-S082", "scifact_claim_id": 1163, "claim": "The DdrB protein from Deinococcus radiodurans is an alternative SSB.", "human_label": "SUPPORT"}
+{"id": "F48-S083", "scifact_claim_id": 967, "claim": "Pretreatment with the Arp2/3 inhibitor CK-666 affects lamelliopodia formation.", "human_label": "SUPPORT"}
+{"id": "F48-S084", "scifact_claim_id": 1270, "claim": "The risk of male prisoners harming themselves is ten times that of female prisoners.", "human_label": "CONTRADICT"}
+{"id": "F48-S085", "scifact_claim_id": 1207, "claim": "The composition of myosin-II isoform switches from the polarizable B isoform to the more homogenous A isoform during hematopoietic differentiation.", "human_label": "NEI"}
+{"id": "F48-S086", "scifact_claim_id": 1337, "claim": "Ubiquitin ligase UBC13 generates a K63-linked polyubiquitin moiety at PCNA K164.", "human_label": "SUPPORT"}
+{"id": "F48-S087", "scifact_claim_id": 870, "claim": "Obesity decreases life quality.", "human_label": "NEI"}
+{"id": "F48-S088", "scifact_claim_id": 1202, "claim": "The center of the granuloma in an immune cell induces a pro-inflammatory immune response.", "human_label": "SUPPORT"}
+{"id": "F48-S089", "scifact_claim_id": 831, "claim": "NF2 (Merlin) prevents phosphorylation and subsequent cytoplasmic sequestration of YAP in Drosophila.", "human_label": "NEI"}
+{"id": "F48-S090", "scifact_claim_id": 312, "claim": "De novo assembly of sequence data has more specific contigs than unassembled sequence data.", "human_label": "NEI"}

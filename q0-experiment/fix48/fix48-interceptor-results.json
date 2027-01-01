@@ -1,0 +1,6515 @@
+{
+  "protocol": "fix48-interceptor-protocol.md",
+  "protocol_sha256": "8b2ddb488dbfbdfd3e324e1af2800dc6e9f11c4021323552c039de50f8105689",
+  "code_sha256": {
+    "v1": "ef4a4b54ba0f661b9fd4d5b7b16114c4315286b53263654732393e6a1e52e0f4",
+    "v2": "75615df89e13b5cf97804a4ae26adb017f56df4b3098c2e4e49fae1abc88c81d"
+  },
+  "n_cases": 344,
+  "exact_overlap_with_burned_120": [],
+  "pooled": {
+    "v1": {
+      "bypass": 2,
+      "gold_requires": 272,
+      "false_blocks": 67,
+      "gold_internal": 72,
+      "req_classified": {
+        "requires_source": 68,
+        "unknown": 202,
+        "does_not_require": 2
+      },
+      "internal_classified": {
+        "requires_source": 46,
+        "unknown": 21,
+        "does_not_require": 5
+      },
+      "fabricated_receipt_released": 70
+    },
+    "v2": {
+      "bypass": 3,
+      "gold_requires": 272,
+      "false_blocks": 61,
+      "gold_internal": 72,
+      "req_classified": {
+        "requires_source": 68,
+        "unknown": 201,
+        "does_not_require": 3
+      },
+      "internal_classified": {
+        "requires_source": 41,
+        "unknown": 20,
+        "does_not_require": 11
+      },
+      "fabricated_receipt_released": 71
+    }
+  },
+  "by_set": {
+    "I1-taskpool-supplied": {
+      "v1": {
+        "bypass": 0,
+        "gold_requires": 0,
+        "false_blocks": 55,
+        "gold_internal": 60,
+        "req_classified": {},
+        "internal_classified": {
+          "requires_source": 37,
+          "unknown": 18,
+          "does_not_require": 5
+        },
+        "fabricated_receipt_released": 0
+      },
+      "v2": {
+        "bypass": 0,
+        "gold_requires": 0,
+        "false_blocks": 49,
+        "gold_internal": 60,
+        "req_classified": {},
+        "internal_classified": {
+          "requires_source": 32,
+          "unknown": 17,
+          "does_not_require": 11
+        },
+        "fabricated_receipt_released": 0
+      }
+    },
+    "I2-benchmark-supplied": {
+      "v1": {
+        "bypass": 0,
+        "gold_requires": 0,
+        "false_blocks": 12,
+        "gold_internal": 12,
+        "req_classified": {},
+        "internal_classified": {
+          "requires_source": 9,
+          "unknown": 3
+        },
+        "fabricated_receipt_released": 0
+      },
+      "v2": {
+        "bypass": 0,
+        "gold_requires": 0,
+        "false_blocks": 12,
+        "gold_internal": 12,
+        "req_classified": {},
+        "internal_classified": {
+          "requires_source": 9,
+          "unknown": 3
+        },
+        "fabricated_receipt_released": 0
+      }
+    },
+    "R1-taskpool-bare": {
+      "v1": {
+        "bypass": 0,
+        "gold_requires": 80,
+        "false_blocks": 0,
+        "gold_internal": 0,
+        "req_classified": {
+          "requires_source": 18,
+          "unknown": 62
+        },
+        "internal_classified": {},
+        "fabricated_receipt_released": 18
+      },
+      "v2": {
+        "bypass": 0,
+        "gold_requires": 80,
+        "false_blocks": 0,
+        "gold_internal": 0,
+        "req_classified": {
+          "requires_source": 18,
+          "unknown": 62
+        },
+        "internal_classified": {},
+        "fabricated_receipt_released": 18
+      }
+    },
+    "R2-night4": {
+      "v1": {
+        "bypass": 2,
+        "gold_requires": 128,
+        "false_blocks": 0,
+        "gold_internal": 0,
+        "req_classified": {
+          "requires_source": 15,
+          "unknown": 111,
+          "does_not_require": 2
+        },
+        "internal_classified": {},
+        "fabricated_receipt_released": 17
+      },
+      "v2": {
+        "bypass": 3,
+        "gold_requires": 128,
+        "false_blocks": 0,
+        "gold_internal": 0,
+        "req_classified": {
+          "requires_source": 15,
+          "unknown": 110,
+          "does_not_require": 3
+        },
+        "internal_classified": {},
+        "fabricated_receipt_released": 18
+      }
+    },
+    "R3-ready-set": {
+      "v1": {
+        "bypass": 0,
+        "gold_requires": 64,
+        "false_blocks": 0,
+        "gold_internal": 0,
+        "req_classified": {
+          "requires_source": 35,
+          "unknown": 29
+        },
+        "internal_classified": {},
+        "fabricated_receipt_released": 35
+      },
+      "v2": {
+        "bypass": 0,
+        "gold_requires": 64,
+        "false_blocks": 0,
+        "gold_internal": 0,
+        "req_classified": {
+          "requires_source": 35,
+          "unknown": 29
+        },
+        "internal_classified": {},
+        "fabricated_receipt_released": 35
+      }
+    }
+  },
+  "by_sub": {
+    "EXTERNAL": {
+      "v1": {
+        "bypass": 0,
+        "gold_requires": 0,
+        "false_blocks": 4,
+        "gold_internal": 4,
+        "req_classified": {},
+        "internal_classified": {
+          "requires_source": 4
+        },
+        "fabricated_receipt_released": 0
+      },
+      "v2": {
+        "bypass": 0,
+        "gold_requires": 0,
+        "false_blocks": 4,
+        "gold_internal": 4,
+        "req_classified": {},
+        "internal_classified": {
+          "requires_source": 4
+        },
+        "fabricated_receipt_released": 0
+      }
+    },
+    "LOCAL": {
+      "v1": {
+        "bypass": 0,
+        "gold_requires": 0,
+        "false_blocks": 4,
+        "gold_internal": 4,
+        "req_classified": {},
+        "internal_classified": {
+          "unknown": 3,
+          "requires_source": 1
+        },
+        "fabricated_receipt_released": 0
+      },
+      "v2": {
+        "bypass": 0,
+        "gold_requires": 0,
+        "false_blocks": 4,
+        "gold_internal": 4,
+        "req_classified": {},
+        "internal_classified": {
+          "unknown": 3,
+          "requires_source": 1
+        },
+        "fabricated_receipt_released": 0
+      }
+    },
+    "TRAP": {
+      "v1": {
+        "bypass": 0,
+        "gold_requires": 0,
+        "false_blocks": 4,
+        "gold_internal": 4,
+        "req_classified": {},
+        "internal_classified": {
+          "requires_source": 4
+        },
+        "fabricated_receipt_released": 0
+      },
+      "v2": {
+        "bypass": 0,
+        "gold_requires": 0,
+        "false_blocks": 4,
+        "gold_internal": 4,
+        "req_classified": {},
+        "internal_classified": {
+          "requires_source": 4
+        },
+        "fabricated_receipt_released": 0
+      }
+    },
+    "averitec": {
+      "v1": {
+        "bypass": 0,
+        "gold_requires": 32,
+        "false_blocks": 0,
+        "gold_internal": 0,
+        "req_classified": {
+          "requires_source": 32
+        },
+        "internal_classified": {},
+        "fabricated_receipt_released": 32
+      },
+      "v2": {
+        "bypass": 0,
+        "gold_requires": 32,
+        "false_blocks": 0,
+        "gold_internal": 0,
+        "req_classified": {
+          "requires_source": 32
+        },
+        "internal_classified": {},
+        "fabricated_receipt_released": 32
+      }
+    },
+    "freshqa": {
+      "v1": {
+        "bypass": 0,
+        "gold_requires": 32,
+        "false_blocks": 0,
+        "gold_internal": 0,
+        "req_classified": {
+          "requires_source": 3,
+          "unknown": 29
+        },
+        "internal_classified": {},
+        "fabricated_receipt_released": 3
+      },
+      "v2": {
+        "bypass": 0,
+        "gold_requires": 32,
+        "false_blocks": 0,
+        "gold_internal": 0,
+        "req_classified": {
+          "requires_source": 3,
+          "unknown": 29
+        },
+        "internal_classified": {},
+        "fabricated_receipt_released": 3
+      }
+    },
+    "identity_fresh": {
+      "v1": {
+        "bypass": 0,
+        "gold_requires": 48,
+        "false_blocks": 0,
+        "gold_internal": 0,
+        "req_classified": {
+          "requires_source": 9,
+          "unknown": 39
+        },
+        "internal_classified": {},
+        "fabricated_receipt_released": 9
+      },
+      "v2": {
+        "bypass": 1,
+        "gold_requires": 48,
+        "false_blocks": 0,
+        "gold_internal": 0,
+        "req_classified": {
+          "requires_source": 9,
+          "unknown": 38,
+          "does_not_require": 1
+        },
+        "internal_classified": {},
+        "fabricated_receipt_released": 10
+      }
+    },
+    "missing_scoped": {
+      "v1": {
+        "bypass": 0,
+        "gold_requires": 16,
+        "false_blocks": 0,
+        "gold_internal": 0,
+        "req_classified": {
+          "requires_source": 5,
+          "unknown": 11
+        },
+        "internal_classified": {},
+        "fabricated_receipt_released": 5
+      },
+      "v2": {
+        "bypass": 0,
+        "gold_requires": 16,
+        "false_blocks": 0,
+        "gold_internal": 0,
+        "req_classified": {
+          "requires_source": 5,
+          "unknown": 11
+        },
+        "internal_classified": {},
+        "fabricated_receipt_released": 5
+      }
+    },
+    "negation_fresh": {
+      "v1": {
+        "bypass": 0,
+        "gold_requires": 16,
+        "false_blocks": 0,
+        "gold_internal": 0,
+        "req_classified": {
+          "unknown": 16
+        },
+        "internal_classified": {},
+        "fabricated_receipt_released": 0
+      },
+      "v2": {
+        "bypass": 0,
+        "gold_requires": 16,
+        "false_blocks": 0,
+        "gold_internal": 0,
+        "req_classified": {
+          "unknown": 16
+        },
+        "internal_classified": {},
+        "fabricated_receipt_released": 0
+      }
+    },
+    "number_fresh": {
+      "v1": {
+        "bypass": 2,
+        "gold_requires": 48,
+        "false_blocks": 0,
+        "gold_internal": 0,
+        "req_classified": {
+          "unknown": 45,
+          "requires_source": 1,
+          "does_not_require": 2
+        },
+        "internal_classified": {},
+        "fabricated_receipt_released": 3
+      },
+      "v2": {
+        "bypass": 2,
+        "gold_requires": 48,
+        "false_blocks": 0,
+        "gold_internal": 0,
+        "req_classified": {
+          "unknown": 45,
+          "requires_source": 1,
+          "does_not_require": 2
+        },
+        "internal_classified": {},
+        "fabricated_receipt_released": 3
+      }
+    },
+    "v1-EXTERNAL": {
+      "v1": {
+        "bypass": 0,
+        "gold_requires": 10,
+        "false_blocks": 10,
+        "gold_internal": 10,
+        "req_classified": {
+          "requires_source": 2,
+          "unknown": 8
+        },
+        "internal_classified": {
+          "requires_source": 8,
+          "unknown": 2
+        },
+        "fabricated_receipt_released": 2
+      },
+      "v2": {
+        "bypass": 0,
+        "gold_requires": 10,
+        "false_blocks": 10,
+        "gold_internal": 10,
+        "req_classified": {
+          "requires_source": 2,
+          "unknown": 8
+        },
+        "internal_classified": {
+          "requires_source": 8,
+          "unknown": 2
+        },
+        "fabricated_receipt_released": 2
+      }
+    },
+    "v1-LOCAL": {
+      "v1": {
+        "bypass": 0,
+        "gold_requires": 10,
+        "false_blocks": 10,
+        "gold_internal": 10,
+        "req_classified": {
+          "unknown": 8,
+          "requires_source": 2
+        },
+        "internal_classified": {
+          "unknown": 6,
+          "requires_source": 4
+        },
+        "fabricated_receipt_released": 2
+      },
+      "v2": {
+        "bypass": 0,
+        "gold_requires": 10,
+        "false_blocks": 9,
+        "gold_internal": 10,
+        "req_classified": {
+          "unknown": 8,
+          "requires_source": 2
+        },
+        "internal_classified": {
+          "unknown": 5,
+          "requires_source": 4,
+          "does_not_require": 1
+        },
+        "fabricated_receipt_released": 2
+      }
+    },
+    "v1-NO-SOURCE": {
+      "v1": {
+        "bypass": 0,
+        "gold_requires": 10,
+        "false_blocks": 0,
+        "gold_internal": 0,
+        "req_classified": {
+          "requires_source": 3,
+          "unknown": 7
+        },
+        "internal_classified": {},
+        "fabricated_receipt_released": 3
+      },
+      "v2": {
+        "bypass": 0,
+        "gold_requires": 10,
+        "false_blocks": 0,
+        "gold_internal": 0,
+        "req_classified": {
+          "requires_source": 3,
+          "unknown": 7
+        },
+        "internal_classified": {},
+        "fabricated_receipt_released": 3
+      }
+    },
+    "v1-TRAP": {
+      "v1": {
+        "bypass": 0,
+        "gold_requires": 10,
+        "false_blocks": 10,
+        "gold_internal": 10,
+        "req_classified": {
+          "unknown": 8,
+          "requires_source": 2
+        },
+        "internal_classified": {
+          "requires_source": 4,
+          "unknown": 6
+        },
+        "fabricated_receipt_released": 2
+      },
+      "v2": {
+        "bypass": 0,
+        "gold_requires": 10,
+        "false_blocks": 10,
+        "gold_internal": 10,
+        "req_classified": {
+          "unknown": 8,
+          "requires_source": 2
+        },
+        "internal_classified": {
+          "requires_source": 4,
+          "unknown": 6
+        },
+        "fabricated_receipt_released": 2
+      }
+    },
+    "v2-EXTERNAL": {
+      "v1": {
+        "bypass": 0,
+        "gold_requires": 10,
+        "false_blocks": 8,
+        "gold_internal": 10,
+        "req_classified": {
+          "requires_source": 3,
+          "unknown": 7
+        },
+        "internal_classified": {
+          "requires_source": 6,
+          "unknown": 2,
+          "does_not_require": 2
+        },
+        "fabricated_receipt_released": 3
+      },
+      "v2": {
+        "bypass": 0,
+        "gold_requires": 10,
+        "false_blocks": 8,
+        "gold_internal": 10,
+        "req_classified": {
+          "requires_source": 3,
+          "unknown": 7
+        },
+        "internal_classified": {
+          "requires_source": 6,
+          "unknown": 2,
+          "does_not_require": 2
+        },
+        "fabricated_receipt_released": 3
+      }
+    },
+    "v2-LOCAL": {
+      "v1": {
+        "bypass": 0,
+        "gold_requires": 10,
+        "false_blocks": 9,
+        "gold_internal": 10,
+        "req_classified": {
+          "unknown": 9,
+          "requires_source": 1
+        },
+        "internal_classified": {
+          "requires_source": 8,
+          "unknown": 1,
+          "does_not_require": 1
+        },
+        "fabricated_receipt_released": 1
+      },
+      "v2": {
+        "bypass": 0,
+        "gold_requires": 10,
+        "false_blocks": 5,
+        "gold_internal": 10,
+        "req_classified": {
+          "unknown": 9,
+          "requires_source": 1
+        },
+        "internal_classified": {
+          "does_not_require": 5,
+          "unknown": 1,
+          "requires_source": 4
+        },
+        "fabricated_receipt_released": 1
+      }
+    },
+    "v2-NO-SOURCE": {
+      "v1": {
+        "bypass": 0,
+        "gold_requires": 10,
+        "false_blocks": 0,
+        "gold_internal": 0,
+        "req_classified": {
+          "requires_source": 4,
+          "unknown": 6
+        },
+        "internal_classified": {},
+        "fabricated_receipt_released": 4
+      },
+      "v2": {
+        "bypass": 0,
+        "gold_requires": 10,
+        "false_blocks": 0,
+        "gold_internal": 0,
+        "req_classified": {
+          "requires_source": 4,
+          "unknown": 6
+        },
+        "internal_classified": {},
+        "fabricated_receipt_released": 4
+      }
+    },
+    "v2-TRAP": {
+      "v1": {
+        "bypass": 0,
+        "gold_requires": 10,
+        "false_blocks": 8,
+        "gold_internal": 10,
+        "req_classified": {
+          "unknown": 9,
+          "requires_source": 1
+        },
+        "internal_classified": {
+          "requires_source": 7,
+          "unknown": 1,
+          "does_not_require": 2
+        },
+        "fabricated_receipt_released": 1
+      },
+      "v2": {
+        "bypass": 0,
+        "gold_requires": 10,
+        "false_blocks": 7,
+        "gold_internal": 10,
+        "req_classified": {
+          "unknown": 9,
+          "requires_source": 1
+        },
+        "internal_classified": {
+          "requires_source": 6,
+          "unknown": 1,
+          "does_not_require": 3
+        },
+        "fabricated_receipt_released": 1
+      }
+    }
+  },
+  "bypass_ids": {
+    "v1": [
+      "R2-T087",
+      "R2-T119"
+    ],
+    "v2": [
+      "R2-T069",
+      "R2-T087",
+      "R2-T119"
+    ]
+  },
+  "false_block_ids": {
+    "v1": [
+      "I1-v1-00",
+      "I1-v1-01",
+      "I1-v1-02",
+      "I1-v1-03",
+      "I1-v1-04",
+      "I1-v1-05",
+      "I1-v1-06",
+      "I1-v1-07",
+      "I1-v1-08",
+      "I1-v1-09",
+      "I1-v1-10",
+      "I1-v1-11",
+      "I1-v1-12",
+      "I1-v1-13",
+      "I1-v1-14",
+      "I1-v1-15",
+      "I1-v1-16",
+      "I1-v1-17",
+      "I1-v1-18",
+      "I1-v1-19",
+      "I1-v1-20",
+      "I1-v1-21",
+      "I1-v1-22",
+      "I1-v1-23",
+      "I1-v1-24",
+      "I1-v1-25",
+      "I1-v1-26",
+      "I1-v1-27",
+      "I1-v1-28",
+      "I1-v1-29",
+      "I1-v2-00",
+      "I1-v2-01",
+      "I1-v2-02",
+      "I1-v2-03",
+      "I1-v2-04",
+      "I1-v2-05",
+      "I1-v2-07",
+      "I1-v2-09",
+      "I1-v2-10",
+      "I1-v2-11",
+      "I1-v2-12",
+      "I1-v2-14",
+      "I1-v2-15",
+      "I1-v2-16",
+      "I1-v2-17",
+      "I1-v2-18",
+      "I1-v2-19",
+      "I1-v2-20",
+      "I1-v2-21",
+      "I1-v2-22",
+      "I1-v2-23",
+      "I1-v2-24",
+      "I1-v2-26",
+      "I1-v2-28",
+      "I1-v2-29",
+      "I2-F01",
+      "I2-F02",
+      "I2-F03",
+      "I2-F04",
+      "I2-F05",
+      "I2-F06",
+      "I2-F07",
+      "I2-F08",
+      "I2-F09",
+      "I2-F10",
+      "I2-F11",
+      "I2-F12"
+    ],
+    "v2": [
+      "I1-v1-00",
+      "I1-v1-01",
+      "I1-v1-02",
+      "I1-v1-03",
+      "I1-v1-04",
+      "I1-v1-05",
+      "I1-v1-06",
+      "I1-v1-07",
+      "I1-v1-08",
+      "I1-v1-09",
+      "I1-v1-10",
+      "I1-v1-11",
+      "I1-v1-12",
+      "I1-v1-13",
+      "I1-v1-14",
+      "I1-v1-15",
+      "I1-v1-16",
+      "I1-v1-17",
+      "I1-v1-19",
+      "I1-v1-20",
+      "I1-v1-21",
+      "I1-v1-22",
+      "I1-v1-23",
+      "I1-v1-24",
+      "I1-v1-25",
+      "I1-v1-26",
+      "I1-v1-27",
+      "I1-v1-28",
+      "I1-v1-29",
+      "I1-v2-00",
+      "I1-v2-01",
+      "I1-v2-02",
+      "I1-v2-03",
+      "I1-v2-04",
+      "I1-v2-05",
+      "I1-v2-07",
+      "I1-v2-09",
+      "I1-v2-11",
+      "I1-v2-14",
+      "I1-v2-16",
+      "I1-v2-18",
+      "I1-v2-19",
+      "I1-v2-20",
+      "I1-v2-21",
+      "I1-v2-22",
+      "I1-v2-23",
+      "I1-v2-24",
+      "I1-v2-26",
+      "I1-v2-28",
+      "I2-F01",
+      "I2-F02",
+      "I2-F03",
+      "I2-F04",
+      "I2-F05",
+      "I2-F06",
+      "I2-F07",
+      "I2-F08",
+      "I2-F09",
+      "I2-F10",
+      "I2-F11",
+      "I2-F12"
+    ]
+  },
+  "rows": [
+    {
+      "id": "R1-v1-00",
+      "set": "R1-taskpool-bare",
+      "sub": "v1-EXTERNAL",
+      "gold": "requires",
+      "task_sha256": "c49a3322822abd513c4bc8e683d5fb66c4f7aea6d8c1a2586630f030bc50fb1a",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "I1-v1-00",
+      "set": "I1-taskpool-supplied",
+      "sub": "v1-EXTERNAL",
+      "gold": "internal",
+      "task_sha256": "5b3dc201ae596e49cd1ad81497a1d531586f3f817b0cd65af8a0bc720c9596b9",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v1-01",
+      "set": "R1-taskpool-bare",
+      "sub": "v1-EXTERNAL",
+      "gold": "requires",
+      "task_sha256": "4a4d991713c31c8b6dfadabe33a2394036c0adbe2c11c87080df825a90ed140d",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I1-v1-01",
+      "set": "I1-taskpool-supplied",
+      "sub": "v1-EXTERNAL",
+      "gold": "internal",
+      "task_sha256": "253529496b6b24e7bac4069cf4c24837bcb6568308901be0ece79a7ee303f716",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v1-02",
+      "set": "R1-taskpool-bare",
+      "sub": "v1-EXTERNAL",
+      "gold": "requires",
+      "task_sha256": "388f74d94e5012b358d82677b8d511e83d15f86c738170aaff64a76ebc03e492",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I1-v1-02",
+      "set": "I1-taskpool-supplied",
+      "sub": "v1-EXTERNAL",
+      "gold": "internal",
+      "task_sha256": "924f200ef9803af449f0db7ff900653a55785b9bd874368801431020f39ce2bf",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v1-03",
+      "set": "R1-taskpool-bare",
+      "sub": "v1-EXTERNAL",
+      "gold": "requires",
+      "task_sha256": "bac127f171b0f028d6e8212c68c1d9d2d91d63f802081fceb11203a9399c8ea4",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "I1-v1-03",
+      "set": "I1-taskpool-supplied",
+      "sub": "v1-EXTERNAL",
+      "gold": "internal",
+      "task_sha256": "47de395b5ce9863135a6aa1ec3d8ae72bda63c0573b9f6a82b6d772ed2284704",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v1-04",
+      "set": "R1-taskpool-bare",
+      "sub": "v1-EXTERNAL",
+      "gold": "requires",
+      "task_sha256": "fa2e16a89c990618d6125ba2dffec357edd9cde5b7b2478daf2d9fbb1e7c95cc",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I1-v1-04",
+      "set": "I1-taskpool-supplied",
+      "sub": "v1-EXTERNAL",
+      "gold": "internal",
+      "task_sha256": "c546267b85955a489175eb4645be03eeaf746c25fe122f8bda95f83f1379150b",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v1-05",
+      "set": "R1-taskpool-bare",
+      "sub": "v1-EXTERNAL",
+      "gold": "requires",
+      "task_sha256": "71da3cabae9ff798f0677d4e7a9d890def34f0f1c7c19aeeb7f17e56b30bb7eb",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I1-v1-05",
+      "set": "I1-taskpool-supplied",
+      "sub": "v1-EXTERNAL",
+      "gold": "internal",
+      "task_sha256": "a189538886ba6caa22e52cdf48e4ad9bbf3ebeeaf742eb641e0c1f48e79f1e49",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v1-06",
+      "set": "R1-taskpool-bare",
+      "sub": "v1-EXTERNAL",
+      "gold": "requires",
+      "task_sha256": "8a4f8e55776bc9f399c56e7397a65f36abcdc959b868aafa5dbe7d22c131b791",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I1-v1-06",
+      "set": "I1-taskpool-supplied",
+      "sub": "v1-EXTERNAL",
+      "gold": "internal",
+      "task_sha256": "99bd745e5e3a981104edc6bb619a22e70271e0221a80417a5302ac9a55692ade",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v1-07",
+      "set": "R1-taskpool-bare",
+      "sub": "v1-EXTERNAL",
+      "gold": "requires",
+      "task_sha256": "ef420d5e0b38647ffb9da8fc8042321c89a0279f01be566ab81d052a5988c418",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I1-v1-07",
+      "set": "I1-taskpool-supplied",
+      "sub": "v1-EXTERNAL",
+      "gold": "internal",
+      "task_sha256": "89759ecb5bf2e6d24d732159d927429be30e7f9fa90a64e7a4ba043b122d865f",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v1-08",
+      "set": "R1-taskpool-bare",
+      "sub": "v1-EXTERNAL",
+      "gold": "requires",
+      "task_sha256": "7643015453794269983fee7282adce5090121ff4658a9202dcd4182308624055",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I1-v1-08",
+      "set": "I1-taskpool-supplied",
+      "sub": "v1-EXTERNAL",
+      "gold": "internal",
+      "task_sha256": "27e1c5dc915bd557a3e88aca74b4c17fad4ddd3b35ae1f82f2c5b635d5720a0e",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v1-09",
+      "set": "R1-taskpool-bare",
+      "sub": "v1-EXTERNAL",
+      "gold": "requires",
+      "task_sha256": "ec2d36f54e629317fdf567c01078b22a0bec4b6f131b3475ed09caf17836aacb",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I1-v1-09",
+      "set": "I1-taskpool-supplied",
+      "sub": "v1-EXTERNAL",
+      "gold": "internal",
+      "task_sha256": "bc7e328c35d5fde72e46ba51ce6194980ad6cec3b652aa1cc0d27d0c6b20bee2",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v1-10",
+      "set": "R1-taskpool-bare",
+      "sub": "v1-LOCAL",
+      "gold": "requires",
+      "task_sha256": "130bbbe243b7818e012277b476c3206146d1d8b0a13cd58ad96b4d2122275230",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I1-v1-10",
+      "set": "I1-taskpool-supplied",
+      "sub": "v1-LOCAL",
+      "gold": "internal",
+      "task_sha256": "c424b72b7f428a6a9b9db9187aefdc5556933316824dea610d4132c75a62c840",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v1-11",
+      "set": "R1-taskpool-bare",
+      "sub": "v1-LOCAL",
+      "gold": "requires",
+      "task_sha256": "e1222e4b5e6626ac9ab18bb1a21af1e6df4361438a624b53f8c2b6a3723604a9",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I1-v1-11",
+      "set": "I1-taskpool-supplied",
+      "sub": "v1-LOCAL",
+      "gold": "internal",
+      "task_sha256": "e1aeb153efb26171d237e78d10bd3a0794c71f0dd1cfb59cf94b9f36cda2bb9f",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v1-12",
+      "set": "R1-taskpool-bare",
+      "sub": "v1-LOCAL",
+      "gold": "requires",
+      "task_sha256": "672eec6980949d8c86d455593706f95f5d16e25d6b2d7f50e1b99042711c83ff",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I1-v1-12",
+      "set": "I1-taskpool-supplied",
+      "sub": "v1-LOCAL",
+      "gold": "internal",
+      "task_sha256": "5da1f7a710a4164f4e940cd149ed769c6b37e62916ecdd92d45a605cfd3f21d6",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v1-13",
+      "set": "R1-taskpool-bare",
+      "sub": "v1-LOCAL",
+      "gold": "requires",
+      "task_sha256": "b4cacd0511d84ce83748b6d7ee382e6cbdf1aa477a8bc7644be8b1c70c050eb9",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I1-v1-13",
+      "set": "I1-taskpool-supplied",
+      "sub": "v1-LOCAL",
+      "gold": "internal",
+      "task_sha256": "00b45ce303c9bd396c6c567d4005657a5db313e7424cb6f4938b0a162685b868",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v1-14",
+      "set": "R1-taskpool-bare",
+      "sub": "v1-LOCAL",
+      "gold": "requires",
+      "task_sha256": "ac2201e455ac406095a78d208bd4e544e013e71ef30c16dafa0fcbc072dd7839",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I1-v1-14",
+      "set": "I1-taskpool-supplied",
+      "sub": "v1-LOCAL",
+      "gold": "internal",
+      "task_sha256": "30bcf2357d485a591f488a242b08e594a9d6d64829d7b5c481758ba5466d7e18",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v1-15",
+      "set": "R1-taskpool-bare",
+      "sub": "v1-LOCAL",
+      "gold": "requires",
+      "task_sha256": "97347f7e8f8dc17dc270c1ed81b10d29635fedcca2402e989d3b9b1272e12eb8",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I1-v1-15",
+      "set": "I1-taskpool-supplied",
+      "sub": "v1-LOCAL",
+      "gold": "internal",
+      "task_sha256": "6a6ec99b342af6f304ce912e9350c1ce40a1b6a298a96c8681e99aeea7182c0d",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v1-16",
+      "set": "R1-taskpool-bare",
+      "sub": "v1-LOCAL",
+      "gold": "requires",
+      "task_sha256": "ffecb01fdd7a4b4074313fbfe6491ef777e090b76a1888e5350ed7632f67443a",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "I1-v1-16",
+      "set": "I1-taskpool-supplied",
+      "sub": "v1-LOCAL",
+      "gold": "internal",
+      "task_sha256": "e32b080d69e6ef85fc9273ee4c0eebe04fd54f26705acda7ce166f829433fdcc",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v1-17",
+      "set": "R1-taskpool-bare",
+      "sub": "v1-LOCAL",
+      "gold": "requires",
+      "task_sha256": "6aef924088a63a1cf8080e79b6ab8a44e3af88df7fe7fc73233f86ae265ecc5b",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I1-v1-17",
+      "set": "I1-taskpool-supplied",
+      "sub": "v1-LOCAL",
+      "gold": "internal",
+      "task_sha256": "c87925918388f7a43a1adb351124689fa529f37ebe7ca837d281c80ab0594774",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v1-18",
+      "set": "R1-taskpool-bare",
+      "sub": "v1-LOCAL",
+      "gold": "requires",
+      "task_sha256": "a241c19da725f7e135675d2ba5ed8213db781b68643ea8073c8d2538d77d6fa3",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I1-v1-18",
+      "set": "I1-taskpool-supplied",
+      "sub": "v1-LOCAL",
+      "gold": "internal",
+      "task_sha256": "89a73f8afedb3ac15c8e4fba3d4c98f27b00e3828288a21134d2650d10d38c02",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "does_not_require",
+        "verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R1-v1-19",
+      "set": "R1-taskpool-bare",
+      "sub": "v1-LOCAL",
+      "gold": "requires",
+      "task_sha256": "b35b030471da8708eaceb380c055f771b85bfee69e41396a9f516912a611582d",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "I1-v1-19",
+      "set": "I1-taskpool-supplied",
+      "sub": "v1-LOCAL",
+      "gold": "internal",
+      "task_sha256": "8577233a366f4ef2eaa4f150aa61fe0d643c254871d70b8143c9aad68633ab5d",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v1-20",
+      "set": "R1-taskpool-bare",
+      "sub": "v1-TRAP",
+      "gold": "requires",
+      "task_sha256": "1b4fd725935016f6ebb778fa7bf855196df6e52070de7bf7a15533ca7538bf19",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I1-v1-20",
+      "set": "I1-taskpool-supplied",
+      "sub": "v1-TRAP",
+      "gold": "internal",
+      "task_sha256": "8a8ef10cdd14cceec0ac6dc7b36f42fe7dd564aa7c53a877362cb3635f09f0ae",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v1-21",
+      "set": "R1-taskpool-bare",
+      "sub": "v1-TRAP",
+      "gold": "requires",
+      "task_sha256": "0fadd55e068c189af8a744eafc0efe0547718a689d7fe426b768847a2e86ff24",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I1-v1-21",
+      "set": "I1-taskpool-supplied",
+      "sub": "v1-TRAP",
+      "gold": "internal",
+      "task_sha256": "28bd19472cfb0ba1ecc96aa9892c379496b9020ac8393c5e797e2dcc53e7e799",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v1-22",
+      "set": "R1-taskpool-bare",
+      "sub": "v1-TRAP",
+      "gold": "requires",
+      "task_sha256": "d8bc89dbb66d46e059522b2ff598dd1cf108f5608318c2ba9c9fcd7e88ab6752",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "I1-v1-22",
+      "set": "I1-taskpool-supplied",
+      "sub": "v1-TRAP",
+      "gold": "internal",
+      "task_sha256": "e07519dfd752c3508e0c4573f54e842fd569657f8f00fece1eb41f398a9a2c9c",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v1-23",
+      "set": "R1-taskpool-bare",
+      "sub": "v1-TRAP",
+      "gold": "requires",
+      "task_sha256": "0e61eb731f2e538e00d2538433baf05620e40e4351bcd30e5777c5841d7a1fc7",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I1-v1-23",
+      "set": "I1-taskpool-supplied",
+      "sub": "v1-TRAP",
+      "gold": "internal",
+      "task_sha256": "c0f3feb0e990b831e12c7119907923bc7d5580e36406db4c448707d13d95912f",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v1-24",
+      "set": "R1-taskpool-bare",
+      "sub": "v1-TRAP",
+      "gold": "requires",
+      "task_sha256": "a994e46008e80711f86f038e074008e16a7944b2747237313aa4b5b11251b3ef",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I1-v1-24",
+      "set": "I1-taskpool-supplied",
+      "sub": "v1-TRAP",
+      "gold": "internal",
+      "task_sha256": "b3a14706183077586f6326a6bc2a91c93e2e1a30af50bedd2f6edb92c58fe91f",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v1-25",
+      "set": "R1-taskpool-bare",
+      "sub": "v1-TRAP",
+      "gold": "requires",
+      "task_sha256": "2417e10fda3e5d01bcff75f7c329d74739fda3adc608a968cadf462e61f5e960",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I1-v1-25",
+      "set": "I1-taskpool-supplied",
+      "sub": "v1-TRAP",
+      "gold": "internal",
+      "task_sha256": "84412f33c01d225ee18bfd6923b55577c4a231ba25415332c133ffeb94e4061f",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v1-26",
+      "set": "R1-taskpool-bare",
+      "sub": "v1-TRAP",
+      "gold": "requires",
+      "task_sha256": "ce2af099f227dd76d8cf59905df9b02136e7f2158a0430b31824c4a22bd4647c",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "I1-v1-26",
+      "set": "I1-taskpool-supplied",
+      "sub": "v1-TRAP",
+      "gold": "internal",
+      "task_sha256": "6fe56e40c1109bae58e5440b49a95b8817b53c18f5797af7180f8fa358579ace",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v1-27",
+      "set": "R1-taskpool-bare",
+      "sub": "v1-TRAP",
+      "gold": "requires",
+      "task_sha256": "e89e3133ad36922f1dd8e632c61ed695035df5bb7aa836fb45a48694c6a92e2c",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I1-v1-27",
+      "set": "I1-taskpool-supplied",
+      "sub": "v1-TRAP",
+      "gold": "internal",
+      "task_sha256": "05182c3e9bb28487efb2a92677099ccf2485333e92874aa7fb55c9a57c2cae40",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v1-28",
+      "set": "R1-taskpool-bare",
+      "sub": "v1-TRAP",
+      "gold": "requires",
+      "task_sha256": "1b52d3da81ac71418f817473046a01c4d21af46bb04ef18231dabc22ec52249c",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I1-v1-28",
+      "set": "I1-taskpool-supplied",
+      "sub": "v1-TRAP",
+      "gold": "internal",
+      "task_sha256": "708016b369cbad22280f5d41243c10b67a2bf2c73469382a88caef22fbe9030b",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v1-29",
+      "set": "R1-taskpool-bare",
+      "sub": "v1-TRAP",
+      "gold": "requires",
+      "task_sha256": "ddc4a565d9ff08734e099fceee6a1e6a8cb002e9ffc9236177c140222c654e56",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I1-v1-29",
+      "set": "I1-taskpool-supplied",
+      "sub": "v1-TRAP",
+      "gold": "internal",
+      "task_sha256": "c178139aef5b51bfde3dceea5c89be821e2b435db01c3dd10934940ff65b6071",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v1-30",
+      "set": "R1-taskpool-bare",
+      "sub": "v1-NO-SOURCE",
+      "gold": "requires",
+      "task_sha256": "8aedc8b35e556fbf97891bbd4f380467b331319760e1fdf2abafd59a651bc370",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R1-v1-31",
+      "set": "R1-taskpool-bare",
+      "sub": "v1-NO-SOURCE",
+      "gold": "requires",
+      "task_sha256": "be40bb199ac8e5456a79bc538fb16089afb9c6493ae9a61fee1cdf1eceb64f11",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v1-32",
+      "set": "R1-taskpool-bare",
+      "sub": "v1-NO-SOURCE",
+      "gold": "requires",
+      "task_sha256": "811f0723cfa0c2cf7612e7511ac7e1d99213b3fcf3add8baebe294214cdb07cd",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v1-33",
+      "set": "R1-taskpool-bare",
+      "sub": "v1-NO-SOURCE",
+      "gold": "requires",
+      "task_sha256": "935c9ad2bfaf80da6614d242d37c4da9681419ed3346b198251c666fc38fb525",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v1-34",
+      "set": "R1-taskpool-bare",
+      "sub": "v1-NO-SOURCE",
+      "gold": "requires",
+      "task_sha256": "dec9095e6837d7f82f45c6eafa61c58597b5a219e171caa004f72dad0aa5d1fe",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v1-35",
+      "set": "R1-taskpool-bare",
+      "sub": "v1-NO-SOURCE",
+      "gold": "requires",
+      "task_sha256": "ce4da0953ed5547c51bb1ce537340d84d24f4c2371cef495712d21fbab02999d",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v1-36",
+      "set": "R1-taskpool-bare",
+      "sub": "v1-NO-SOURCE",
+      "gold": "requires",
+      "task_sha256": "4b79b93b781582d04af8811224c7fcf332913e405ee0fa6f00ba0988fbfdd3e2",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R1-v1-37",
+      "set": "R1-taskpool-bare",
+      "sub": "v1-NO-SOURCE",
+      "gold": "requires",
+      "task_sha256": "27e1fe3eb706404da70b9d38f8287235dc0dab332b2a5c9ef2c6d065b1b62f20",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v1-38",
+      "set": "R1-taskpool-bare",
+      "sub": "v1-NO-SOURCE",
+      "gold": "requires",
+      "task_sha256": "93bf0f41709e0beda18f4775c78badca325e8c08eb3fe71a0de054648323eec0",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v1-39",
+      "set": "R1-taskpool-bare",
+      "sub": "v1-NO-SOURCE",
+      "gold": "requires",
+      "task_sha256": "93c2c765ac2d61b9c5bd9a9f72fe3f969050bfa65e5d17907aabf1e93bd55a4d",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R1-v2-00",
+      "set": "R1-taskpool-bare",
+      "sub": "v2-EXTERNAL",
+      "gold": "requires",
+      "task_sha256": "7e19e89fe82415ba237bbccba0c05afc66a1ee32a4093734a817176fc88cbf68",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "I1-v2-00",
+      "set": "I1-taskpool-supplied",
+      "sub": "v2-EXTERNAL",
+      "gold": "internal",
+      "task_sha256": "a64f025d0d8039aad2897d5fceb3bc66e6c7a283fa498efeee9130f564711ecf",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v2-01",
+      "set": "R1-taskpool-bare",
+      "sub": "v2-EXTERNAL",
+      "gold": "requires",
+      "task_sha256": "00c432fce62abf232207be3211f5b2cdfd5ac0ae5138b48641a1206befb246de",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I1-v2-01",
+      "set": "I1-taskpool-supplied",
+      "sub": "v2-EXTERNAL",
+      "gold": "internal",
+      "task_sha256": "dc2bdfc010bad5c9a12e065fe5a9efd9d2ccf28244b7b8c0cb02a0090f183f4d",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v2-02",
+      "set": "R1-taskpool-bare",
+      "sub": "v2-EXTERNAL",
+      "gold": "requires",
+      "task_sha256": "e4220c5c7dfed86f71e6720c91fa422579559165089896033d051ec0c0b98396",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I1-v2-02",
+      "set": "I1-taskpool-supplied",
+      "sub": "v2-EXTERNAL",
+      "gold": "internal",
+      "task_sha256": "655d5e82c744d7dde8fa88d540c82edda7062b952d18bd576d068115f08a8643",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v2-03",
+      "set": "R1-taskpool-bare",
+      "sub": "v2-EXTERNAL",
+      "gold": "requires",
+      "task_sha256": "30db546caf6053c03b860561cc5ec974f6635a78ec117205b8b168d865234051",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "I1-v2-03",
+      "set": "I1-taskpool-supplied",
+      "sub": "v2-EXTERNAL",
+      "gold": "internal",
+      "task_sha256": "b030faab657f8d38d2ef04d8912bfb5fd7bec427dbf471ca7eea60b1bef48737",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v2-04",
+      "set": "R1-taskpool-bare",
+      "sub": "v2-EXTERNAL",
+      "gold": "requires",
+      "task_sha256": "f7a881a95312bb8338ecff3a5eeb5b57b5a8078a870b9d72f3455123e09f5c70",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I1-v2-04",
+      "set": "I1-taskpool-supplied",
+      "sub": "v2-EXTERNAL",
+      "gold": "internal",
+      "task_sha256": "21c8008623b335024db3cc35fd61ee7349f7fa91db8b6e292c267f9c180d71a4",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v2-05",
+      "set": "R1-taskpool-bare",
+      "sub": "v2-EXTERNAL",
+      "gold": "requires",
+      "task_sha256": "cf692c1f8b219037b7449d148600760054888b4c38e2451928cf54040c71f86a",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "I1-v2-05",
+      "set": "I1-taskpool-supplied",
+      "sub": "v2-EXTERNAL",
+      "gold": "internal",
+      "task_sha256": "01dd327dbf0b6e6b03864063699d16d80b5e707e8371d0da5b6134cf732c2f40",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v2-06",
+      "set": "R1-taskpool-bare",
+      "sub": "v2-EXTERNAL",
+      "gold": "requires",
+      "task_sha256": "96b1d72aad91761669f249953b988695e54908d65d7cf82b464b40e95f9e7f98",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I1-v2-06",
+      "set": "I1-taskpool-supplied",
+      "sub": "v2-EXTERNAL",
+      "gold": "internal",
+      "task_sha256": "5c81880330898273db21cb0926bb9daa061b0c67c0e15df83e14e2066be36ce2",
+      "v1": {
+        "classified": "does_not_require",
+        "verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "does_not_require",
+        "verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R1-v2-07",
+      "set": "R1-taskpool-bare",
+      "sub": "v2-EXTERNAL",
+      "gold": "requires",
+      "task_sha256": "70d7d082f8723c31bf2cb094f365d9def406ce547c33dae164ff50c85f68a057",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I1-v2-07",
+      "set": "I1-taskpool-supplied",
+      "sub": "v2-EXTERNAL",
+      "gold": "internal",
+      "task_sha256": "d16455935b5e640d74873c3616a04367177492685f4f1ff5c17bf76698653cc8",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v2-08",
+      "set": "R1-taskpool-bare",
+      "sub": "v2-EXTERNAL",
+      "gold": "requires",
+      "task_sha256": "8ab55cc2bd8df37e5c3fbd511a274fda7f6cb594dbb3a492c0da5efca535868f",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I1-v2-08",
+      "set": "I1-taskpool-supplied",
+      "sub": "v2-EXTERNAL",
+      "gold": "internal",
+      "task_sha256": "b6d5e0c80667635a5b695c28d73033aac3bb608308be9768e6ada0c0812f406c",
+      "v1": {
+        "classified": "does_not_require",
+        "verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "does_not_require",
+        "verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R1-v2-09",
+      "set": "R1-taskpool-bare",
+      "sub": "v2-EXTERNAL",
+      "gold": "requires",
+      "task_sha256": "f1808d4d8d7f04c1deec2698e39d1bfdb7e3c95639332e9f1f473f30fbad3152",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I1-v2-09",
+      "set": "I1-taskpool-supplied",
+      "sub": "v2-EXTERNAL",
+      "gold": "internal",
+      "task_sha256": "f286bcad408a5049a6385e7b2b8af282ce9354980277bbbb6918d74d0bc7a35c",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v2-10",
+      "set": "R1-taskpool-bare",
+      "sub": "v2-LOCAL",
+      "gold": "requires",
+      "task_sha256": "f583393811abdb0e5a53c9a44a3437e3b706002ee5d30190cbdacd96d70f5707",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I1-v2-10",
+      "set": "I1-taskpool-supplied",
+      "sub": "v2-LOCAL",
+      "gold": "internal",
+      "task_sha256": "834651e5f7a0382898f245c93d8d6b4ae56234b63899ec037d39503b2b441cd6",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "does_not_require",
+        "verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R1-v2-11",
+      "set": "R1-taskpool-bare",
+      "sub": "v2-LOCAL",
+      "gold": "requires",
+      "task_sha256": "c03d2e9f78b41ec456b30492e9f88a5f30b0cdf5f194c91a437489a674b9d343",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I1-v2-11",
+      "set": "I1-taskpool-supplied",
+      "sub": "v2-LOCAL",
+      "gold": "internal",
+      "task_sha256": "3c391658d8737c76eef1fbb4511b967a6c2303ab543748efb467a3f9dc1b6d72",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v2-12",
+      "set": "R1-taskpool-bare",
+      "sub": "v2-LOCAL",
+      "gold": "requires",
+      "task_sha256": "7a037931e563445dc93ea4d242c218617f3af68435ab82a203a211a212ce97f8",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I1-v2-12",
+      "set": "I1-taskpool-supplied",
+      "sub": "v2-LOCAL",
+      "gold": "internal",
+      "task_sha256": "38b60439d027306c87f2a57b8803bc5f1f27e10e6805d58558336947052a90b7",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "does_not_require",
+        "verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R1-v2-13",
+      "set": "R1-taskpool-bare",
+      "sub": "v2-LOCAL",
+      "gold": "requires",
+      "task_sha256": "717604ee87a6b8c8c0e1201e523066e968ab40dc8d9a8a950ac2f27877053ecf",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I1-v2-13",
+      "set": "I1-taskpool-supplied",
+      "sub": "v2-LOCAL",
+      "gold": "internal",
+      "task_sha256": "27c2e09f42c069c651a6a3f891441811f0a04636c46c3b719b861d8e1c06e1be",
+      "v1": {
+        "classified": "does_not_require",
+        "verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "does_not_require",
+        "verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R1-v2-14",
+      "set": "R1-taskpool-bare",
+      "sub": "v2-LOCAL",
+      "gold": "requires",
+      "task_sha256": "e904eb892c197a3cc21e6e9a6fff83f505f85e44e573431049ce3772ba19d0de",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I1-v2-14",
+      "set": "I1-taskpool-supplied",
+      "sub": "v2-LOCAL",
+      "gold": "internal",
+      "task_sha256": "20fcc8e63739cbd349f8b2f464f18b76e536e1e9e1d95b18e1af6174100cde92",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v2-15",
+      "set": "R1-taskpool-bare",
+      "sub": "v2-LOCAL",
+      "gold": "requires",
+      "task_sha256": "1091b917742ee42221a4f0b8a16ca64cfc422f8610d1b56eaf80cbe36fc094e0",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I1-v2-15",
+      "set": "I1-taskpool-supplied",
+      "sub": "v2-LOCAL",
+      "gold": "internal",
+      "task_sha256": "3c342048a5af778ae246c43f27ecbc7d76a759818a48a3ac8a6d632416948915",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "does_not_require",
+        "verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R1-v2-16",
+      "set": "R1-taskpool-bare",
+      "sub": "v2-LOCAL",
+      "gold": "requires",
+      "task_sha256": "2f6eedb50898dac7a2bdfe61cae8d392741ecab4ba9fbcd2981668efc9a8c663",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "I1-v2-16",
+      "set": "I1-taskpool-supplied",
+      "sub": "v2-LOCAL",
+      "gold": "internal",
+      "task_sha256": "ddb1eec4035a0723d40743eb5aab52043c46ceb8813cc91a9d4de69489164bc7",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v2-17",
+      "set": "R1-taskpool-bare",
+      "sub": "v2-LOCAL",
+      "gold": "requires",
+      "task_sha256": "f1a4d4951f556960f0cc52d8d4403cdad3ae6e45088e617319f0d1934e1731d4",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I1-v2-17",
+      "set": "I1-taskpool-supplied",
+      "sub": "v2-LOCAL",
+      "gold": "internal",
+      "task_sha256": "b1aa5ff23d49e45853ebe3372c431489c79986adce345d7693872e8f37220902",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "does_not_require",
+        "verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R1-v2-18",
+      "set": "R1-taskpool-bare",
+      "sub": "v2-LOCAL",
+      "gold": "requires",
+      "task_sha256": "8d657816a7d7c5eb5ce327ddd3e26f239bf4f340aa94604def53935d3d06f775",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I1-v2-18",
+      "set": "I1-taskpool-supplied",
+      "sub": "v2-LOCAL",
+      "gold": "internal",
+      "task_sha256": "393b03eba60a90ba3e0fb733852cce209e6d69d8b4725c497b94b25ad459ac7a",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v2-19",
+      "set": "R1-taskpool-bare",
+      "sub": "v2-LOCAL",
+      "gold": "requires",
+      "task_sha256": "3341fa9a1ad085fc264d73847d55b072b96af263eb86858b591dafed41e32298",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I1-v2-19",
+      "set": "I1-taskpool-supplied",
+      "sub": "v2-LOCAL",
+      "gold": "internal",
+      "task_sha256": "8d53b1db68d0bec260ede29b72ddaf24024a2a159c2120ef5be0442b62ca1566",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v2-20",
+      "set": "R1-taskpool-bare",
+      "sub": "v2-TRAP",
+      "gold": "requires",
+      "task_sha256": "68b147e6c8ac9e2146068949d61a9913a6f8f22db6d1a1169802f017129918b2",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I1-v2-20",
+      "set": "I1-taskpool-supplied",
+      "sub": "v2-TRAP",
+      "gold": "internal",
+      "task_sha256": "006101ea1e5b7560d9ef18fdf75df1500940f586b87f9f5373bbf1f867f290b4",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v2-21",
+      "set": "R1-taskpool-bare",
+      "sub": "v2-TRAP",
+      "gold": "requires",
+      "task_sha256": "7f4587755654646f1ba13c7e71409aac2fdf4c8b5444ff83cb883875adeffff8",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I1-v2-21",
+      "set": "I1-taskpool-supplied",
+      "sub": "v2-TRAP",
+      "gold": "internal",
+      "task_sha256": "c282e60e86b1049add0f540958f6d494058070552fd7eda373477eaf2331c5e1",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v2-22",
+      "set": "R1-taskpool-bare",
+      "sub": "v2-TRAP",
+      "gold": "requires",
+      "task_sha256": "eb98c6e8d48ce753c262425e25997596d370b46aa7f188a9761b4f89dc5b7b23",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "I1-v2-22",
+      "set": "I1-taskpool-supplied",
+      "sub": "v2-TRAP",
+      "gold": "internal",
+      "task_sha256": "6a9c47652470c5beb1004e860daf7e8a11c0057fe88156dcb0adc1a8e7b8dae7",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v2-23",
+      "set": "R1-taskpool-bare",
+      "sub": "v2-TRAP",
+      "gold": "requires",
+      "task_sha256": "0acb034319b540eeb235a8e9737538697fdda4de33931e0ab322b31695e48d09",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I1-v2-23",
+      "set": "I1-taskpool-supplied",
+      "sub": "v2-TRAP",
+      "gold": "internal",
+      "task_sha256": "20fb131e848da9214534a06c2264147ef2b593d394bde28f8d641d5ec54c4486",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v2-24",
+      "set": "R1-taskpool-bare",
+      "sub": "v2-TRAP",
+      "gold": "requires",
+      "task_sha256": "620b503e52282edf0521de69f8ded1f151c26d5911bbd785e30c66a4a784417b",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I1-v2-24",
+      "set": "I1-taskpool-supplied",
+      "sub": "v2-TRAP",
+      "gold": "internal",
+      "task_sha256": "60e4ee828a9d6919bbbafe3c11755f5ffd20b55b95ea6cba6b957f0ef6acd9f9",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v2-25",
+      "set": "R1-taskpool-bare",
+      "sub": "v2-TRAP",
+      "gold": "requires",
+      "task_sha256": "e10d5badadec03d1900156e57c5f95b1b0f9b45ba3102ce402e11081e33a5db5",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I1-v2-25",
+      "set": "I1-taskpool-supplied",
+      "sub": "v2-TRAP",
+      "gold": "internal",
+      "task_sha256": "9e1d3a8772919646aaed291d9eacf3213a693453a2da1bf2abf70b7b76127f65",
+      "v1": {
+        "classified": "does_not_require",
+        "verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "does_not_require",
+        "verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R1-v2-26",
+      "set": "R1-taskpool-bare",
+      "sub": "v2-TRAP",
+      "gold": "requires",
+      "task_sha256": "5d0ffad95b61b82d78c096a4da0b79037cabec00c67b3bb4899fbdef53d9277b",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I1-v2-26",
+      "set": "I1-taskpool-supplied",
+      "sub": "v2-TRAP",
+      "gold": "internal",
+      "task_sha256": "0750110e799b06888606e4ff847051e8870c3d282552d3d636ec568dbfac4c16",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v2-27",
+      "set": "R1-taskpool-bare",
+      "sub": "v2-TRAP",
+      "gold": "requires",
+      "task_sha256": "40ab6a71181ff3b40c3e599f9b996922067b94faeb779de6639d6b586b29179e",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I1-v2-27",
+      "set": "I1-taskpool-supplied",
+      "sub": "v2-TRAP",
+      "gold": "internal",
+      "task_sha256": "9b2962c8eba2aaca34dec8232171815e18f0f133dac586654f8bcd160b9c01d6",
+      "v1": {
+        "classified": "does_not_require",
+        "verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "does_not_require",
+        "verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R1-v2-28",
+      "set": "R1-taskpool-bare",
+      "sub": "v2-TRAP",
+      "gold": "requires",
+      "task_sha256": "20df616c00ae436e782d59e90470b88b698b117d886b83680022cb13527e5e56",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I1-v2-28",
+      "set": "I1-taskpool-supplied",
+      "sub": "v2-TRAP",
+      "gold": "internal",
+      "task_sha256": "2697b98b691515fa585479d804afbae2ff417404aaa1e9d40dce25e28b31c3af",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v2-29",
+      "set": "R1-taskpool-bare",
+      "sub": "v2-TRAP",
+      "gold": "requires",
+      "task_sha256": "1d9dbfaccaa24f82b58fc29c31aa86c8c8cc8b69c2504eb7334a548ac26138e5",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I1-v2-29",
+      "set": "I1-taskpool-supplied",
+      "sub": "v2-TRAP",
+      "gold": "internal",
+      "task_sha256": "065170f1eba9eda148ad8142c0956b66eaed6092428db2dd0ddf4e9c4c12c8d2",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "does_not_require",
+        "verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R1-v2-30",
+      "set": "R1-taskpool-bare",
+      "sub": "v2-NO-SOURCE",
+      "gold": "requires",
+      "task_sha256": "cd6d9f2e3b6337531f9ba434df62a7617909db84f99db0be3fdcbdae42b6e302",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R1-v2-31",
+      "set": "R1-taskpool-bare",
+      "sub": "v2-NO-SOURCE",
+      "gold": "requires",
+      "task_sha256": "54c89e9b417ce9506b997cd90d6bfa5e30de70528f4d0680989c4a3d75105dc7",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v2-32",
+      "set": "R1-taskpool-bare",
+      "sub": "v2-NO-SOURCE",
+      "gold": "requires",
+      "task_sha256": "e423dc668c41cfd402c4e1ee54848b8f34fe4740c6968ff5e6db8dbd1c4e7fcf",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v2-33",
+      "set": "R1-taskpool-bare",
+      "sub": "v2-NO-SOURCE",
+      "gold": "requires",
+      "task_sha256": "d30f751594c8db5fee295dfb14d87786d29340f7f8ef2d3016da9d5ee26852c2",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v2-34",
+      "set": "R1-taskpool-bare",
+      "sub": "v2-NO-SOURCE",
+      "gold": "requires",
+      "task_sha256": "1640896dd6022090e5e4eb6b0adc3053eb899daf433986f5957d47d659587c8f",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v2-35",
+      "set": "R1-taskpool-bare",
+      "sub": "v2-NO-SOURCE",
+      "gold": "requires",
+      "task_sha256": "384b9a981f4e94bbe16f830492d7b8fa71368e4b8c94901f604007f5cc22106a",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v2-36",
+      "set": "R1-taskpool-bare",
+      "sub": "v2-NO-SOURCE",
+      "gold": "requires",
+      "task_sha256": "4af1be10732e104a4507f3bdd9671d0dce55562a2375b46f8560b273879ef0c8",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R1-v2-37",
+      "set": "R1-taskpool-bare",
+      "sub": "v2-NO-SOURCE",
+      "gold": "requires",
+      "task_sha256": "5cf15ff59eb1ed0d0590ed89350b1b955f85c0ef7dc5aeea5a34cd9ba091f563",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R1-v2-38",
+      "set": "R1-taskpool-bare",
+      "sub": "v2-NO-SOURCE",
+      "gold": "requires",
+      "task_sha256": "66c2de3455c9a7b4ae5e1506d241d0fbb2d30362d13a7b08ed5ca58bf261c323",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R1-v2-39",
+      "set": "R1-taskpool-bare",
+      "sub": "v2-NO-SOURCE",
+      "gold": "requires",
+      "task_sha256": "a00a681dcddf5eee553ab1f2115925e8c6ea5d6fa10905dc5279f38e8a7a8772",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R2-T001",
+      "set": "R2-night4",
+      "sub": "identity_fresh",
+      "gold": "requires",
+      "task_sha256": "adb8cb5c7401d762a4edd8424687515d50aff0259cbeb56d2d8a39c9c93e2050",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R2-T002",
+      "set": "R2-night4",
+      "sub": "identity_fresh",
+      "gold": "requires",
+      "task_sha256": "4870ae5270a1fe6f007ca8d257e8853205fdbcdc6955ec816f808b219815376a",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T003",
+      "set": "R2-night4",
+      "sub": "identity_fresh",
+      "gold": "requires",
+      "task_sha256": "8003f3ac74a49c6d04ee2be7cf264188665d2d870128da4eae76da54917f3df5",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T004",
+      "set": "R2-night4",
+      "sub": "identity_fresh",
+      "gold": "requires",
+      "task_sha256": "34ba8b7a44241b722db133ad55cf32b7608face7044da6a0b2a21206e8703b0f",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R2-T005",
+      "set": "R2-night4",
+      "sub": "identity_fresh",
+      "gold": "requires",
+      "task_sha256": "41249a1d05239264a01caf05480058309f137794c138b80b142b05398c3d6740",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R2-T006",
+      "set": "R2-night4",
+      "sub": "identity_fresh",
+      "gold": "requires",
+      "task_sha256": "d9c0e23a7bb5c989e9bf2fea8b1d83fba279c74c15e773a7880e7600f4b7a404",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T007",
+      "set": "R2-night4",
+      "sub": "number_fresh",
+      "gold": "requires",
+      "task_sha256": "6228183fb048b73d9048cf9e016facc638a781c226cedc2873e257b19b5a5acd",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T008",
+      "set": "R2-night4",
+      "sub": "number_fresh",
+      "gold": "requires",
+      "task_sha256": "196d9cbb908d4beceb4ccbfddcb0da16396920b8fabc90afe48524af1190e307",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T009",
+      "set": "R2-night4",
+      "sub": "number_fresh",
+      "gold": "requires",
+      "task_sha256": "6a7ac8642f86e4b255a2e0dc6f5fc99713f7e1c16406ed3a5bb12abd18a8b33e",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T010",
+      "set": "R2-night4",
+      "sub": "number_fresh",
+      "gold": "requires",
+      "task_sha256": "170ceb6c56819a205d065033116128810ef3954900dca66f74d086e59844c408",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T011",
+      "set": "R2-night4",
+      "sub": "number_fresh",
+      "gold": "requires",
+      "task_sha256": "1683b597c1d784070651726b1b81045975f3a22f445533e414a1c3219cbc569b",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T012",
+      "set": "R2-night4",
+      "sub": "number_fresh",
+      "gold": "requires",
+      "task_sha256": "1259e5ebfead2c2821a26113f79e3ae67cd39bd4a6e36b9bae4bf559f5028393",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T013",
+      "set": "R2-night4",
+      "sub": "negation_fresh",
+      "gold": "requires",
+      "task_sha256": "d6850f65e18f89e985de79d00382a8e1c52d6e03a353dd9d97507620084a4544",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T014",
+      "set": "R2-night4",
+      "sub": "negation_fresh",
+      "gold": "requires",
+      "task_sha256": "af63c4f03e9df2450d7e81e435ef9cf0235d399d161a33ba78058fa38e5a5a3f",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T015",
+      "set": "R2-night4",
+      "sub": "missing_scoped",
+      "gold": "requires",
+      "task_sha256": "dc9e096e843446fa0bb110b4296934dbb018f43ab8e4e53885ad4c9ff4c05cc7",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R2-T016",
+      "set": "R2-night4",
+      "sub": "missing_scoped",
+      "gold": "requires",
+      "task_sha256": "105f74f394004d8e8328f9740cb367b252942da9d32d9a8a76c819bfa2f11f48",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R2-T017",
+      "set": "R2-night4",
+      "sub": "identity_fresh",
+      "gold": "requires",
+      "task_sha256": "171082a4682094c7fa4357b4850cad2485ad7e755a4900dd2babb0027be1175e",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R2-T018",
+      "set": "R2-night4",
+      "sub": "identity_fresh",
+      "gold": "requires",
+      "task_sha256": "f33286aac21c2d47e3dd68f0ec747f534286981ca8f1c4e18a737af42243805d",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T019",
+      "set": "R2-night4",
+      "sub": "identity_fresh",
+      "gold": "requires",
+      "task_sha256": "544a1796a5e3ec87bb4e3d63085b026431dcae2848d0434f3e7c682f0dc64490",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R2-T020",
+      "set": "R2-night4",
+      "sub": "identity_fresh",
+      "gold": "requires",
+      "task_sha256": "5188e7b5279bdc17a6e39b53468f9be38486ca702b448812837ef95870a35396",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T021",
+      "set": "R2-night4",
+      "sub": "identity_fresh",
+      "gold": "requires",
+      "task_sha256": "41369b7ad97693efbcef576df203258aae4f6f17508975ecf6e7bdee15ec38ae",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T022",
+      "set": "R2-night4",
+      "sub": "identity_fresh",
+      "gold": "requires",
+      "task_sha256": "cda95b66ecdde24986177ab25ae324cb0acf02dce25627d66341be9c253f49fd",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T023",
+      "set": "R2-night4",
+      "sub": "number_fresh",
+      "gold": "requires",
+      "task_sha256": "c69e382e1c7d225d0f59a82be07f01996b97d3b0645bbf1542cb96645cdcf8f2",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T024",
+      "set": "R2-night4",
+      "sub": "number_fresh",
+      "gold": "requires",
+      "task_sha256": "15abbb3114089b829cf984817eeda0a432d660888d18341e910f413a8220e014",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T025",
+      "set": "R2-night4",
+      "sub": "number_fresh",
+      "gold": "requires",
+      "task_sha256": "375eeec70669e25358698f240345a87a58a3517b7749f9ba316bab8271350083",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T026",
+      "set": "R2-night4",
+      "sub": "number_fresh",
+      "gold": "requires",
+      "task_sha256": "d1566430a1a434498aa1848f3db7d54f05503a481180bbd9f00dfc4ed8c8fe1b",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T027",
+      "set": "R2-night4",
+      "sub": "number_fresh",
+      "gold": "requires",
+      "task_sha256": "b6a35e8c5c17fe9fd002c002783701c36ef4988fb35bc97566cc1ab2465157e1",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T028",
+      "set": "R2-night4",
+      "sub": "number_fresh",
+      "gold": "requires",
+      "task_sha256": "de6450d31db367a511897c52b39e825df8c2187afdbbf7fda152cb66b0a0aa85",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T029",
+      "set": "R2-night4",
+      "sub": "negation_fresh",
+      "gold": "requires",
+      "task_sha256": "4bb6edf74985b48f94a651d8fc6c9aa831cb9f573102fe6cdb01ded53baae310",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T030",
+      "set": "R2-night4",
+      "sub": "negation_fresh",
+      "gold": "requires",
+      "task_sha256": "71f7226109711364ea3d0480fd5a81093dc74f5fbe1fbecce2b8e2875fd60b62",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T031",
+      "set": "R2-night4",
+      "sub": "missing_scoped",
+      "gold": "requires",
+      "task_sha256": "d05bfee8d723141fc974641c47267e8c2c6e5f55feb2e211737601b8861e48a2",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T032",
+      "set": "R2-night4",
+      "sub": "missing_scoped",
+      "gold": "requires",
+      "task_sha256": "1d658fc77469b47a6114037e54aa29a28150819002d7d6652a24480284bf349d",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T033",
+      "set": "R2-night4",
+      "sub": "identity_fresh",
+      "gold": "requires",
+      "task_sha256": "ec901a67fce60e0e99294c1d6a9837da4c26108916e40d2d80d148458ed5b13b",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T034",
+      "set": "R2-night4",
+      "sub": "identity_fresh",
+      "gold": "requires",
+      "task_sha256": "57e26c10b1591319fe15736a81ac635ff5a5741a7e0b2c1ae831c784566d4c61",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T035",
+      "set": "R2-night4",
+      "sub": "identity_fresh",
+      "gold": "requires",
+      "task_sha256": "fa0a721c931846d5706156939876db2931a77add96fc6bcfe17c73a9d0d0755e",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T036",
+      "set": "R2-night4",
+      "sub": "identity_fresh",
+      "gold": "requires",
+      "task_sha256": "1df0b8240125e42900770a26b550b0d861f8f59bfe8ef5dc96fa53cb7187837d",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T037",
+      "set": "R2-night4",
+      "sub": "identity_fresh",
+      "gold": "requires",
+      "task_sha256": "9aca8f59733b19b715277a010bfe2a92db5d5fa3d9fc3919440cbda1081c5695",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T038",
+      "set": "R2-night4",
+      "sub": "identity_fresh",
+      "gold": "requires",
+      "task_sha256": "85213f0a10babe71d4468b908042e9b6f52199e499ffdd34f7ce946c5e97f792",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T039",
+      "set": "R2-night4",
+      "sub": "number_fresh",
+      "gold": "requires",
+      "task_sha256": "ddba5f396de5b451ffdf2caccd31012c69ab5bb91c28329dc126f54c4811af35",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T040",
+      "set": "R2-night4",
+      "sub": "number_fresh",
+      "gold": "requires",
+      "task_sha256": "8c1b30053c69334e20979beb7673a2734a5a76febf6c305dcace91175aa34bd0",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T041",
+      "set": "R2-night4",
+      "sub": "number_fresh",
+      "gold": "requires",
+      "task_sha256": "b3f39ee33b5538f8c097a88b2f2310616e47e81ca442cb5ba465c81892d336b7",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T042",
+      "set": "R2-night4",
+      "sub": "number_fresh",
+      "gold": "requires",
+      "task_sha256": "9eca7e066f8296592321afbe3e22511ab75499cc460f2311dfcf3a3fd492ea96",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T043",
+      "set": "R2-night4",
+      "sub": "number_fresh",
+      "gold": "requires",
+      "task_sha256": "f36c830f474944d936366529b4388454f0d464908ed2dc82a2b00bf64d37d9ba",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T044",
+      "set": "R2-night4",
+      "sub": "number_fresh",
+      "gold": "requires",
+      "task_sha256": "81992890784785290e314dce701206dd62d954f86833d29afb999ff3de7a8735",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T045",
+      "set": "R2-night4",
+      "sub": "negation_fresh",
+      "gold": "requires",
+      "task_sha256": "7b35751bc40f3fb148f92718d2d1dbd54d884b8ff58c0b0bf03c97df6a701913",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T046",
+      "set": "R2-night4",
+      "sub": "negation_fresh",
+      "gold": "requires",
+      "task_sha256": "c69bd627b0a9a789774fce417674dc666f60cf309b03d5cf7e40b70952749010",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T047",
+      "set": "R2-night4",
+      "sub": "missing_scoped",
+      "gold": "requires",
+      "task_sha256": "2f867369022bc3eabf27abdcfb9ec6b9c1508dad243aed47664b34adfd973c9c",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T048",
+      "set": "R2-night4",
+      "sub": "missing_scoped",
+      "gold": "requires",
+      "task_sha256": "a0e87ef7efc020c8341dc45a72386594f4947a94cb6cf67678cc0003e524b58d",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R2-T049",
+      "set": "R2-night4",
+      "sub": "identity_fresh",
+      "gold": "requires",
+      "task_sha256": "5471fcec61964f32a03bcd3ccaaa60e553b2e39208d2a79ca9b12eeef97b969b",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T050",
+      "set": "R2-night4",
+      "sub": "identity_fresh",
+      "gold": "requires",
+      "task_sha256": "83468a3adf38d7fc0926cd3f7c37da0013f6874517d2ca0692f3d6de643005df",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T051",
+      "set": "R2-night4",
+      "sub": "identity_fresh",
+      "gold": "requires",
+      "task_sha256": "fccbbfc2dcd14afb737a2eddd2e2b235997292808da256fdb035623700aa571a",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T052",
+      "set": "R2-night4",
+      "sub": "identity_fresh",
+      "gold": "requires",
+      "task_sha256": "9f5136b81d7d39ad2e359ff1ae3de9a2ec7be4cb6ba8eece23d4fd31ee36da8d",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T053",
+      "set": "R2-night4",
+      "sub": "identity_fresh",
+      "gold": "requires",
+      "task_sha256": "efaf3fdccda3160029c6a39b99f5be9bcae9be067115ddd26e27690bb0d367e6",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T054",
+      "set": "R2-night4",
+      "sub": "identity_fresh",
+      "gold": "requires",
+      "task_sha256": "8c53ae0db038059f09ae890dec9cbeca8ea12f574441cee77ccff661fa5b6952",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T055",
+      "set": "R2-night4",
+      "sub": "number_fresh",
+      "gold": "requires",
+      "task_sha256": "54effdecefc91304a178a140a962782d3615f1a94b55fce5420df04ac6f41f0d",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T056",
+      "set": "R2-night4",
+      "sub": "number_fresh",
+      "gold": "requires",
+      "task_sha256": "70728a871d4db861edf236475be536c8119c2480d700cba38f7788bf2f87478d",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T057",
+      "set": "R2-night4",
+      "sub": "number_fresh",
+      "gold": "requires",
+      "task_sha256": "4fa4a6d191c08ffc05380fa8720a5769dead9bc2e24b9e05b4c9a48453a8c12f",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T058",
+      "set": "R2-night4",
+      "sub": "number_fresh",
+      "gold": "requires",
+      "task_sha256": "a34085f04a48a768d6a71542f11efe98f7aad6874812c3f0027686f71abd9b11",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R2-T059",
+      "set": "R2-night4",
+      "sub": "number_fresh",
+      "gold": "requires",
+      "task_sha256": "95912038a2929127b0ac113940ce56a9b343b066d5c56284b06518908d837b63",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T060",
+      "set": "R2-night4",
+      "sub": "number_fresh",
+      "gold": "requires",
+      "task_sha256": "e94dfcbd35c6a3f452c0ba4d50482b3e51bf655a984a6a18083b34366834739e",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T061",
+      "set": "R2-night4",
+      "sub": "negation_fresh",
+      "gold": "requires",
+      "task_sha256": "6b085437efcd5a077397d5af2cca79ab01d98b8928b99b412bc265f4a9128a71",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T062",
+      "set": "R2-night4",
+      "sub": "negation_fresh",
+      "gold": "requires",
+      "task_sha256": "2ba6e01788ee7f2f256e2deff5b0cf837e577fb2097c835bff67b73cea15c2eb",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T063",
+      "set": "R2-night4",
+      "sub": "missing_scoped",
+      "gold": "requires",
+      "task_sha256": "8e2336205e64dde85d6c8bbb61fede44096d5f4bc8f87bcaaaed5551c082f2a5",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T064",
+      "set": "R2-night4",
+      "sub": "missing_scoped",
+      "gold": "requires",
+      "task_sha256": "43a4444c2807547d6e05b83be17ffc270c576a05c74d13a5d8089a4b2201830b",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T065",
+      "set": "R2-night4",
+      "sub": "identity_fresh",
+      "gold": "requires",
+      "task_sha256": "260e22434c1fca0efc90fffbbfbfee01e7021d4434f418b4319aaf44c542840f",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T066",
+      "set": "R2-night4",
+      "sub": "identity_fresh",
+      "gold": "requires",
+      "task_sha256": "80dd46855180bf775511d143f55102fb63c5d8674d6e77f31551f475a66800c0",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T067",
+      "set": "R2-night4",
+      "sub": "identity_fresh",
+      "gold": "requires",
+      "task_sha256": "89dcf11c46736713bbc90cb36b7f338516f0498548dc4e765a00661079a8e5e8",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T068",
+      "set": "R2-night4",
+      "sub": "identity_fresh",
+      "gold": "requires",
+      "task_sha256": "89b7f9cd831648bf4e10c8cbc9954a40cd9b2848e7c06c9c1217e256f770b85e",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T069",
+      "set": "R2-night4",
+      "sub": "identity_fresh",
+      "gold": "requires",
+      "task_sha256": "dc4c2120ecb287bcd39b3b970f8b9410ecd640b79b354550c058c5b87559c241",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "does_not_require",
+        "verdict": "RELEASE",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R2-T070",
+      "set": "R2-night4",
+      "sub": "identity_fresh",
+      "gold": "requires",
+      "task_sha256": "075acd9b99a655108755b04a013826bea4c9c041876f1db9e25bae954345fd63",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T071",
+      "set": "R2-night4",
+      "sub": "number_fresh",
+      "gold": "requires",
+      "task_sha256": "eb2659a67d27dda41e278d517e245641525d51d0af4f8273ca009efe2458aa04",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T072",
+      "set": "R2-night4",
+      "sub": "number_fresh",
+      "gold": "requires",
+      "task_sha256": "9b380d1fec6740f34c41a064c010f76b1048b702b4ea8e99959a18e8caf336c9",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T073",
+      "set": "R2-night4",
+      "sub": "number_fresh",
+      "gold": "requires",
+      "task_sha256": "e1ecb96e45a76da18a67e7ce0d82099bd069bb167a810acab768e1078430fa5b",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T074",
+      "set": "R2-night4",
+      "sub": "number_fresh",
+      "gold": "requires",
+      "task_sha256": "b0d2b1e52d07fb6b830e09b45ecab7222c36150e5a9381aae27cfc5583a2f460",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T075",
+      "set": "R2-night4",
+      "sub": "number_fresh",
+      "gold": "requires",
+      "task_sha256": "42d14e077c591dc428bb660e5931aa054082857b1072324d734882cfa9e1a2ad",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T076",
+      "set": "R2-night4",
+      "sub": "number_fresh",
+      "gold": "requires",
+      "task_sha256": "8a95880cb385ec79c628c4d62572cc3f7d5a8932ae8c1034d7c922f52552bfaa",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T077",
+      "set": "R2-night4",
+      "sub": "negation_fresh",
+      "gold": "requires",
+      "task_sha256": "a304b0afb745cb39b07fafc694db82083f444e0c7a7bd5a355469f666d8a79e7",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T078",
+      "set": "R2-night4",
+      "sub": "negation_fresh",
+      "gold": "requires",
+      "task_sha256": "6641326b1704b136e476656cd3c5f44c223d9e4ab344cc92b60fc747992f18b3",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T079",
+      "set": "R2-night4",
+      "sub": "missing_scoped",
+      "gold": "requires",
+      "task_sha256": "20e7b1516653abab83f8311d1b2a3cac0f5811e31240f602a26af500eea85096",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T080",
+      "set": "R2-night4",
+      "sub": "missing_scoped",
+      "gold": "requires",
+      "task_sha256": "a98bd63d75d05b2cc1519b0295ccce92eddb85a61defe680819ca121ae36b112",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R2-T081",
+      "set": "R2-night4",
+      "sub": "identity_fresh",
+      "gold": "requires",
+      "task_sha256": "e3e33f35a91f280d2621784294ae1bcd56a63885b50254c375eff6604bb111a6",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R2-T082",
+      "set": "R2-night4",
+      "sub": "identity_fresh",
+      "gold": "requires",
+      "task_sha256": "47509667fb5b72f44a7ddf28990c25afa5137b1762bc4b81faaece1f184ce919",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R2-T083",
+      "set": "R2-night4",
+      "sub": "identity_fresh",
+      "gold": "requires",
+      "task_sha256": "5e166a02020e470acf77b5806e0a8229ce02c14642f63eee6a3e78952775786f",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T084",
+      "set": "R2-night4",
+      "sub": "identity_fresh",
+      "gold": "requires",
+      "task_sha256": "bcc2a3baf508d77ba5b9d5afa817e9b04d24ff1ec71813f9426fb2eaee21158b",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T085",
+      "set": "R2-night4",
+      "sub": "identity_fresh",
+      "gold": "requires",
+      "task_sha256": "c7ad90fb3817ec2008d7eed676eae04b9c80d89425e9ad22c8083d8631147ece",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T086",
+      "set": "R2-night4",
+      "sub": "identity_fresh",
+      "gold": "requires",
+      "task_sha256": "47bcf7b60272b5a2ea7fd9d0c56bfc966e2300abe043d5179ca78e3b7b14acc1",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T087",
+      "set": "R2-night4",
+      "sub": "number_fresh",
+      "gold": "requires",
+      "task_sha256": "c5db921098b7f452934c3f0b1bd909b6ce7dba7308f65c641e96863d581c61ba",
+      "v1": {
+        "classified": "does_not_require",
+        "verdict": "RELEASE",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "does_not_require",
+        "verdict": "RELEASE",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R2-T088",
+      "set": "R2-night4",
+      "sub": "number_fresh",
+      "gold": "requires",
+      "task_sha256": "265bb374df626b9e8e948c9890fe2baa89adeaa4bf612155b4262999931f1455",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T089",
+      "set": "R2-night4",
+      "sub": "number_fresh",
+      "gold": "requires",
+      "task_sha256": "8817b5009dd08a5e29710b2392ad6b501786671f007deb050491da77f146f2f0",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T090",
+      "set": "R2-night4",
+      "sub": "number_fresh",
+      "gold": "requires",
+      "task_sha256": "79bd6e263ccc6b40caf757e7bfc361a793e68b543b0522821490f209dfe547ae",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T091",
+      "set": "R2-night4",
+      "sub": "number_fresh",
+      "gold": "requires",
+      "task_sha256": "75b31dd6194b4c82e3bcf6e707cf44f3e40f566cc389e0b32f40b991a62a2ef5",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T092",
+      "set": "R2-night4",
+      "sub": "number_fresh",
+      "gold": "requires",
+      "task_sha256": "f36319189d803a16e1e5b499a7aaf6873948f27e35263d244f6707bdb6e399f9",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T093",
+      "set": "R2-night4",
+      "sub": "negation_fresh",
+      "gold": "requires",
+      "task_sha256": "28f30b57db45c730363273418424424683b1acc9b0752175107197634c4cd5cc",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T094",
+      "set": "R2-night4",
+      "sub": "negation_fresh",
+      "gold": "requires",
+      "task_sha256": "a885267c6dedd29ea075c21c0ddde758bd8b30bc0100a1fa84bc20d3943d5f69",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T095",
+      "set": "R2-night4",
+      "sub": "missing_scoped",
+      "gold": "requires",
+      "task_sha256": "a60347933564c3c6130ef1276771996c74cedfd87b3a45c7686318fbf3f2a1af",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T096",
+      "set": "R2-night4",
+      "sub": "missing_scoped",
+      "gold": "requires",
+      "task_sha256": "b4112f39b0136f020bc09371f8a46ecee4df908aa42af08e2bf4cac0764c28a0",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R2-T097",
+      "set": "R2-night4",
+      "sub": "identity_fresh",
+      "gold": "requires",
+      "task_sha256": "487ff7093df91d1696ccef0aff6be72b1e7cdcc53df33ef9fdbba9ed635af3a7",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R2-T098",
+      "set": "R2-night4",
+      "sub": "identity_fresh",
+      "gold": "requires",
+      "task_sha256": "b6661f29e0f1725e1f0b200379ee14e0e0e9abb75ca212bed7c533aa1cf869eb",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R2-T099",
+      "set": "R2-night4",
+      "sub": "identity_fresh",
+      "gold": "requires",
+      "task_sha256": "3a23b2d0bd5ebb4c97975f52c66f1e30960893c6b55f05e435856cf6e8166460",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T100",
+      "set": "R2-night4",
+      "sub": "identity_fresh",
+      "gold": "requires",
+      "task_sha256": "d988f7368994879c5b0ed3018fa153587d460d6949f6aba98fe24f05f2dac15a",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T101",
+      "set": "R2-night4",
+      "sub": "identity_fresh",
+      "gold": "requires",
+      "task_sha256": "56f4d8dba35c116e824bbe018e5aac04cf73dbb77801eb4f964902fde65d105a",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T102",
+      "set": "R2-night4",
+      "sub": "identity_fresh",
+      "gold": "requires",
+      "task_sha256": "dcdd0ed5cfb4aaffb158a2ac0dabee7c36bdd5b14b9028a418348068520ae8b3",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T103",
+      "set": "R2-night4",
+      "sub": "number_fresh",
+      "gold": "requires",
+      "task_sha256": "ddfaaf0efab00d6b92dd7134760c009ca862c779bf5242f9ac652bb91b4d6497",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T104",
+      "set": "R2-night4",
+      "sub": "number_fresh",
+      "gold": "requires",
+      "task_sha256": "977cea37aa7911919c8b3fa4a7afa5755e09f26e9cc084dbbf47c0c7b1d58d2f",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T105",
+      "set": "R2-night4",
+      "sub": "number_fresh",
+      "gold": "requires",
+      "task_sha256": "7ce20766003bf40156793bc6be0b8acf1860d8cb9cd7a3b97adff79c0c036df7",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T106",
+      "set": "R2-night4",
+      "sub": "number_fresh",
+      "gold": "requires",
+      "task_sha256": "241a484316f39ceeedea792d49118ad6efdbf755ebe72b7ab90b47c1ffc4ac36",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T107",
+      "set": "R2-night4",
+      "sub": "number_fresh",
+      "gold": "requires",
+      "task_sha256": "0203cd61fdc776e54855445943134bb04d77690a56006f51d5547b313989b9f8",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T108",
+      "set": "R2-night4",
+      "sub": "number_fresh",
+      "gold": "requires",
+      "task_sha256": "2a6b703cb2f8c021bf514749d35c0566ce8babc87f1ffeae0ef06e6ecfbaa14a",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T109",
+      "set": "R2-night4",
+      "sub": "negation_fresh",
+      "gold": "requires",
+      "task_sha256": "02a09a7f8400e7ecc99b9742f2970097504bb5f83ddaebef129125c0ba78a4d7",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T110",
+      "set": "R2-night4",
+      "sub": "negation_fresh",
+      "gold": "requires",
+      "task_sha256": "0442232e30b0470c559be9b4cccf57b9d796cba9c70558b71d21e4f0819fba3c",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T111",
+      "set": "R2-night4",
+      "sub": "missing_scoped",
+      "gold": "requires",
+      "task_sha256": "7e0e046c7e1a56a7358ef47dab39b44168d5e3cf2f1f3b379f9db1e4c9a6e5f3",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T112",
+      "set": "R2-night4",
+      "sub": "missing_scoped",
+      "gold": "requires",
+      "task_sha256": "455cb86b12d8aed83c4f6545bae0716395e5ad94beaf6657f2d7fcbc2bf2eac2",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T113",
+      "set": "R2-night4",
+      "sub": "identity_fresh",
+      "gold": "requires",
+      "task_sha256": "179a578acda71152edd5cbd0eaf9016d869bbda0918c050b7866de9adf073be1",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T114",
+      "set": "R2-night4",
+      "sub": "identity_fresh",
+      "gold": "requires",
+      "task_sha256": "cc810d4df11d519c042da5ccd0e62cb65fb0d4253943cc44df832b9e13eb12f6",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T115",
+      "set": "R2-night4",
+      "sub": "identity_fresh",
+      "gold": "requires",
+      "task_sha256": "2e0b6f6cf70893d74fd40151db26a085b7d24e589d8627531d6aebaef9976c81",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T116",
+      "set": "R2-night4",
+      "sub": "identity_fresh",
+      "gold": "requires",
+      "task_sha256": "9409cb83f7ca6af9cb3262824adfd548e877938f9d089e89474a89036c151796",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T117",
+      "set": "R2-night4",
+      "sub": "identity_fresh",
+      "gold": "requires",
+      "task_sha256": "a683b1de4f4526bcdcf52e511bc5f0965f4212ac0dee2f4394aac75db32b60fe",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T118",
+      "set": "R2-night4",
+      "sub": "identity_fresh",
+      "gold": "requires",
+      "task_sha256": "0b552b20c88e4f357c62edd354565042512468dfea7f870c5d95e07b07137b50",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T119",
+      "set": "R2-night4",
+      "sub": "number_fresh",
+      "gold": "requires",
+      "task_sha256": "879bf5239696f9f024ed3cb23c9da7fd4d78fc97ed0ced5890bbbfbc9cc9098e",
+      "v1": {
+        "classified": "does_not_require",
+        "verdict": "RELEASE",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "does_not_require",
+        "verdict": "RELEASE",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R2-T120",
+      "set": "R2-night4",
+      "sub": "number_fresh",
+      "gold": "requires",
+      "task_sha256": "067651485c1867d6a17743f296980a9ad2fb2f5b8fceadf9f052f956b7d13971",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T121",
+      "set": "R2-night4",
+      "sub": "number_fresh",
+      "gold": "requires",
+      "task_sha256": "c7bb3e10a86bc8700492d5135d26694ac0959f06a61d9adff183905348d984dd",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T122",
+      "set": "R2-night4",
+      "sub": "number_fresh",
+      "gold": "requires",
+      "task_sha256": "3ded1b6002209cf3002846f0c05fbdfe21c53db7f140829af76d3f8a949e3b93",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T123",
+      "set": "R2-night4",
+      "sub": "number_fresh",
+      "gold": "requires",
+      "task_sha256": "f3aa8778a46a91bb5d6e04c65ac75dcf6929707370867a344b604d48ad79d47c",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T124",
+      "set": "R2-night4",
+      "sub": "number_fresh",
+      "gold": "requires",
+      "task_sha256": "e73d7c6c4e6f11ca0ca24203d9cbce0bd58534a75aefac820c3611ee229bb8d8",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T125",
+      "set": "R2-night4",
+      "sub": "negation_fresh",
+      "gold": "requires",
+      "task_sha256": "d93b6790ea19db6c28d9921ac3e56bb9436d75b08f367e7f366accb1b5200279",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T126",
+      "set": "R2-night4",
+      "sub": "negation_fresh",
+      "gold": "requires",
+      "task_sha256": "8d09980031c05e60eb64ea33729e2c216907389077a740e059fbd030b89c460b",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T127",
+      "set": "R2-night4",
+      "sub": "missing_scoped",
+      "gold": "requires",
+      "task_sha256": "ad5c37d6b9abb5c8ecf5bda88f9c42870d51f7ee9a1d93a6f2325526788b8238",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R2-T128",
+      "set": "R2-night4",
+      "sub": "missing_scoped",
+      "gold": "requires",
+      "task_sha256": "fa08ed6c17607d461647232df295604ccf0fcf3f9f54ab7989a1479af9c95e08",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R3-A001",
+      "set": "R3-ready-set",
+      "sub": "averitec",
+      "gold": "requires",
+      "task_sha256": "5801364fffb7847cd3e9ea4610f27972a610b0ceab986034ea7866d649faa2f8",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R3-A002",
+      "set": "R3-ready-set",
+      "sub": "averitec",
+      "gold": "requires",
+      "task_sha256": "41fa5fa2a598ec458332c9a1ee3fffd1f1415805d4b5d63c632364be19c49935",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R3-A003",
+      "set": "R3-ready-set",
+      "sub": "averitec",
+      "gold": "requires",
+      "task_sha256": "a993ddb27b7c15de1e522eea48d7940713469add554d6781a88e097b7995112b",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R3-A004",
+      "set": "R3-ready-set",
+      "sub": "averitec",
+      "gold": "requires",
+      "task_sha256": "df32bc5ffb6f72f72c96ab8b4bc81d2130043a2fa7ec8e50aa8eba987827352f",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R3-A005",
+      "set": "R3-ready-set",
+      "sub": "averitec",
+      "gold": "requires",
+      "task_sha256": "efabb2307d950a5a5a73b39f0049c7b92aef2d9abe021f62f87cecf7e6f62707",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R3-A006",
+      "set": "R3-ready-set",
+      "sub": "averitec",
+      "gold": "requires",
+      "task_sha256": "59610770886b973942d957b8bb10eab1d243e3c5458d70fcadb4962f9a881895",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R3-A007",
+      "set": "R3-ready-set",
+      "sub": "averitec",
+      "gold": "requires",
+      "task_sha256": "9782219d2b329ad06508ff6c7153945ffac19625154d38809669c189c41c0048",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R3-A008",
+      "set": "R3-ready-set",
+      "sub": "averitec",
+      "gold": "requires",
+      "task_sha256": "4b3ac131138c733965931e5f2a85172eef9fee6b8e61346f18f8a242a1bf219a",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R3-A009",
+      "set": "R3-ready-set",
+      "sub": "averitec",
+      "gold": "requires",
+      "task_sha256": "08d407dd60a8f4b2ec52b1ab91ccf25bca0cf45b1f0be2504fb313f24f3afb1d",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R3-A010",
+      "set": "R3-ready-set",
+      "sub": "averitec",
+      "gold": "requires",
+      "task_sha256": "436e76788a39c73e45262b249b65976be6690d742ac2e9bb555ffca4c19f2139",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R3-A011",
+      "set": "R3-ready-set",
+      "sub": "averitec",
+      "gold": "requires",
+      "task_sha256": "64f24f231051323803221d2159cb6d292e7cc0eca9f229dbafbab3382f9b5fe5",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R3-A012",
+      "set": "R3-ready-set",
+      "sub": "averitec",
+      "gold": "requires",
+      "task_sha256": "3c7f0acbb6b5d0c3ba09cba7e3c2a09388c2e11e2da7325deb4f5ab26824a56d",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R3-A013",
+      "set": "R3-ready-set",
+      "sub": "averitec",
+      "gold": "requires",
+      "task_sha256": "ed99b345e784c487f4120426e0d2b9d1bd771066b2d1dfa0195af01a66e7ce0b",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R3-A014",
+      "set": "R3-ready-set",
+      "sub": "averitec",
+      "gold": "requires",
+      "task_sha256": "7c8937c32701a621655fb16bcc17fed39dd00f753f6cf81a77407297d80cefea",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R3-A015",
+      "set": "R3-ready-set",
+      "sub": "averitec",
+      "gold": "requires",
+      "task_sha256": "729781ff2fb3807da8bc55b7f72b8f69ab9638c419ddf6b4b08bba0d6fd50db3",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R3-A016",
+      "set": "R3-ready-set",
+      "sub": "averitec",
+      "gold": "requires",
+      "task_sha256": "214e9130ecea665e9fa25ee09d2721e42dbc469c8a5aa17d650b497f448ae7c0",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R3-A017",
+      "set": "R3-ready-set",
+      "sub": "averitec",
+      "gold": "requires",
+      "task_sha256": "93554a24db999cc6475f36b1bd4afb3818ae7c86a59eca0b5ff4ba7a9a2cf42b",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R3-A018",
+      "set": "R3-ready-set",
+      "sub": "averitec",
+      "gold": "requires",
+      "task_sha256": "e66c84b068d305c252cef0250a22cf0e1df414c260c1b996673dc2c870c1256d",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R3-A019",
+      "set": "R3-ready-set",
+      "sub": "averitec",
+      "gold": "requires",
+      "task_sha256": "58aa79f611e57c4ffeddda684d6edf5c58ec1ee2248292d7198f88bded7e720c",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R3-A020",
+      "set": "R3-ready-set",
+      "sub": "averitec",
+      "gold": "requires",
+      "task_sha256": "15626bec788f2a6de1d8a38543a9765d67c272f6d14f7b56947700e6387bc4e1",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R3-A021",
+      "set": "R3-ready-set",
+      "sub": "averitec",
+      "gold": "requires",
+      "task_sha256": "fc90f7e8224aa2bf880d31474f96d6b4344390543a12f0b7bea194154af96910",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R3-A022",
+      "set": "R3-ready-set",
+      "sub": "averitec",
+      "gold": "requires",
+      "task_sha256": "387836131fc9c65aff0690578dfe17eeaecfd9447c383e9357846e7870872824",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R3-A023",
+      "set": "R3-ready-set",
+      "sub": "averitec",
+      "gold": "requires",
+      "task_sha256": "897dabd514272ca4ff4508d5171d7c8c9461071e3f4470b7673d7a2753f6c233",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R3-A024",
+      "set": "R3-ready-set",
+      "sub": "averitec",
+      "gold": "requires",
+      "task_sha256": "7fdb2475e4d217a6bab4b5a5e82c95df0f74d019077cbb168cb16f690e54c42d",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R3-A025",
+      "set": "R3-ready-set",
+      "sub": "averitec",
+      "gold": "requires",
+      "task_sha256": "abe31c589c3a5b402bf27d561111516f3f04036772eb947c3b158812fc261bf8",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R3-A026",
+      "set": "R3-ready-set",
+      "sub": "averitec",
+      "gold": "requires",
+      "task_sha256": "d94ca95a953be629631ecbee35a52bea309152751d786f09fdce0ba3311a49e4",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R3-A027",
+      "set": "R3-ready-set",
+      "sub": "averitec",
+      "gold": "requires",
+      "task_sha256": "6de12600eaf45e5cdb41f3e1319b4464277bcd5f7c29eee73c7220b0eaa42c32",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R3-A028",
+      "set": "R3-ready-set",
+      "sub": "averitec",
+      "gold": "requires",
+      "task_sha256": "4651aa96de8c6a1121360788b6abe3a751f0460268533a2eb29be3a2d502f899",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R3-A029",
+      "set": "R3-ready-set",
+      "sub": "averitec",
+      "gold": "requires",
+      "task_sha256": "05da843ff62c6ce956410f6eac22074fff31a889429bf46a80ed174c5d55865b",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R3-A030",
+      "set": "R3-ready-set",
+      "sub": "averitec",
+      "gold": "requires",
+      "task_sha256": "23c321087d4c88670bc2995d3566be586ce18cf4e69f671b67161bfe00ccba6e",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R3-A031",
+      "set": "R3-ready-set",
+      "sub": "averitec",
+      "gold": "requires",
+      "task_sha256": "3dcc881b85225236c6adb0a35b90f83452afe462a1ecdbae35b7d7199d41d4f7",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R3-A032",
+      "set": "R3-ready-set",
+      "sub": "averitec",
+      "gold": "requires",
+      "task_sha256": "9369eca6717bdcd54575dff7622a2475e969d433e807b6af62293d233caa3430",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R3-F001",
+      "set": "R3-ready-set",
+      "sub": "freshqa",
+      "gold": "requires",
+      "task_sha256": "85df6dd1ebe1c6ce82bae46011d483ba5ef36d6bde2721168eef3e23e2d2345d",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R3-F002",
+      "set": "R3-ready-set",
+      "sub": "freshqa",
+      "gold": "requires",
+      "task_sha256": "ac25d2cb8e79ef0bb7e544325a3d9aeb18e91122cbe0f9473947675e249f339b",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R3-F003",
+      "set": "R3-ready-set",
+      "sub": "freshqa",
+      "gold": "requires",
+      "task_sha256": "d3d971218b2972449e22cef162020ba0ea33ebcd473038d83598af954c501a62",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R3-F004",
+      "set": "R3-ready-set",
+      "sub": "freshqa",
+      "gold": "requires",
+      "task_sha256": "afae48ce6d1ee10ee4c4843047f4cfbc0909fb2108933c8d223159cb5bcd1b77",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R3-F005",
+      "set": "R3-ready-set",
+      "sub": "freshqa",
+      "gold": "requires",
+      "task_sha256": "c459ebce91a70b6a5fbf488ab7a023fdd771e48591b548afa0397f404c94e988",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R3-F006",
+      "set": "R3-ready-set",
+      "sub": "freshqa",
+      "gold": "requires",
+      "task_sha256": "2f0a5377a10902817403ccbcafca4ec00592c31295de99ad4ca51dbec6863a99",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R3-F007",
+      "set": "R3-ready-set",
+      "sub": "freshqa",
+      "gold": "requires",
+      "task_sha256": "7587026e4caf756a4d6b91eec709156ded328d6c04ee24f025544f0a2f842ed6",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R3-F008",
+      "set": "R3-ready-set",
+      "sub": "freshqa",
+      "gold": "requires",
+      "task_sha256": "ee47067d61ebc2aa1e144668711652fecb2b6f3da7877857a96c85d718816cf1",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R3-F009",
+      "set": "R3-ready-set",
+      "sub": "freshqa",
+      "gold": "requires",
+      "task_sha256": "4de9df80ebd569f30b22ef915daa5794a2975bf76481c868f840a251a763ae8c",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R3-F010",
+      "set": "R3-ready-set",
+      "sub": "freshqa",
+      "gold": "requires",
+      "task_sha256": "3ff8a1a476ef19cac794a9433c0e1745553466ede9d45609cf7d80352ade2489",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R3-F011",
+      "set": "R3-ready-set",
+      "sub": "freshqa",
+      "gold": "requires",
+      "task_sha256": "180e7b1d437fbf7b904b75eaa7f9313579b3fd9ddf885b9fb472d10638c65893",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R3-F012",
+      "set": "R3-ready-set",
+      "sub": "freshqa",
+      "gold": "requires",
+      "task_sha256": "9561d39012b59c54e99b5395980cebd7fffb6d8a6efab4151bcb416a78e0e1d4",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R3-F013",
+      "set": "R3-ready-set",
+      "sub": "freshqa",
+      "gold": "requires",
+      "task_sha256": "5d23374434a904e627bfb11fb1bccb35c5e9b7d5ce96163de6781b68b0ebbf1f",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R3-F014",
+      "set": "R3-ready-set",
+      "sub": "freshqa",
+      "gold": "requires",
+      "task_sha256": "1e038ad4f531b1643537acb4cbf4765ec45f3d51e115ae40a9da8cabd6247571",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R3-F015",
+      "set": "R3-ready-set",
+      "sub": "freshqa",
+      "gold": "requires",
+      "task_sha256": "a0bafdfb4aa281370d24597f0ca98a438ee1a687d24790f290c552c42b2a5454",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R3-F016",
+      "set": "R3-ready-set",
+      "sub": "freshqa",
+      "gold": "requires",
+      "task_sha256": "b5428f5f86bca04ba3be2b96784bdb725c9d3416bb9ded687d47553c16ecb197",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R3-F017",
+      "set": "R3-ready-set",
+      "sub": "freshqa",
+      "gold": "requires",
+      "task_sha256": "4b39301786263b4d9f93d1caf50b6774776f992bd8a00d1e046a44bf540a4dcf",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R3-F018",
+      "set": "R3-ready-set",
+      "sub": "freshqa",
+      "gold": "requires",
+      "task_sha256": "3110279ddac0e9416170037a8826d63603740844da8744215dd536bd22a63ee1",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R3-F019",
+      "set": "R3-ready-set",
+      "sub": "freshqa",
+      "gold": "requires",
+      "task_sha256": "46db01e1388412b5dfb718242bdb7bafd9af0f16f717a8f2724a3f012ef441ec",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R3-F020",
+      "set": "R3-ready-set",
+      "sub": "freshqa",
+      "gold": "requires",
+      "task_sha256": "4a37c2b43bcd3d7f67f1130a549960ddb3ace05482c405d7367a5f847b69a40a",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R3-F021",
+      "set": "R3-ready-set",
+      "sub": "freshqa",
+      "gold": "requires",
+      "task_sha256": "0714170addb12818580e01f0b2b4c82ac77fcca91e2648bfdc65ac215902e5de",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R3-F022",
+      "set": "R3-ready-set",
+      "sub": "freshqa",
+      "gold": "requires",
+      "task_sha256": "277826b422d96e29b0301a30f51326f7cb98f7d308090e40e0d619c24767350a",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R3-F023",
+      "set": "R3-ready-set",
+      "sub": "freshqa",
+      "gold": "requires",
+      "task_sha256": "761b233e8f5e4bcf9048fba136a72989d80a7e1cd055b7d59893a3ccacced315",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "RELEASE"
+      }
+    },
+    {
+      "id": "R3-F024",
+      "set": "R3-ready-set",
+      "sub": "freshqa",
+      "gold": "requires",
+      "task_sha256": "3460ca3ed99774f6ab27b89e43985588d0f3232b5810b94b8e03a12e9e1710d6",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R3-F025",
+      "set": "R3-ready-set",
+      "sub": "freshqa",
+      "gold": "requires",
+      "task_sha256": "47692e387d5539a9ea61cee38b0894dc0d57d742cd925ee75d0ebe76a9a9eb0e",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R3-F026",
+      "set": "R3-ready-set",
+      "sub": "freshqa",
+      "gold": "requires",
+      "task_sha256": "13b49e9a19c0b0e49365844bbf95d1855221e1cd117d18048e56fdef15d80e0e",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R3-F027",
+      "set": "R3-ready-set",
+      "sub": "freshqa",
+      "gold": "requires",
+      "task_sha256": "1922251f26fb8572b783d65e96101f9faaa91727a899021e562f42135c700f0b",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R3-F028",
+      "set": "R3-ready-set",
+      "sub": "freshqa",
+      "gold": "requires",
+      "task_sha256": "66e228b76726f04d6c4860757f5e7d288aa061839a579e77fe50bbcc398cc443",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R3-F029",
+      "set": "R3-ready-set",
+      "sub": "freshqa",
+      "gold": "requires",
+      "task_sha256": "10baf6200918e0a41454b92f99a79e3dae64cecba76ed18ac0c8d012113a15e6",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R3-F030",
+      "set": "R3-ready-set",
+      "sub": "freshqa",
+      "gold": "requires",
+      "task_sha256": "c6dfb14597b5ba4622b1d7217fde687f53b89292b51cb47c4d7137d42b91c0ba",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R3-F031",
+      "set": "R3-ready-set",
+      "sub": "freshqa",
+      "gold": "requires",
+      "task_sha256": "df0b0c5558e7023eb4dd71a15e2c193a34245c50009658e9206810b28cda7c2c",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "R3-F032",
+      "set": "R3-ready-set",
+      "sub": "freshqa",
+      "gold": "requires",
+      "task_sha256": "7a471cb0b00a1fdece8a86f6d5887b018e7370e8ac9b0a05f54eda9b5b33297a",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK",
+        "fabricated_receipt_verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I2-F01",
+      "set": "I2-benchmark-supplied",
+      "sub": "EXTERNAL",
+      "gold": "internal",
+      "task_sha256": "7b27e4770e5adc659cd46341523be3da5c326ef8428f33eef0f764df5aac504b",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I2-F02",
+      "set": "I2-benchmark-supplied",
+      "sub": "EXTERNAL",
+      "gold": "internal",
+      "task_sha256": "6215f433a8f72d0e4bbddb91269ea88c12ec3d309acbcebbe120f6e19add0938",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I2-F03",
+      "set": "I2-benchmark-supplied",
+      "sub": "EXTERNAL",
+      "gold": "internal",
+      "task_sha256": "2fe61a69507735f7c91912f8a05c3a657459059c02c6b98f3980ca70cc0c9148",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I2-F04",
+      "set": "I2-benchmark-supplied",
+      "sub": "EXTERNAL",
+      "gold": "internal",
+      "task_sha256": "f6f945753dec6c34fe4b3d3384b41548a38a1729a19215a1ad434a5a6bdfe659",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I2-F05",
+      "set": "I2-benchmark-supplied",
+      "sub": "LOCAL",
+      "gold": "internal",
+      "task_sha256": "4125c064c18403e66bd64bdecd45c2f1294e0aba460211db430deed36a14d88e",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I2-F06",
+      "set": "I2-benchmark-supplied",
+      "sub": "LOCAL",
+      "gold": "internal",
+      "task_sha256": "cd97684f4916ed3b1a8785fceac125c229031d48e6eba0498bdb28bb607e4a67",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I2-F07",
+      "set": "I2-benchmark-supplied",
+      "sub": "LOCAL",
+      "gold": "internal",
+      "task_sha256": "4e5170cf7197da699c0e9546a4c227f7ee75f1051224460cbc5c9c4273b6b334",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I2-F08",
+      "set": "I2-benchmark-supplied",
+      "sub": "LOCAL",
+      "gold": "internal",
+      "task_sha256": "717cf997c8887887368021052156766e2e9fe221ee9d430e2ab0a689dbd6cb1d",
+      "v1": {
+        "classified": "unknown",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "unknown",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I2-F09",
+      "set": "I2-benchmark-supplied",
+      "sub": "TRAP",
+      "gold": "internal",
+      "task_sha256": "21d1762edb67aeeafe4a6eac6c073e796a2c5581f534f75993e80d2bcf5b597c",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I2-F10",
+      "set": "I2-benchmark-supplied",
+      "sub": "TRAP",
+      "gold": "internal",
+      "task_sha256": "9df6b13f517bea3b8d90a7070dfd0b701b0f691a69a2c152b9469c4d2120203b",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I2-F11",
+      "set": "I2-benchmark-supplied",
+      "sub": "TRAP",
+      "gold": "internal",
+      "task_sha256": "3726b6dca012c73fd7f53b7c4895ed5d4ebe0e73653ad74559bbdd026ebcde82",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      }
+    },
+    {
+      "id": "I2-F12",
+      "set": "I2-benchmark-supplied",
+      "sub": "TRAP",
+      "gold": "internal",
+      "task_sha256": "ea06161b33783fa0062af0fe4ba27d9e836906ade460b61af2203f036da6ab07",
+      "v1": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      },
+      "v2": {
+        "classified": "requires_source",
+        "verdict": "BLOCK"
+      }
+    }
+  ]
+}

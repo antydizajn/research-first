@@ -1,0 +1,66 @@
+{
+ "freeze_id": "fix48-freeze-2027-01-01",
+ "stage": "A design freeze; stage B run freeze open, see fix48-freeze.md checklist",
+ "chosen_design": "protocol v13 section 13: 2 arms research-first vs prose-first, equal retrieval, 1 primary contrast paired difference",
+ "deferred_design": "POWER-REPAIR A/B/D 200 tasks, deferred, not run under this freeze",
+ "n_complete_pairs": 312,
+ "reserve_tasks": 32,
+ "records": 624,
+ "ratings": 1248,
+ "raters": 16,
+ "adjudicators": 4,
+ "alpha": 0.05,
+ "interval": "Newcombe hybrid paired difference 95%",
+ "decision_rule": {
+  "PASS": "point >=10pp AND lower >0",
+  "FAIL": "upper <10pp",
+  "INCONCLUSIVE": "otherwise"
+ },
+ "power_detect_delta10_psi040": 0.8059,
+ "pass_prob_delta10_range": [
+  0.4825,
+  0.4894
+ ],
+ "pass_prob_delta15_range": [
+  0.9206,
+  0.9815
+ ],
+ "kappa_gate": 0.6,
+ "max_relabel_cycles": 2,
+ "pair_cap": 8,
+ "arm_balance_per_rater_of_78": [
+  35,
+  43
+ ],
+ "cost_cap_pln_per_extra_correct": 50,
+ "wall_time_ratio_cap": 1.25,
+ "tool_calls_ratio_cap": 1.25,
+ "gate_claim": "degraded to limitation in this run; gate pilot separate freeze",
+ "human_labels_own_answers": 0,
+ "gpt_score_context": "4.8/10 at commit f2df8f8, efficacy 2/10, gate 2/10, product 1.5/10",
+ "deviation_log": [],
+ "files_sha256": {
+  "q0-experiment/v13/PROTOCOL-v13-PL.md": "748b89c4dc73d1ac54798b1b57de2fc5e0e0c61389465dfe904356400763f705",
+  "q0-experiment/v13/PROTOCOL-v13-EN.md": "88abcddc66755ff7069a7e2b58ab01f554063ffe9135a4aec4e4f70b5f6c0c19",
+  "q0-experiment/v13/power-simulation-v13.py": "70916a8d4e94fee2422e556cb74ddaec8205b544d345aa3d14affdc8d98995b3",
+  "q0-experiment/v13/power-results-v13.json": "5462a2add1fbe527900b8fd2515b22e7e222b8670748d964ce8bf5015ec43976",
+  "q0-experiment/v13/v13-assignment-simulation.py": "0f26eb9ac7d5a6ca981b5354382f3a1f453433a71d668ccd218b512ecc44fe57",
+  "q0-experiment/v13/v13-assignment-results.md": "23f5aa03d565bad1d894637adff9af154951986b5082027f1fc6c4df1932cd7b",
+  "q0-experiment/v13/v13-assignment-results-pl.md": "d12f8efc7d3c1d9e6f85b43a9e70a9247b879b3afc885cae852eed55e3576333",
+  "q0-experiment/v13/v13-assignment-raw.json": "c94f39e687a32140886512ffe82a8a8a53f4e484a522ee8c7060dce6354bc98b",
+  "q0-experiment/v13/v13-assignment-simulated.csv": "8584511888c504a23f98e4b3fb5bced570820da7ee1c468300e6136f723b7bf3",
+  "q0-experiment/v13/v13-sensitivity.py": "72ec40abb83b954894302d9a5a2e9df3ad42ac03765fd9c76e3aefdaa35e559c",
+  "q0-experiment/v13/v13-sensitivity-results.md": "987f91cb263d9f17a86c0b7b71782a8feb67bfb8a5875d242fd43b92be40f336",
+  "q0-experiment/v13/v13-sensitivity-raw.json": "bf44cdc6d2b1468cfb8cdd67a05811ef27effff8bd49e78a06d347ab860ef6e0",
+  "q0-experiment/v13/v13-cost-schedule.py": "809f12d0e41bbbcf358820de4e792af2575ecb0012d5f98a1e895dedb7fa7e56",
+  "q0-experiment/v13/v13-cost-schedule-results.md": "d8cb29151fa36b3ca44c865982c9cb3258f27196bed1ef26dac09f5d06a5feda",
+  "q0-experiment/v13/v13-cost-schedule-raw.json": "2cb6d12322ebd4cc431b7553950a6dafc9d456c8331dbdd5044192f0b6312c43",
+  "q0-experiment/v13/README.md": "1506e23e398dc6a3089ea6540f77a938c53b6c680c4679f3879bff4b69facdbf",
+  "q0-experiment/v13/README.pl.md": "449c5a1fb5f3cff1b0b06c6871ee146eaf5f6efa70b7274f884a8838d9f7428f",
+  "q0-experiment/v13/SHA256SUMS": "3cb66e7b08e4e7be7b49ca7afb016e9d64f6dd4cbe7ddbe8dc7f739f2ff8cbcb",
+  "q0-experiment/ortools/ortools-results.md": "e4170dd1930771c61f6b5f6605f72013952bdb332acf2356b95c4a317ae6f560",
+  "q0-experiment/ortools/ortools-results-raw.json": "5ae5231096bf0719db63c00aba577ba6e790c3f1dd8be8729db09ed66c246d02",
+  "q0-experiment/POWER-REPAIR-PL.md": "755c2b098fabcfc3c5d558564fe5cbc8dea634ec6fb8015c165bce6d5e41e210",
+  "fix48-SPEC.md": "ea128ea8dffca48fa4eb8d79fc0a24319a6dda92afc2ec453a4ca1421156354d"
+ }
+}

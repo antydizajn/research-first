@@ -1,0 +1,11 @@
+FIX48-FREEZE-ANCHOR-2027-01-01 marker FIX48FREEZE20270101
+Research-first confirmatory design freeze, stage A (design), 2027-01-01 CET.
+Chosen: protocol v13 section 13, 2 arms research-first vs prose-first, equal retrieval,
+1 primary contrast paired difference, n=312 complete pairs + 32 reserve, 624 records,
+1248 ratings, 16 raters + 4 adjudicators, kappa gate 0.60, PASS point>=10pp and lower>0,
+FAIL upper<10pp, otherwise inconclusive. POWER-REPAIR deferred.
+Manifest fix48-freeze-manifest.json sha256 fa41005bcb5c251cae2d7d407a2f7f78efcbabb094dbc021ed0db95e8000a6a3
+Protocol PL sha256 748b89c4dc73d1ac54798b1b57de2fc5e0e0c61389465dfe904356400763f705
+Protocol EN sha256 88abcddc66755ff7069a7e2b58ab01f554063ffe9135a4aec4e4f70b5f6c0c19
+Stage B run freeze OPEN: task pool/gold/model/raters not yet frozen. Human labels of own answers: 0.
+Context GPT 4.8/10 commit f2df8f8. Any change after this anchor needs a dated deviation entry.

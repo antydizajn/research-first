@@ -1,0 +1,675 @@
+{
+  "generated_cet": "2027-01-01T03:36:18.748438+01:00",
+  "ortools_version": "9.15.6755",
+  "assumptions": {
+    "schedule_start_cet": "2027-01-01T03:35:00+01:00",
+    "deadline_cet": "2027-01-01T11:00:00+01:00",
+    "horizon_min": 445,
+    "lanes": 4,
+    "durations": "planning assumptions, not measured",
+    "assignment": {
+      "tasks": 40,
+      "arms": 2,
+      "items": 80,
+      "categories": 4,
+      "rater_slots": 10,
+      "raters_per_item": 2,
+      "items_per_rater": 16,
+      "costs": "deterministic synthetic planning costs, seed 20270101, not real people"
+    }
+  },
+  "schedule_cpsat": {
+    "status": "OPTIMAL",
+    "objective_makespan_min": 440,
+    "best_objective_bound": 440.0,
+    "finish_cet": "10:55",
+    "slack_to_1100_min": 5,
+    "wall_seconds": 0.189,
+    "branches": 26,
+    "conflicts": 2,
+    "tasks": [
+      {
+        "id": "cost-demand",
+        "name_pl": "koszt zmierzony i sygnały popytu",
+        "duration_min": 60,
+        "predecessors": [],
+        "integrator_only": false,
+        "start_min": 0,
+        "end_min": 60,
+        "start_cet": "03:35",
+        "end_cet": "04:35"
+      },
+      {
+        "id": "human-labels-ready",
+        "name_pl": "gotowe zestawy etykiet, kalibracja narzędzi",
+        "duration_min": 75,
+        "predecessors": [],
+        "integrator_only": false,
+        "start_min": 0,
+        "end_min": 75,
+        "start_cet": "03:35",
+        "end_cet": "04:50"
+      },
+      {
+        "id": "interceptor-test",
+        "name_pl": "interceptor, dane niezależne",
+        "duration_min": 75,
+        "predecessors": [],
+        "integrator_only": false,
+        "start_min": 0,
+        "end_min": 75,
+        "start_cet": "03:35",
+        "end_cet": "04:50"
+      },
+      {
+        "id": "thinking-ortools",
+        "name_pl": "myślenie MCP i OR-Tools (ta tranża)",
+        "duration_min": 45,
+        "predecessors": [],
+        "integrator_only": false,
+        "start_min": 0,
+        "end_min": 45,
+        "start_cet": "03:35",
+        "end_cet": "04:20"
+      },
+      {
+        "id": "protocol-freeze",
+        "name_pl": "protokół potwierdzający, zamrożenie i hashe",
+        "duration_min": 90,
+        "predecessors": [
+          "thinking-ortools"
+        ],
+        "integrator_only": false,
+        "start_min": 45,
+        "end_min": 135,
+        "start_cet": "04:20",
+        "end_cet": "05:50"
+      },
+      {
+        "id": "scorer-narrow",
+        "name_pl": "scorer zawężony, testy",
+        "duration_min": 60,
+        "predecessors": [],
+        "integrator_only": false,
+        "start_min": 60,
+        "end_min": 120,
+        "start_cet": "04:35",
+        "end_cet": "05:35"
+      },
+      {
+        "id": "gate-registers",
+        "name_pl": "bramka i rejestry, cited evidence",
+        "duration_min": 60,
+        "predecessors": [],
+        "integrator_only": false,
+        "start_min": 75,
+        "end_min": 135,
+        "start_cet": "04:50",
+        "end_cet": "05:50"
+      },
+      {
+        "id": "external-anchor",
+        "name_pl": "kotwica poza repo, receipt live",
+        "duration_min": 30,
+        "predecessors": [
+          "protocol-freeze"
+        ],
+        "integrator_only": false,
+        "start_min": 135,
+        "end_min": 165,
+        "start_cet": "05:50",
+        "end_cet": "06:20"
+      },
+      {
+        "id": "readme-surface",
+        "name_pl": "README EN/PL, jedna droga wejścia",
+        "duration_min": 45,
+        "predecessors": [
+          "human-labels-ready",
+          "gate-registers",
+          "scorer-narrow",
+          "interceptor-test",
+          "cost-demand"
+        ],
+        "integrator_only": true,
+        "start_min": 135,
+        "end_min": 180,
+        "start_cet": "05:50",
+        "end_cet": "06:35"
+      },
+      {
+        "id": "manuscript-integration",
+        "name_pl": "sekcja naprawcza EN/PL, parytet liczb",
+        "duration_min": 90,
+        "predecessors": [
+          "protocol-freeze",
+          "external-anchor",
+          "human-labels-ready",
+          "gate-registers",
+          "scorer-narrow",
+          "interceptor-test",
+          "cost-demand"
+        ],
+        "integrator_only": true,
+        "start_min": 180,
+        "end_min": 270,
+        "start_cet": "06:35",
+        "end_cet": "08:05"
+      },
+      {
+        "id": "mimicry-final",
+        "name_pl": "mimicry-lab na końcu tekstu",
+        "duration_min": 30,
+        "predecessors": [
+          "readme-surface",
+          "manuscript-integration"
+        ],
+        "integrator_only": true,
+        "start_min": 270,
+        "end_min": 300,
+        "start_cet": "08:05",
+        "end_cet": "08:35"
+      },
+      {
+        "id": "redteam",
+        "name_pl": "redteam niezależne soczewki na hash",
+        "duration_min": 60,
+        "predecessors": [
+          "mimicry-final"
+        ],
+        "integrator_only": false,
+        "start_min": 300,
+        "end_min": 360,
+        "start_cet": "08:35",
+        "end_cet": "09:35"
+      },
+      {
+        "id": "redteam-fixes",
+        "name_pl": "naprawy po redteamie i nowy hash",
+        "duration_min": 45,
+        "predecessors": [
+          "redteam"
+        ],
+        "integrator_only": true,
+        "start_min": 360,
+        "end_min": 405,
+        "start_cet": "09:35",
+        "end_cet": "10:20"
+      },
+      {
+        "id": "push",
+        "name_pl": "bramka hasha i push po PASS",
+        "duration_min": 20,
+        "predecessors": [
+          "redteam-fixes"
+        ],
+        "integrator_only": true,
+        "start_min": 405,
+        "end_min": 425,
+        "start_cet": "10:20",
+        "end_cet": "10:40"
+      },
+      {
+        "id": "bridge-reeval",
+        "name_pl": "bridge PR, ponowna ocena GPT",
+        "duration_min": 15,
+        "predecessors": [
+          "push"
+        ],
+        "integrator_only": true,
+        "start_min": 425,
+        "end_min": 440,
+        "start_cet": "10:40",
+        "end_cet": "10:55"
+      }
+    ]
+  },
+  "schedule_greedy_serial": {
+    "makespan_min": 440,
+    "finish_cet": "10:55",
+    "tasks": [
+      {
+        "id": "thinking-ortools",
+        "start_min": 0,
+        "end_min": 45,
+        "start_cet": "03:35",
+        "end_cet": "04:20"
+      },
+      {
+        "id": "protocol-freeze",
+        "start_min": 45,
+        "end_min": 135,
+        "start_cet": "04:20",
+        "end_cet": "05:50"
+      },
+      {
+        "id": "external-anchor",
+        "start_min": 135,
+        "end_min": 165,
+        "start_cet": "05:50",
+        "end_cet": "06:20"
+      },
+      {
+        "id": "human-labels-ready",
+        "start_min": 0,
+        "end_min": 75,
+        "start_cet": "03:35",
+        "end_cet": "04:50"
+      },
+      {
+        "id": "gate-registers",
+        "start_min": 0,
+        "end_min": 60,
+        "start_cet": "03:35",
+        "end_cet": "04:35"
+      },
+      {
+        "id": "scorer-narrow",
+        "start_min": 0,
+        "end_min": 60,
+        "start_cet": "03:35",
+        "end_cet": "04:35"
+      },
+      {
+        "id": "interceptor-test",
+        "start_min": 60,
+        "end_min": 135,
+        "start_cet": "04:35",
+        "end_cet": "05:50"
+      },
+      {
+        "id": "cost-demand",
+        "start_min": 60,
+        "end_min": 120,
+        "start_cet": "04:35",
+        "end_cet": "05:35"
+      },
+      {
+        "id": "readme-surface",
+        "start_min": 135,
+        "end_min": 180,
+        "start_cet": "05:50",
+        "end_cet": "06:35"
+      },
+      {
+        "id": "manuscript-integration",
+        "start_min": 180,
+        "end_min": 270,
+        "start_cet": "06:35",
+        "end_cet": "08:05"
+      },
+      {
+        "id": "mimicry-final",
+        "start_min": 270,
+        "end_min": 300,
+        "start_cet": "08:05",
+        "end_cet": "08:35"
+      },
+      {
+        "id": "redteam",
+        "start_min": 300,
+        "end_min": 360,
+        "start_cet": "08:35",
+        "end_cet": "09:35"
+      },
+      {
+        "id": "redteam-fixes",
+        "start_min": 360,
+        "end_min": 405,
+        "start_cet": "09:35",
+        "end_cet": "10:20"
+      },
+      {
+        "id": "push",
+        "start_min": 405,
+        "end_min": 425,
+        "start_cet": "10:20",
+        "end_cet": "10:40"
+      },
+      {
+        "id": "bridge-reeval",
+        "start_min": 425,
+        "end_min": 440,
+        "start_cet": "10:40",
+        "end_cet": "10:55"
+      }
+    ]
+  },
+  "schedule_delta_min": 0,
+  "assignment_cpsat": {
+    "status": "OPTIMAL",
+    "objective_cost": 3216,
+    "best_objective_bound": 3216.0,
+    "wall_seconds": 1.067,
+    "branches": 1837,
+    "conflicts": 0,
+    "assignment_rater_slots_per_item": {
+      "item_00": [
+        4,
+        5
+      ],
+      "item_01": [
+        0,
+        7
+      ],
+      "item_02": [
+        1,
+        8
+      ],
+      "item_03": [
+        5,
+        7
+      ],
+      "item_04": [
+        3,
+        8
+      ],
+      "item_05": [
+        6,
+        7
+      ],
+      "item_06": [
+        5,
+        9
+      ],
+      "item_07": [
+        3,
+        6
+      ],
+      "item_08": [
+        6,
+        7
+      ],
+      "item_09": [
+        1,
+        2
+      ],
+      "item_10": [
+        0,
+        4
+      ],
+      "item_11": [
+        2,
+        9
+      ],
+      "item_12": [
+        0,
+        4
+      ],
+      "item_13": [
+        5,
+        6
+      ],
+      "item_14": [
+        4,
+        5
+      ],
+      "item_15": [
+        8,
+        9
+      ],
+      "item_16": [
+        3,
+        9
+      ],
+      "item_17": [
+        0,
+        6
+      ],
+      "item_18": [
+        2,
+        7
+      ],
+      "item_19": [
+        1,
+        8
+      ],
+      "item_20": [
+        3,
+        4
+      ],
+      "item_21": [
+        0,
+        5
+      ],
+      "item_22": [
+        0,
+        6
+      ],
+      "item_23": [
+        3,
+        7
+      ],
+      "item_24": [
+        0,
+        4
+      ],
+      "item_25": [
+        5,
+        8
+      ],
+      "item_26": [
+        0,
+        4
+      ],
+      "item_27": [
+        1,
+        8
+      ],
+      "item_28": [
+        2,
+        7
+      ],
+      "item_29": [
+        5,
+        9
+      ],
+      "item_30": [
+        4,
+        6
+      ],
+      "item_31": [
+        2,
+        5
+      ],
+      "item_32": [
+        5,
+        9
+      ],
+      "item_33": [
+        2,
+        3
+      ],
+      "item_34": [
+        2,
+        5
+      ],
+      "item_35": [
+        6,
+        9
+      ],
+      "item_36": [
+        6,
+        9
+      ],
+      "item_37": [
+        1,
+        4
+      ],
+      "item_38": [
+        1,
+        6
+      ],
+      "item_39": [
+        3,
+        7
+      ],
+      "item_40": [
+        5,
+        6
+      ],
+      "item_41": [
+        2,
+        3
+      ],
+      "item_42": [
+        2,
+        6
+      ],
+      "item_43": [
+        3,
+        7
+      ],
+      "item_44": [
+        2,
+        6
+      ],
+      "item_45": [
+        4,
+        7
+      ],
+      "item_46": [
+        1,
+        7
+      ],
+      "item_47": [
+        2,
+        8
+      ],
+      "item_48": [
+        1,
+        7
+      ],
+      "item_49": [
+        6,
+        8
+      ],
+      "item_50": [
+        0,
+        3
+      ],
+      "item_51": [
+        6,
+        8
+      ],
+      "item_52": [
+        3,
+        8
+      ],
+      "item_53": [
+        1,
+        2
+      ],
+      "item_54": [
+        1,
+        7
+      ],
+      "item_55": [
+        0,
+        3
+      ],
+      "item_56": [
+        2,
+        9
+      ],
+      "item_57": [
+        3,
+        8
+      ],
+      "item_58": [
+        3,
+        7
+      ],
+      "item_59": [
+        5,
+        9
+      ],
+      "item_60": [
+        1,
+        3
+      ],
+      "item_61": [
+        7,
+        9
+      ],
+      "item_62": [
+        0,
+        2
+      ],
+      "item_63": [
+        4,
+        9
+      ],
+      "item_64": [
+        1,
+        7
+      ],
+      "item_65": [
+        0,
+        4
+      ],
+      "item_66": [
+        3,
+        9
+      ],
+      "item_67": [
+        0,
+        4
+      ],
+      "item_68": [
+        2,
+        8
+      ],
+      "item_69": [
+        0,
+        5
+      ],
+      "item_70": [
+        5,
+        8
+      ],
+      "item_71": [
+        0,
+        1
+      ],
+      "item_72": [
+        8,
+        9
+      ],
+      "item_73": [
+        1,
+        4
+      ],
+      "item_74": [
+        1,
+        5
+      ],
+      "item_75": [
+        4,
+        6
+      ],
+      "item_76": [
+        0,
+        8
+      ],
+      "item_77": [
+        1,
+        9
+      ],
+      "item_78": [
+        8,
+        9
+      ],
+      "item_79": [
+        2,
+        4
+      ]
+    }
+  },
+  "assignment_greedy": {
+    "completed_items": 67,
+    "of_items": 80,
+    "partial_cost": 2871,
+    "feasible_complete": false
+  }
+}

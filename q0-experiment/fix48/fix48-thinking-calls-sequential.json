@@ -1,0 +1,110 @@
+[
+  {
+    "name": "sequentialthinking",
+    "arguments": {
+      "thought": "Krok 1, inwentaryzacja wejść: SPEC fix48 jest jedynym zapisem uwag GPT 4,8/10 w folderze artykułu; pełnego tekstu oceny nie ma, więc plan opiera się na 8 kryteriach SPEC i nazywa ten brak wprost, zamiast odtwarzać uwagi z pamięci.",
+      "thoughtNumber": 1,
+      "totalThoughts": 12,
+      "nextThoughtNeeded": true
+    }
+  },
+  {
+    "name": "sequentialthinking",
+    "arguments": {
+      "thought": "Krok 2, rozkład przed planem: tractatus rozbija 8 kryteriów na atomy spełnienia i zamykalności; kryterium 2 dzieli się na część zamykalną dziś i część ludzką otwartą z mianownikiem 0, pozostałe 7 jest zamykalnych bez rekrutacji.",
+      "thoughtNumber": 2,
+      "totalThoughts": 12,
+      "nextThoughtNeeded": true
+    }
+  },
+  {
+    "name": "sequentialthinking",
+    "arguments": {
+      "thought": "Krok 3, tranże równoległe, jeden pisarz na zakres plików: protokół potwierdzający, etykiety gotowe i kalibracja, bramka i rejestry, scorer, interceptor, koszt i popyt idą równolegle, bo nie dzielą plików; myślenie i OR-Tools idą pierwsze, bo ich przydział zasila protokół.",
+      "thoughtNumber": 3,
+      "totalThoughts": 12,
+      "nextThoughtNeeded": true
+    }
+  },
+  {
+    "name": "sequentialthinking",
+    "arguments": {
+      "thought": "Krok 4, OR-Tools harmonogram: CP-SAT układa tranże do 11:00 CET przy czterech pasach równoległych i jednej ręce integracji, minimalizuje makespan i dowodzi OPTIMAL względem jawnych założeń czasów; porównanie z zachłannym szeregowaniem seryjnym pokazuje cenę ręcznego układania.",
+      "thoughtNumber": 4,
+      "totalThoughts": 12,
+      "nextThoughtNeeded": true
+    }
+  },
+  {
+    "name": "sequentialthinking",
+    "arguments": {
+      "thought": "Krok 5, OR-Tools przydział oceniających: model przydziału do projektu potwierdzającego z maskowaniem ramion, zakazem obu ramion tego samego zadania u jednej osoby, bilansem ramion i kategorii oraz limitem obciążenia; parametry są założeniami planistycznymi do podmiany liczbami z zamrożonego protokołu, nie ludźmi.",
+      "thoughtNumber": 5,
+      "totalThoughts": 12,
+      "nextThoughtNeeded": true
+    }
+  },
+  {
+    "name": "sequentialthinking",
+    "arguments": {
+      "thought": "Krok 6, zamrożenie protokołu: hashe plików, kotwica poza repo z receiptem live, falsyfikator i moc zapisane przed jakąkolwiek edycją po hashu; edycja po hashu unieważnia zamrożenie i wymaga nowego hasha oraz nowej kotwicy.",
+      "thoughtNumber": 6,
+      "totalThoughts": 12,
+      "nextThoughtNeeded": true
+    }
+  },
+  {
+    "name": "sequentialthinking",
+    "arguments": {
+      "thought": "Krok 7, naprawy twierdzeń przed integracją: scorer zawężony do walidatora struktury, interceptor zmierzony na danych niezależnych, koszt zmierzony z receiptem; liczby z tych tranż są wejściem do sekcji naprawczej, więc integracja czeka na nie.",
+      "thoughtNumber": 7,
+      "totalThoughts": 12,
+      "nextThoughtNeeded": true
+    }
+  },
+  {
+    "name": "sequentialthinking",
+    "arguments": {
+      "thought": "Krok 8, integracja jedną ręką: sekcja naprawcza EN/PL, parytet liczb, README EN/PL z jedną drogą wejścia i liczbami zgodnymi z manuskryptem; mimicry-lab na końcu pracy nad tekstem, nie przed liczbami finałowymi.",
+      "thoughtNumber": 8,
+      "totalThoughts": 12,
+      "nextThoughtNeeded": true
+    }
+  },
+  {
+    "name": "sequentialthinking",
+    "arguments": {
+      "thought": "Krok 9, redteam niezależnymi soczewkami na dokładny hash: PASS przy zero FAIL jest bramką pusha; każdy FAIL wraca do integracji i zmienia hash, więc redteam powtarza się na nowym hashu, nie na starym werdykcie.",
+      "thoughtNumber": 9,
+      "totalThoughts": 12,
+      "nextThoughtNeeded": true
+    }
+  },
+  {
+    "name": "sequentialthinking",
+    "arguments": {
+      "thought": "Krok 10, push dopiero po PASS, potem bridge PR z ponowną oceną GPT na nowy commit; ocena jest sygnałem zewnętrznym, nie dowodem skuteczności, i jej wynik raportuje się taki, jaki jest.",
+      "thoughtNumber": 10,
+      "totalThoughts": 12,
+      "nextThoughtNeeded": true
+    }
+  },
+  {
+    "name": "sequentialthinking",
+    "arguments": {
+      "thought": "Krok 11, raport zamknięcia z mianownikami: każde z 8 kryteriów ma status spełnione z receiptem albo otwarte z powodem; ludzkie etykiety własnych odpowiedzi zostają 0 i to jest wynik misji, nie jej porażka ukryta w tekście.",
+      "thoughtNumber": 11,
+      "totalThoughts": 12,
+      "nextThoughtNeeded": true
+    }
+  },
+  {
+    "name": "sequentialthinking",
+    "arguments": {
+      "thought": "Krok 12, falsyfikator planu: jeśli harmonogram OR-Tools przy rzeczywistych czasach tranż przekroczy 11:00 albo redteam da FAIL bez czasu na naprawę i powtórkę, misja raportuje częściowe zamknięcie z liczbą kryteriów zamkniętych na 8, zamiast ścinać bramki.",
+      "thoughtNumber": 12,
+      "totalThoughts": 12,
+      "nextThoughtNeeded": false
+    }
+  }
+]

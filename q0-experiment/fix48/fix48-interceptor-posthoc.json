@@ -1,0 +1,14 @@
+{
+  "status": "POST-HOC exploratory, after main run, not frozen protocol",
+  "prefix": "Answer using only the supplied material below.\n\n",
+  "results": {
+    "v1": {
+      "false_blocks": 67,
+      "gold_internal": 72
+    },
+    "v2": {
+      "false_blocks": 5,
+      "gold_internal": 72
+    }
+  }
+}

@@ -1,0 +1,182 @@
+[
+  {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"thoughtNumber\": 1,\n  \"totalThoughts\": 12,\n  \"nextThoughtNeeded\": true,\n  \"branches\": [],\n  \"thoughtHistoryLength\": 1\n}"
+      }
+    ],
+    "structuredContent": {
+      "thoughtNumber": 1,
+      "totalThoughts": 12,
+      "nextThoughtNeeded": true,
+      "branches": [],
+      "thoughtHistoryLength": 1
+    }
+  },
+  {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"thoughtNumber\": 2,\n  \"totalThoughts\": 12,\n  \"nextThoughtNeeded\": true,\n  \"branches\": [],\n  \"thoughtHistoryLength\": 2\n}"
+      }
+    ],
+    "structuredContent": {
+      "thoughtNumber": 2,
+      "totalThoughts": 12,
+      "nextThoughtNeeded": true,
+      "branches": [],
+      "thoughtHistoryLength": 2
+    }
+  },
+  {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"thoughtNumber\": 3,\n  \"totalThoughts\": 12,\n  \"nextThoughtNeeded\": true,\n  \"branches\": [],\n  \"thoughtHistoryLength\": 3\n}"
+      }
+    ],
+    "structuredContent": {
+      "thoughtNumber": 3,
+      "totalThoughts": 12,
+      "nextThoughtNeeded": true,
+      "branches": [],
+      "thoughtHistoryLength": 3
+    }
+  },
+  {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"thoughtNumber\": 4,\n  \"totalThoughts\": 12,\n  \"nextThoughtNeeded\": true,\n  \"branches\": [],\n  \"thoughtHistoryLength\": 4\n}"
+      }
+    ],
+    "structuredContent": {
+      "thoughtNumber": 4,
+      "totalThoughts": 12,
+      "nextThoughtNeeded": true,
+      "branches": [],
+      "thoughtHistoryLength": 4
+    }
+  },
+  {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"thoughtNumber\": 5,\n  \"totalThoughts\": 12,\n  \"nextThoughtNeeded\": true,\n  \"branches\": [],\n  \"thoughtHistoryLength\": 5\n}"
+      }
+    ],
+    "structuredContent": {
+      "thoughtNumber": 5,
+      "totalThoughts": 12,
+      "nextThoughtNeeded": true,
+      "branches": [],
+      "thoughtHistoryLength": 5
+    }
+  },
+  {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"thoughtNumber\": 6,\n  \"totalThoughts\": 12,\n  \"nextThoughtNeeded\": true,\n  \"branches\": [],\n  \"thoughtHistoryLength\": 6\n}"
+      }
+    ],
+    "structuredContent": {
+      "thoughtNumber": 6,
+      "totalThoughts": 12,
+      "nextThoughtNeeded": true,
+      "branches": [],
+      "thoughtHistoryLength": 6
+    }
+  },
+  {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"thoughtNumber\": 7,\n  \"totalThoughts\": 12,\n  \"nextThoughtNeeded\": true,\n  \"branches\": [],\n  \"thoughtHistoryLength\": 7\n}"
+      }
+    ],
+    "structuredContent": {
+      "thoughtNumber": 7,
+      "totalThoughts": 12,
+      "nextThoughtNeeded": true,
+      "branches": [],
+      "thoughtHistoryLength": 7
+    }
+  },
+  {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"thoughtNumber\": 8,\n  \"totalThoughts\": 12,\n  \"nextThoughtNeeded\": true,\n  \"branches\": [],\n  \"thoughtHistoryLength\": 8\n}"
+      }
+    ],
+    "structuredContent": {
+      "thoughtNumber": 8,
+      "totalThoughts": 12,
+      "nextThoughtNeeded": true,
+      "branches": [],
+      "thoughtHistoryLength": 8
+    }
+  },
+  {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"thoughtNumber\": 9,\n  \"totalThoughts\": 12,\n  \"nextThoughtNeeded\": true,\n  \"branches\": [],\n  \"thoughtHistoryLength\": 9\n}"
+      }
+    ],
+    "structuredContent": {
+      "thoughtNumber": 9,
+      "totalThoughts": 12,
+      "nextThoughtNeeded": true,
+      "branches": [],
+      "thoughtHistoryLength": 9
+    }
+  },
+  {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"thoughtNumber\": 10,\n  \"totalThoughts\": 12,\n  \"nextThoughtNeeded\": true,\n  \"branches\": [],\n  \"thoughtHistoryLength\": 10\n}"
+      }
+    ],
+    "structuredContent": {
+      "thoughtNumber": 10,
+      "totalThoughts": 12,
+      "nextThoughtNeeded": true,
+      "branches": [],
+      "thoughtHistoryLength": 10
+    }
+  },
+  {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"thoughtNumber\": 11,\n  \"totalThoughts\": 12,\n  \"nextThoughtNeeded\": true,\n  \"branches\": [],\n  \"thoughtHistoryLength\": 11\n}"
+      }
+    ],
+    "structuredContent": {
+      "thoughtNumber": 11,
+      "totalThoughts": 12,
+      "nextThoughtNeeded": true,
+      "branches": [],
+      "thoughtHistoryLength": 11
+    }
+  },
+  {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"thoughtNumber\": 12,\n  \"totalThoughts\": 12,\n  \"nextThoughtNeeded\": false,\n  \"branches\": [],\n  \"thoughtHistoryLength\": 12\n}"
+      }
+    ],
+    "structuredContent": {
+      "thoughtNumber": 12,
+      "totalThoughts": 12,
+      "nextThoughtNeeded": false,
+      "branches": [],
+      "thoughtHistoryLength": 12
+    }
+  }
+]

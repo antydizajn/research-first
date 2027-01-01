@@ -1,0 +1,41 @@
+{
+  "concept": "Z czego składa się ocena GPT 4,8/10 dla research-first (commit f2df8f8, bridge PR3) i które jej uwagi da się zamknąć do 11:00 CET 2027-01-01 bez rekrutacji ludzi i bez fałszowania?",
+  "propositions": 26,
+  "thoughts": 12,
+  "chains": [
+    {
+      "tag": "tractatus",
+      "client": "custom.tractatus-thinking/bin/client.py",
+      "client_sha256": "d0ef2c308e5975105f15df210fade28a31aa3acdc4a7ec80da264c09ad5b96c0",
+      "calls_file": "fix48-thinking-calls-tractatus.json",
+      "calls_sha256": "2cd6eb72fd2a47a3d115c17e0cdb8664582e7d0a32a3dc80ad957efc5425253f",
+      "calls_count": 29,
+      "receipt_file": "fix48-thinking-receipt-tractatus.json",
+      "receipt_bytes": 38159,
+      "receipt_sha256": "9049eb1e847afb86bbec0e9f4e5dee427f43a3dd001324a3aa62e0af7b62af39",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_text": "",
+      "exit_code": 0,
+      "started_cet": "2027-01-01T03:35:44.957866+01:00",
+      "finished_cet": "2027-01-01T03:35:47.073793+01:00"
+    },
+    {
+      "tag": "sequential",
+      "client": "custom.sequential-thinking/bin/client.py",
+      "client_sha256": "75f56acf38203fa857644c42b3d235c4de09921b9a2de89934fd084af6d4baae",
+      "calls_file": "fix48-thinking-calls-sequential.json",
+      "calls_sha256": "1fa0d0caf24d929bf76d80777f959f8042286472a301e04ac89a319f45fa6ef9",
+      "calls_count": 12,
+      "receipt_file": "fix48-thinking-receipt-sequential.json",
+      "receipt_bytes": 4865,
+      "receipt_sha256": "994723b3fc14cf6ae05d7b0d79a3936d3cea08bce387625c91c80e5301826c82",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_text": "",
+      "exit_code": 0,
+      "started_cet": "2027-01-01T03:35:47.075425+01:00",
+      "finished_cet": "2027-01-01T03:35:48.152345+01:00"
+    }
+  ]
+}

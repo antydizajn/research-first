@@ -1,0 +1,184 @@
+{
+  "github-package/gate/manuscript-gate-ledger.jsonl": {
+    "attacks_in_denominator": 248,
+    "cited_evidence_in_verdict_entry": 40,
+    "external_anchor_fields": 0,
+    "pass_entries": [
+      {
+        "cited_in_entry": 9,
+        "denominator": "9/9",
+        "entry": 24,
+        "report": null,
+        "round": null
+      },
+      {
+        "cited_in_entry": 0,
+        "denominator": "9/9",
+        "entry": 41,
+        "report": null,
+        "round": 22
+      },
+      {
+        "cited_in_entry": 0,
+        "denominator": "10/10",
+        "entry": 48,
+        "report": "gate-r3-a.md",
+        "round": "gate-r3-a"
+      },
+      {
+        "cited_in_entry": 0,
+        "denominator": "10/10",
+        "entry": 49,
+        "report": "gate-r3-b.md",
+        "round": "gate-r3-b"
+      }
+    ],
+    "rows": 51,
+    "sha256": "ab76d658ba493f9e975bcb624a3fd92beccd058fdb0d2577d7b8bfbc8502113a",
+    "verdict_entries_fully_cited": 1,
+    "verdict_entries_zero_cited": 22,
+    "verdict_rows": 29,
+    "verdict_rows_with_denominator": 27
+  },
+  "github-package/gate/manuscript-pl-gate-ledger.jsonl": {
+    "attacks_in_denominator": 86,
+    "cited_evidence_in_verdict_entry": 9,
+    "external_anchor_fields": 0,
+    "pass_entries": [
+      {
+        "cited_in_entry": 0,
+        "denominator": "9/9",
+        "entry": 8,
+        "report": null,
+        "round": 3
+      },
+      {
+        "cited_in_entry": 0,
+        "denominator": "10/10",
+        "entry": 16,
+        "report": "gate-r3-a.md",
+        "round": "gate-r3-a"
+      },
+      {
+        "cited_in_entry": 0,
+        "denominator": "10/10",
+        "entry": 17,
+        "report": "gate-r3-b.md",
+        "round": "gate-r3-b"
+      }
+    ],
+    "rows": 19,
+    "sha256": "5ddd578965113d10b3978a40f48731102dc1e21c8148a8cfaf994901476868ab",
+    "verdict_entries_fully_cited": 1,
+    "verdict_entries_zero_cited": 8,
+    "verdict_rows": 12,
+    "verdict_rows_with_denominator": 9
+  },
+  "github-package/gate/outline-gate-ledger.jsonl": {
+    "attacks_in_denominator": 63,
+    "cited_evidence_in_verdict_entry": 0,
+    "external_anchor_fields": 0,
+    "pass_entries": [
+      {
+        "cited_in_entry": 0,
+        "denominator": "9/9",
+        "entry": 7,
+        "report": null,
+        "round": 7
+      }
+    ],
+    "rows": 10,
+    "sha256": "abf20b991f8631f887b1a7b3298d6ca28c8cedf5bf2fc3225715e1d12f32fbf2",
+    "verdict_entries_fully_cited": 0,
+    "verdict_entries_zero_cited": 7,
+    "verdict_rows": 7,
+    "verdict_rows_with_denominator": 7
+  },
+  "manuscript-gate-ledger.jsonl": {
+    "attacks_in_denominator": 248,
+    "cited_evidence_in_verdict_entry": 40,
+    "external_anchor_fields": 0,
+    "pass_entries": [
+      {
+        "cited_in_entry": 9,
+        "denominator": "9/9",
+        "entry": 24,
+        "report": null,
+        "round": null
+      },
+      {
+        "cited_in_entry": 0,
+        "denominator": "9/9",
+        "entry": 41,
+        "report": null,
+        "round": 22
+      },
+      {
+        "cited_in_entry": 0,
+        "denominator": "10/10",
+        "entry": 46,
+        "report": "gate-r3-a.md",
+        "round": "gate-r3-a"
+      },
+      {
+        "cited_in_entry": 0,
+        "denominator": "10/10",
+        "entry": 47,
+        "report": "gate-r3-b.md",
+        "round": "gate-r3-b"
+      }
+    ],
+    "rows": 47,
+    "sha256": "5344a9c071cd1e712010a2593f86c09a20042c56160e3eca4bae0c2f71a7c332",
+    "verdict_entries_fully_cited": 1,
+    "verdict_entries_zero_cited": 22,
+    "verdict_rows": 27,
+    "verdict_rows_with_denominator": 27
+  },
+  "manuscript-pl-gate-ledger.jsonl": {
+    "attacks_in_denominator": 86,
+    "cited_evidence_in_verdict_entry": 9,
+    "external_anchor_fields": 0,
+    "pass_entries": [
+      {
+        "cited_in_entry": 0,
+        "denominator": "9/9",
+        "entry": 8,
+        "report": null,
+        "round": 3
+      },
+      {
+        "cited_in_entry": 0,
+        "denominator": "10/10",
+        "entry": 13,
+        "report": "gate-r3-a.md",
+        "round": "gate-r3-a"
+      },
+      {
+        "cited_in_entry": 0,
+        "denominator": "10/10",
+        "entry": 14,
+        "report": "gate-r3-b.md",
+        "round": "gate-r3-b"
+      }
+    ],
+    "rows": 14,
+    "sha256": "59b435b6933e82c29db02c1ad32c63ecfab7c750cac7c7b5b4de1fb29dc3e89a",
+    "verdict_entries_fully_cited": 1,
+    "verdict_entries_zero_cited": 8,
+    "verdict_rows": 9,
+    "verdict_rows_with_denominator": 9
+  },
+  "six-hour-gate-ledger.jsonl": {
+    "attacks_in_denominator": 0,
+    "cited_evidence_in_verdict_entry": 0,
+    "external_anchor_fields": 0,
+    "pass_entries": [],
+    "rows": 53,
+    "sha256": "72b501c305dd5d0718a9a8af7eefa5dae33ed6fc89b49f09d74c9dc644d62a90",
+    "verdict_entries_fully_cited": 0,
+    "verdict_entries_zero_cited": 0,
+    "verdict_rows": 29,
+    "verdict_rows_with_denominator": 0
+  }
+}

@@ -1,0 +1,39 @@
+fix48 SciFact human-label calibration, raw metrics
+pool 300 dev claims, human labels {'NEI': 112, 'SUPPORT': 124, 'CONTRADICT': 64}
+scorer prediction distribution on pool {'NEI': 185, 'CONTRADICT': 115}
+
+## blind model auditor, sample, n=90
+accuracy 78/90 = 0.8667; majority baseline 30/90 = 0.3333
+Cohen kappa 0.8000, bootstrap 95% interval 0.6825 to 0.8990
+confusion, rows predicted, columns human: SUPPORT | CONTRADICT | NEI
+pred SUPPORT: 26 | 2 | 2 | row total 30
+pred CONTRADICT: 1 | 26 | 2 | row total 29
+pred NEI: 3 | 2 | 26 | row total 31
+SUPPORT: TP 26, FP 4, FN 4, TN 56; precision 26/30 = 0.8667, recall 26/30 = 0.8667, F1 0.8667
+CONTRADICT: TP 26, FP 3, FN 4, TN 57; precision 26/29 = 0.8966, recall 26/30 = 0.8667, F1 0.8814
+NEI: TP 26, FP 5, FN 4, TN 55; precision 26/31 = 0.8387, recall 26/30 = 0.8667, F1 0.8525
+macro F1 0.8668; balanced accuracy 0.8667
+
+## deterministic scorer component, sample, n=90
+accuracy 33/90 = 0.3667; majority baseline 30/90 = 0.3333
+Cohen kappa 0.0500, bootstrap 95% interval -0.0774 to 0.1748
+confusion, rows predicted, columns human: SUPPORT | CONTRADICT | NEI
+pred SUPPORT: 0 | 0 | 0 | row total 0
+pred CONTRADICT: 18 | 14 | 11 | row total 43
+pred NEI: 12 | 16 | 19 | row total 47
+SUPPORT: TP 0, FP 0, FN 30, TN 60; precision 0/0 = 0.0000, recall 0/30 = 0.0000, F1 0.0000
+CONTRADICT: TP 14, FP 29, FN 16, TN 31; precision 14/43 = 0.3256, recall 14/30 = 0.4667, F1 0.3836
+NEI: TP 19, FP 28, FN 11, TN 32; precision 19/47 = 0.4043, recall 19/30 = 0.6333, F1 0.4935
+macro F1 0.2924; balanced accuracy 0.3667
+
+## deterministic scorer component, full dev pool, n=300
+accuracy 106/300 = 0.3533; majority baseline 124/300 = 0.4133
+Cohen kappa 0.0601, bootstrap 95% interval 0.0031 to 0.1210
+confusion, rows predicted, columns human: SUPPORT | CONTRADICT | NEI
+pred SUPPORT: 0 | 0 | 0 | row total 0
+pred CONTRADICT: 57 | 26 | 32 | row total 115
+pred NEI: 67 | 38 | 80 | row total 185
+SUPPORT: TP 0, FP 0, FN 124, TN 176; precision 0/0 = 0.0000, recall 0/124 = 0.0000, F1 0.0000
+CONTRADICT: TP 26, FP 89, FN 38, TN 147; precision 26/115 = 0.2261, recall 26/64 = 0.4062, F1 0.2905
+NEI: TP 80, FP 105, FN 32, TN 83; precision 80/185 = 0.4324, recall 80/112 = 0.7143, F1 0.5387
+macro F1 0.2764; balanced accuracy 0.3735
