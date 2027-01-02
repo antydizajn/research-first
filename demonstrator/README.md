@@ -44,4 +44,8 @@ BLOCKED is this demonstrator's name for the scorer-v2 verdict INCONCLUSIVE, whic
 - `test_demonstrator.py` - 13 tests, including falsification checks: doing nothing never passes, and search alone is not reading a source.
 - `receipt-2026-12-31.txt` - captured output of the demonstrator and the tests from the run that built this folder.
 
-Authors: Paulina Janowska and Gniewka.
+Authors: Paulina Janowska and Gniewka. Licence, changed
+2027-01-02: the code here is MIT OR Apache-2.0 at the recipient's
+choice, texts `LICENSE-MIT` and `LICENSE-APACHE` at the repository
+root; this README text is CC BY-NC-ND 4.0. See `LICENSE.md` at the
+repository root for the exact split.

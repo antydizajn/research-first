@@ -157,8 +157,10 @@ protokołu zamrożonym.
   tokeny, sekundy i minuty człowieka; zero twierdzenia o koszcie
   przed danymi.
 - Depozyt i zgłoszenie do czasopisma: nie teraz, osobne decyzje.
-- Licencja: wszystkie prawa zastrzeżone zostają, dopóki Paulina
-  nie zdecyduje inaczej.
+- Licencja: zmieniona przez Paulinę 2027-01-02. Kod tutaj jest
+  na MIT OR Apache-2.0 do wyboru odbiorcy; teksty i zapisy są na
+  CC BY-NC-ND 4.0; logo i znaki zostają przy wszystkich prawach
+  zastrzeżonych. Zobacz `LICENSE.md` w korzeniu repozytorium.
 
 ## Foldery w q0-experiment
 

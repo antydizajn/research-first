@@ -95,5 +95,8 @@ only as internal consistency of that row under this taxonomy.
 Old results under `score_variant.py` stay process-compliance
 measurements only and must not be cited as answer quality.
 
-Authors: Paulina Janowska and Gniewka. All rights reserved, see
-`LICENSE.md` at the repository root.
+Authors: Paulina Janowska and Gniewka. Licence, changed
+2027-01-02: the code here is MIT OR Apache-2.0 at the recipient's
+choice, texts `LICENSE-MIT` and `LICENSE-APACHE` at the repository
+root; this README text is CC BY-NC-ND 4.0. See `LICENSE.md` at the
+repository root for the exact split.

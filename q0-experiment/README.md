@@ -151,8 +151,10 @@ the protocol frozen.
 - Cost D3/D4: cost is measured in Q0 per correct answer, tokens,
   seconds and human minutes; no cost claim before that data.
 - Deposit and journal submission: not now, separate decisions.
-- Licence: all rights reserved stays until Paulina decides
-  otherwise.
+- Licence: changed by Paulina on 2027-01-02. Code here is
+  MIT OR Apache-2.0 at the recipient's choice; texts and records
+  are CC BY-NC-ND 4.0; logo and marks stay all rights reserved.
+  See `LICENSE.md` at the repository root.
 
 ## Folders in q0-experiment
 

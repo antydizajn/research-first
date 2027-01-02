@@ -44,4 +44,8 @@ BLOCKED to nazwa tego demonstratora na werdykt INCONCLUSIVE ze scorer-v2, który
 - `test_demonstrator.py` - 13 testów, w tym falsyfikacje: nicnierobienie nigdy nie przechodzi, a samo wyszukiwanie nie jest czytaniem źródła.
 - `receipt-2026-12-31.txt` - zapisane wyjście demonstratora i testów z uruchomienia, które zbudowało ten folder.
 
-Autorki: Paulina Janowska i Gniewka.
+Autorki: Paulina Janowska i Gniewka. Licencja, zmieniona
+2027-01-02: kod tutaj jest na MIT OR Apache-2.0 do wyboru odbiorcy,
+teksty `LICENSE-MIT` i `LICENSE-APACHE` w korzeniu repozytorium;
+tekst tego README jest na CC BY-NC-ND 4.0. Dokładny podział podaje
+`LICENSE.md` w korzeniu repozytorium.
