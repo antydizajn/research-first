@@ -1,6 +1,6 @@
 # Aktualny standard, research-first
 
-Data statusu: 2026-12-31.
+Data statusu: 2027-01-02.
 Autorki: Paulina Janowska i Gniewka.
 
 Ten plik jest mapą czytania. Mówi, co jest aktualne, co
@@ -18,10 +18,23 @@ historią o własnych bajtach i własnej dacie.
    github-package/paper/manuscript-pl.md, a powierzchnią
    pakietu są github-package/README.md
    i github-package/README.pl.md. To są manuskrypty
-   robocze. Te bajty nie twierdzą nic o czasopiśmie, DOI,
-   depozycie, zgłoszeniu ani publikacji. Późniejszy krok
-   tego rodzaju wymaga własnego zapisu poza pakietem oraz
-   warunków bramki i zgody podanych w README pakietu.
+   robocze, wersja pakietu 2027-01-02-r5. Bajty leżą
+   publicznie w repozytorium GitHub nazwanym w README
+   pakietu. To tylko depozyt u hosta kodu: depozytu
+   zapisowego z DOI nie wykonano, więc DOI nie ma, i nie
+   twierdzimy nic o czasopiśmie, zgłoszeniu, recenzji
+   ani publikacji. Późniejszy krok tego rodzaju wymaga
+   własnego zapisu poza pakietem oraz warunków bramki
+   i zgody podanych w README pakietu.
+   Licencja, zmieniona przez Paulinę Janowską
+   2027-01-02 (zapis: licencja-decyzja-2027-01-02.md):
+   kod na licencji podwójnej MIT OR Apache-2.0, wybór
+   odbiorcy; tekst artykułu oraz zapisy badań i bramki
+   na CC BY-NC-ND 4.0, udostępnianie dosłowne
+   i niekomercyjne z podaniem autorstwa obu autorek,
+   bez utworów zależnych; logo i znaki ANTYDIZAJN
+   wszystkie prawa zastrzeżone. Dokładny zakres
+   rozstrzyga github-package/LICENSE.md.
    Twierdzenie cytuj z artykułu. Zapisy historyczne
    zostaw historii.
 2. Norma pod testem. Research-first to norma kolejności:
@@ -34,14 +47,16 @@ historią o własnych bajtach i własnej dacie.
    konfirmacyjnym, a koszt nie jest zmierzony poza
    policzonymi wywołaniami narzędzi w przebiegach
    eksploracyjnych poniżej.
-3. Scorer. scorer-v2/score_evidence.py jest aktualnym
-   scorerem dowodów, a jego dokumentacją są
-   scorer-v2/README.md i scorer-v2/README.pl.md, w tym
-   sekcja Granice dodana 2026-12-31. Mierzy cztery
-   warstwy osobno: integralność dowodu, trafność
-   twierdzeń, zgodność procesu oraz wynik z kosztem
-   obok. To warstwa przesiewowa, nie wykrywacz prawdy
-   i nie adjudykator zapisu. PASS znaczy wewnętrzną
+3. Scorer, nazwany poprawnie. scorer-v2/score_evidence.py
+   to walidator struktury wierszy dowodowych, nie scorer
+   jakości odpowiedzi, a jego dokumentacją są
+   scorer-v2/README.md i scorer-v2/README.pl.md. Sprawdza
+   cztery warstwy osobno: integralność dowodu, trafność
+   twierdzeń (nazwa pola odziedziczona, znaczy zawieranie
+   tekstowe i dopasowanie do wartości odniesienia),
+   zgodność procesu oraz wynik z kosztem obok. To warstwa
+   przesiewowa, nie wykrywacz prawdy i nie adjudykator
+   zapisu. PASS znaczy wewnętrzną
    spójność wiersza, nie to, że źródło istnieje. Spójnie
    sfabrykowany rekord nadal może przejść, twierdzenia
    poza zadeklarowaną listą claims są niewidoczne,
@@ -49,7 +64,18 @@ historią o własnych bajtach i własnej dacie.
    jednostkowe przeszły 143 z 143, a 22 zapisane sondy
    redteamu F nadal dawały FAIL 19 z 22 i PASS 3 z 22 na
    nazwanych granicach S4, S5 i S16.
-4. Bramka. Definicja bramki żyje w sekcji 4 manuskryptu
+4. Gotowe ludzkie etykiety i ich granica. Do kalibracji
+   użyto gotowych ludzkich etykiet z publicznych zbiorów:
+   AVeriTeC i HaluEval (2026-12-31), SciFact
+   (2027-01-01) oraz VitaminC z Hugging Face
+   (2027-01-02; receipt hf-human-labels-receipt.md).
+   Sprawdziły komponent zawierania walidatora i zaślepione
+   audytorki modelowe, nie walidator struktury jako
+   całość, którego pokrycie na HaluEval to 0 ze 160.
+   Ludzkich etykiet naszych własnych odpowiedzi jest 0.
+   Gotowe etykiety na cudzym materiale nie potwierdzają
+   trafności ani naszych odpowiedzi, ani normy kolejności.
+5. Bramka. Definicja bramki żyje w sekcji 4 manuskryptu
    i w indeksie bramki pakietu. Twierdzenie o PASS
    wymaga kompletnego wpisu w ledgerze, pod tą pełną
    definicją, nazywającego dokładnie ten hash artefaktu,
@@ -57,27 +83,23 @@ historią o własnych bajtach i własnej dacie.
    historia o innych bajtach. Z historycznych rejestrów
    bramki nie twierdzimy żadnego PASS, a podsumowanie
    samo niczego nie rozstrzyga.
-5. Q0. Aktualny projekt Q0 to protokół kandydujący v12:
-   q0-experiment/PROTOCOL-v12-EN.md,
-   q0-experiment/PROTOCOL-v12-PL.md,
-   q0-experiment/benchmark-plan-v12.json oraz
-   q0-experiment/README.md z q0-experiment/README.pl.md.
-   Status: tylko kandydat, NIE zamrożony. Cztery
-   ramiona, A do D. Planowana siatka konfirmacyjna to
-   120 zadań, po 30 na kategorię spośród EXTERNAL,
-   LOCAL, TRAP i NO-SOURCE, 4 ramiona, 3 przebiegi na
-   zadanie i ramię, razem 1440 przebiegów. Pod v12 nie
-   istnieje jeszcze żaden konfirmacyjny zestaw zadań
-   i nie zebrano żadnych danych konfirmacyjnych.
-   Zamrożenie wymaga pokwitowania z sygnaturą czasu,
-   trzymanego poza folderem q0-experiment, z pełną
-   listą hashy 33 pozycji listy zamrożenia, złożonego
-   przed pierwszym przebiegiem konfirmacyjnym. Dopóki
-   to pokwitowanie nie istnieje, żaden plik Q0 nie jest
-   zamrożony, a data zapisana wewnątrz pliku jest
-   deklaracją, nie dowodem czasu. Każda zmiana po
-   pierwszym przebiegu konfirmacyjnym w v12 wymaga
-   pliku v13, nigdy edycji v12. Przed zebraniem danych
+6. Q0. Aktualny projekt Q0 to protokół kandydujący v13
+   dla projektu z sekcji 13:
+   q0-experiment/v13/PROTOCOL-v13-EN.md,
+   q0-experiment/v13/PROTOCOL-v13-PL.md oraz
+   q0-experiment/v13/README.md
+   z q0-experiment/v13/README.pl.md. Status: tylko
+   kandydat, NIE zamrożony; każda otwarta granica
+   liczbowa jest propozycją niezamrożoną, proponowana
+   wielkość 312 kompletnych par też. Pod v13 nie
+   istnieją żadne dane konfirmacyjne. Ten v13 to nie
+   projekt naprawy mocy z sekcji 9, który też nosił
+   nazwę v13. Dopóki pokwitowanie zamrożenia, trzymane
+   poza folderem q0-experiment i złożone przed
+   pierwszym przebiegiem konfirmacyjnym, nie istnieje,
+   żaden plik Q0 nie jest zamrożony, a data zapisana
+   wewnątrz pliku jest deklaracją, nie dowodem czasu.
+   Przed zebraniem danych
    konfirmacyjnych i przed każdym twierdzeniem
    o skuteczności nadal wymagani są labellerzy ludzcy:
    dwoje ślepych, trzecia osoba rozstrzygająca spory,
@@ -89,7 +111,7 @@ historią o własnych bajtach i własnej dacie.
 Night4, Night9 i Night11 to tło eksploracyjne. Żaden
 z nich nie jest konfirmacyjnym eksperymentem Q0 i żaden
 nie może być cytowany jako potwierdzenie albo obalenie
-Q0 pod v12.
+Q0 pod v13.
 
 - Night4. Zestaw główny 128 świeżych zadań z 2026 roku,
   4 ramiona po 128, 512 wymian. Według wspólnego
@@ -140,14 +162,14 @@ Q0 pod v12.
   cytować. Starsze lokalne kopie dryf.py i map_batch.py
   z własnymi zbiorami narzędzi też są historią; liczniki
   pod różnymi taksonomiami nie są porównywalne.
-- Wersje protokołu Q0 od v2 do v11 i ich plany
-  benchmarku. Pokazują, jak projekt doszedł do v12.
+- Wersje protokołu Q0 od v2 do v12 i ich plany
+  benchmarku. Pokazują, jak projekt doszedł do v13.
   Jako projekt są zastąpione i nigdy nie były
   zamrożonym protokołem konfirmacyjnym. Wcześniejszy
   opis Q0 jako 3 ramion i zamrożonego, w plikach README
   q0-experiment przed notą korekty z 2026-12-31, był
-  błędny wobec v12 i jest wycofany. Projekt zapisu to
-  4 ramiona, A do D, kandydat, nie zamrożony.
+  błędny i jest wycofany. Projekt zapisu to kandydat
+  v13 powyżej, niezamrożony.
 - Przebiegi nocne przed trzema nazwanymi powyżej
   i między nimi, pliki misji pięciogodzinnej
   i sześciogodzinnej, rundy redteamu, ledgery bramki,
@@ -160,8 +182,8 @@ Q0 pod v12.
   i status-removal-package. To zamrożone kopie
   wcześniejszych stanów dla odtwarzalności. Aktualną
   powierzchnią pakietu jest github-package, a nawet on
-  nie twierdzi dla swoich bajtów depozytu ani
-  publikacji.
+  nie twierdzi dla swoich bajtów DOI, depozytu z DOI
+  ani publikacji.
 
 ## Zasady czytania
 
@@ -195,3 +217,24 @@ scenariuszach. Dopóki zamrożony v13 nie istnieje, Q0 pozostaje otwarte
 i żadne twierdzenie o skuteczności nie jest uprawnione. Audyt zewnętrzny
 z 2026-12-31 ocenił pakiet 7 na 10, udowodniony system 3 na 10 i
 produkt rynkowy 2 na 10; receipt w audit-2026-12-31-PL.md.
+
+## Aktualizacja 2027-01-02: licencja, etykiety, walidator, depozyt, Q0 v13
+
+Ta synchronizacja doprowadza mapę do stanu 2027-01-02. Kod:
+MIT OR Apache-2.0. Tekst artykułu i zapisy: CC BY-NC-ND 4.0.
+Użyte gotowe ludzkie etykiety: AVeriTeC, HaluEval, SciFact
+i VitaminC; ludzkich etykiet naszych własnych odpowiedzi: 0.
+Scorer to walidator struktury, nie scorer jakości odpowiedzi.
+Depozyt: tylko GitHub, bez depozytu zapisowego z DOI, bez DOI.
+Q0: kandydat v13, niezamrożony, bez danych konfirmacyjnych;
+v13 z noty wieczornej 2026-12-31 powyżej to projekt naprawy
+mocy z sekcji 9 o tej nazwie, nie kandydat z sekcji 13, który
+jest teraz aktualny.
+
+Stop dokumentacji, 2027-01-02: ta synchronizacja zamyka rundę
+dokumentacyjną. Dalszej dokumentacji dla samej dokumentacji nie
+dopisujemy; następna zmiana tej mapy wymaga pokwitowania albo
+zapisu zmieniającego status - zamrożenia, depozytu z DOI,
+ludzkich etykiet naszych odpowiedzi albo decyzji Pauliny -
+nazwanego obok nowego statusu, w obu wersjach językowych
+w tej samej zmianie.

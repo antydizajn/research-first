@@ -1,6 +1,6 @@
 # Current standard, research-first
 
-Status date: 2026-12-31.
+Status date: 2027-01-02.
 Authors: Paulina Janowska and Gniewka.
 
 This file is a reading map. It says what is current, what is
@@ -16,11 +16,24 @@ history about its own bytes and its own date.
    github-package/paper/manuscript.md and
    github-package/paper/manuscript-pl.md, with
    github-package/README.md and github-package/README.pl.md
-   as the package surface. They are working manuscripts.
-   These bytes claim no journal, no DOI, no deposit, no
-   submission and no publication. A later step of that kind
-   needs its own record outside the package, plus the gate
-   and approval conditions stated in the package README.
+   as the package surface. They are working manuscripts,
+   package version 2027-01-02-r5. The bytes sit publicly in
+   the GitHub repository named in the package README. That
+   is a code-host deposit only: no DOI-bearing record
+   deposit has been made, so there is no DOI, and no
+   journal, submission, peer review or publication is
+   claimed. A later step of that kind needs its own record
+   outside the package, plus the gate and approval
+   conditions stated in the package README.
+   Licence, changed by Paulina Janowska on 2027-01-02
+   (record: licencja-decyzja-2027-01-02.md): code is
+   dual-licensed MIT OR Apache-2.0 at the recipient's
+   choice; the article text and the research and gate
+   records are CC BY-NC-ND 4.0, verbatim noncommercial
+   sharing with attribution to both authors, no
+   derivatives; the logo and ANTYDIZAJN marks stay all
+   rights reserved. github-package/LICENSE.md governs
+   the exact scope.
    Cite the article for a claim. Leave historical records
    for history.
 2. The norm under test. Research-first is an ordering norm:
@@ -31,14 +44,16 @@ history about its own bytes and its own date.
    question. The hypothesis as a whole is untested at
    confirmatory standard, and cost is unmeasured beyond
    counted tool calls in the exploratory runs below.
-3. The scorer. scorer-v2/score_evidence.py is the current
-   evidence scorer, with scorer-v2/README.md and
-   scorer-v2/README.pl.md as its documentation, including
-   the Limits section added 2026-12-31. It measures four
-   layers separately: evidence integrity, claim validity,
-   process compliance, and outcome with cost beside it.
-   It is a screening layer, not a truth detector and not
-   the adjudicator of record. PASS means internal
+3. The scorer, correctly named. scorer-v2/score_evidence.py
+   is a structure validator for evidence rows, not a
+   scorer of answer quality, with scorer-v2/README.md and
+   scorer-v2/README.pl.md as its documentation. It checks
+   four layers separately: evidence integrity, claim
+   validity (a legacy field name for textual containment
+   and reference matching), process compliance, and
+   outcome with cost beside it. It is a screening layer,
+   not a truth detector and not the adjudicator of
+   record. PASS means internal
    consistency of a row, not that a source exists. A
    consistently fabricated record can still pass, claims
    outside the declared claims list are invisible, and
@@ -46,7 +61,18 @@ history about its own bytes and its own date.
    passed 143 of 143, and the 22 saved redteam F probes
    still gave FAIL 19 of 22 with PASS 3 of 22 on the named
    boundaries S4, S5 and S16.
-4. The gate. The gate definition lives in section 4 of the
+4. Ready human labels, and their boundary. Ready human
+   labels from public sets have been used for calibration:
+   AVeriTeC and HaluEval (2026-12-31), SciFact
+   (2027-01-01) and VitaminC from Hugging Face
+   (2027-01-02; receipt hf-human-labels-receipt.md). They
+   checked the containment component of the validator and
+   the blinded model auditors, not the structure
+   validator as a whole, whose coverage on HaluEval is
+   0 of 160. Human labels of our own answers number 0.
+   Ready labels on other people's material validate
+   neither our answers nor the ordering norm.
+5. The gate. The gate definition lives in section 4 of the
    manuscript and in the gate index of the package. A PASS
    claim needs a complete ledger entry, under that full
    definition, naming exactly the artefact hash in
@@ -54,25 +80,21 @@ history about its own bytes and its own date.
    about other bytes. No PASS is claimed from the
    historical gate registers, and a summary settles nothing
    by itself.
-5. Q0. The current Q0 design is candidate protocol v12:
-   q0-experiment/PROTOCOL-v12-EN.md,
-   q0-experiment/PROTOCOL-v12-PL.md,
-   q0-experiment/benchmark-plan-v12.json and
-   q0-experiment/README.md with q0-experiment/README.pl.md.
-   Status: candidate only, NOT frozen. Four arms, A to D.
-   The planned confirmatory grid is 120 tasks, 30 per
-   category across EXTERNAL, LOCAL, TRAP and NO-SOURCE,
-   4 arms, 3 runs per task per arm, 1440 runs in total.
-   No confirmatory task set exists yet under v12 and no
-   confirmatory data have been collected under v12.
-   Freezing requires a timestamped receipt, held outside
-   the q0-experiment folder, of the full hash list of the
-   33 freeze-list items, deposited before the first
-   confirmatory run. Until that receipt exists, no Q0
-   file is frozen, and a date written inside a file is a
-   declaration, not proof of timing. Any change after the
-   first confirmatory run in v12 requires a v13 file,
-   never an edit of v12. Human labellers are still
+6. Q0. The current Q0 design is candidate protocol v13
+   for the section 13 design:
+   q0-experiment/v13/PROTOCOL-v13-EN.md,
+   q0-experiment/v13/PROTOCOL-v13-PL.md and
+   q0-experiment/v13/README.md with
+   q0-experiment/v13/README.pl.md. Status: candidate
+   only, NOT frozen; every open numeric limit is an
+   unfrozen proposal, the proposed size of 312 complete
+   pairs included. No confirmatory data exist under v13.
+   This v13 is not the section 9 power-repair design that
+   also carried the v13 name. Until a freeze receipt
+   exists outside the q0-experiment folder, deposited
+   before the first confirmatory run, no Q0 file is
+   frozen, and a date written inside a file is a
+   declaration, not proof of timing. Human labellers are still
    required before confirmatory collection and before any
    effectiveness claim: two blind labellers, a third
    adjudicating disagreements, agreement reported with
@@ -83,7 +105,7 @@ history about its own bytes and its own date.
 
 Night4, Night9 and Night11 are exploratory background.
 None of them is a confirmatory Q0 experiment, and none
-must be cited as confirming or refuting Q0 under v12.
+must be cited as confirming or refuting Q0 under v13.
 
 - Night4. Main set of 128 fresh 2026 tasks, 4 arms of 128,
   512 exchanges. By the common regex scorer, research
@@ -133,14 +155,14 @@ must be cited as confirming or refuting Q0 under v12.
   map_batch.py with their own tool sets are likewise
   history; counts under different taxonomies are not
   comparable.
-- Q0 protocol versions v2 to v11 and their benchmark
-  plans. They show how the design arrived at v12. They
+- Q0 protocol versions v2 to v12 and their benchmark
+  plans. They show how the design arrived at v13. They
   are superseded as design and were never a frozen
   confirmatory protocol. The earlier description of Q0
   as 3 arms and frozen, in the q0-experiment READMEs
   before the correction note of 2026-12-31, was wrong
-  against v12 and is retracted. The design of record is
-  4 arms, A to D, candidate, not frozen.
+  and is retracted. The design of record is the v13
+  candidate above, not frozen.
 - Night runs before and between the three named above,
   five-hour and six-hour mission files, redteam rounds,
   gate ledgers, attack plans and tranche reports. They
@@ -153,7 +175,8 @@ must be cited as confirming or refuting Q0 under v12.
   status-removal-package. They are frozen copies of
   earlier states for reproducibility. The current
   package surface is github-package, and even that
-  claims no deposit or publication for its bytes.
+  claims no DOI, no DOI-bearing deposit and no
+  publication for its bytes.
 
 ## Reading rules
 
@@ -185,3 +208,22 @@ Until a frozen v13 exists, Q0 stays open and no efficacy claim is
 licensed. The external audit of 2026-12-31 rated the package 7 of 10, a
 proven system 3 of 10 and a market product 2 of 10; receipt in
 audit-2026-12-31-EN.md.
+
+## Update 2027-01-02: licence, labels, validator, deposit, Q0 v13
+
+This sync brings the map to the state of 2027-01-02. Code:
+MIT OR Apache-2.0. Article text and records: CC BY-NC-ND 4.0.
+Ready human labels used: AVeriTeC, HaluEval, SciFact and
+VitaminC; human labels of our own answers: 0. The scorer is a
+structure validator, not a scorer of answer quality. Deposit:
+GitHub only, no DOI-bearing record deposit, no DOI. Q0: v13
+candidate, not frozen, no confirmatory data; the v13 in the
+2026-12-31 evening note above is the section 9 power-repair
+design of that name, not the section 13 candidate now current.
+
+Documentation stop, 2027-01-02: this sync closes the
+documentation round. No further documentation is added for its
+own sake; the next change to this map needs a receipt or record
+that changes status - a freeze, a deposit with DOI, human
+labels of our answers, or a decision by Paulina - named beside
+the new status, in both language versions in the same change.
