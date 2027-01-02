@@ -1,5 +1,23 @@
 # Gate record / Zapis bramki
 
+Correction 2027-01-02, current counts: the 3 ledgers in this
+package hold 51, 19 and 10 entries, 80 entries in all, and 48
+of those 80 entries carry a verdict. Eight verdicts carry a
+PASS label. The latest PASS in each register cites quoted
+evidence for 0 of 10, 0 of 10 and 0 of 9 attacks. Detailed
+counts below dated 2026-12-30 cover 68 entries and are a dated
+record, superseded by this recount and by section 19 of the
+manuscript. Completeness stays BLOCKED for 3 of 3 ledgers.
+
+Korekta 2027-01-02, bieżące liczby: 3 rejestry w tym pakiecie
+mają 51, 19 i 10 wpisów, razem 80 wpisów, a 48 z tych 80
+wpisów niesie werdykt. Osiem werdyktów niesie etykietę PASS.
+Ostatni PASS w każdym rejestrze cytuje dowód dla 0 z 10,
+0 z 10 i 0 z 9 ataków. Szczegółowe liczby poniżej z datą
+2026-12-30 obejmują 68 wpisów i są zapisem datowanym,
+zastąpionym tym przeliczeniem i sekcją 19 manuskryptu.
+Kompletność zostaje BLOCKED dla 3 z 3 rejestrów.
+
 **Article authors: Paulina Janowska and Gniewka, together.**
 
 **Współautorkami artykułu są Paulina Janowska i Gniewka.**

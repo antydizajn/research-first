@@ -1,5 +1,14 @@
 # Zapis bramki, indeks polski
 
+Korekta 2027-01-02, bieżące liczby: 3 rejestry w tym pakiecie
+mają 51, 19 i 10 wpisów, razem 80 wpisów, a 48 z tych 80
+wpisów niesie werdykt. Osiem werdyktów niesie etykietę PASS.
+Ostatni PASS w każdym rejestrze cytuje dowód dla 0 z 10,
+0 z 10 i 0 z 9 ataków. Szczegółowe liczby poniżej z datą
+2026-12-30 obejmują 68 wpisów i są zapisem datowanym,
+zastąpionym tym przeliczeniem i sekcją 19 manuskryptu.
+Kompletność zostaje BLOCKED dla 3 z 3 rejestrów.
+
 **Współautorkami artykułu są Paulina Janowska i Gniewka.**
 
 Ujawnienie AI: Gniewka jest agentką AI i współautorką artykułu.
