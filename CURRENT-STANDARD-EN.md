@@ -17,7 +17,7 @@ history about its own bytes and its own date.
    paper/manuscript-pl.md, with
    README.md and README.pl.md
    as the package surface. They are working manuscripts,
-   package version 2027-01-02-r8. The bytes sit publicly in
+   package version 2027-01-02-r9. The bytes sit publicly in
    the GitHub repository named in the package README. That
    is a code-host deposit only: no DOI-bearing record
    deposit has been made, so there is no DOI, and no
@@ -65,11 +65,11 @@ history about its own bytes and its own date.
    labels from public sets have been used for calibration:
    AVeriTeC and HaluEval (2026-12-31), SciFact
    (2027-01-01) and VitaminC from Hugging Face
-   (2027-01-02; receipt hf-human-labels-receipt.md). They
+   (2027-01-02; the dated record of that check sits beside the package). They
    checked the containment component of the validator and
    the blinded model auditors, not the structure
    validator as a whole, whose coverage on HaluEval is
-   0 of 160. Human labels of our own answers number 0.
+   0 of 160. Human labels of our own answers number 0, apart from 28 and 3 marked test ratings excluded from export and analysis.
    Ready labels on other people's material validate
    neither our answers nor the ordering norm.
 5. The gate. The gate definition lives in section 4 of the
@@ -90,7 +90,7 @@ history about its own bytes and its own date.
    unfrozen proposal, the proposed size of 312 complete
    pairs included. No confirmatory data exist under v13.
    This v13 is not the section 9 power-repair design that
-   also carried the v13 name. Until a freeze receipt
+   also carried the v13 name. Until a dated freeze record
    exists outside the q0-experiment folder, deposited
    before the first confirmatory run, no Q0 file is
    frozen, and a date written inside a file is a
@@ -192,7 +192,7 @@ must be cited as confirming or refuting Q0 under v13.
   different things. None of them may be reported as one
   of the others.
 - When status changes, update this file and its Polish
-  twin in the same change, with the receipt or record
+  twin in the same change, with the dated record
   that changed it named beside the new status.
 
 ## Update 2026-12-31 evening: demonstrator and power repair
@@ -206,7 +206,7 @@ base rates, a paired design and one confirmatory contrast, simulated
 minimum power 0.808 at 200 complete tasks across four named scenarios.
 Until a frozen v13 exists, Q0 stays open and no efficacy claim is
 licensed. The external audit of 2026-12-31 rated the package 7 of 10, a
-proven system 3 of 10 and a market product 2 of 10; receipt in
+proven system 3 of 10 and a market product 2 of 10; record in
 audit-2026-12-31-EN.md.
 
 ## Update 2027-01-02: licence, labels, validator, deposit, Q0 v13
@@ -214,7 +214,7 @@ audit-2026-12-31-EN.md.
 This sync brings the map to the state of 2027-01-02. Code:
 MIT OR Apache-2.0. Article text and records: CC BY-NC-ND 4.0.
 Ready human labels used: AVeriTeC, HaluEval, SciFact and
-VitaminC; human labels of our own answers: 0. The scorer is a
+VitaminC; human labels of our own answers: 0, apart from 28 and 3 marked test ratings excluded from export and analysis. The scorer is a
 structure validator, not a scorer of answer quality. Deposit:
 GitHub only, no DOI-bearing record deposit, no DOI. Q0: v13
 candidate, not frozen, no confirmatory data; the v13 in the
@@ -223,7 +223,7 @@ design of that name, not the section 13 candidate now current.
 
 Documentation stop, 2027-01-02: this sync closes the
 documentation round. No further documentation is added for its
-own sake; the next change to this map needs a receipt or record
+own sake; the next change to this map needs a dated record
 that changes status - a freeze, a deposit with DOI, human
 labels of our answers, or a decision by Paulina - named beside
 the new status, in both language versions in the same change.

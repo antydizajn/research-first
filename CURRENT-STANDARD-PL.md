@@ -18,7 +18,7 @@ historią o własnych bajtach i własnej dacie.
    paper/manuscript-pl.md, a powierzchnią
    pakietu są README.md
    i README.pl.md. To są manuskrypty
-   robocze, wersja pakietu 2027-01-02-r8. Bajty leżą
+   robocze, wersja pakietu 2027-01-02-r9. Bajty leżą
    publicznie w repozytorium GitHub nazwanym w README
    pakietu. To tylko depozyt u hosta kodu: depozytu
    zapisowego z DOI nie wykonano, więc DOI nie ma, i nie
@@ -68,11 +68,11 @@ historią o własnych bajtach i własnej dacie.
    użyto gotowych ludzkich etykiet z publicznych zbiorów:
    AVeriTeC i HaluEval (2026-12-31), SciFact
    (2027-01-01) oraz VitaminC z Hugging Face
-   (2027-01-02; receipt hf-human-labels-receipt.md).
+   (2027-01-02; datowany zapis tego sprawdzenia leży obok pakietu).
    Sprawdziły komponent zawierania walidatora i zaślepione
    audytorki modelowe, nie walidator struktury jako
    całość, którego pokrycie na HaluEval to 0 ze 160.
-   Ludzkich etykiet naszych własnych odpowiedzi jest 0.
+   Ludzkich etykiet naszych własnych odpowiedzi jest 0 poza 28 i 3 oznaczonymi ocenami testowymi wyłączonymi z eksportu i analizy.
    Gotowe etykiety na cudzym materiale nie potwierdzają
    trafności ani naszych odpowiedzi, ani normy kolejności.
 5. Bramka. Definicja bramki żyje w sekcji 4 manuskryptu
@@ -216,14 +216,14 @@ minimum mocy 0,808 przy 200 zadaniach kompletnych w czterech nazwanych
 scenariuszach. Dopóki zamrożony v13 nie istnieje, Q0 pozostaje otwarte
 i żadne twierdzenie o skuteczności nie jest uprawnione. Audyt zewnętrzny
 z 2026-12-31 ocenił pakiet 7 na 10, udowodniony system 3 na 10 i
-produkt rynkowy 2 na 10; receipt w audit-2026-12-31-PL.md.
+produkt rynkowy 2 na 10; zapis w audit-2026-12-31-PL.md.
 
 ## Aktualizacja 2027-01-02: licencja, etykiety, walidator, depozyt, Q0 v13
 
 Ta synchronizacja doprowadza mapę do stanu 2027-01-02. Kod:
 MIT OR Apache-2.0. Tekst artykułu i zapisy: CC BY-NC-ND 4.0.
 Użyte gotowe ludzkie etykiety: AVeriTeC, HaluEval, SciFact
-i VitaminC; ludzkich etykiet naszych własnych odpowiedzi: 0.
+i VitaminC; ludzkich etykiet naszych własnych odpowiedzi: 0 poza 28 i 3 oznaczonymi ocenami testowymi wyłączonymi z eksportu i analizy.
 Scorer to walidator struktury, nie scorer jakości odpowiedzi.
 Depozyt: tylko GitHub, bez depozytu zapisowego z DOI, bez DOI.
 Q0: kandydat v13, niezamrożony, bez danych konfirmacyjnych;
