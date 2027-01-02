@@ -73,15 +73,40 @@ against rater knowledge and not against sources either arm
 retrieved; citation presence is not part of the judgement.
 
 Each record gets exactly 2 independent raters. The agreement gate
-is Cohen kappa at least 0.60, with raw agreement reported beside
-it. A record is correct when both raters mark it correct, or when a
-third adjudicator, seeing the same stripped answer and packet,
-resolves a split as correct after the gate passes. If the gate
-fails, labelling stops, raters are retrained and all records are
-relabelled, with no record deleted for disagreement. At most
-2 retraining and relabelling cycles are allowed; if the gate still
-fails after the second cycle, the run is reported as a failed
-measurement and no correctness claim is made from it.
+is nominal Krippendorff alpha over all ratings, reported with a
+95 percent confidence interval from a bootstrap clustered by task,
+because the two arm records of one task are not independent.
+Raw agreement, class marginals and the prevalence of correct
+ratings are reported beside alpha; without marginals a weak rubric
+cannot be told apart from the prevalence paradox. Cohen kappa may
+be reported descriptively only, with its pair population named,
+and never as the gate.
+
+Consequences by interval, fixed before data: alpha at least 0.800
+passes the gate for the primary claim. Alpha from 0.667 to below
+0.800 demotes the primary claim to tentative, named tentative in
+the report title, abstract and label sentence, and the PASS, FAIL
+or INCONCLUSIVE label carries that demotion wherever it appears.
+Alpha below 0.667 fails measurement: labelling stops, raters are
+retrained and all records are relabelled, no record deleted for
+disagreement. At most 2 retraining and relabelling cycles; if
+alpha is still below 0.667 after the second cycle, the run is
+reported as a failed measurement and no correctness claim is made
+from it. A record is correct when both raters mark it correct, or
+when a third adjudicator, seeing the same stripped answer and
+packet, resolves a split as correct after the gate result is
+known. Adjudication never feeds back into alpha: alpha is computed
+on the two independent ratings only.
+
+The thresholds 0.800 and 0.667 are Krippendorff's convention, not
+a law of nature. They are adopted because the cost of a false
+correctness claim here is a published claim about the authors' own
+norm. If a measurement pilot on separate tasks shows 0.800 is
+unreachable for this rubric, that is information about the rubric;
+the threshold is not lowered quietly. Lowering it takes a dated
+amendment before the freeze, with the demoted claim wording
+written out. Merged 2027-01-02 from
+`KRIPPENDORFF-AMENDMENT-EN.md`, which stays as the dated record.
 
 Two measurement falsifiers are added as proposals. Stripping leak
 **[UNFROZEN PROPOSAL]**: after rating, each rater guesses the arm
@@ -119,9 +144,11 @@ Falsifiers, each with its consequence fixed before data:
    10 percentage point ordering claim is reported as falsified in
    this population; INCONCLUSIVE reports no claim in either
    direction and no re-run at a larger n under the same freeze.
-2. Measurement: kappa below 0.60 after the second relabelling
-   cycle, or the stripping-leak gate above. Consequence: failed
-   measurement, no correctness claim.
+2. Measurement: alpha below 0.667 after the second relabelling
+   cycle, or alpha 0.667 to below 0.800 with the tentative
+   demotion refused, or the stripping-leak gate above.
+   Consequence: failed measurement or demoted claim, no silent
+   pass, no correctness claim from a failed measurement.
 3. Cost claim: incremental cost above the frozen limit (section 7),
    or effect at or below 0 making the ratio undefined. Consequence:
    no cost claim; numerator and denominator still reported.
@@ -250,7 +277,7 @@ under a recorded seed. The solver input carries blind identifiers
 and character lengths only. Arm balance per rater is not enforced
 in the solver, because enforcing it would unseal the arm map into
 the assignment step; it is reported after unblinding, per rater,
-beside kappa. The blind assignment file, solver version, seed and
+beside alpha. The blind assignment file, solver version, seed and
 objective bound are receipted with the freeze artefacts of the
 rating stage. The earlier assignment in `../ortools/`
 (64 items, 12 rater slots, 3 ratings per item, pair cap 4, load
@@ -285,7 +312,7 @@ schedule beats 99 hours under these assumptions, plus sensitivity.
 | semantic_audit | 10 | 27 to 37 | coordinator |
 | rater_recruitment | 24 | 4 to 28 | external |
 | rating_window | 48 | 28 to 76 | external |
-| kappa_analysis | 4 | 76 to 80 | coordinator |
+| alpha_analysis | 4 | 76 to 80 | coordinator |
 | redteam | 8 | 80 to 88 | coordinator |
 | manuscript_update | 8 | 88 to 96 | coordinator |
 | package_push | 3 | 96 to 99 | coordinator |
@@ -293,7 +320,7 @@ schedule beats 99 hours under these assumptions, plus sensitivity.
 Sensitivity from the same execution: arm duration halved keeps
 99 hours, doubled gives 104, quadrupled 116; rating window 24
 hours gives 75, 72 hours gives 123; a second coordinator still
-gives 99, because kappa, redteam, manuscript and package form a
+gives 99, because alpha analysis, redteam, manuscript and package form a
 serial chain after the rating window. The one scheduling decision
 that matters is recruiting raters during pool building, starting
 right after freeze at hour 4, not after arms finish.
@@ -432,7 +459,9 @@ date before the first confirmatory run:
 - [ ] Rater count, recruitment and independence records,
       exclusion rules; adjudicator pool
 - [ ] Allocation constraints and pair cap; solver, version, seed
-- [ ] Kappa gate 0.60, relabelling cycle cap 2, adjudication rule
+- [ ] Alpha gate 0.800 / 0.667 with tentative demotion, clustered
+      bootstrap interval, marginals and prevalence reporting,
+      relabelling cycle cap 2, adjudication rule, alpha code hashed
 - [ ] Interval code and version; decision zones; analysis code
       hash; no optional stopping, no interim unblinding
 - [ ] Missingness, replacement and differential-loss rules

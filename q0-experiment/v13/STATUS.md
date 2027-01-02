@@ -1,15 +1,15 @@
 # STATUS - q0-experiment/v13
 
-Date: 2027-01-02. Map of record: [../../CURRENT-STANDARD-EN.md](../../CURRENT-STANDARD-EN.md) / [../../CURRENT-STANDARD-PL.md](../../CURRENT-STANDARD-PL.md). This file points, it creates no new result and freezes nothing. Authorship of the article is unchanged: Paulina Janowska and Gniewka together.
+Date: 2027-01-02. Map of record: `CURRENT-STANDARD-EN.md` / `CURRENT-STANDARD-PL.md` in the article folder. This file points, it creates no new result and freezes nothing.
 
 ## EN
 
-CANDIDATE protocol for the section 13 design, NOT frozen. 312 complete pairs is an unfrozen proposal. The agreement gate in the protocol bytes still says Cohen kappa 0.60; KRIPPENDORFF-AMENDMENT-EN.md and KRIPPENDORFF-AMENDMENT-PL.md in this folder replace it in intent (alpha 0.800/0.667) and freeze is blocked until merged and rehashed. No preregistration filed, no DOI.
+CANDIDATE protocol for section 13 design, NOT frozen. 312 complete pairs is an unfrozen proposal. Agreement gate merged 2027-01-02: nominal Krippendorff alpha 0.800/0.667 with tentative demotion, clustered bootstrap, marginals; alpha code `alpha_analysis.py` tested 4/4 and hashed in SHA256SUMS. Cohen kappa descriptive only. No preregistration filed, no DOI.
 
-Next gate: Merge the amendment, close freeze decisions, DOI deposit, OSF filing before the first confirmatory run.
+Next gate: Paulina signs freeze slots (decision rule, budget, recruitment route), DOI deposit, OSF filing before first confirmatory run. Documentation expansion stopped 2027-01-02: no new modules until experiment runs or is explicitly abandoned.
 
 ## PL
 
-KANDYDAT protokołu projektu z sekcji 13, NIEzamrożony. 312 kompletnych par to propozycja niezamrożona. Bramka zgodności w bajtach protokołu nadal mówi kappa Cohena 0,60; KRIPPENDORFF-AMENDMENT-PL.md i KRIPPENDORFF-AMENDMENT-EN.md w tym folderze zastępują ją w intencji (alfa 0,800/0,667), a zamrożenie jest zablokowane do scalenia i ponownego haszowania. Brak złożonej prerejestracji, brak DOI.
+KANDYDAT protokołu projektu sekcji 13, NIEzamrożony. 312 kompletnych par to propozycja niezamrożona. Bramka zgodności scalona 2027-01-02: nominalna alfa Krippendorffa 0,800/0,667 z degradacją wstępną, bootstrap klastrowany, marginesy; kod alfy `alpha_analysis.py` testy 4/4, zahaszowany w SHA256SUMS. Kappa Cohena tylko opisowo. Brak złożonej prerejestracji, brak DOI.
 
-Następna bramka: Scalić amendament, domknąć decyzje zamrożenia, depozyt DOI, złożenie OSF przed pierwszym przebiegiem konfirmacyjnym.
+Następna bramka: Paulina podpisuje sloty zamrożenia (reguła decyzyjna, budżet, droga rekrutacji), depozyt DOI, złożenie OSF przed pierwszym przebiegiem potwierdzającym. Rozbudowa dokumentacji zatrzymana 2027-01-02: zero nowych modułów, dopóki eksperyment nie ruszy albo nie zostanie jawnie porzucony.

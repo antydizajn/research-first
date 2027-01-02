@@ -1,4 +1,4 @@
-# Krippendorff amendment to Q0 protocol v13, candidate, not merged, not frozen
+# Krippendorff amendment to Q0 protocol v13, MERGED into protocol 2027-01-02, protocol still not frozen
 
 Date: 2027-01-02. Authors: Paulina Janowska and Gniewka.
 Polish twin: `KRIPPENDORFF-AMENDMENT-PL.md`.

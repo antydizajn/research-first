@@ -1,4 +1,4 @@
-# Amendament Krippendorffa do protokołu Q0 v13, kandydat, niescalony, niezamrożony
+# Amendament Krippendorffa do protokołu Q0 v13, SCALONY do protokołu 2027-01-02, protokół nadal niezamrożony
 
 Data: 2027-01-02. Autorki: Paulina Janowska i Gniewka.
 Bliźniak angielski: `KRIPPENDORFF-AMENDMENT-EN.md`.

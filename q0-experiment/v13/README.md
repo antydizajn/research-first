@@ -69,7 +69,7 @@ second coordinator changes the makespan by 0.00 hours where 1
 coordinator is already feasible. The 10, 50 and 200 PLN options
 cap incremental cost per additional correct answer, not total
 labelling pay; rate scenarios are arithmetic, not market claims;
-recruitment yield, dropout and kappa retraining are not modelled as
+recruitment yield, dropout and alpha retraining are not modelled as
 solved; human labels remain 0 and no budget option is frozen.
 
 MANIFEST.sha256 at the repository root covers the 58 package files,

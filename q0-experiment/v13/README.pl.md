@@ -74,7 +74,7 @@ wykonalna. Opcje 10, 50 i 200 zł ograniczają koszt przyrostowy na
 dodatkową poprawną odpowiedź, nie łączne płace etykietowania;
 scenariusze stawek są arytmetyką, nie twierdzeniami o rynku;
 wydajność rekrutacji, wypadnięcia i ponowne szkolenie po bramce
-kappa nie są modelowane jako rozwiązane; etykiet ludzkich nadal
+alfa nie są modelowane jako rozwiązane; etykiet ludzkich nadal
 jest 0 i żadna opcja budżetu nie jest zamrożona.
 
 MANIFEST.sha256 w korzeniu repozytorium obejmuje 58 plików pakietu, a
