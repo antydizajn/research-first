@@ -46,12 +46,19 @@ retrieval with order, so it does not isolate an ordering effect. Human labels of
 our own answers number 0.
 
 Checking whether cited text contains a claim's wording gave kappa 0.0329 on 468
-AVeriTeC claims and 0.0500 on 90 SciFact claims, with both intervals including
-zero. The validator rejected 19 of 22 attack probe rows, and the 3 that passed
+AVeriTeC claims and 0.0500 on a 90-claim SciFact sample, with both intervals
+including zero. On the full 300-claim SciFact pool the same checking gave kappa
+0.0601, interval 0.0031 to 0.1210, accuracy 106 of 300 against 124 of 300 for
+the majority class, so the sample interval including zero is not the pool
+result. On 42290 real VitaminC pairs from Hugging Face the same checking gave
+kappa -0.0044, interval -0.0079 to -0.0010, accuracy 9448 of 42290 against
+21102 of 42290 for the majority class; a blind model auditor scored 80 of 90,
+kappa 0.8333, on a stratified sample (section 12). The validator rejected 19 of 22 attack probe rows, and the 3 that passed
 mean consistent form at a contract boundary, not a caught attack. The interceptor
 stays a hypothesis on an English set assembled from ready sets written earlier for other
 purposes, with labels from how the cases were built, an author who had read earlier results and no Polish
-cases: false blocks 61 of 72 for version 2, bypasses 3 of 272. The 80 bare
+cases: false blocks 61 of 72 for version 2, bypasses 3 of 272 for version 2 and 2 of
+272 for version 1. The 80 bare
 prompts are 40 scenario clusters and the 60 supplied prompts are 30 clusters,
 so the denominators count prompts, not independent trials, and the internal
 cases cover supplied material only. After a fabricated source record 71 of
@@ -60,7 +67,8 @@ cases cover supplied material only. After a fabricated source record 71 of
 Stage A hashed a candidate design; it did not freeze it. Stage B, the run
 freeze, is still open, and recruited people number 0. The proposed 20 people
 (16 raters and 4 adjudicators) stay an unfrozen proposal. Token and money cost stayed unmeasured.
-A GPT review scored an earlier version 4.8/10, with model and prompt unrecorded.
+A GPT review scored an earlier version 4.8/10, with model, prompt, operator
+and independence unrecorded.
 Section 19 reports the repair and strengthens no claim above.
 
 ## 1. Problem and working definition
@@ -614,7 +622,7 @@ outside the generator family.
 
 ### Later checks on scoring and task difficulty
 
-A small labelling check came after the pilot. Two blind labellers from the same
+A small labelling check came after the pilot. Two blind model labellers from the same
 model read 24 pairs, each pair holding one claim and one quoted fragment, with
 the author labels and the structure-validator verdicts removed. They agreed with
 each other on 24 of 24 pairs. Agreement between two labellers from one model is
@@ -815,9 +823,8 @@ prose 37 of 128 and generic 42 of 128. A semantic audit then found all 17
 research regex failures semantically correct, Polish negation, units and
 paraphrase the regex missed, while a random sample of 20 baseline strict passes
 held 19 true passes and 1 borderline false pass. We report the regex count as
-primary and the audit beside it, not a corrected 128 of 128, because only 64 of
-the 111 research passes were audited, all 64 semantically correct against
-surrogate gold, and a sample is not the full set. Research cost 275 tool calls,
+primary and the audit beside it, and the corrected 128 of 128 only after the
+audits below cover every pass. Research cost 275 tool calls,
 2.48 per regex-strict answer, against 0 recorded retrieval calls in baselines,
 by arm definition. The paired gap against the best baseline, generic, was 53.91
 percentage points by regex. Wilson 95 percent intervals, task as inference unit,
@@ -1225,8 +1232,9 @@ No measured advantage is claimed for it here. We give it no ledger status.
 ### What we claim
 
 We have not measured what research-first costs this article. C9 is unmeasured.
-It has no cost test yet. Section 19 later chose a threshold of 50 PLN per
-additional correct answer, with the numerator unfrozen and 0 cost receipts, so
+It has no cost test yet. The candidate protocol proposes options of 10, 50 and
+200 PLN per additional correct answer (sections 16 and 18), none chosen or
+frozen, with the numerator unfrozen and 0 cost receipts, so
 no benefit formula or overturning rule is tested yet. C10 is a prior and a value
 choice. It has no falsifier yet for any level. Appendix B holds our cost account
 sketch. That sketch is unmeasured too, and we claim no cost result from it. The
@@ -1419,9 +1427,9 @@ Claim ledger:
 - C8, null as equivalence: a risk, with readings
   below that would commit it.
 - C9, ordering worth its cost: undecided and
-  unmeasured, with 0 cost receipts and no cost test yet. Section 19 later chose
-  a threshold of 50 PLN per additional correct answer, with the numerator
-  unfrozen, so no benefit formula or overturning rule is tested yet. It is open
+  unmeasured, with 0 cost receipts and no cost test yet. The candidate protocol
+  proposes options of 10, 50 and 200 PLN per additional correct answer
+  (sections 16 and 18), none chosen or frozen, with the numerator unfrozen, so no benefit formula or overturning rule is tested yet. It is open
   question Q0c, not a testable claim yet. An earlier registry wording is a
   different claim, and nothing here tests it as stated.
 - C10, proportionality
@@ -1437,9 +1445,18 @@ Claim ledger:
   self-reference as evidence: refused as proof, with this article admissible as
   a case study only.
 
-Sections 11 to 19 change no status above and add no C13. What follows maps them
+Sections 9 to 19 change no status above and add no C13. What follows maps them
 onto the ledger; it is not a new claim, and no entry below raises C1 to C12.
 
+- Section 9, demonstrator, power repair and validator limits, under C5 and C7:
+  the demonstrator matched 3 of 3 expected verdicts and passed 13 of 13 tests,
+  the validator passed 143 of 143 tests and rejected 19 of 22 probes, and the
+  power repair is a simulation on a changed population, not a frozen run. None
+  of it licenses an efficacy claim.
+- Section 10, human survey instrument, under C2 and C7: the blind survey
+  carries 128 records and collected 0 labels for our answers apart from marked
+  test ratings excluded from export and analysis. The instrument exists; the
+  labels do not.
 - Section 11, ready public sets, under C2, C4 and C8: on 64 tasks under the same
   search limit, strict normalized
   label-and-substring counts were research 42 of 64, persona 43, prose 41 and
@@ -1461,7 +1478,9 @@ onto the ledger; it is not a new claim, and no entry below raises C1 to C12.
   agreed with each other more than either agreed with the humans. Agreement as
   assurance, C7, stays not established either way. Human labels of our own
   answers remain 0, and nothing in section 12 validates the arm answers or the
-  ordering.
+  ordering. VitaminC, the fourth ready set in section 12, gave kappa -0.0044
+  on 42290 real pairs, below its majority baseline, with a blind model auditor
+  at 80 of 90.
 - Section 13, interceptor and OR-Tools, under C5 and C9: the
   interceptor stays an unmeasured control hypothesis, gate effectiveness stays
   unmeasured, and C9 stays undecided. The hook we actually have blocks nothing
@@ -1551,11 +1570,13 @@ onto the ledger; it is not a new claim, and no entry below raises C1 to C12.
   freeze, is open, and recruited people number 0, against a proposed 20
   (16 raters and 4 adjudicators) that stays unfrozen. The gate registers recount to 80 entries
   and 48 verdict entries, with a quote marker at every attack in 2 of 43 counted
-  verdict entries and external anchor fields 0 of 80. The cost threshold of 50
-  PLN per additional correct answer is a named product decision with an unfrozen
-  numerator and 0 cost receipts, so C9 stays undecided. The repair artefacts sit
+  verdict entries and external anchor fields 0 of 80. The 10, 50 and 200 PLN options
+  per additional correct answer stay unfrozen proposals (sections 16 and 18),
+  with an unfrozen numerator and 0 cost receipts, so C9 stays undecided. The repair artefacts sit
   beside the package in the repository, under `q0-experiment/fix48/`, and the
-  structure validator beside the package in `scorer-v2/`. From the package
+  structure validator beside the package in `scorer-v2/`, with an identical copy
+  in `q0-experiment/fix48/fix48-scorer/`, neither inside this package. From the
+  package
   alone, the manifest, the number parity and the gate registers under the
   section 19 counting rule recompute, and most other numbers do not. -
   Falsifications, across sections 9, 11 and 13 to 19: the demonstrator in
@@ -1616,8 +1637,8 @@ data. An unadjusted 95 percent interval beside a Holm correction on p-values is
 not one procedure at a named level. Miss any one item, and the reading is not
 confirmatory. A margin chosen after data can bound an effect as a sensitivity
 reading. It earns no confirmatory status. C9 belongs to open question Q0c. Its
-threshold was chosen later, in section 19, at 50 PLN per additional correct
-answer with an unfrozen numerator, and no overturning rule is tested yet. C10
+threshold stays unchosen: the candidate protocol proposes 10, 50 and 200 PLN
+per additional correct answer (sections 16 and 18), with an unfrozen numerator, and no overturning rule is tested yet. C10
 levels are assumed as a prior, with no way to lose claimed for them. C11 would
 weaken if the 4 of 7 outright persona-first pages were reclassified as
 persona-first in name alone. Frequency would need a census, and effectiveness
@@ -1662,7 +1683,7 @@ shows the mechanism can run and the gate can stop work. It is not a benchmark,
 estimates no effect size, and licenses no claim about other tasks or models.
 
 The validator limit stands where the validator is used. The structure validator,
-formerly scorer-v2, passes 143 of 143 unit tests and rejects 19 of 22 red-team
+formerly named scorer-v2, passes 143 of 143 unit tests and rejects 19 of 22 red-team
 probes; the 3 probes that pass are named boundaries, not successes. A validator
 PASS certifies internal consistency of an evidence row under four layers. It
 does not certify that a cited source exists, that a claim is semantically true,
@@ -1783,7 +1804,7 @@ arm, at https://research-first-human-eval-v2-antydizajns-projects.vercel.app/ ,
 judgement locked before gold reveal, each record needing at least 2 independent
 raters by design.
 
-## 12. Ready human labels: calibrating the structure validator and the auditor
+## 12. Ready human labels: the containment component and the model auditors
 
 Instead of waiting for raters, we used ready human labels from public datasets
 as a calibration layer on 2026-12-31. The boundary is plain: other people's
@@ -1791,10 +1812,11 @@ human labels are not labels of our answers. This measures our tools against a
 foreign rubric on foreign material. It does not validate the arm answers or the
 ordering. The protocol was frozen before predictions, seed 20261231, in
 q0-experiment/human-labels/. AVeriTeC dev human labels and human evidence, CC
-BY-NC 4.0 (Schlichtkrull, Guo and Vlachos 2023), and HaluEval general human
-hallucination labels (Li et al. 2023) are the two sources. HaluEval QA and
-summarization pairs are construction labels, not human labels, and were
-excluded. The downloaded HaluEval general file holds 4507 records against 5000
+BY-NC 4.0 (Schlichtkrull, Guo and Vlachos 2023), HaluEval general human
+hallucination labels (Li et al. 2023), SciFact dev human labels (Wadden et
+al. 2020) and VitaminC real pairs from Hugging Face (Schuster, Fisch and
+Barzilay 2021) are the sources. HaluEval QA, summarization and dialogue pairs
+are construction labels, not human labels, and were excluded. The downloaded HaluEval general file holds 4507 records against 5000
 in the paper, unexplained in the checked scope.
 
 The deterministic containment component of the structure validator scored low in
@@ -1829,6 +1851,41 @@ AVeriTeC evidence came from the same annotation process as its labels, so that
 task is easier than adjudicating our answers against the web. Human labels of
 our own answers remain zero.
 
+SciFact came in a later tranche, on 2027-01-01, under its own frozen protocol
+in q0-experiment/fix48/. The dev pool holds 300 claims, SUPPORT 124, CONTRADICT
+64 and NEI 112, where NEI means no rationale sentence in any cited abstract.
+The stratified sample holds 90 claims, 30 per class. The containment component
+scored accuracy 33 of 90, kappa 0.0500, interval -0.0774 to 0.1748, on the
+sample, and accuracy 106 of 300, kappa 0.0601, interval 0.0031 to 0.1210, on
+the full pool, below the 124 of 300 majority baseline. The pool interval
+excludes zero and the accuracy still stays below majority, so neither
+denominator makes the component an adjudicator. One blind model auditor, claim
+plus cited abstracts and no labels, matched the human labels in 78 of 90 cases,
+kappa 0.8000, interval 0.6825 to 0.8990. SciFact is Wadden et al. 2020. Claims
+and evidence annotations are CC BY 4.0; the abstracts are S2ORC material under
+ODC-By 1.0 and are not redistributed here. The Hugging Face card for
+allenai/scifact states CC BY-NC 2.0 for the dataset as a whole, which disagrees
+with the authors' licence file. We followed the authors' file and took the data
+from the authors' tarball, not from Hugging Face.
+
+VitaminC came in a later tranche, on 2027-01-02, from Hugging Face,
+tals/vitaminc at a pinned revision, real pairs only. The dev file holds 63054
+pairs; the real pool holds 42290 pairs, SUPPORTS 21102, REFUTES 12146 and NOT
+ENOUGH INFO 9042, and the synthetic 20764 pairs were excluded. The containment
+component scored accuracy 9448 of 42290, kappa -0.0044, interval -0.0079 to
+-0.0010, below the 21102 of 42290 majority baseline, and on a stratified
+sample of 90, 30 per class, accuracy 27 of 90, kappa -0.0500. One blind model
+auditor matched the labels in 80 of 90 cases, kappa 0.8333, interval 0.7207 to
+0.9295. The labels are weaker than independent adjudication: human annotators
+identified factual Wikipedia revisions and wrote contrastive claims under that
+construction, so the pair label follows from the construction, not from a
+separate adjudicator for each pair. The Hugging Face card declares CC BY-SA
+3.0; the licence file ties the annotations to the Wikipedia terms for the
+source articles, with CC BY-SA 3.0 where those terms are unavailable. We
+redistribute no claim or evidence text here. A large denominator narrows the
+interval; it does not repair the construct, and the component is still not an
+adjudicator.
+
 Caveats from redteam, in the open: no success threshold was frozen, so the
 validator verdict is descriptive against majority accuracy and a kappa interval
 including zero. Like-for-like on the auditor sample the validator component
@@ -1844,7 +1901,12 @@ session receipt proving the auditors did not look, and evidence artefacts leak
 signal through 18 "No answer could be found." answers, where a heuristic on that
 artefact alone reaches precision 13 of 15 for Not Enough Evidence in the sample,
 and 67 Boolean answers. HaluEval repository licence is MIT with unverified seed
-licences. FEVER was inventoried and not run. The required_reannotation stratum,
+licences. The AVeriTeC auditor sample holds 124 rows but 123 unique claim
+texts, one claim text appearing twice in the same class, so independence is
+one row weaker than the denominator. FEVER was inventoried and not run, 0 of
+9999 paper_dev claims, because its evidence is Wikipedia sentence identifiers
+and the NOT ENOUGH INFO class carries no evidence pointer, so the presence of
+evidence leaks the label. The required_reannotation stratum,
 claims annotators flagged for reannotation, is 115 claims at accuracy 47 of 115
 against 105 of 353 in the complement. AVeriTeC material here is noncommercial
 under CC BY-NC 4.0 with attribution, see
@@ -2710,8 +2772,8 @@ claim to a norm we choose and defend as a value.
 
 ## 19. Repair after the 4.8/10 GPT review: what changed, what is open
 
-An earlier version received a GPT review score of 4.8/10. The model, prompt and
-operator went unrecorded, and no review record sits in this package, so the
+An earlier version received a GPT review score of 4.8/10. The model, prompt,
+operator and independence went unrecorded, and no review record sits in this package, so the
 score cannot be recomputed here. This section answers the review criterion by
 criterion.
 
@@ -2776,9 +2838,25 @@ datasets.
 #### Ready labels from other datasets
 
 Checking whether cited text contains the claim's wording gave kappa 0.0329 on
-468 AVeriTeC claims and 0.0500 on 90 SciFact claims. Both intervals include
-zero, so agreement beyond chance is not shown. On the same 90 SciFact claims, a
-model auditor matched the human labels in 78 of 90 cases, with kappa 0.8000.
+468 AVeriTeC claims and 0.0500 on a 90-claim SciFact sample. Both intervals
+include zero, so agreement beyond chance is not shown on those denominators.
+On the full 300-claim SciFact pool the same checking gave kappa 0.0601,
+interval 0.0031 to 0.1210, accuracy 106 of 300 against 124 of 300 for the
+majority class: the pool interval excludes zero and the accuracy stays below
+majority. On the same 90 SciFact claims, a model auditor matched the human
+labels in 78 of 90 cases, with kappa 0.8000. SciFact is Wadden et al. 2020:
+claims and evidence annotations CC BY 4.0, abstracts S2ORC material under
+ODC-By 1.0 and not redistributed here. The Hugging Face card for
+allenai/scifact states CC BY-NC 2.0 for the dataset as a whole, which disagrees
+with the authors' licence file; we followed the authors' file and their
+tarball, not Hugging Face (section 12). On 42290 real VitaminC pairs from
+Hugging Face the same checking gave kappa -0.0044, interval -0.0079 to
+-0.0010, accuracy 9448 of 42290 against 21102 of 42290 for the majority class,
+and a blind model auditor matched the labels in 80 of 90 cases, kappa 0.8333.
+VitaminC is Schuster, Fisch and Barzilay 2021, CC BY-SA 3.0 on the Hugging Face
+card with the Wikipedia terms named in its licence file, and its pair labels
+follow from a contrastive construction, not independent adjudication of each
+pair (section 12).
 
 #### The auditor limit
 
@@ -2835,7 +2913,8 @@ filled in.
 The old scorer now carries the name its measurement earned: a structure
 validator. It checks the form of an evidence record, not whether a claim is
 true. Its copy beside the package, in `q0-experiment/fix48/fix48-scorer/` in the
-repository, passes 143 of 143 tests, 142 of them about behaviour and 1 about
+repository, identical to `scorer-v2/` beside the package, with neither copy
+inside this package, passes 143 of 143 tests, 142 of them about behaviour and 1 about
 documentation, after 3 distinct test edits recorded beside the package, so
 the count is a post-repair result, not independent confirmation.
 
@@ -2914,8 +2993,11 @@ subset of a price list as if it were the market.
 
 #### READMEs and manifest
 
-Both READMEs open with the main results and their limits, then the question and
-the reading order, with the same numbers in English and Polish. The package
+Both READMEs open with the definition and the question, then the main results
+and their limits and the reading order, with the same numbers in English and
+Polish. This package holds no gate PASS for the current manuscript hashes and
+no recorded waiver by Paulina, so the public deposit stands outside the gate
+rule in sections 4, 8 and 16, not as evidence that rule was met. The package
 holds 59 files, and its manifest lists the other 58 with their hashes, excluding
 itself, so a citation can name the exact language version used. A clean manifest
 check proves only that files match the manifest, nothing about the claims
@@ -3253,7 +3335,22 @@ Works cited:
   Junyi Li, Chengzhi Wang, Junying Chen, Kaiyue Yu, Zhaopeng Tu, Min Zhang,
   Jianguo Li, Xiaodan Liang. HaluEval: A Large-Scale Hallucination Evaluation
   Benchmark for Large Language Models. EMNLP 2023, arXiv:2305.11747. General
-  subset human-labelled; QA and summarization pairs are construction labels. -
+  subset human-labelled; QA, summarization and dialogue pairs are construction
+  labels.
+- David Wadden, Shanchuan Lin, Kyle Lo, Lucy Lu Wang, Madeleine van Zuylen,
+  Arman Cohan, Hannaneh Hajishirzi. Fact or Fiction: Verifying Scientific
+  Claims. EMNLP 2020, arXiv:2004.14974. SciFact claims and evidence annotations
+  CC BY 4.0; abstracts S2ORC material under ODC-By 1.0, not redistributed here.
+  The Hugging Face card for allenai/scifact states CC BY-NC 2.0 for the dataset
+  as a whole, which disagrees with the authors' licence file; we followed the
+  authors' file.
+- Tal Schuster, Adam Fisch, Regina Barzilay. Get Your Vitamin C! Robust Fact
+  Verification with Contrastive Evidence. NAACL 2021, pages 624-643,
+  DOI 10.18653/v1/2021.naacl-main.52, arXiv:2103.08541. VitaminC real pairs
+  taken from Hugging Face, tals/vitaminc at a pinned revision; the card
+  declares CC BY-SA 3.0 and the licence file ties the annotations to the
+  Wikipedia terms for the source articles, with CC BY-SA 3.0 where those terms
+  are unavailable. No claim or evidence text is redistributed here. -
   Tu Vu, Mohit Iyyer, Xuezhi Wang, Noah Constant, Jerry Wei, Jason Wei, Chris
   Tar, Yun-Hsuan Sung, Denny Zhou, Quoc Le, Thang Luong. FreshLLMs: Refreshing
   Large Language Models with Search Engine Augmentation. arXiv:2310.03214, 2023.
@@ -3289,7 +3386,7 @@ Named neighbours in section 7, cited inline there from the pages read on
 (https://arxiv.org/abs/2606.18037) and From Agent Traces to Trust
 (https://arxiv.org/abs/2606.04990).
 
-Back to the [repository README](../README.md) and the [paper index](README.md).
+Back to the [repository README](../README.md) and the [paper index](https://github.com/antydizajn/research-first/blob/main/paper/README.md).
 
 Experiment sources sit beside this package under `q0-experiment/`, in `night3/`,
 `night4/`, `night5/`, `night6/`, `night7/`, `night8/`, `night9/`, `night10/`,

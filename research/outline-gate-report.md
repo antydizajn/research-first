@@ -1,4 +1,4 @@
-> Nakładka depozytu, 2026-12-30: ten plik jest historycznym zapisem roboczym z datą, a jego twierdzenia i statusy zastępuje [rejestr twierdzeń manuskryptu w sekcji 8](../paper/manuscript-pl.md#8-ograniczenia-rejestr-twierdzeń-i-decyzje-otwarte). Czytaj go jako dowód przebiegu pracy, nie jako twierdzenie artykułu.
+> Nakładka depozytu, 2026-12-30: ten plik jest historycznym zapisem roboczym z datą, a jego twierdzenia i statusy zastępuje [spis twierdzeń manuskryptu w sekcji 8](../paper/manuscript-pl.md#8-ograniczenia-spis-twierdzeń-i-decyzje-otwarte). Czytaj go jako dowód przebiegu pracy, nie jako twierdzenie artykułu.
 
 > Wersja angielska: [outline-gate-report-en.md](outline-gate-report-en.md). Polski oryginał jest źródłem; przy rozjeździe wygrywa wersja polska.
 

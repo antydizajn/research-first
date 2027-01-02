@@ -122,14 +122,16 @@ review.
 
 ### English: gate status and gaps
 
-Current counts first. After the
+Dated counts follow. The correction at the top of this index
+carries the current recount. After the
 [dated correction appendix](#dated-correction-appendix-2026-12-30-tranche-a)
-at the end of this index, the ledgers hold 68 entries in all:
+at the end of this index, the ledgers held 68 entries in all:
 English manuscript 45, Polish manuscript 13, outline 10, with
 38 verdict entries of 68 and 4 recorded PASS verdicts. The
 detailed counts below were recounted on 2026-12-30 on all 68
 entries, the 3 correction entries included, so every detailed
-denominator below is a current denominator. The appendix stays
+denominator below is a dated denominator, superseded where the
+correction above recounts it. The appendix stays
 as the dated record of appending those 3 entries.
 
 We recounted the verdict numbers on 2026-12-30 from the
@@ -677,14 +679,16 @@ własna. Nie jest recenzją niezależną.
 
 ### Polski: status bramki i luki
 
-Najpierw liczby bieżące. Po
+Dalej liczby datowane. Korekta na górze tego indeksu niesie
+bieżące przeliczenie. Po
 [dodatku korekty z datą](#dodatek-korekty-z-datą-2026-12-30-tranza-a)
-na końcu tego indeksu rejestry mają razem 68 wpisów:
+na końcu tego indeksu rejestry miały razem 68 wpisów:
 manuskrypt angielski 45, manuskrypt polski 13, konspekt 10,
 przy 38 wpisach z werdyktem z 68 i 4 zapisanych werdyktach
 PASS. Szczegółowe liczby poniżej przeliczyłyśmy 2026-12-30
 na wszystkich 68 wpisach, z 3 wpisami korygującymi włącznie,
-więc każdy szczegółowy mianownik poniżej jest bieżący.
+więc każdy szczegółowy mianownik poniżej jest mianownikiem
+datowanym, zastąpionym tam, gdzie korekta powyżej go przelicza.
 Dodatek zostaje datowanym zapisem dopisania tych 3 wpisów.
 
 Liczby werdyktów przeliczyłyśmy 2026-12-30 z 3 rejestrów

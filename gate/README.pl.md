@@ -102,14 +102,16 @@ własna. Nie jest recenzją niezależną.
 
 ### Polski: status bramki i luki
 
-Najpierw liczby bieżące. Po
+Dalej liczby datowane. Korekta na górze tego indeksu niesie
+bieżące przeliczenie. Po
 [dodatku korekty z datą](#dodatek-korekty-z-datą-2026-12-30-tranza-a)
-na końcu tego indeksu rejestry mają razem 68 wpisów:
+na końcu tego indeksu rejestry miały razem 68 wpisów:
 manuskrypt angielski 45, manuskrypt polski 13, konspekt 10,
 przy 38 wpisach z werdyktem z 68 i 4 zapisanych werdyktach
 PASS. Szczegółowe liczby poniżej przeliczyłyśmy 2026-12-30
 na wszystkich 68 wpisach, z 3 wpisami korygującymi włącznie,
-więc każdy szczegółowy mianownik poniżej jest bieżący.
+więc każdy szczegółowy mianownik poniżej jest mianownikiem
+datowanym, zastąpionym tam, gdzie korekta powyżej go przelicza.
 Dodatek zostaje datowanym zapisem dopisania tych 3 wpisów.
 
 Liczby werdyktów przeliczyłyśmy 2026-12-30 z 3 rejestrów
