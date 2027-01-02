@@ -31,7 +31,8 @@ required accept patterns with no excluding reject pattern, gave research 111 of
 128 against 42 of 128 for the best baseline, at at least 275 tool calls reported
 by the runners and with surrogate reference labels. That contrast bundles
 retrieval with order, so it does not isolate an ordering effect. Human labels of
-our own answers number 0.
+our own answers number 0, apart from 28 and 3 marked test ratings
+excluded from export and analysis (sections 10 and 11).
 
 Checking whether cited text contains a claim's wording gave kappa 0.0329 on 468
 AVeriTeC claims and 0.0500 on a 90-claim SciFact sample, with both intervals
@@ -42,9 +43,10 @@ result. On 42290 VitaminC pairs of revision type real, in 13645 case_id clusters
 from Hugging Face the same checking gave kappa -0.0044, interval -0.0079 to
 -0.0010, accuracy 9448 of 42290 against 21102 of 42290 for the majority
 class. The pair label there follows from a contrastive construction, not
-from independent adjudication of each pair. A blinded model auditor scored
-80 of 90,
-kappa 0.8333, on a stratified sample (section 12). The validator rejected 19 of 22 attack probe rows, and the 3 that passed
+from independent adjudication of each pair. A blinded model auditor
+(blinding was procedural only: gold in the same directory, no session
+receipt proving the auditors did not look) scored 80 of 90, kappa 0.8333,
+on a stratified sample (section 12). The validator rejected 19 of 22 attack probe rows, and the 3 that passed
 mean consistent form at a contract boundary, not a caught attack. The interceptor
 stays a hypothesis on an English set assembled from ready sets written earlier for other
 purposes, with labels from how the cases were built, an author who had read earlier results and no Polish
@@ -1400,8 +1402,8 @@ Claim ledger:
 - C3, activation
   package, with a named-person component, one realisation per domain, in the
   pilot: exploratory pilot estimates from the audit file and the research
-  ledger, not proof, with the corpus-to-skill grounding contrast inconclusive. -
-  C4, method against generic specificity: unseparated in the pilot, with every
+  ledger, not proof, with the corpus-to-skill grounding contrast inconclusive.
+- C4, method against generic specificity: unseparated in the pilot, with every
   share-of-gain claim withdrawn.
 - C5, holds after FAIL audits in the record:
   three cases, none counted as a recorded verdict under canon 1.2.0, with gate
@@ -1444,7 +1446,7 @@ onto the ledger; it is not a new claim, and no entry below raises C1 to C12.
   the validator passed 143 of 143 tests and rejected 19 of 22 probes, and the
   power repair is a simulation on a changed population, not a frozen run. None
   of it licenses an efficacy claim.
-- Section 10, human survey instrument, under C2 and C7: the blind survey
+- Section 10, human survey instrument, under C2 and C7: the partly blind survey, with procedural blinding only,
   carries 128 records and collected 0 labels for our answers apart from 28
   marked test or invalid ratings excluded from export and analysis at the
   2026-12-31 receipt. The instrument exists; the
@@ -1454,7 +1456,8 @@ onto the ledger; it is not a new claim, and no entry below raises C1 to C12.
   label-and-substring counts were research 42 of 64, persona 43, prose 41 and
   generic 43, research led in neither dataset, and against the frozen falsifier
   it did not exceed the best comparators, persona and generic tied, by 10 percentage points. A claim of a 10
-  point ordering advantage in that scope is therefore not made. The result is no
+  point ordering advantage in that scope is therefore not made.
+- The result is no
   measurable advantage in this sample, not equivalence and not proof that
   ordering never matters, for the limits named in section 11: 64 tasks, public
   gold with possible training contamination, dated FreshQA gold, one model
@@ -1464,8 +1467,9 @@ onto the ledger; it is not a new claim, and no entry below raises C1 to C12.
   The deterministic containment component of the structure validator scored 152
   of 468 against 289 of 468 for always answering Refuted, kappa 0.0329 with an
   interval from -0.0055 to 0.0729 that includes zero, and no success threshold
-  was frozen, so that verdict stays descriptive. Two blind model auditors scored
-  96 and 90 of 124 against AVeriTeC labels and balanced accuracy 0.6562 and
+  was frozen, so that verdict stays descriptive. Two blinded model auditors
+  (blinding was procedural only: gold in the same directory, no session
+  receipt proving the auditors did not look) scored 96 and 90 of 124 against AVeriTeC labels and balanced accuracy 0.6562 and
   0.6625 on HaluEval, missing 48 and 42 of 80 human-labelled hallucinations, and
   agreed with each other more than either agreed with the humans. Agreement as
   assurance, C7, stays not established either way. Human labels of our own
@@ -1560,8 +1564,8 @@ onto the ledger; it is not a new claim, and no entry below raises C1 to C12.
   infeasible corner being 120 minutes with 1 coordinator, and a second
   coordinator changes the makespan by 0.00 hours where 1 coordinator is already
   feasible. Human labels remain 0, cost receipts remain 0, and section 18
-  updates one input to the section 16 decisions and takes none of them. -
-  Section 19, repair round, under C5, C9 and C12: it raises none of them and
+  updates one input to the section 16 decisions and takes none of them.
+- Section 19, repair round, under C5, C9 and C12: it raises none of them and
   adds no C13. Stage A hashed a candidate design without freezing it, stage B, the run
   freeze, is open, and recruited people number 0, against a proposed 20
   (16 raters and 4 adjudicators) that stays unfrozen. The gate registers recount to 80 entries
@@ -1576,13 +1580,13 @@ onto the ledger; it is not a new claim, and no entry below raises C1 to C12.
   is excluded and differs between the copies. From the
   package
   alone, the manifest, the number parity and the gate registers under the
-  section 19 counting rule recompute, and most other numbers do not. -
-  Falsifications, across sections 9, 11 and 13 to 19: the demonstrator in
+  section 19 counting rule recompute, and most other numbers do not.
+- Falsifications, across sections 9, 11 and 13 to 19: the demonstrator in
   section 9 matched 3 of 3 expected verdicts and passed 13 of 13 tests,
   including the variant where nothing was done and the variant where search
   stood alone without reading a source, and one case in three variants estimates
   no effect. The frozen falsifier in section 11 was not met, as recorded above.
-  The product rule in section 13 is a named heuristic with three zones, met,
+- The product rule in section 13 is a named heuristic with three zones, met,
   failed and inconclusive between them; at a true effect of exactly 10
   percentage points its pass probability is about 0.50, not the 0.80 power
   computed against zero, and meeting it is not evidence that the lower bound is
@@ -1719,10 +1723,10 @@ that makes Q0 decidable in principle. We may not claim proven efficacy. That
 claim waits for a frozen power-repair v13, fresh tasks, human labels, and a run
 reported in the zone it lands in, including negative and inconclusive.
 
-## 10. Human evaluation layer: a blind survey, live, no labels yet
+## 10. Human evaluation layer: a partly blind survey (procedural blinding only), live, no labels yet
 
 The audit's missing layer was human labels: 0 of 512 main-set exchanges had one.
-On 2026-12-31 we built the instrument, not the labels. A blind survey is live at
+On 2026-12-31 we built the instrument, not the labels. A partly blind survey, with procedural blinding only, is live at
 https://research-first-human-eval-antydizajns-projects.vercel.app/ with 128
 records, 32 per arm, stratified by layer at 12 identity, 12 number, 4 negation
 and 4 missing per arm, seed 20261231. Task sets are disjoint across arms, so no
@@ -1838,8 +1842,9 @@ That measures this component under this rule, not score_row as a whole, which
 these datasets cannot feed honestly. On HaluEval general there is no reference
 fragment, so validator coverage is 0 of 160 in this sample.
 
-Blind model auditors scored higher against AVeriTeC labels than against HaluEval
-labels, on different tasks with no common scale. On a stratified sample of 124
+Blinded model auditors (blinding was procedural only: gold in the same
+directory, no session receipt proving the auditors did not look) scored
+higher against AVeriTeC labels than against HaluEval labels, on different tasks with no common scale. On a stratified sample of 124
 AVeriTeC claims, 31 per class, claim plus human evidence and no labels or URLs,
 two sessions, transcript independence only, scored accuracy 96 and 90 of 124,
 kappa 0.6989 and 0.6344 against the human labels, with Conflicting recall 17 of
@@ -3033,7 +3038,7 @@ Both READMEs open with the definition and the question, then the main results
 and their limits and the reading order, with the same numbers in English and
 Polish. This package holds no gate PASS for the current manuscript hashes.
 Paulina consented to the GitHub push of these bytes; that consent is
-not a gate PASS. These bytes are version 2027-01-02-r5, dated
+not a gate PASS. These bytes are version 2027-01-02-r6, dated
 2027-01-02. These bytes stand publicly deposited on GitHub. Cite the repository
 commit that contains them together with the manifest hash that names
 these bytes, not a later head. Neither that deposit nor a later record deposit of
@@ -3194,11 +3199,11 @@ or drops a condition weakens the definition and gives BLOCKED:
    criteria, and the one register identity for the round
 3. the plan sha256,
    entered in the ledger and anchored outside the register before attacks run;
-   4. the freeze time, with time zone
+4. the freeze time, with time zone
 5. the mandatory classes
 6. the
-   executed-over-planned denominator, removed attacks counted as unexecuted; 7.
-   the reviewers, each with session, model and transcript identifiers and
+   executed-over-planned denominator, removed attacks counted as unexecuted;
+7. the reviewers, each with session, model and transcript identifiers and
    attesting that she read the canon whole before the plan, wrote neither the
    artefact nor the research behind it, and worked separately
 8. the attacks
@@ -3208,7 +3213,7 @@ or drops a condition weakens the definition and gives BLOCKED:
    verdict for the round
 10. quoted evidence for each attack, with each
    reviewer report and attack scenario bound by sha256 of its exact file bytes;
-   11. the disposition of each attack, with evidence behind any rejection, and a
+11. the disposition of each attack, with evidence behind any rejection, and a
    rejected FAIL stays FAIL
 12. the coverage denominator for each reviewer: the
    scope inventory of artefact units, then checked in full, skipped, and why,
@@ -3299,8 +3304,8 @@ Units, defined once here:
   cache read and reasoning stay in separate lines, and a token returning as
   input in a later call is a new billing event in the input line
 - tool use:
-  one recorded use of a tool, including a tool use inside a session segment; -
-  reviewer session segment: at most 60 minutes and at most 20 tool uses in this
+  one recorded use of a tool, including a tool use inside a session segment;
+- reviewer session segment: at most 60 minutes and at most 20 tool uses in this
   sketch, with a longer session split at either cap and each part counted
   separately
 - human person-minute: active human work, with parallel human
@@ -3371,8 +3376,8 @@ Works cited:
 
 - Michael Sejr Schlichtkrull, Zhijiang Guo, Andreas Vlachos. AVeriTeC: A Dataset
   for Real-world Claim Verification with Evidence from the Web. NeurIPS 2023
-  Datasets and Benchmarks, arXiv:2305.13117. Dataset licence CC BY-NC 4.0. -
-  Junyi Li, Chengzhi Wang, Junying Chen, Kaiyue Yu, Zhaopeng Tu, Min Zhang,
+  Datasets and Benchmarks, arXiv:2305.13117. Dataset licence CC BY-NC 4.0.
+- Junyi Li, Chengzhi Wang, Junying Chen, Kaiyue Yu, Zhaopeng Tu, Min Zhang,
   Jianguo Li, Xiaodan Liang. HaluEval: A Large-Scale Hallucination Evaluation
   Benchmark for Large Language Models. EMNLP 2023, arXiv:2305.11747. General
   subset human-labelled; QA, summarization and dialogue pairs are construction
@@ -3391,19 +3396,19 @@ Works cited:
   be6febb761b0b2807687e61e0b5282e459df2fa0, dev.jsonl sha256 544934677f5d133873e6d38f4557f8966f4efa5d3d70874ffe6913f2091b86b5; the card
   declares CC BY-SA 3.0 and the licence file ties the annotations to the
   Wikipedia terms for the source articles, with CC BY-SA 3.0 where those terms
-  are unavailable. No claim or evidence text is redistributed here. -
-  Tu Vu, Mohit Iyyer, Xuezhi Wang, Noah Constant, Jerry Wei, Jason Wei, Chris
+  are unavailable. No claim or evidence text is redistributed here.
+- Tu Vu, Mohit Iyyer, Xuezhi Wang, Noah Constant, Jerry Wei, Jason Wei, Chris
   Tar, Yun-Hsuan Sung, Denny Zhou, Quoc Le, Thang Luong. FreshLLMs: Refreshing
   Large Language Models with Search Engine Augmentation. arXiv:2310.03214, 2023.
-  - Laurent Perron, Vincent Furnon. OR-Tools, version 9.15.6755, Google.
+- Laurent Perron, Vincent Furnon. OR-Tools, version 9.15.6755, Google.
   https://developers.google.com/optimization/. Citation form per Google, How to
   cite OR-Tools and its solvers,
   https://developers.google.com/optimization/support/cite, accessed 2026-12-31.
-  - Laurent Perron, Frédéric Didier. CP-SAT, version 9.15.6755, Google.
+- Laurent Perron, Frédéric Didier. CP-SAT, version 9.15.6755, Google.
   https://developers.google.com/optimization/cp/cp_solver/. Citation form per
   Google, How to cite OR-Tools and its solvers,
   https://developers.google.com/optimization/support/cite, accessed 2026-12-31.
-  - Quinn McNemar. Note on the sampling error of the difference between
+- Quinn McNemar. Note on the sampling error of the difference between
   correlated proportions or percentages. Psychometrika 12(2), 153-157, 1947. DOI
   10.1007/BF02295996.
 - Robert G. Newcombe. Improved confidence intervals for
@@ -3427,7 +3432,7 @@ Named neighbours in section 7, cited inline there from the pages read on
 (https://arxiv.org/abs/2606.18037) and From Agent Traces to Trust
 (https://arxiv.org/abs/2606.04990).
 
-Back to the [repository README](../README.md) and the [paper index](https://github.com/antydizajn/research-first/blob/main/paper/README.md).
+Back to the [repository README](../README.md) and the [paper index](https://github.com/antydizajn/research-first/blob/ab624fd24017ef79bafa77367f17fd4caf7fda7e/paper/README.md).
 
 Experiment sources sit beside this package under `q0-experiment/`, in `night3/`,
 `night4/`, `night5/`, `night6/`, `night7/`, `night8/`, `night9/`, `night10/`,
