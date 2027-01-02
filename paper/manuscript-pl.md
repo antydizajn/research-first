@@ -558,7 +558,7 @@ LangSmith śledzi przebiegi agentek i zamienia ślady w zbiory danych do oceny (
 
 Na żadnej z pięciu odczytanych stron nie widać nakazu, żeby przed szkicem nazwać praktyczki i przeczytać ich wytwory. Nie widać dyscypliny zakresów w prozie. Nie widać bramki redakcyjnej blokującej publikację dokładnych bajtów. Ta piątka oferuje już jako produkty ślady, zbiory, ocenę i testy regresji, według zestawień nazwanych na ich stronach, a ten artykuł żadnej z tych prac nie przypisuje sobie. Trzej sąsiedzi zajmują się pochodzeniem tekstu po jego wygenerowaniu albo przeglądają literaturę.
 
-PaperTrail rozkłada odpowiedź modelu i dokumenty źródłowe na twierdzenia i dowody oraz łączy je ze sobą, a w badaniu na 26 badaczkach i badaczach zaufanie spadło, przy niezmienionym poleganiu na edycjach modelu (https://arxiv.org/abs/2602.21045v1). ProvenanceGuard sprawdza odpowiedzi agentek wobec dowodów źródła z przechwyconych śladów i zwraca wynik dla każdego twierdzenia z decyzją dopuść albo zablokuj, na 281 śladach medycznych (https://arxiv.org/abs/2606.18037). From Agent Traces to Trust porządkuje proweniencję wykonania jako graf przebiegu agentki z typami węzłów, z klasyfikacją o sześciu wymiarach (https://arxiv.org/abs/2606.04990).
+PaperTrail rozkłada odpowiedź modelu i dokumenty źródłowe na twierdzenia i dowody oraz łączy je ze sobą, a w badaniu na 26 badaczkach i badaczach zaufanie spadło, przy niezmienionym poleganiu na edycjach modelu (https://arxiv.org/abs/2602.21045v1). ProvenanceGuard sprawdza odpowiedzi agentek wobec dowodów źródła z przechwyconych śladów i zwraca wynik dla każdego twierdzenia z decyzją dopuść albo zablokuj, na 281 śladach medycznych (https://arxiv.org/abs/2606.18037v4). From Agent Traces to Trust porządkuje proweniencję wykonania jako graf przebiegu agentki z typami węzłów, z klasyfikacją o sześciu wymiarach (https://arxiv.org/abs/2606.04990v6).
 
 Żadna z trzech odczytanych stron nie nakazuje lektury przed szkicem.
 
@@ -1235,7 +1235,7 @@ Co do popytu, nasz własny zapis pokazuje 0 sprzedaży, 0 klientów i 0 list ocz
 
 #### Pliki README i manifest
 
-Oba pliki README otwierają się definicją i pytaniem, a dopiero potem głównymi wynikami, ich granicami i kolejnością czytania, z tymi samymi liczbami po polsku i po angielsku. Ten pakiet nie zawiera PASS bramki dla bieżących odcisków manuskryptów. Paulina wyraziła zgodę na push tych bajtów na GitHuba; ta zgoda nie jest PASS bramki. Te bajty to wersja 2027-01-02-r17, z datą 2027-01-02. Te bajty stoją publicznie zdeponowane na GitHubie. Cytuj commit repozytorium, który je zawiera, razem z odciskiem manifestu, który nazywa te bajty, nie późniejszą głowę. Ani ten depozyt, ani późniejszy depozyt tych bajtów w rekordzie nie byłby dowodem, że regułę bramki z sekcji 4, 8 i 16 spełniono. Pakiet ma 85 plików, a manifest wymienia pozostałe 84 z odciskami i wyklucza sam siebie. Cytowanie może więc nazwać dokładną wersję językową, z której korzystało. Czyste sprawdzenie manifestu dowodzi tylko zgodności plików z manifestem, a o twierdzeniach w środku milczy.
+Oba pliki README otwierają się definicją i pytaniem, a dopiero potem głównymi wynikami, ich granicami i kolejnością czytania, z tymi samymi liczbami po polsku i po angielsku. Ten pakiet nie zawiera PASS bramki dla bieżących odcisków manuskryptów. Paulina wyraziła zgodę na push tych bajtów na GitHuba; ta zgoda nie jest PASS bramki. Te bajty to wersja 2027-01-02-r18, z datą 2027-01-02. Te bajty stoją publicznie zdeponowane na GitHubie. Cytuj commit repozytorium, który je zawiera, razem z odciskiem manifestu, który nazywa te bajty, nie późniejszą głowę. Ani ten depozyt, ani późniejszy depozyt tych bajtów w rekordzie nie byłby dowodem, że regułę bramki z sekcji 4, 8 i 16 spełniono. Pakiet ma 85 plików, a manifest wymienia pozostałe 84 z odciskami i wyklucza sam siebie. Cytowanie może więc nazwać dokładną wersję językową, z której korzystało. Czyste sprawdzenie manifestu dowodzi tylko zgodności plików z manifestem, a o twierdzeniach w środku milczy.
 
 #### Co da się przeliczyć z pakietu
 
@@ -1409,7 +1409,7 @@ Dzieła cytowane:
 - Shuai Xiao, Su Liu, Weikai Zhou, Jialun Wu, Xinjie He, Zhiyuan Lin, Qiyang Xie. When Does Persona Prompting Actually Help? A Retrieval and Metric Analysis of Expert Role Injection in LLMs. arXiv:2605.29420v1, 2026-05-28, cs.AI, cs.LG. Proweniencja: wynik zbiorczy nieodtwarzalny, mianownik typów pytań krótszy o 6, podejrzane cytowania w sekcji I.
 - Pedro Henrique Luz de Araujo, Paul Röttger, Dirk Hovy, Benjamin Roth. Principled Personas: Defining and Measuring the Intended Effects of Persona Prompting on Task Performance. arXiv:2508.19764v1, 2025-08-27, cs.CL.
 
-Wersja opublikowana: Proceedings of EMNLP 2025, DOI 10.18653/v1/2025.emnlp-main.1364. Czytana wersja: wersja arXiv, a nie wersja z materiałów EMNLP 2025. Liczby 9 modeli i 27 zadań pochodzą z abstraktu. Status lektury sporny, domknięcie niepodane. Luki dotyczą wersji arXiv: tekst główny przeczytany częściowo, dodatek nieczytany częściowo, ryciny znamy tylko z podpisów.
+Wersja opublikowana: Proceedings of EMNLP 2025, strony 26845-26874, DOI 10.18653/v1/2025.emnlp-main.1364. Czytana wersja: wersja arXiv, a nie wersja z materiałów EMNLP 2025. Liczby 9 modeli i 27 zadań pochodzą z abstraktu. Status lektury sporny, domknięcie niepodane. Luki dotyczą wersji arXiv: tekst główny przeczytany częściowo, dodatek nieczytany częściowo, ryciny znamy tylko z podpisów.
 
 - Timothy Kassis. mimeo: Compiling Public Expert Corpora into Agent Skills and Testing What Transfers. arXiv:2609.00453v1, 2026-08-31, cs.AI. Lektura podzielona: 2861 z 4216 linii i 1355 z 4216 linii, tylko pokrycie łączne.
 
@@ -1417,14 +1417,14 @@ Wersja opublikowana: Proceedings of EMNLP 2025, DOI 10.18653/v1/2025.emnlp-main.
 
 - Qianxue Xia. Agreement Is Not Assurance: Evidence-Independent Safety Gates for Agentic AI in DER-Rich Distribution Grids. arXiv:2611.15363v1, 2026-11-11, eess.SY. Luka lektury: suplementu nie przeczytano.
 
-- Michael Sejr Schlichtkrull, Zhijiang Guo, Andreas Vlachos. AVeriTeC: A Dataset for Real-world Claim Verification with Evidence from the Web. NeurIPS 2023 Datasets and Benchmarks, arXiv:2305.13117. Licencja zestawu CC BY-NC 4.0.
+- Michael Sejr Schlichtkrull, Zhijiang Guo, Andreas Vlachos. AVeriTeC: A Dataset for Real-world Claim Verification with Evidence from the Web. NeurIPS 2023 Datasets and Benchmarks, arXiv:2305.13117v3. Licencja zestawu CC BY-NC 4.0.
 
-- Junyi Li, Chengzhi Wang, Junying Chen, Kaiyue Yu, Zhaopeng Tu, Min Zhang, Jianguo Li, Xiaodan Liang. HaluEval: A Large-Scale Hallucination Evaluation Benchmark for Large Language Models. EMNLP 2023, arXiv:2305.11747. Podzbiór ogólny (general) etykietowany przez ludzi; pary pytań i odpowiedzi (QA), streszczeń (summarization) i dialogów (dialogue) to etykiety z konstrukcji.
+- Junyi Li, Xiaoxue Cheng, Wayne Xin Zhao, Jian-Yun Nie, Ji-Rong Wen. HaluEval: A Large-Scale Hallucination Evaluation Benchmark for Large Language Models. EMNLP 2023, arXiv:2305.11747v3. Podzbiór ogólny (general) etykietowany przez ludzi; pary pytań i odpowiedzi (QA), streszczeń (summarization) i dialogów (dialogue) to etykiety z konstrukcji.
 
-- David Wadden, Shanchuan Lin, Kyle Lo, Lucy Lu Wang, Madeleine van Zuylen, Arman Cohan, Hannaneh Hajishirzi. Fact or Fiction: Verifying Scientific Claims. EMNLP 2020, arXiv:2004.14974. Twierdzenia i anotacje dowodowe SciFact na CC BY 4.0; abstrakty to materiał S2ORC na ODC-By 1.0, nie są tu redystrybuowane. Karta Hugging Face dla allenai/scifact podaje CC BY-NC 2.0 dla całego zestawu, co rozjeżdża się z plikiem licencji autorów; poszłyśmy za plikiem autorów.
-- Tal Schuster, Adam Fisch, Regina Barzilay. Get Your Vitamin C! Robust Fact Verification with Contrastive Evidence. NAACL 2021, strony 624-643, DOI 10.18653/v1/2021.naacl-main.52, arXiv:2103.08541. Pary VitaminC typu real wzięte z Hugging Face, tals/vitaminc w przypiętej rewizji be6febb761b0b2807687e61e0b5282e459df2fa0, dev.jsonl o odcisku sha256 544934677f5d133873e6d38f4557f8966f4efa5d3d70874ffe6913f2091b86b5; karta deklaruje CC BY-SA 3.0, a plik licencji wiąże anotacje z warunkami Wikipedii dla artykułów źródłowych, przy CC BY-SA 3.0 tam, gdzie warunki Wikipedii są niedostępne. Tekstu twierdzeń ani dowodów tu nie redystrybuujemy.
+- David Wadden, Shanchuan Lin, Kyle Lo, Lucy Lu Wang, Madeleine van Zuylen, Arman Cohan, Hannaneh Hajishirzi. Fact or Fiction: Verifying Scientific Claims. EMNLP 2020, arXiv:2004.14974v6. Twierdzenia i anotacje dowodowe SciFact na CC BY 4.0; abstrakty to materiał S2ORC na ODC-By 1.0, nie są tu redystrybuowane. Karta Hugging Face dla allenai/scifact podaje CC BY-NC 2.0 dla całego zestawu, co rozjeżdża się z plikiem licencji autorów; poszłyśmy za plikiem autorów.
+- Tal Schuster, Adam Fisch, Regina Barzilay. Get Your Vitamin C! Robust Fact Verification with Contrastive Evidence. NAACL 2021, strony 624-643, DOI 10.18653/v1/2021.naacl-main.52, arXiv:2103.08541v1. Pary VitaminC typu real wzięte z Hugging Face, tals/vitaminc w przypiętej rewizji be6febb761b0b2807687e61e0b5282e459df2fa0, dev.jsonl o odcisku sha256 544934677f5d133873e6d38f4557f8966f4efa5d3d70874ffe6913f2091b86b5; karta deklaruje CC BY-SA 3.0, a plik licencji wiąże anotacje z warunkami Wikipedii dla artykułów źródłowych, przy CC BY-SA 3.0 tam, gdzie warunki Wikipedii są niedostępne. Tekstu twierdzeń ani dowodów tu nie redystrybuujemy.
 
-- Tu Vu, Mohit Iyyer, Xuezhi Wang, Noah Constant, Jerry Wei, Jason Wei, Chris Tar, Yun-Hsuan Sung, Denny Zhou, Quoc Le, Thang Luong. FreshLLMs: Refreshing Large Language Models with Search Engine Augmentation. arXiv:2310.03214, 2023.
+- Tu Vu, Mohit Iyyer, Xuezhi Wang, Noah Constant, Jerry Wei, Jason Wei, Chris Tar, Yun-Hsuan Sung, Denny Zhou, Quoc Le, Thang Luong. FreshLLMs: Refreshing Large Language Models with Search Engine Augmentation. arXiv:2310.03214v2, 2023.
 
 - Laurent Perron, Vincent Furnon. OR-Tools, wersja 9.15.6755, Google. https://developers.google.com/optimization/. Forma cytowania według Google, How to cite OR-Tools and its solvers, https://developers.google.com/optimization/support/cite, dostęp 2026-12-31.
 
@@ -1433,14 +1433,20 @@ Wersja opublikowana: Proceedings of EMNLP 2025, DOI 10.18653/v1/2025.emnlp-main.
 Forma cytowania według Google, How to cite OR-Tools and its solvers, https://developers.google.com/optimization/support/cite, dostęp 2026-12-31.
 - Quinn McNemar. Note on the sampling error of the difference between correlated proportions or percentages. Psychometrika 12(2), 153-157, 1947. DOI 10.1007/BF02295996.
 
-- Robert G. Newcombe. Improved confidence intervals for the difference between binomial proportions based on paired data. Statistics in Medicine 17(22), 2635-2650, 1998. DOI 10.1002/(SICI)1097-0258(19981130)17:22<2635::AID-SIM954>3.0.CO;2-C.
+- Robert G. Newcombe. Improved confidence intervals for the difference between binomial proportions based on paired data. Statistics in Medicine 17(22), 2635-2650, 1998. DOI `10.1002/(SICI)1097-0258(19981130)17:22<2635::AID-SIM954>3.0.CO;2-C`.
 
 - Edwin B. Wilson. Probable inference, the law of succession, and statistical inference. Journal of the American Statistical Association 22(158), 209-212,
 1927. DOI 10.2307/2276774.
 
 - Jacob Cohen. A coefficient of agreement for nominal scales. Educational and Psychological Measurement 20(1), 37-46, 1960. DOI 10.1177/001316446002000104.
 
-Nazwani sąsiedzi z sekcji 7, cytowani tam w tekście ze stron przeczytanych 2026-12-30: LangSmith (https://info.langchain.com/llm-observability), Langfuse (https://langfuse.com/docs), Braintrust (https://www.braintrust.dev/learn/ai-observability/v0), Arize Phoenix (https://arize.com/phoenix/), DeepEval (https://deepeval.com), PaperTrail (https://arxiv.org/abs/2602.21045v1), ProvenanceGuard (https://arxiv.org/abs/2606.18037) i From Agent Traces to Trust (https://arxiv.org/abs/2606.04990). Powrót do [README repozytorium](../README.pl.md) i [indeksu artykułu](https://github.com/antydizajn/research-first/blob/426bb8e2a1b7fcc6044aa1d5f3a8f5a869c6397c/paper/README.md#polski).
+Nazwani sąsiedzi z sekcji 7, cytowani tam w tekście ze stron przeczytanych 2026-12-30: LangSmith (https://info.langchain.com/llm-observability), Langfuse (https://langfuse.com/docs), Braintrust (https://www.braintrust.dev/learn/ai-observability/v0), Arize Phoenix (https://arize.com/phoenix/) i DeepEval (https://deepeval.com). Trzej sąsiedzi z arXiv, z pełnymi wpisami:
+
+- Anna Martin-Boyle, Cara A.C. Leckey, Martha C. Brown i Harmanpreet Kaur. PaperTrail: A Claim-Evidence Interface for Grounding Provenance in LLM-based Scholarly Q&A. Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems, arXiv:2602.21045v1, 2026-02-24. DOI 10.1145/3772318.3791101.
+- Ander Alvarez, Santhiya Rajan, Alessandro Genuardi, Oliver Wirjadi, Samuel Mugel i Román Orús. ProvenanceGuard: Source-Aware Factuality Verification for MCP-Based LLM Agents. arXiv:2606.18037v4, 2026-12-14.
+- Yiqi Wang, Jiaqi Zhang, Zhangkai Wu, Taotao Cai, Zirui Liu, Zequn Sun, Mingkai Zheng, Manqing Dong, Yu-Xuan Qiu, Xuefei Yin i Yanming Zhu. From Agent Traces to Trust: A Survey of Evidence Tracing and Execution Provenance in LLM Agents. arXiv:2606.04990v6, 2026-10-15.
+
+Powrót do [README repozytorium](../README.pl.md) i [indeksu artykułu](https://github.com/antydizajn/research-first/blob/426bb8e2a1b7fcc6044aa1d5f3a8f5a869c6397c/paper/README.md#polski).
 
 Źródła eksperymentów są poza tym pakietem, w `q0-experiment/`, w `night3/`, `night4/`, `night5/`, `night6/`, `night7/`, `night8/`, `night9/`, `night10/`, `night11/`, `human-eval-v2/`, `ready-set/`, `ortools/`, `human-labels/`, `interceptor/` i `v13/`. Dla każdego z tych folderów odciski plików są przy plikach, na liście `SHA256SUMS` każdego folderu i w `q0-experiment/SHA256SUMS` w korzeniu q0, nie w tym manuskrypcie. Zmieniony plik eksperymentu zmienia wtedy własną listę i nie zmienia tego tekstu.
 

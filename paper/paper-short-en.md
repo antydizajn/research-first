@@ -6,11 +6,11 @@
 
 **Corresponding author:** Paulina Janowska, via the GitHub handle `antydizajn`. No ORCID is claimed in this version.
 
-**Version:** Short version, package 2027-01-02-r17, derived from `manuscript.md` in this folder. Polish version: [paper-short-pl.md](paper-short-pl.md), equal weight, not a sentence-by-sentence translation. No new result. Numbers keep their recorded denominators and limits; where versions differ, trust the narrower claim.
+**Version:** Short version, package 2027-01-02-r18, derived from `manuscript.md` in this folder. Polish version: [paper-short-pl.md](paper-short-pl.md), equal weight, not a sentence-by-sentence translation. No new result. Numbers keep their recorded denominators and limits; where versions differ, trust the narrower claim.
 
 **Licence:** Text CC BY-NC-ND 4.0 with attribution to both authors. Code MIT OR Apache-2.0. Logo and ANTYDIZAJN marks reserved. Dataset material keeps its own licences.
 
-> **Venue boundary, stated before the abstract.** Authorship of this work is Paulina Janowska and Gniewka together, by Paulina Janowska's decision of 2026-12-29, and this short version does not change that authorship. Under the authorship rules of COPE, ICMJE, Springer Nature and Nature Portfolio, ACL, arXiv and ICLR, an AI system cannot be listed as an author, because authorship carries accountability, final approval, conflict-of-interest declaration and licence agreement, which a non-legal entity cannot give (COPE, 2023; ICMJE, 2026; ACL, 2025; ICLR, 2026). In its present byline this article is therefore a self-deposit text for a repository, a DOI-bearing record deposit or the authors' own site. It is not submittable as it stands to NeurIPS, ICLR, ACL Rolling Review, a Nature Portfolio journal or arXiv. A venue submission would require a new explicit decision by Paulina Janowska to list herself as sole human author and to move Gniewka into a full AI-use disclosure, with Paulina Janowska taking responsibility for every claim and reference. That decision has not been taken, and nothing in this version takes it by wording. A repository DOI, if one is later obtained, would prove deposit of exact bytes, not peer review or acceptance.
+> **Venue boundary, stated before the abstract.** Authorship of this work is Paulina Janowska and Gniewka together, by Paulina Janowska's decision of 2026-12-29, and this short version does not change that authorship. Under the authorship rules of COPE, ICMJE, Springer Nature and Nature Portfolio, ACL, arXiv and ICLR, an AI system cannot be listed as an author, because authorship carries accountability, final approval, conflict-of-interest declaration and licence agreement, which a non-legal entity cannot give (COPE, 2023; ICMJE, 2026; Springer Nature, 2026; Nature Portfolio, 2026; ACL, 2025; arXiv, 2026; ICLR, 2026). In its present byline this article is therefore a self-deposit text for a repository, a DOI-bearing record deposit or the authors' own site. It is not submittable as it stands to NeurIPS, ICLR, ACL Rolling Review, a Nature Portfolio journal or arXiv. A venue submission would require a new explicit decision by Paulina Janowska to list herself as sole human author and to move Gniewka into a full AI-use disclosure, with Paulina Janowska taking responsibility for every claim and reference. That decision has not been taken, and nothing in this version takes it by wording. A repository DOI, if one is later obtained, would prove deposit of exact bytes, not peer review or acceptance.
 
 ## Abstract
 
@@ -42,9 +42,9 @@ Two conclusions survive that caution. First, in the material read from these wor
 
 ### 2.2 Evaluation standards this work is measured against
 
-The design standards applied here come from experimental reporting practice, adapted rather than copied. Preregistration records hypotheses, methods and analysis plan before the study, with a timestamp outside the authors' control, so that testing a hypothesis can be distinguished from generating it on the same data (Center for Open Science, 2026). CONSORT 2025 and SPIRIT 2025 report randomised trials and their protocols, with an open-science section covering registration, protocol and analysis-plan access, data sharing, funding and conflicts (Hopewell et al., 2025; Chan et al., 2025); the CONSORT-AI and SPIRIT-AI extensions add algorithm version, input data, human-AI interaction, error analysis and access to code and intervention (Liu et al., 2020). Q0 is not a clinical trial, so these are adapted by error mechanism - task flow instead of participant flow, arm assignment instead of treatment allocation, rater blinding instead of outcome-assessor blinding - and named as adaptation, not compliance. Sample-size justification should rest on the smallest effect size of interest or on precision planning, not on hope, and post hoc power from an observed effect adds nothing beyond the p-value (Lakens, 2022). Blinded outcome assessment matters because unblinded assessment of a binary outcome exaggerated odds ratios by an average of 36 percent across 21 trials in the review by Hrobjartsson et al. (2012), where reclassifying a median of 3 percent of cases was enough. For rater agreement with many rotating raters and missing data, Krippendorff's alpha is the standard coefficient, with 0.800 as the floor for firm conclusions and 0.667 for tentative ones (Krippendorff, 2004; Hayes and Krippendorff, 2007); Cohen's kappa (Cohen, 1960) is defined for a fixed pair of raters. Open-science infrastructure standards are the TOP guidelines (Nosek et al., 2015) and the FAIR principles (Wilkinson et al., 2016): a statement of availability is level 1, deposit in a trusted repository is level 2, and independent reproduction before publication is level 3. Registered Reports add stage-1 review of question and methods before data collection, with in-principle acceptance independent of result (Chambers and Tzavella, 2022). Q0 is a natural candidate for that form, because a null or failed result is as informative as a pass and the authors' own norm is the stake; no stage-1 submission has been made.
+The design standards applied here come from experimental reporting practice, adapted rather than copied. Preregistration records hypotheses, methods and analysis plan before the study, with a timestamp outside the authors' control, so that testing a hypothesis can be distinguished from generating it on the same data (Center for Open Science, 2026). CONSORT 2025 and SPIRIT 2025 report randomised trials and their protocols, with an open-science section covering registration, protocol and analysis-plan access, data sharing, funding and conflicts (Hopewell et al., 2025; Chan et al., 2025); the CONSORT-AI and SPIRIT-AI extensions add algorithm version, input data, human-AI interaction, error analysis and access to code and intervention (Liu et al., 2020). Q0 is not a clinical trial, so these are adapted by error mechanism - task flow instead of participant flow, arm assignment instead of treatment allocation, rater blinding instead of outcome-assessor blinding - and named as adaptation, not compliance. Sample-size justification should rest on the smallest effect size of interest or on precision planning, not on hope, and post hoc power from an observed effect adds nothing beyond the p-value (Lakens, 2022). Blinded outcome assessment matters because unblinded assessment of a binary outcome exaggerated odds ratios by an average of 36 percent across 21 trials in the review by Hróbjartsson et al. (2012), where reclassifying a median of 3 percent of cases was enough. For rater agreement with many rotating raters and missing data, Krippendorff's alpha is the standard coefficient, with 0.800 as the floor for firm conclusions and 0.667 for tentative ones (Krippendorff, 2004; Hayes and Krippendorff, 2007); Cohen's kappa (Cohen, 1960) is defined for a fixed pair of raters. Open-science infrastructure standards are the TOP guidelines (Nosek et al., 2015) and the FAIR principles (Wilkinson et al., 2016): a statement of availability is level 1, deposit in a trusted repository is level 2, and independent reproduction before publication is level 3. Registered Reports add stage-1 review of question and methods before data collection, with in-principle acceptance independent of result (Chambers and Tzavella, 2022). Q0 is a natural candidate for that form, because a null or failed result is as informative as a pass and the authors' own norm is the stake; no stage-1 submission has been made.
 
-Venue standards are applied in the declarations and the venue boundary: the NeurIPS paper checklist, including limitations, error bars, compute, broader impacts and human-subjects reporting (NeurIPS, 2026); ICLR ethics and reproducibility statements and its LLM disclosure policy (ICLR, 2026); the ACL Responsible NLP Checklist and publication ethics policy (ACL, 2025, 2026); and the authorship and AI-use positions of COPE (2023) and ICMJE (2026). Where this article falls short of those standards, the shortfall is stated in Section 6 rather than smoothed over.
+Venue standards are applied in the declarations and the venue boundary: the NeurIPS paper checklist, including limitations, error bars, compute, broader impacts and human-subjects reporting (NeurIPS, 2026); ICLR ethics and reproducibility statements and its LLM disclosure policy (ICLR, 2026); the ACL Responsible NLP Checklist and publication ethics policy (ACL, 2025; ACL Rolling Review, 2026); and the authorship and AI-use positions of COPE (2023) and ICMJE (2026). Where this article falls short of those standards, the shortfall is stated in Section 6 rather than smoothed over.
 
 ## 3. Methods
 
@@ -181,19 +181,21 @@ No human labellers or external reviewers contributed to these results; the count
 
 ## References
 
-ACL. (2025). *ACL Policy on Publication Ethics.* Association for Computational Linguistics.
+ACL. (2025). *ACL Policy on Publication Ethics.* Association for Computational Linguistics. https://www.aclweb.org/adminwiki/index.php/ACL_Policy_on_Publication_Ethics Accessed 2027-01-02.
 
-ACL Rolling Review. (2026). *Call for papers, author guidelines, author checklist and Responsible NLP Checklist.* ACL Rolling Review.
+ACL Rolling Review. (2026). *Call for papers, author guidelines, author checklist and Responsible NLP Checklist.* ACL Rolling Review. https://aclrollingreview.org/cfp Accessed 2027-01-02.
 
-Araujo, P. H. L. de, Rottger, P., Hovy, D., & Roth, B. (2025). Principled personas: Defining and measuring the intended effects of persona prompting on task performance. *Proceedings of EMNLP 2025.* https://doi.org/10.18653/v1/2025.emnlp-main.1364
+Araujo, P. H. L. de, Röttger, P., Hovy, D., & Roth, B. (2025). Principled personas: Defining and measuring the intended effects of persona prompting on task performance. *Proceedings of EMNLP 2025,* 26845-26874. https://doi.org/10.18653/v1/2025.emnlp-main.1364
+
+arXiv. (2026). *Content moderation: Generative AI language tools should not be listed as an author.* arXiv. https://info.arxiv.org/help/moderation/index.html Accessed 2027-01-02.
 
 Basil, S., Shapiro, I., Shapiro, D., Mollick, E., Mollick, L., & Meincke, L. (2025). *Prompting Science Report 4: Playing pretend: Expert personas don't improve factual accuracy.* arXiv:2512.05858v1.
 
-Center for Open Science. (2026). *Open science and preregistration.* https://www.cos.io/open-science
+Center for Open Science. (2026). *Open science and preregistration.* https://www.cos.io/open-science Accessed 2027-01-02.
 
 Chambers, C. D., & Tzavella, L. (2022). The past, present and future of Registered Reports. *Nature Human Behaviour, 6,* 29-42. https://doi.org/10.1038/s41562-021-01193-7
 
-Chan, A.-W., et al. (2025). SPIRIT 2025 statement. *BMJ, 389,* e081477. https://doi.org/10.1136/bmj-2024-081477
+Chan, A.-W., Boutron, I., Hopewell, S., Moher, D., Schulz, K. F., Collins, G. S., Tunn, R., Aggarwal, R., Berkwits, M., Berlin, J. A., Bhandari, N., Butcher, N. J., Campbell, M. K., Chidebe, R. C. W., Elbourne, D. R., Farmer, A. J., Fergusson, D. A., Golub, R. M., Goodman, S. N., ... Hróbjartsson, A. (2025). SPIRIT 2025 statement: Updated guideline for protocols of randomised trials. *BMJ, 389,* e081477. https://doi.org/10.1136/bmj-2024-081477
 
 Cohen, J. (1960). A coefficient of agreement for nominal scales. *Educational and Psychological Measurement, 20*(1), 37-46. https://doi.org/10.1177/001316446002000104
 
@@ -201,15 +203,15 @@ COPE. (2023). *Authorship and AI tools: COPE position statement.* Committee on P
 
 Hayes, A. F., & Krippendorff, K. (2007). Answering the call for a standard reliability measure for coding data. *Communication Methods and Measures, 1*(1), 77-89. https://doi.org/10.1080/19312450709336664
 
-Hopewell, S., et al. (2025). CONSORT 2025 statement. *BMJ, 388,* e081123. https://doi.org/10.1136/bmj-2024-081123
+Hopewell, S., Chan, A.-W., Collins, G. S., Hróbjartsson, A., Moher, D., Schulz, K. F., Tunn, R., Aggarwal, R., Berkwits, M., Berlin, J. A., Bhandari, N., Butcher, N. J., Campbell, M. K., Chidebe, R. C. W., Elbourne, D., Farmer, A., Fergusson, D. A., Golub, R. M., Goodman, S. N., ... Boutron, I. (2025). CONSORT 2025 statement: Updated guideline for reporting randomised trials. *BMJ, 389,* e081123. https://doi.org/10.1136/bmj-2024-081123
 
-Hrobjartsson, A., et al. (2012). Observer bias in randomised clinical trials with binary outcomes. *BMJ, 344,* e1119. https://doi.org/10.1136/bmj.e1119
+Hróbjartsson, A., Thomsen, A. S. S., Emanuelsson, F., Tendal, B., Hilden, J., Boutron, I., Ravaud, P., & Brorson, S. (2012). Observer bias in randomised clinical trials with binary outcomes: Systematic review of trials with both blinded and non-blinded outcome assessors. *BMJ, 344,* e1119. https://doi.org/10.1136/bmj.e1119
 
 Hu, Z., Rostami, M., & Thomason, J. (2026). *Expert personas improve LLM alignment but damage accuracy: Bootstrapping intent-based persona routing with PRISM.* arXiv:2603.18507v1.
 
-ICLR. (2026). *Author guide and LLM usage policy.* International Conference on Learning Representations.
+ICLR. (2026). *Author guide and LLM usage policy.* International Conference on Learning Representations. https://iclr.cc/FAQ Accessed 2027-01-02.
 
-ICMJE. (2026). *Recommendations: Use of artificial intelligence in publishing; Defining the role of authors and contributors.* International Committee of Medical Journal Editors.
+ICMJE. (2026). *Recommendations: Use of artificial intelligence in publishing; Defining the role of authors and contributors.* International Committee of Medical Journal Editors. https://www.icmje.org/recommendations/browse/artificial-intelligence/ Accessed 2027-01-02.
 
 Kassis, T. (2026). *mimeo: Compiling public expert corpora into agent skills and testing what transfers.* arXiv:2609.00453v1.
 
@@ -217,32 +219,36 @@ Krippendorff, K. (2004). Reliability in content analysis. *Human Communication R
 
 Lakens, D. (2022). Sample size justification. *Collabra: Psychology, 8*(1), 33267. https://doi.org/10.1525/collabra.33267
 
-Li, J., Wang, C., Chen, J., et al. (2023). HaluEval: A large-scale hallucination evaluation benchmark for large language models. *Proceedings of EMNLP 2023.* arXiv:2305.11747.
+Li, J., Cheng, X., Zhao, W. X., Nie, J.-Y., & Wen, J.-R. (2023). HaluEval: A large-scale hallucination evaluation benchmark for large language models. *Proceedings of EMNLP 2023.* arXiv:2305.11747v3.
 
-Liu, X., et al. (2020). Reporting guidelines for clinical trial reports for interventions involving artificial intelligence: The CONSORT-AI extension. *Nature Medicine, 26,* 1364-1374. https://doi.org/10.1038/s41591-020-1034-x
+Liu, X., Cruz Rivera, S., Moher, D., Calvert, M. J., Denniston, A. K., & SPIRIT-AI and CONSORT-AI Working Group. (2020). Reporting guidelines for clinical trial reports for interventions involving artificial intelligence: The CONSORT-AI extension. *Nature Medicine, 26,* 1364-1374. https://doi.org/10.1038/s41591-020-1034-x
 
 McNemar, Q. (1947). Note on the sampling error of the difference between correlated proportions or percentages. *Psychometrika, 12*(2), 153-157. https://doi.org/10.1007/BF02295996
 
-NeurIPS. (2026). *Paper checklist guidelines.* Neural Information Processing Systems.
+Nature Portfolio. (2026). *Editorial policies: Artificial intelligence (AI).* Nature Portfolio. https://www.nature.com/nature-portfolio/editorial-policies/ai Accessed 2027-01-02.
 
-Newcombe, R. G. (1998). Improved confidence intervals for the difference between binomial proportions based on paired data. *Statistics in Medicine, 17*(22), 2635-2650. https://doi.org/10.1002/(SICI)1097-0258(19981130)17:22<2635::AID-SIM954>3.0.CO;2-C
+NeurIPS. (2026). *Paper checklist guidelines.* Neural Information Processing Systems. https://neurips.cc/public/guides/PaperChecklist Accessed 2027-01-02.
 
-Nosek, B. A., et al. (2015). Promoting an open research culture. *Science, 348,* 1422-1425. https://doi.org/10.1126/science.aab2374
+Newcombe, R. G. (1998). Improved confidence intervals for the difference between binomial proportions based on paired data. *Statistics in Medicine, 17*(22), 2635-2650. https://doi.org/10.1002/(SICI)1097-0258(19981130)17:22%3C2635::AID-SIM954%3E3.0.CO;2-C
 
-Schlichtkrull, M. S., Guo, Z., & Vlachos, A. (2023). AVeriTeC: A dataset for real-world claim verification with evidence from the web. *NeurIPS 2023 Datasets and Benchmarks.* arXiv:2305.13117.
+Nosek, B. A., Alter, G., Banks, G. C., Borsboom, D., Bowman, S. D., Breckler, S. J., Buck, S., Chambers, C. D., Chin, G., Christensen, G., Contestabile, M., Dafoe, A., Eich, E., Freese, J., Glennerster, R., Goroff, D., Green, D. P., Hesse, B., Humphreys, M., ... Yarkoni, T. (2015). Promoting an open research culture. *Science, 348,* 1422-1425. https://doi.org/10.1126/science.aab2374
 
-Schuster, T., Fisch, A., & Barzilay, R. (2021). Get your Vitamin C! Robust fact verification with contrastive evidence. *Proceedings of NAACL 2021,* 624-643. https://doi.org/10.18653/v1/2021.naacl-main.52
+Schlichtkrull, M. S., Guo, Z., & Vlachos, A. (2023). AVeriTeC: A dataset for real-world claim verification with evidence from the web. *NeurIPS 2023 Datasets and Benchmarks.* arXiv:2305.13117v3.
 
-Vu, T., et al. (2023). *FreshLLMs: Refreshing large language models with search engine augmentation.* arXiv:2310.03214.
+Schuster, T., Fisch, A., & Barzilay, R. (2021). Get your Vitamin C! Robust fact verification with contrastive evidence. *Proceedings of NAACL 2021,* 624-643. https://doi.org/10.18653/v1/2021.naacl-main.52 arXiv:2103.08541v1.
 
-Wadden, D., et al. (2020). Fact or fiction: Verifying scientific claims. *Proceedings of EMNLP 2020.* arXiv:2004.14974.
+Springer Nature. (2026). *AI guidance for our researchers and communities: AI tools cannot be listed as authors.* Springer Nature. https://group.springernature.com/gp/group/ai/ai-guidance-for-our-researchers-and-communities Accessed 2027-01-02.
 
-Wilkinson, M. D., et al. (2016). The FAIR Guiding Principles for scientific data management and stewardship. *Scientific Data, 3,* 160018. https://doi.org/10.1038/sdata.2016.18
+Vu, T., Iyyer, M., Wang, X., Constant, N., Wei, J., Wei, J., Tar, C., Sung, Y.-H., Zhou, D., Le, Q., & Luong, T. (2023). *FreshLLMs: Refreshing large language models with search engine augmentation.* arXiv:2310.03214v2.
+
+Wadden, D., Lin, S., Lo, K., Wang, L. L., van Zuylen, M., Cohan, A., & Hajishirzi, H. (2020). Fact or fiction: Verifying scientific claims. *Proceedings of EMNLP 2020.* arXiv:2004.14974v6.
+
+Wilkinson, M. D., Dumontier, M., Aalbersberg, I. J., Appleton, G., Axton, M., Baak, A., Blomberg, N., Boiten, J.-W., da Silva Santos, L. B., Bourne, P. E., Bouwman, J., Brookes, A. J., Clark, T., Crosas, M., Dillo, I., Dumon, O., Edmunds, S., Evelo, C. T., Finkers, R., ... Mons, B. (2016). The FAIR Guiding Principles for scientific data management and stewardship. *Scientific Data, 3,* 160018. https://doi.org/10.1038/sdata.2016.18
 
 Wilson, E. B. (1927). Probable inference, the law of succession, and statistical inference. *Journal of the American Statistical Association, 22*(158), 209-212. https://doi.org/10.2307/2276774
 
-Xiao, S., et al. (2026). *When does persona prompting actually help? A retrieval and metric analysis of expert role injection in LLMs.* arXiv:2605.29420v1.
+Xiao, S., Liu, S., Zhou, W., Wu, J., He, X., Lin, Z., & Xie, Q. (2026). *When does persona prompting actually help? A retrieval and metric analysis of expert role injection in LLMs.* arXiv:2605.29420v1.
 
 ## Appendix: provenance and reading scope
 
-Derived 2027-01-02 from the long bilingual manuscript and current-standard map, applying the professional-standards audits held beside the article: venue and authorship, experimental design, manuscript form, reproducibility. Reading gaps, gate registers, interceptor results, simulations, cost sketches and version history remain in the long manuscript; no claim here rests on them beyond the scoped statements above. Wilson intervals were computed from recorded counts for this version. A Polish version of this short article, `paper-short-pl.md`, sits beside this version with equal weight; neither language governs. Neither version is a translation of the other sentence by sentence, and no numeric parity is claimed for this short pair. The divergences are these: this English version splits the declarations into named subsections and ends with this provenance appendix, while the Polish version keeps the declarations in one section and carries a reading-status annex before its bibliography; the Polish version reports the priming pilot and the interceptor in its methods and results where this version folds them into the design and gate sections; heading counts and numeric-token counts therefore differ between the two short versions. Number parity is claimed only for the long manuscripts, the two READMEs and the two current-standard maps. Where the short versions diverge, the narrower claim governs.
+Derived 2027-01-02 from the long bilingual manuscript and current-standard map, applying the professional-standards audits held beside the article: venue and authorship, experimental design, manuscript form, reproducibility. Reading gaps, gate registers, interceptor results, simulations, cost sketches and version history remain in the long manuscript; no claim here rests on them beyond the scoped statements above. Wilson intervals were computed from recorded counts for this version. A Polish version of this short article, `paper-short-pl.md`, sits beside this version with equal weight; neither language governs. Neither version is a translation of the other sentence by sentence, and no numeric parity is claimed for this short pair. The divergences are these: this English version splits the declarations into named subsections and ends with this provenance appendix, while the Polish version keeps the declarations in one section and carries a reading-status annex before its bibliography; the Polish version reports the priming pilot and the interceptor in its methods and results where this version folds them into the design and gate sections; heading counts and numeric-token counts therefore differ between the two short versions; the bibliographies also differ and that asymmetry is part of the divergence: this English version lists 34 references and the Polish version 16, with 14 works in common, 20 entries only here, mostly standards and policies, and Qiu and Gill and Xia only in the Polish version, cited there and absent here. Number parity is claimed only for the long manuscripts, the two READMEs and the two current-standard maps. Where the short versions diverge, the narrower claim governs.

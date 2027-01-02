@@ -111,7 +111,7 @@ konfirmacyjny jest deklaracją autorek, nie własnością zapisu.
 ## 2. CONSORT i SPIRIT, adaptacja, nie kostium
 
 CONSORT 2025 to zaktualizowana wytyczna raportowania badań
-randomizowanych (Hopewell i in., BMJ 2025, 388:e081123,
+randomizowanych (Hopewell i in., BMJ 2025, 389:e081123,
 doi:10.1136/bmj-2024-081123). SPIRIT 2025 to odpowiednik dla
 protokołów (Chan i in., BMJ 2025, 389:e081477,
 doi:10.1136/bmj-2024-081477). Oba zestawy mają teraz sekcję
@@ -451,7 +451,7 @@ Do sekcji 10 protokołu v13 dopisać, przed pierwszym przebiegiem:
 
 ## Źródła pierwotne
 
-- Hopewell S. i in. CONSORT 2025 Statement. BMJ 2025, 388:e081123.
+- Hopewell S. i in. CONSORT 2025 Statement. BMJ 2025, 389:e081123.
   doi:10.1136/bmj-2024-081123.
 - Chan A.-W. i in. SPIRIT 2025 statement. BMJ 2025, 389:e081477.
   doi:10.1136/bmj-2024-081477.

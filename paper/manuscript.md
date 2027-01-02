@@ -1357,9 +1357,11 @@ evidence and maps them, and in a study with 26 researchers it lowered trust
 while reliance behaviour stayed unchanged (https://arxiv.org/abs/2602.21045v1).
 ProvenanceGuard checks agent answers against source evidence from captured
 traces and returns a verdict per claim with an allow or block decision,
-evaluated on 281 medical traces (https://arxiv.org/abs/2606.18037). From Agent
+evaluated on 281 medical traces (https://arxiv.org/abs/2606.18037v4). From
+Agent
 Traces to Trust surveys execution provenance as a typed graph of an agent run,
-with a taxonomy of six dimensions (https://arxiv.org/abs/2606.04990). None of
+with a taxonomy of six dimensions (https://arxiv.org/abs/2606.04990v6). None
+of
 the three pages read sets a reading order before the draft. None tests a persona
 label against reading named practitioners. Each holds something this article
 lacks: a human study, a blocking checker with measured numbers, and a broader
@@ -3039,7 +3041,7 @@ Both READMEs open with the definition and the question, then the main results
 and their limits and the reading order, with the same numbers in English and
 Polish. This package holds no passed review under the gate rule for the current manuscript hashes.
 Paulina consented to the GitHub push of these bytes; that consent is
-not a passed review. These bytes are version 2027-01-02-r17, dated
+not a passed review. These bytes are version 2027-01-02-r18, dated
 2027-01-02. These bytes stand publicly deposited on GitHub. Cite the repository
 commit that contains them together with the manifest hash that names
 these bytes, not a later head. Neither that deposit nor a later record deposit of
@@ -3357,7 +3359,8 @@ Works cited:
   Paul Röttger, Dirk Hovy, Benjamin Roth. Principled Personas: Defining and
   Measuring the Intended Effects of Persona Prompting on Task Performance.
   arXiv:2508.19764v1, 2025-08-27, cs.CL. Published version: Proceedings of EMNLP
-  2025, DOI 10.18653/v1/2025.emnlp-main.1364. Version read: the arXiv version,
+  2025, pages 26845-26874, DOI 10.18653/v1/2025.emnlp-main.1364. Version
+  read: the arXiv version,
   not the EMNLP 2025 proceedings version. The 9 models and 27 tasks rest on the
   abstract. Reading status disputed, closure unrecorded. Reading gaps attach to
   the arXiv version: main text read in part, appendix unread in part, figures
@@ -3377,22 +3380,22 @@ Works cited:
 
 - Michael Sejr Schlichtkrull, Zhijiang Guo, Andreas Vlachos. AVeriTeC: A Dataset
   for Real-world Claim Verification with Evidence from the Web. NeurIPS 2023
-  Datasets and Benchmarks, arXiv:2305.13117. Dataset licence CC BY-NC 4.0.
-- Junyi Li, Chengzhi Wang, Junying Chen, Kaiyue Yu, Zhaopeng Tu, Min Zhang,
-  Jianguo Li, Xiaodan Liang. HaluEval: A Large-Scale Hallucination Evaluation
-  Benchmark for Large Language Models. EMNLP 2023, arXiv:2305.11747. General
+  Datasets and Benchmarks, arXiv:2305.13117v3. Dataset licence CC BY-NC 4.0.
+- Junyi Li, Xiaoxue Cheng, Wayne Xin Zhao, Jian-Yun Nie, Ji-Rong Wen.
+  HaluEval: A Large-Scale Hallucination Evaluation Benchmark for Large
+  Language Models. EMNLP 2023, arXiv:2305.11747v3. General
   subset human-labelled; QA, summarization and dialogue pairs are construction
   labels.
 - David Wadden, Shanchuan Lin, Kyle Lo, Lucy Lu Wang, Madeleine van Zuylen,
   Arman Cohan, Hannaneh Hajishirzi. Fact or Fiction: Verifying Scientific
-  Claims. EMNLP 2020, arXiv:2004.14974. SciFact claims and evidence annotations
+  Claims. EMNLP 2020, arXiv:2004.14974v6. SciFact claims and evidence annotations
   CC BY 4.0; abstracts S2ORC material under ODC-By 1.0, not redistributed here.
   The Hugging Face card for allenai/scifact states CC BY-NC 2.0 for the dataset
   as a whole, which disagrees with the authors' licence file; we followed the
   authors' file.
 - Tal Schuster, Adam Fisch, Regina Barzilay. Get Your Vitamin C! Robust Fact
   Verification with Contrastive Evidence. NAACL 2021, pages 624-643,
-  DOI 10.18653/v1/2021.naacl-main.52, arXiv:2103.08541. VitaminC pairs of
+  DOI 10.18653/v1/2021.naacl-main.52, arXiv:2103.08541v1. VitaminC pairs of
   revision type real taken from Hugging Face, tals/vitaminc at pinned revision
   be6febb761b0b2807687e61e0b5282e459df2fa0, dev.jsonl sha256 544934677f5d133873e6d38f4557f8966f4efa5d3d70874ffe6913f2091b86b5; the card
   declares CC BY-SA 3.0 and the licence file ties the annotations to the
@@ -3400,7 +3403,7 @@ Works cited:
   are unavailable. No claim or evidence text is redistributed here.
 - Tu Vu, Mohit Iyyer, Xuezhi Wang, Noah Constant, Jerry Wei, Jason Wei, Chris
   Tar, Yun-Hsuan Sung, Denny Zhou, Quoc Le, Thang Luong. FreshLLMs: Refreshing
-  Large Language Models with Search Engine Augmentation. arXiv:2310.03214, 2023.
+  Large Language Models with Search Engine Augmentation. arXiv:2310.03214v2, 2023.
 - Laurent Perron, Vincent Furnon. OR-Tools, version 9.15.6755, Google.
   https://developers.google.com/optimization/. Citation form per Google, How to
   cite OR-Tools and its solvers,
@@ -3415,7 +3418,7 @@ Works cited:
 - Robert G. Newcombe. Improved confidence intervals for
   the difference between binomial proportions based on paired data. Statistics
   in Medicine 17(22), 2635-2650, 1998. DOI
-  10.1002/(SICI)1097-0258(19981130)17:22<2635::AID-SIM954>3.0.CO;2-C.
+  `10.1002/(SICI)1097-0258(19981130)17:22<2635::AID-SIM954>3.0.CO;2-C`.
 - Edwin B.
   Wilson. Probable inference, the law of succession, and statistical inference.
   Journal of the American Statistical Association 22(158), 209-212, 1927. DOI
@@ -3428,10 +3431,21 @@ Named neighbours in section 7, cited inline there from the pages read on
 2026-12-30: LangSmith (https://info.langchain.com/llm-observability), Langfuse
 (https://langfuse.com/docs), Braintrust
 (https://www.braintrust.dev/learn/ai-observability/v0), Arize Phoenix
-(https://arize.com/phoenix/), DeepEval (https://deepeval.com), PaperTrail
-(https://arxiv.org/abs/2602.21045v1), ProvenanceGuard
-(https://arxiv.org/abs/2606.18037) and From Agent Traces to Trust
-(https://arxiv.org/abs/2606.04990).
+(https://arize.com/phoenix/) and DeepEval (https://deepeval.com). The three
+arXiv neighbours, with full entries:
+
+- Anna Martin-Boyle, Cara A.C. Leckey, Martha C. Brown, Harmanpreet Kaur.
+  PaperTrail: A Claim-Evidence Interface for Grounding Provenance in
+  LLM-based Scholarly Q&A. Proceedings of the 2026 CHI Conference on Human
+  Factors in Computing Systems, arXiv:2602.21045v1, 2026-02-24.
+  DOI 10.1145/3772318.3791101.
+- Ander Alvarez, Santhiya Rajan, Alessandro Genuardi, Oliver Wirjadi, Samuel
+  Mugel, Román Orús. ProvenanceGuard: Source-Aware Factuality Verification
+  for MCP-Based LLM Agents. arXiv:2606.18037v4, 2026-12-14.
+- Yiqi Wang, Jiaqi Zhang, Zhangkai Wu, Taotao Cai, Zirui Liu, Zequn Sun,
+  Mingkai Zheng, Manqing Dong, Yu-Xuan Qiu, Xuefei Yin, Yanming Zhu. From
+  Agent Traces to Trust: A Survey of Evidence Tracing and Execution
+  Provenance in LLM Agents. arXiv:2606.04990v6, 2026-10-15.
 
 Back to the [repository README](../README.md) and the [paper index](https://github.com/antydizajn/research-first/blob/426bb8e2a1b7fcc6044aa1d5f3a8f5a869c6397c/paper/README.md).
 

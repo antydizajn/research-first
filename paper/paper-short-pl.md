@@ -8,7 +8,7 @@
 
 **Ujawnienie dotyczące AI:** Gniewka jest agentką AI i współautorką tego dzieła. Paulina Janowska ustaliła autorstwo słowami „Paulina i Gniewka razem” 2026-12-29 o 19:06 CET, a decyzja ta dotyczy tylko tego dzieła. Odpowiedzialność za treść, decyzje o publikacji i zgodność z wymogami miejsca publikacji ponosi Paulina Janowska jako autorka będąca człowiekiem. Forma ujawnienia wkładu AI wymaga dostosowania do zasad wybranego czasopisma lub archiwum.
 
-**Wersja:** wersja krótka, pakiet 2027-01-02-r17. Wersja angielska: [paper-short-en.md](paper-short-en.md), równa waga, nie tłumaczenie zdanie w zdanie.
+**Wersja:** wersja krótka, pakiet 2027-01-02-r18. Wersja angielska: [paper-short-en.md](paper-short-en.md), równa waga, nie tłumaczenie zdanie w zdanie.
 
 **Licencja tekstu:** CC BY-NC-ND 4.0, zgodnie z decyzją Pauliny Janowskiej z 2027-01-02 zapisaną w manuskrypcie źródłowym. Kod w repozytorium źródłowym objęty jest licencją podwójną MIT OR Apache-2.0 do wyboru odbiorcy. Materiał osób trzecich zachowuje prawa własnych autorek i autorów oraz licencje podane przy każdym zbiorze danych.
 
@@ -58,7 +58,7 @@ Dwa pierwsze sprawdzenia nocne nie rozdzieliły ramion na suficie, 150 na 150 w 
 
 ### 3.4. Test główny przy równym limicie wyszukiwania
 
-2026-12-31 uruchomiłyśmy cztery warianty kolejności na publicznych zestawach. Próbka ustalona przed wynikami to 64 zadania, 32 z AVeriTeC (Schlichtkrull, Guo i Vlachos 2023) i 32 z FreshQA (Vu i in. 2023), migawka z 2026-04-21, ziarno 20261231. Każde ramię, research, persona, proza i generic, szukało od jednego do dwóch razy na zadanie, więc limit był ten sam, ale zapytania i źródła mogły się różnić. Cztery sesje dały 256 odpowiedzi. Ramiona różniły się treścią instrukcji, nie samą kolejnością. Główną regułą było ścisłe znormalizowane dopasowanie etykiety w AVeriTeC i podciągu odpowiedzi lub aliasu we FreshQA, obok audytu semantycznego wszystkich odpowiedzi przez jedną audytorkę modelową. Zamrożonym warunkiem obalenia było przekroczenie najlepszych odniesień o 10 punktów procentowych. Jednostką jest zadanie, korekty na wielokrotne porównania nie zastosowano, a przedziały Wilsona 95 procent obliczono na potrzeby tej wersji z liczb manuskryptu i oznaczono w tabeli jako opisowe.
+2026-12-31 uruchomiłyśmy cztery warianty kolejności na publicznych zestawach. Próbka ustalona przed wynikami to 64 zadania, 32 z AVeriTeC (Schlichtkrull, Guo i Vlachos 2023) i 32 z FreshQA (Vu i in. 2023), migawka z 2026-04-21, ziarno 20261231. Każde ramię, research, persona, proza i generic, szukało od jednego do dwóch razy na zadanie, więc limit był ten sam, ale zapytania i źródła mogły się różnić. Cztery sesje dały 256 odpowiedzi. Ramiona różniły się treścią instrukcji, nie samą kolejnością. Główną regułą było ścisłe znormalizowane dopasowanie etykiety w AVeriTeC i podciągu odpowiedzi lub aliasu we FreshQA, obok audytu semantycznego wszystkich odpowiedzi przez jedną audytorkę modelową. Zamrożonym warunkiem obalenia było przekroczenie najlepszych odniesień o 10 punktów procentowych. Jednostką jest zadanie, korekty na wielokrotne porównania nie zastosowano, a przedziały Wilsona 95 procent (Wilson 1927) obliczono na potrzeby tej wersji z liczb manuskryptu i oznaczono w tabeli jako opisowe.
 
 ### 3.5. Kalibracja narzędzi na gotowych etykietach
 
@@ -78,7 +78,7 @@ Aktywacja wobec etykiety wyniosła +1,19 punktu w eksperymencie 5 i +0,92 w eksp
 
 ### 4.2. Świeże fakty: pakiet wyszukiwania działa w tym zestawie, kolejność nie jest oddzielona
 
-W zestawie 128 świeżych zadań program regex policzył research 111 na 128, persona 40 na 128, proza 37 na 128 i generic 42 na 128. Różnica wobec najlepszego odniesienia to 53,91 punktu procentowego, przedział różnicy sparowanej około 43,5 do 64,3 punktu, przy najlepszym odniesieniu wybranym z 3 porównań bez korekty. Przekroczyła próg praktyczny 10 punktów z protokołu bez progu kosztu, przy 275 wywołaniach narzędzi w ramieniu research i zerze w odniesieniach z definicji. Audyt semantyczny wszystkich 512 wymian dał skorygowane 128, 43, 43 i 47 na 128, przy granicznych niepoliczonych jako poprawne. Wynik 128 na 128 znaczy zgodność z zastępczym wzorcem, nie prawdę o świecie. Wzorzec jest zastępczy, 18 na 128 rekordów nie pochodzi ze źródeł pierwotnych, ludzkich etykiet własnych odpowiedzi jest zero poza 28 i 3 oznaczonymi ocenami testowymi wyłączonymi z eksportu i analizy, a rodzina modelu jedna. To wspiera pakiet wyszukiwania i instrukcji. Nie oddziela kolejności.
+W zestawie 128 świeżych zadań program regex policzył research 111 na 128, persona 40 na 128, proza 37 na 128 i generic 42 na 128. Różnica wobec najlepszego odniesienia to 53,91 punktu procentowego, przedział różnicy sparowanej około 43,5 do 64,3 punktu, przy najlepszym odniesieniu wybranym z 3 porównań bez korekty; metody tego przedziału zapis źródłowy nie nazywa, a nazwanymi metodami różnic sparowanych w wersji angielskiej są przedział Newcombe'a (Newcombe 1998) i test McNemara (McNemar 1947), więc przypisanie tego przedziału jednej z nich byłoby zgadywaniem. Przekroczyła próg praktyczny 10 punktów z protokołu bez progu kosztu, przy 275 wywołaniach narzędzi w ramieniu research i zerze w odniesieniach z definicji. Audyt semantyczny wszystkich 512 wymian dał skorygowane 128, 43, 43 i 47 na 128, przy granicznych niepoliczonych jako poprawne. Wynik 128 na 128 znaczy zgodność z zastępczym wzorcem, nie prawdę o świecie. Wzorzec jest zastępczy, 18 na 128 rekordów nie pochodzi ze źródeł pierwotnych, ludzkich etykiet własnych odpowiedzi jest zero poza 28 i 3 oznaczonymi ocenami testowymi wyłączonymi z eksportu i analizy, a rodzina modelu jedna. To wspiera pakiet wyszukiwania i instrukcji. Nie oddziela kolejności.
 
 Sprawdzenie rozdzielające dało 32 na 32 dla obu kolejności z obowiązkowym wyszukiwaniem i 0 na 32 dla obu bez wyszukiwania. Różnica kolejności wewnątrz wyszukiwania to 0,00 punktu procentowego, więc warunek obalenia 10 punktów nie przeszedł, a twierdzenie o kolejności zostaje bez wsparcia. Kontrast wyszukiwania 100,00 punktu łączy dostęp z instrukcją wstrzymywania się i nie szacuje ogólnej korzyści z wyszukiwania. Koszt to 32 i 33 wywołania narzędzi, czasu nie zmierzono. Sprawdzenie nie pokazuje, że kolejność nigdy nie ma znaczenia, ani że ma.
 
@@ -192,7 +192,7 @@ Lukę lektury liczymy, gdy tekst główny przeczytano częściowo, dodatek lub s
 
 ## Bibliografia
 
-Araujo, Pedro Henrique Luz de, Paul Röttger, Dirk Hovy i Benjamin Roth. 2025. Principled Personas: Defining and Measuring the Intended Effects of Persona Prompting on Task Performance. arXiv:2508.19764v1. Wersja opublikowana: Proceedings of EMNLP 2025, DOI 10.18653/v1/2025.emnlp-main.1364.
+Araujo, Pedro Henrique Luz de, Paul Röttger, Dirk Hovy i Benjamin Roth. 2025. Principled Personas: Defining and Measuring the Intended Effects of Persona Prompting on Task Performance. arXiv:2508.19764v1. Wersja opublikowana: Proceedings of EMNLP 2025, strony 26845-26874, DOI 10.18653/v1/2025.emnlp-main.1364.
 
 Basil, Savir, Ina Shapiro, Dan Shapiro, Ethan Mollick, Lilach Mollick i Lennart Meincke. 2025. Prompting Science Report 4: Playing Pretend: Expert Personas Don't Improve Factual Accuracy. arXiv:2512.05858v1.
 
@@ -202,21 +202,21 @@ Hu, Zizhao, Mohammad Rostami i Jesse Thomason. 2026. Expert Personas Improve LLM
 
 Kassis, Timothy. 2026. mimeo: Compiling Public Expert Corpora into Agent Skills and Testing What Transfers. arXiv:2609.00453v1.
 
-Li, Junyi, Chengzhi Wang, Junying Chen, Kaiyue Yu, Zhaopeng Tu, Min Zhang, Jianguo Li i Xiaodan Liang. 2023. HaluEval: A Large-Scale Hallucination Evaluation Benchmark for Large Language Models. EMNLP 2023, arXiv:2305.11747.
+Li, Junyi, Xiaoxue Cheng, Wayne Xin Zhao, Jian-Yun Nie i Ji-Rong Wen. 2023. HaluEval: A Large-Scale Hallucination Evaluation Benchmark for Large Language Models. EMNLP 2023, arXiv:2305.11747v3.
 
 McNemar, Quinn. 1947. Note on the sampling error of the difference between correlated proportions or percentages. Psychometrika 12(2): 153-157. DOI 10.1007/BF02295996.
 
-Newcombe, Robert G. 1998. Improved confidence intervals for the difference between binomial proportions based on paired data. Statistics in Medicine 17(22): 2635-2650. DOI 10.1002/(SICI)1097-0258(19981130)17:22<2635::AID-SIM954>3.0.CO;2-C.
+Newcombe, Robert G. 1998. Improved confidence intervals for the difference between binomial proportions based on paired data. Statistics in Medicine 17(22): 2635-2650. DOI `10.1002/(SICI)1097-0258(19981130)17:22<2635::AID-SIM954>3.0.CO;2-C`.
 
 Qiu, Eric S. i Joyce Gill. 2026. Adversarial Review: Structured Disagreement for Grounded Agentic Code Review. arXiv:2608.18167v1.
 
-Schlichtkrull, Michael Sejr, Zhijiang Guo i Andreas Vlachos. 2023. AVeriTeC: A Dataset for Real-world Claim Verification with Evidence from the Web. NeurIPS 2023 Datasets and Benchmarks, arXiv:2305.13117.
+Schlichtkrull, Michael Sejr, Zhijiang Guo i Andreas Vlachos. 2023. AVeriTeC: A Dataset for Real-world Claim Verification with Evidence from the Web. NeurIPS 2023 Datasets and Benchmarks, arXiv:2305.13117v3.
 
-Schuster, Tal, Adam Fisch i Regina Barzilay. 2021. Get Your Vitamin C! Robust Fact Verification with Contrastive Evidence. NAACL 2021, strony 624-643. DOI 10.18653/v1/2021.naacl-main.52, arXiv:2103.08541.
+Schuster, Tal, Adam Fisch i Regina Barzilay. 2021. Get Your Vitamin C! Robust Fact Verification with Contrastive Evidence. NAACL 2021, strony 624-643. DOI 10.18653/v1/2021.naacl-main.52, arXiv:2103.08541v1.
 
-Vu, Tu, Mohit Iyyer, Xuezhi Wang, Noah Constant, Jerry Wei, Jason Wei, Chris Tar, Yun-Hsuan Sung, Denny Zhou, Quoc Le i Thang Luong. 2023. FreshLLMs: Refreshing Large Language Models with Search Engine Augmentation. arXiv:2310.03214.
+Vu, Tu, Mohit Iyyer, Xuezhi Wang, Noah Constant, Jerry Wei, Jason Wei, Chris Tar, Yun-Hsuan Sung, Denny Zhou, Quoc Le i Thang Luong. 2023. FreshLLMs: Refreshing Large Language Models with Search Engine Augmentation. arXiv:2310.03214v2.
 
-Wadden, David, Shanchuan Lin, Kyle Lo, Lucy Lu Wang, Madeleine van Zuylen, Arman Cohan i Hannaneh Hajishirzi. 2020. Fact or Fiction: Verifying Scientific Claims. EMNLP 2020, arXiv:2004.14974.
+Wadden, David, Shanchuan Lin, Kyle Lo, Lucy Lu Wang, Madeleine van Zuylen, Arman Cohan i Hannaneh Hajishirzi. 2020. Fact or Fiction: Verifying Scientific Claims. EMNLP 2020, arXiv:2004.14974v6.
 
 Wilson, Edwin B. 1927. Probable inference, the law of succession, and statistical inference. Journal of the American Statistical Association 22(158): 209-212. DOI 10.2307/2276774.
 
@@ -224,4 +224,4 @@ Xia, Qianxue. 2026. Agreement Is Not Assurance: Evidence-Independent Safety Gate
 
 Xiao, Shuai, Su Liu, Weikai Zhou, Jialun Wu, Xinjie He, Zhiyuan Lin i Qiyang Xie. 2026. When Does Persona Prompting Actually Help? A Retrieval and Metric Analysis of Expert Role Injection in LLMs. arXiv:2605.29420v1.
 
-Nota o parytecie krótkiej pary, pakiet 2027-01-02-r17: żadna z wersji krótkich nie jest tłumaczeniem drugiej zdanie w zdanie i dla tej pary nie twierdzimy zgodności liczb. Rozbieżności są takie: wersja angielska dzieli deklaracje na nazwane podsekcje i kończy się aneksem o proweniencji, a wersja polska trzyma deklaracje w jednej sekcji i niesie aneks o statusie lektury przed bibliografią; wersja polska raportuje pilotaż primingu i przechwytywacz w metodzie i wynikach tam, gdzie wersja angielska składa je w sekcje projektu i bramki; liczby nagłówków i tokenów liczbowych różnią się więc między wersjami krótkimi. Zgodność liczb twierdzimy tylko dla długich manuskryptów, obu README i obu map bieżącego standardu. Przy rozbieżności wersji krótkich obowiązuje węższe twierdzenie.
+Nota o parytecie krótkiej pary, pakiet 2027-01-02-r18: żadna z wersji krótkich nie jest tłumaczeniem drugiej zdanie w zdanie i dla tej pary nie twierdzimy zgodności liczb. Rozbieżności są takie: wersja angielska dzieli deklaracje na nazwane podsekcje i kończy się aneksem o proweniencji, a wersja polska trzyma deklaracje w jednej sekcji i niesie aneks o statusie lektury przed bibliografią; wersja polska raportuje pilotaż primingu i przechwytywacz w metodzie i wynikach tam, gdzie wersja angielska składa je w sekcje projektu i bramki; liczby nagłówków i tokenów liczbowych różnią się więc między wersjami krótkimi; bibliografie też się różnią i ta asymetria jest częścią rozbieżności: wersja angielska ma 34 wpisy, a polska 16, wspólnych prac jest 14, tylko w angielskiej stoi 20 wpisów, głównie standardów i polityk, a Qiu i Gill oraz Xia stoją tylko w wersji polskiej, cytowani tutaj i nieobecni tam. Zgodność liczb twierdzimy tylko dla długich manuskryptów, obu README i obu map bieżącego standardu. Przy rozbieżności wersji krótkich obowiązuje węższe twierdzenie.
