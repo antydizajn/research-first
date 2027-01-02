@@ -3033,7 +3033,7 @@ Both READMEs open with the definition and the question, then the main results
 and their limits and the reading order, with the same numbers in English and
 Polish. This package holds no gate PASS for the current manuscript hashes.
 Paulina consented to the GitHub push of these bytes; that consent is
-not a gate PASS. These bytes are version 2027-01-02-r4, dated
+not a gate PASS. These bytes are version 2027-01-02-r5, dated
 2027-01-02. These bytes stand publicly deposited on GitHub. Cite the repository
 commit that contains them together with the manifest hash that names
 these bytes, not a later head. Neither that deposit nor a later record deposit of
