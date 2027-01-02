@@ -1,13 +1,9 @@
 cff-version: 1.2.0
-version: "2027-01-02-r8"
-type: unpublished
-date-released: "2027-01-02"
+version: "2027-01-02-r7"
 license: "CC-BY-NC-ND-4.0"
 url: "https://github.com/antydizajn/research-first"
 message: >-
-  Licence split: article text and records CC BY-NC-ND 4.0;
-  code MIT OR Apache-2.0; logo and ANTYDIZAJN marks reserved.
-  LICENSE.md governs. Cite this article by its title and both authors, and add the exact
+  Cite this article by its title and both authors, and add the exact
   manuscript hash from MANIFEST.sha256 when the version matters. An
   exported citation may drop the alias and notes fields, and with them
   the AI disclosure for Gniewka. Alone, an export is incomplete for
@@ -35,7 +31,7 @@ abstract: >-
   and reporting language as separate measures, and adversarial
   review, reviewers attacking on purpose to find evidenced flaws,
   of exactly this version of the files. These bytes, version
-  2027-01-02-r8 dated 2027-01-02, are publicly deposited in the
+  2027-01-02-r7 dated 2027-01-02, are publicly deposited in the
   GitHub repository https://github.com/antydizajn/research-first .
   Cite the repository commit that contains them together with the
   manifest hash that names these bytes, not a later head. No journal, DOI or peer-reviewed publication. Authors named
@@ -47,7 +43,7 @@ abstract: >-
   i język raportowania jako osobne miary oraz przegląd
   adwersarialny, czyli celowe ataki recenzentek szukających
   wad z dowodem, dokładnie tej wersji plików. Te bajty, wersja
-  2027-01-02-r8 z datą 2027-01-02, są publicznie zdeponowane
+  2027-01-02-r7 z datą 2027-01-02, są publicznie zdeponowane
   w repozytorium GitHub https://github.com/antydizajn/research-first .
   Cytuj commit repozytorium, który je zawiera, razem z odciskiem
   manifestu, który nazywa te bajty, nie późniejszą głowę. Bez czasopisma, DOI ani publikacji recenzowanej. Autorki
@@ -89,7 +85,7 @@ preferred-citation:
     "Paulina i Gniewka razem", for the article alone. This
     version of the working manuscripts is publicly deposited at
     https://github.com/antydizajn/research-first . These bytes,
-    version 2027-01-02-r8 dated 2027-01-02, stand with no
+    version 2027-01-02-r7 dated 2027-01-02, stand with no
     journal, DOI or peer-reviewed publication in these files.
     The version and date name these working bytes, not a journal
     date. The repository commit and manifest hash name the
@@ -101,7 +97,7 @@ preferred-citation:
     i Gniewka razem”, dla samego artykułu. Ta wersja
     manuskryptów roboczych jest publicznie zdeponowana pod adresem
     https://github.com/antydizajn/research-first . Te bajty,
-    wersja 2027-01-02-r8 z datą 2027-01-02, stoją bez czasopisma,
+    wersja 2027-01-02-r7 z datą 2027-01-02, stoją bez czasopisma,
     DOI, czyli trwałego identyfikatora publikacji, ani publikacji
     recenzowanej w tych plikach. Wersja i data nazywają tę wersję
     roboczą plików, nie datę publikacji w czasopiśmie. Commit
@@ -121,11 +117,12 @@ preferred-citation:
 # deposited at https://github.com/antydizajn/research-first , with no journal, DOI or
 # peer-reviewed publication in these files. A later step would be a new record with new bytes,
 # never a retroactive status for these bytes.
-# Version 2027-01-02-r8, dated 2027-01-02 in the version string,
+# Version 2027-01-02-r7, dated 2027-01-02 in the version string,
 # names these working bytes and separates them from the earlier
 # deposited version 2027-01-02 and from intermediate bytes that
-# carried that same version. The date-released field names the GitHub working
-# deposit date of this version, not a journal release. The version date is not a journal
+# carried that same version. There is no date-released field,
+# because the GitHub deposit is a working deposit, not a journal
+# release. The version date is not a journal
 # publication date, and
 # no DOI appears in these files, because the record deposit
 # reserves it outside them. The
@@ -135,9 +132,9 @@ preferred-citation:
 # with them the AI disclosure, while carrying title, authors, type,
 # languages and copyright year. Read README.md for the
 # disclosure and add the exact manuscript hash from MANIFEST.sha256.
-# The top-level type is unpublished, the same type as the
-# preferred citation: a working manuscript, not software and
-# not a dataset. The license field names the article text licence,
+# No type is set at the top level. The schema default, software, is a
+# schema value, not a claim that this package is software or a
+# dataset. The license field names the article text licence,
 # CC-BY-NC-ND-4.0, changed by Paulina Janowska on 2027-01-02. It
 # does not name the code licence, MIT OR Apache-2.0, or the reserved
 # logo and marks. See LICENSE.md for the exact split.
@@ -158,11 +155,12 @@ preferred-citation:
 # bez czasopisma, DOI, czyli trwałego identyfikatora publikacji,
 # ani publikacji recenzowanej w tych plikach.
 # Późniejszy krok byłby nowym zapisem o nowej wersji plików, nigdy
-# statusem wstecznym dla tej wersji. Wersja 2027-01-02-r8
+# statusem wstecznym dla tej wersji. Wersja 2027-01-02-r7
 # z datą 2027-01-02 w nazwie wersji nazywa tę wersję roboczą
 # plików i oddziela ją od wcześniejszej zdeponowanej wersji
-# 2027-01-02 oraz od bajtów pośrednich o tej samej wersji. Pole date-released nazywa datę roboczego
-# depozytu tej wersji na GitHubie, nie wydanie w czasopiśmie. Data wersji nie jest datą
+# 2027-01-02 oraz od bajtów pośrednich o tej samej wersji. Pola
+# date-released nie ma, bo depozyt na GitHubie jest depozytem
+# roboczym, nie wydaniem w czasopiśmie. Data wersji nie jest datą
 # publikacji w czasopiśmie, a DOI w tych plikach nie ma, bo
 # depozyt rekordu rezerwuje go poza nimi. Lata 2026-2027 to lata praw autorskich, nie
 # publikacji, a materiał dodany w 2027 roku jest objęty tak samo. Ryzyko eksportu jest prawdziwe:

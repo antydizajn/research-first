@@ -45,7 +45,7 @@ from Hugging Face the same checking gave kappa -0.0044, interval -0.0079 to
 class. The pair label there follows from a contrastive construction, not
 from independent adjudication of each pair. A blinded model auditor
 (blinding was procedural only: gold in the same directory, no session
-receipt proving the auditors did not look) scored 80 of 90, kappa 0.8333,
+record proving the auditors did not look) scored 80 of 90, kappa 0.8333,
 on a stratified sample (section 12). The validator rejected 19 of 22 attack probe rows, and the 3 that passed
 mean consistent form at a contract boundary, not a caught attack. The interceptor
 stays a hypothesis on an English set assembled from ready sets written earlier for other
@@ -1317,7 +1317,7 @@ that an artefact and records exist. It does not establish that research-first
 works. Its outline material reports 9 of 9 attacks executed after six failing
 rounds, under canon 1.1.0, and completeness of that material is BLOCKED, with
 quoted evidence at 0 of 9 attacks. It is therefore an incomplete record here,
-not a gate PASS, and no PASS label is claimed for it under canon 1.2.0. A
+not a passed review under the gate rule, and no pass label is claimed for it under canon 1.2.0. A
 verdict on this manuscript would carry the same limit, covering this text at its
 hash while claims about the world wait for separate evidence. Stronger evidence
 needs a denominator of opportunities and validation independent of the method's
@@ -1448,8 +1448,8 @@ onto the ledger; it is not a new claim, and no entry below raises C1 to C12.
   of it licenses an efficacy claim.
 - Section 10, human survey instrument, under C2 and C7: the partly blind survey, with procedural blinding only,
   carries 128 records and collected 0 labels for our answers apart from 28
-  marked test or invalid ratings excluded from export and analysis at the
-  2026-12-31 receipt. The instrument exists; the
+  marked test or invalid ratings excluded from export and analysis in the
+  record dated 2026-12-31. The instrument exists; the
   labels do not.
 - Section 11, ready public sets, under C2, C4 and C8: on 64 tasks under the same
   search limit, strict normalized
@@ -1749,7 +1749,7 @@ Cohen kappa computable from the exported CSV and JSON.
 
 What this does not show: human labels collected so far are 0, apart from 28
 marked test or invalid ratings written in end-to-end and redteam checks,
-excluded from export and analysis, and counted at the 2026-12-31 receipt. Blindness is partial and procedural, not cryptographic: after URL
+excluded from export and analysis, and counted in the record dated 2026-12-31. Blindness is partial and procedural, not cryptographic: after URL
 stripping, abstention phrasing and answer length still differ by arm, so a rater
 can learn to guess arms better than chance, a determined rater could search this
 public repository by question text, and two rater codes cannot be proven to be
@@ -1843,7 +1843,7 @@ these datasets cannot feed honestly. On HaluEval general there is no reference
 fragment, so validator coverage is 0 of 160 in this sample.
 
 Blinded model auditors (blinding was procedural only: gold in the same
-directory, no session receipt proving the auditors did not look) scored
+directory, no session record proving the auditors did not look) scored
 higher against AVeriTeC labels than against HaluEval labels, on different tasks with no common scale. On a stratified sample of 124
 AVeriTeC claims, 31 per class, claim plus human evidence and no labels or URLs,
 two sessions, transcript independence only, scored accuracy 96 and 90 of 124,
@@ -1927,7 +1927,7 @@ pool prevalence the positive predictive value is about 0.502 and 0.411. The
 AVeriTeC sample takes all 31 Not Enough Evidence pool claims and 31 of 289
 Refuted, so its accuracy does not transport to pool prevalence either. Blindness
 was procedural, gold in the same directory and seed in the protocol, with no
-session receipt proving the auditors did not look, and evidence artefacts leak
+session record proving the auditors did not look, and evidence artefacts leak
 signal through 18 "No answer could be found." answers, where a heuristic on that
 artefact alone reaches precision 13 of 15 for Not Enough Evidence in the sample,
 and 67 Boolean answers. HaluEval repository licence is MIT with unverified seed
@@ -2437,8 +2437,8 @@ Open decisions, each waiting for a decision entry before execution:
   the assignment is not reproducible from the ortools folder alone, it has not
   been distributed, and human labels of our answers remain 0.
 - Publication
-  choice: deposit, submission, publication and promotion each wait for a gate
-  PASS on the exact hash and for Paulina approval of the exact text and scope,
+  choice: deposit, submission, publication and promotion each wait for a passed review under the gate rule
+  on the exact hash and for Paulina approval of the exact text and scope,
   with a waiver by Paulina for an exact named scope as the one exception. This
   section changes the bytes, so an earlier verdict does not cover it, and this
   manuscript makes none of those decisions.
@@ -3036,14 +3036,14 @@ subset of a price list as if it were the market.
 
 Both READMEs open with the definition and the question, then the main results
 and their limits and the reading order, with the same numbers in English and
-Polish. This package holds no gate PASS for the current manuscript hashes.
+Polish. This package holds no passed review under the gate rule for the current manuscript hashes.
 Paulina consented to the GitHub push of these bytes; that consent is
-not a gate PASS. These bytes are version 2027-01-02-r8, dated
+not a passed review. These bytes are version 2027-01-02-r7, dated
 2027-01-02. These bytes stand publicly deposited on GitHub. Cite the repository
 commit that contains them together with the manifest hash that names
 these bytes, not a later head. Neither that deposit nor a later record deposit of
 these bytes would be evidence that the gate rule in sections 4, 8 and 16 was met. The package
-holds 77 files, and its manifest lists the other 76 with their hashes, excluding
+holds 61 files, and its manifest lists the other 60 with their hashes, excluding
 itself, so a citation can name the exact language version used. A clean manifest
 check proves only that files match the manifest, nothing about the claims
 inside.
@@ -3259,7 +3259,7 @@ English manuscript and the Polish manuscript. In the English ledger, round 13
 carries quoted evidence for 9 of 9 attacks. Round 22 there carries verdicts
 without quotes, with quoted evidence for 0 of 9 attacks. The Polish ledger round
 3 and the outline record likewise carry quoted evidence for 0 of 9 attacks.
-Those entries without quotes are not counted here as gate PASS verdicts. Early
+Those entries without quotes are not counted here as passed reviews under the gate rule. Early
 manuscript rounds lack frozen-plan entries, verdict entries for rounds 1 to 7
 lack required fields, and a round 8 corrective entry names absent quoted
 evidence. Corrective verdicts for rounds 14 to 21 were written after the fact
@@ -3432,7 +3432,7 @@ Named neighbours in section 7, cited inline there from the pages read on
 (https://arxiv.org/abs/2606.18037) and From Agent Traces to Trust
 (https://arxiv.org/abs/2606.04990).
 
-Back to the [repository README](../README.md) and the [paper index](https://github.com/antydizajn/research-first/blob/426bb8e2a1b7fcc6044aa1d5f3a8f5a869c6397c/paper/README.md).
+Back to the [repository README](../README.md) and the [paper index](https://github.com/antydizajn/research-first/blob/ab624fd24017ef79bafa77367f17fd4caf7fda7e/paper/README.md).
 
 Experiment sources sit beside this package under `q0-experiment/`, in `night3/`,
 `night4/`, `night5/`, `night6/`, `night7/`, `night8/`, `night9/`, `night10/`,
