@@ -28,17 +28,19 @@ abstract: >-
   We argue for research before a role label for the model, outcomes
   and reporting language as separate measures, and adversarial
   review, reviewers attacking on purpose to find evidenced flaws,
-  of exactly this version of the files. These files are publicly
-  deposited in the GitHub repository https://github.com/antydizajn/research-first ,
-  with no journal, DOI or peer-reviewed publication. Authors named
+  of exactly this version of the files. This version is
+  publicly deposited in the GitHub repository https://github.com/antydizajn/research-first .
+  Cite the repository commit and the manifest hash that name
+  these bytes, not a later repository head. No journal, DOI or peer-reviewed publication. Authors named
   here are the article authors, not authors of every package file.
 
   Argumentujemy za badaniami przed etykietą persony, za wynikami
   i językiem raportowania jako osobnymi miarami oraz za przeglądem
   adwersarialnym, czyli celowymi atakami recenzentek szukających
-  wad z dowodem, dokładnie tej wersji plików. Te pliki są
-  publicznie zdeponowane w repozytorium GitHub https://github.com/antydizajn/research-first ,
-  bez czasopisma, DOI ani publikacji recenzowanej. Autorki
+  wad z dowodem, dokładnie tej wersji plików. Ta wersja
+  jest publicznie zdeponowana w repozytorium GitHub https://github.com/antydizajn/research-first .
+  Cytuj commit repozytorium i odcisk manifestu, które nazywają
+  te bajty, nie późniejszą głowę repozytorium. Bez czasopisma, DOI ani publikacji recenzowanej. Autorki
   nazwane tutaj są autorkami artykułu, nie każdego pliku pakietu.
 keywords:
   - research-first
@@ -63,45 +65,54 @@ preferred-citation:
     - pl
   url: "https://github.com/antydizajn/research-first"
   copyright: >-
-    Copyright 2026 Paulina Janowska and Gniewka, article authors
+    Copyright 2026-2027 Paulina Janowska and Gniewka, article authors
     together. All rights reserved.
 
-    Prawa autorskie 2026 Paulina Janowska i Gniewka, autorki
+    Prawa autorskie 2026-2027 Paulina Janowska i Gniewka, autorki
     artykułu razem. Wszystkie prawa zastrzeżone.
   notes: >-
     Paulina decided the authorship on 2026-12-29, in the words
-    "Paulina i Gniewka razem", for the article alone. Working
-    manuscripts publicly deposited at https://github.com/antydizajn/research-first ,
-    version 2027-01-02 dated 2027-01-02 for these working bytes,
-    with no journal, DOI or peer-reviewed publication. The version
-    and date name this deposit, not a journal publication date.
+    "Paulina i Gniewka razem", for the article alone. This
+    version of the working manuscripts is publicly deposited at
+    https://github.com/antydizajn/research-first . These bytes,
+    version 2027-01-02 dated 2027-01-02, stand there with no
+    journal, DOI or peer-reviewed publication in these files.
+    The version and date name these working bytes, not a journal
+    date. The repository commit and manifest hash name the
+    deposited bytes.
     Export may drop alias and notes, with the AI disclosure, and
     carries no hash or DOI. Add the manuscript hash by hand.
 
     Paulina ustaliła autorstwo 2026-12-29 słowami „Paulina
-    i Gniewka razem”, dla samego artykułu. Manuskrypty robocze
-    publicznie zdeponowane pod adresem https://github.com/antydizajn/research-first ,
-    wersja 2027-01-02 z datą 2027-01-02 dla tej wersji roboczej
-    plików, bez czasopisma, DOI, czyli trwałego identyfikatora
-    publikacji, ani publikacji recenzowanej. Wersja i data nazywają
-    ten depozyt, nie datę publikacji w czasopiśmie. Eksport może
+    i Gniewka razem”, dla samego artykułu. Ta wersja
+    manuskryptów roboczych jest publicznie zdeponowana pod adresem
+    https://github.com/antydizajn/research-first . Te bajty,
+    wersja 2027-01-02 z datą 2027-01-02, stoją tam bez czasopisma,
+    DOI, czyli trwałego identyfikatora publikacji, ani publikacji
+    recenzowanej w tych plikach. Wersja i data nazywają tę wersję
+    roboczą plików, nie datę publikacji w czasopiśmie. Commit
+    repozytorium i odcisk manifestu nazywają zdeponowane bajty. Eksport może
     zgubić pola alias i notes z ujawnieniem AI i nie zawiera hasha
     ani DOI. Hash manuskryptu dodaj ręcznie.
 # English notes. The preferred-citation block above is the citation we
-# ask for. Its type, unpublished, means a working manuscript publicly
-# deposited on GitHub, not a peer-reviewed journal publication. Authors at both levels are the article authors
+# ask for. Its type, unpublished, means a working manuscript, an
+# this version of which is publicly deposited on GitHub, not a
+# peer-reviewed journal publication. Cite the repository commit
+# and the manifest hash for these bytes, not a later head. Authors at both levels are the article authors
 # together, by Paulina's decision of 2026-12-29, and that scope covers
 # the article, not every package file. Gniewka is an AI agent, stated
 # in her alias at both levels and in the notes. No stable public
 # identifier for Gniewka is given, and the alias is a description, not
-# an identifier. The package is publicly deposited at
-# https://github.com/antydizajn/research-first , with no journal, DOI or peer-reviewed
-# publication. A later step would be a new record with new bytes,
+# an identifier. This version of the package is publicly
+# deposited at https://github.com/antydizajn/research-first , with no journal, DOI or
+# peer-reviewed publication in these files. A later step would be a new record with new bytes,
 # never a retroactive status for these bytes.
-# Version 2027-01-02 and date-released 2027-01-02 name this public
-# deposit of these working bytes. They are not a journal publication
-# date, and no DOI appears, because none exists. The year 2026 is
-# the copyright year, not a publication year. Export risk is real:
+# Version 2027-01-02 and date-released 2027-01-02 name these
+# working bytes. They are not a journal publication date, and
+# no DOI appears in these files, because the record deposit
+# reserves it outside them. The
+# years 2026-2027 are the copyright years, not publication years,
+# and material added in 2027 is covered the same way. Export risk is real:
 # an exported citation may drop version, date, alias and notes, and
 # with them the AI disclosure, while carrying title, authors, type,
 # languages and copyright year. Read README.md for the
@@ -114,22 +125,25 @@ preferred-citation:
 #
 # Uwagi po polsku. Blok preferred-citation powyżej, czyli blok
 # cytowania właściwego, to cytowanie, o które prosimy. Typ
-# unpublished znaczy manuskrypt roboczy publicznie zdeponowany na
-# GitHubie, nie publikację recenzowaną w czasopiśmie.
+# unpublished znaczy manuskrypt roboczy, którego ta wersja
+# jest publicznie zdeponowana na GitHubie, nie publikację
+# recenzowaną w czasopiśmie. Cytuj commit repozytorium
+# i odcisk manifestu dla tych bajtów, nie późniejszą głowę.
 # Autorki na obu poziomach są autorkami artykułu razem, decyzją
 # Pauliny z 2026-12-29, a zakres ten obejmuje artykuł, nie każdy plik
 # pakietu. Gniewka jest agentką AI, co podaje jej alias, czyli pole
 # nazwy zastępczej, na obu poziomach oraz pole notes, czyli uwag.
 # Stabilnego publicznego identyfikatora Gniewki nie ma, a alias jest
-# opisem, nie identyfikatorem. Pakiet jest publicznie zdeponowany
-# pod adresem https://github.com/antydizajn/research-first , bez czasopisma, DOI, czyli
-# trwałego identyfikatora publikacji, ani publikacji recenzowanej.
+# opisem, nie identyfikatorem. Ta wersja pakietu jest
+# publicznie zdeponowana pod adresem https://github.com/antydizajn/research-first ,
+# bez czasopisma, DOI, czyli trwałego identyfikatora publikacji,
+# ani publikacji recenzowanej w tych plikach.
 # Późniejszy krok byłby nowym zapisem o nowej wersji plików, nigdy
 # statusem wstecznym dla tej wersji. Wersja 2027-01-02 i data
-# 2027-01-02 nazywają ten publiczny depozyt tej wersji roboczej
-# plików. Nie są datą publikacji w czasopiśmie, a DOI nie ma, bo
-# żaden nie istnieje. Rok 2026 to rok praw autorskich, nie
-# publikacji. Ryzyko eksportu jest prawdziwe:
+# 2027-01-02 nazywają tę wersję roboczą plików. Nie są datą
+# publikacji w czasopiśmie, a DOI w tych plikach nie ma, bo
+# depozyt rekordu rezerwuje go poza nimi. Lata 2026-2027 to lata praw autorskich, nie
+# publikacji, a materiał dodany w 2027 roku jest objęty tak samo. Ryzyko eksportu jest prawdziwe:
 # eksportowane cytowanie może zgubić wersję, datę oraz pola alias
 # i notes, a wraz z nimi ujawnienie AI, niosąc tytuł, autorki, typ,
 # języki i rok praw. Ujawnienie czytaj w

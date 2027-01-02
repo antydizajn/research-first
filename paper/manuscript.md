@@ -12,7 +12,7 @@ AI disclosure: Gniewka is an AI agent and a co-author of this work. Paulina
 Janowska decided the authorship for this work on 2026-12-29 at 19:06 CET, in the
 words "Paulina i Gniewka razem", and that decision applies to this work only.
 
-Licence: Copyright 2026, Paulina Janowska and Gniewka, together. All rights
+Licence: Copyright 2026-2027, Paulina Janowska and Gniewka, together. Material added in 2027 stands under the same reservation as material from 2026. All rights
 reserved. This work is not under an open licence. Copying, modifying,
 distributing or using it, in whole or in part, commercially or otherwise, takes
 prior written permission. Ask Paulina Janowska in writing, through the GitHub
@@ -50,15 +50,18 @@ AVeriTeC claims and 0.0500 on a 90-claim SciFact sample, with both intervals
 including zero. On the full 300-claim SciFact pool the same checking gave kappa
 0.0601, interval 0.0031 to 0.1210, accuracy 106 of 300 against 124 of 300 for
 the majority class, so the sample interval including zero is not the pool
-result. On 42290 real VitaminC pairs from Hugging Face the same checking gave
-kappa -0.0044, interval -0.0079 to -0.0010, accuracy 9448 of 42290 against
-21102 of 42290 for the majority class; a blind model auditor scored 80 of 90,
+result. On 42290 VitaminC pairs of revision type real, in 13645 case_id clusters,
+from Hugging Face the same checking gave kappa -0.0044, interval -0.0079 to
+-0.0010, accuracy 9448 of 42290 against 21102 of 42290 for the majority
+class. The pair label there follows from a contrastive construction, not
+from independent adjudication of each pair. A blinded model auditor scored
+80 of 90,
 kappa 0.8333, on a stratified sample (section 12). The validator rejected 19 of 22 attack probe rows, and the 3 that passed
 mean consistent form at a contract boundary, not a caught attack. The interceptor
 stays a hypothesis on an English set assembled from ready sets written earlier for other
 purposes, with labels from how the cases were built, an author who had read earlier results and no Polish
-cases: false blocks 61 of 72 for version 2, bypasses 3 of 272 for version 2 and 2 of
-272 for version 1. The 80 bare
+cases: false blocks 61 of 72 for version 2 and 67 of 72 for version 1, bypasses 3 of
+272 for version 2 and 2 of 272 for version 1. The 80 bare
 prompts are 40 scenario clusters and the 60 supplied prompts are 30 clusters,
 so the denominators count prompts, not independent trials, and the internal
 cases cover supplied material only. After a fabricated source record 71 of
@@ -1478,9 +1481,13 @@ onto the ledger; it is not a new claim, and no entry below raises C1 to C12.
   agreed with each other more than either agreed with the humans. Agreement as
   assurance, C7, stays not established either way. Human labels of our own
   answers remain 0, and nothing in section 12 validates the arm answers or the
-  ordering. VitaminC, the fourth ready set in section 12, gave kappa -0.0044
-  on 42290 real pairs, below its majority baseline, with a blind model auditor
-  at 80 of 90.
+  ordering. SciFact, the third ready set in section 12, gave the component
+  33 of 90, kappa 0.0500, on the sample and 106 of 300, kappa 0.0601, on the
+  full pool, with one blinded model auditor at 78 of 90, kappa 0.8000.
+  VitaminC, the fourth ready set in section 12, gave kappa -0.0044 on 42290
+  pairs of revision type real in 13645 case_id clusters, below its majority
+  baseline, with a blinded model auditor at 80 of 90. Its pair labels follow
+  from a contrastive construction, not independent adjudication of each pair.
 - Section 13, interceptor and OR-Tools, under C5 and C9: the
   interceptor stays an unmeasured control hypothesis, gate effectiveness stays
   unmeasured, and C9 stays undecided. The hook we actually have blocks nothing
@@ -1574,8 +1581,10 @@ onto the ledger; it is not a new claim, and no entry below raises C1 to C12.
   per additional correct answer stay unfrozen proposals (sections 16 and 18),
   with an unfrozen numerator and 0 cost receipts, so C9 stays undecided. The repair artefacts sit
   beside the package in the repository, under `q0-experiment/fix48/`, and the
-  structure validator beside the package in `scorer-v2/`, with an identical copy
-  in `q0-experiment/fix48/fix48-scorer/`, neither inside this package. From the
+  structure validator beside the package in `scorer-v2/`, with identical
+  source files in `q0-experiment/fix48/fix48-scorer/`, neither inside this
+  package. Identical there means the 7 source files; `__pycache__` bytecode
+  is excluded and differs between the copies. From the
   package
   alone, the manifest, the number parity and the gate registers under the
   section 19 counting rule recompute, and most other numbers do not. -
@@ -1807,15 +1816,19 @@ raters by design.
 ## 12. Ready human labels: the containment component and the model auditors
 
 Instead of waiting for raters, we used ready human labels from public datasets
-as a calibration layer on 2026-12-31. The boundary is plain: other people's
-human labels are not labels of our answers. This measures our tools against a
-foreign rubric on foreign material. It does not validate the arm answers or the
-ordering. The protocol was frozen before predictions, seed 20261231, in
-q0-experiment/human-labels/. AVeriTeC dev human labels and human evidence, CC
-BY-NC 4.0 (Schlichtkrull, Guo and Vlachos 2023), HaluEval general human
-hallucination labels (Li et al. 2023), SciFact dev human labels (Wadden et
-al. 2020) and VitaminC real pairs from Hugging Face (Schuster, Fisch and
-Barzilay 2021) are the sources. HaluEval QA, summarization and dialogue pairs
+as a calibration layer, in three tranches with three dates. The boundary is
+plain: other people's human labels are not labels of our answers. This
+measures our tools against a foreign rubric on foreign material. It does not
+validate the arm answers or the ordering. The first tranche, on 2026-12-31,
+used AVeriTeC dev human labels and human evidence, CC BY-NC 4.0
+(Schlichtkrull, Guo and Vlachos 2023), and HaluEval general human
+hallucination labels (Li et al. 2023), under a protocol frozen before
+predictions, seed 20261231, in q0-experiment/human-labels/. SciFact dev human
+labels (Wadden et al. 2020) came in a second tranche on 2027-01-01 under its
+own frozen protocol, and VitaminC pairs of revision type real from Hugging
+Face (Schuster, Fisch and Barzilay 2021) came in a third tranche on
+2027-01-02 under its own protocol, seed 20270102. The 2026-12-31 date and the
+seed 20261231 cover the first tranche only. HaluEval QA, summarization and dialogue pairs
 are construction labels, not human labels, and were excluded. The downloaded HaluEval general file holds 4507 records against 5000
 in the paper, unexplained in the checked scope.
 
@@ -1859,9 +1872,10 @@ scored accuracy 33 of 90, kappa 0.0500, interval -0.0774 to 0.1748, on the
 sample, and accuracy 106 of 300, kappa 0.0601, interval 0.0031 to 0.1210, on
 the full pool, below the 124 of 300 majority baseline. The pool interval
 excludes zero and the accuracy still stays below majority, so neither
-denominator makes the component an adjudicator. One blind model auditor, claim
+denominator makes the component an adjudicator. One blinded model auditor, claim
 plus cited abstracts and no labels, matched the human labels in 78 of 90 cases,
-kappa 0.8000, interval 0.6825 to 0.8990. SciFact is Wadden et al. 2020. Claims
+kappa 0.8000, interval 0.6825 to 0.8990, row bootstrap over the 90 claim rows
+with no restratifying, 2000 draws, seed 20270101. SciFact is Wadden et al. 2020. Claims
 and evidence annotations are CC BY 4.0; the abstracts are S2ORC material under
 ODC-By 1.0 and are not redistributed here. The Hugging Face card for
 allenai/scifact states CC BY-NC 2.0 for the dataset as a whole, which disagrees
@@ -1869,30 +1883,49 @@ with the authors' licence file. We followed the authors' file and took the data
 from the authors' tarball, not from Hugging Face.
 
 VitaminC came in a later tranche, on 2027-01-02, from Hugging Face,
-tals/vitaminc at a pinned revision, real pairs only. The dev file holds 63054
-pairs; the real pool holds 42290 pairs, SUPPORTS 21102, REFUTES 12146 and NOT
-ENOUGH INFO 9042, and the synthetic 20764 pairs were excluded. The containment
-component scored accuracy 9448 of 42290, kappa -0.0044, interval -0.0079 to
--0.0010, below the 21102 of 42290 majority baseline, and on a stratified
-sample of 90, 30 per class, accuracy 27 of 90, kappa -0.0500. One blind model
-auditor matched the labels in 80 of 90 cases, kappa 0.8333, interval 0.7207 to
-0.9295. The labels are weaker than independent adjudication: human annotators
+tals/vitaminc at pinned revision be6febb761b0b2807687e61e0b5282e459df2fa0, pairs of revision type real only.
+Real there names the revision type, not the truth of a pair. The dev file,
+dev.jsonl with sha256 544934677f5d133873e6d38f4557f8966f4efa5d3d70874ffe6913f2091b86b5, holds 63054 pairs. The real pool holds 42290
+pairs, SUPPORTS 21102, REFUTES 12146 and NOT ENOUGH INFO 9042, and the
+synthetic 20764 pairs were excluded. Those 42290 pairs sit in 13645 distinct
+case_id clusters, contrastive siblings from one Wikipedia revision, so the
+pairs are not 42290 independent trials. The containment component got one
+evidence fragment per pair. Supports mapped to SUPPORTS, contradicts to
+REFUTES, and unrelated and inconclusive to NOT ENOUGH INFO. Conflict was
+impossible by construction with one fragment. It predicted SUPPORTS 537 times,
+REFUTES 5420 times and NOT ENOUGH INFO 36333 times, 36333 of them unrelated
+and 0 inconclusive. It scored accuracy 9448 of 42290, kappa -0.0044, interval
+-0.0079 to -0.0010 from a cluster bootstrap by case_id, 2000 draws, seed
+20270102, below the 21102 of 42290 majority baseline, and on a stratified
+sample of 90, 30 per class, accuracy 27 of 90, kappa -0.0500. The auditor
+sample was drawn from a pool of 42286 pairs, not 42290: one case_id with 4
+rows, seen while inspecting the file schema, was excluded from that draw, and
+the sample holds at most one row per case_id. One blinded model auditor
+matched the labels in 80 of 90 cases, kappa 0.8333, interval 0.7207 to
+0.9295, row bootstrap, 2000 draws, seed 20270102. The labels are weaker than independent adjudication: human annotators
 identified factual Wikipedia revisions and wrote contrastive claims under that
 construction, so the pair label follows from the construction, not from a
 separate adjudicator for each pair. The Hugging Face card declares CC BY-SA
 3.0; the licence file ties the annotations to the Wikipedia terms for the
 source articles, with CC BY-SA 3.0 where those terms are unavailable. We
 redistribute no claim or evidence text here. A large denominator narrows the
-interval; it does not repair the construct, and the component is still not an
-adjudicator.
+interval even after clustering by case_id; it does not repair the construct,
+and the component is still not an adjudicator.
 
 Caveats from redteam, in the open: no success threshold was frozen, so the
-validator verdict is descriptive against majority accuracy and a kappa interval
-including zero. Like-for-like on the auditor sample the validator component
+component verdict is descriptive against majority accuracy. A kappa interval
+including zero holds for the AVeriTeC pool of 468 and the SciFact sample of
+90 only. The SciFact pool interval, 0.0031 to 0.1210 on 300, and the VitaminC
+cluster interval, -0.0079 to -0.0010 on 42290 pairs in 13645 case_id
+clusters, both exclude zero, and accuracy stays below majority on both. Like-for-like on the auditor sample the validator component
 scored 32 of 124, kappa 0.0108, against a sample majority baseline of 31 of 124.
-Auditor kappa intervals are 0.5920 to 0.7944 and 0.5226 to 0.7325 on AVeriTeC,
-0.1787 to 0.4393 and 0.1846 to 0.4576 on HaluEval, row bootstrap, 2000 draws,
-seed 20261231. HaluEval precision in the balanced sample does not transport: at
+Auditor kappa intervals are 0.5920 to 0.7944 and 0.5226 to 0.7325 on AVeriTeC
+and 0.1787 to 0.4393 and 0.1846 to 0.4576 on HaluEval, row bootstrap, 2000
+draws, seed 20261231. The SciFact auditor interval, 0.6825 to 0.8990, is a row
+bootstrap over 90 rows with no restratifying, 2000 draws, seed 20270101. The
+VitaminC auditor interval, 0.7207 to 0.9295, is a row bootstrap, 2000 draws,
+seed 20270102, while the VitaminC pool interval is a cluster bootstrap by
+case_id. Interval widths across these sets are not one method. HaluEval precision in the balanced sample does not transport: at
 pool prevalence the positive predictive value is about 0.502 and 0.411. The
 AVeriTeC sample takes all 31 Not Enough Evidence pool claims and 31 of 289
 Refuted, so its accuracy does not transport to pool prevalence either. Blindness
@@ -2300,9 +2333,13 @@ On tools, section 12 shows what our own instruments cannot do. The deterministic
 containment component of the structure validator scored 152 of 468 against 289
 of 468 for always answering Refuted, with kappa 0.0329 and an interval from
 -0.0055 to 0.0729 that includes zero, on foreign material under a foreign
-rubric. Two blind model auditors missed 48 and 42 of 80 human-labelled
+rubric. Two blinded model auditors missed 48 and 42 of 80 human-labelled
 hallucinations and agreed with each other more than either agreed with the
-humans. Lexical containment, aggregated that way, does not reproduce human
+humans. SciFact and VitaminC, added in section 12 after this conclusion was
+first written, point the same way: component kappa 0.0601 on the 300-claim
+SciFact pool and -0.0044 on 42290 VitaminC pairs in 13645 case_id clusters,
+accuracy below majority on both, blinded model auditors at 78 of 90 and 80 of
+90. Lexical containment, aggregated that way, does not reproduce human
 verdicts, and agreement between model auditors is not assurance. Neither
 instrument can stand in for human labels of our answers, and calibration on
 other people's labels validates neither our answers nor the ordering.
@@ -2849,10 +2886,13 @@ claims and evidence annotations CC BY 4.0, abstracts S2ORC material under
 ODC-By 1.0 and not redistributed here. The Hugging Face card for
 allenai/scifact states CC BY-NC 2.0 for the dataset as a whole, which disagrees
 with the authors' licence file; we followed the authors' file and their
-tarball, not Hugging Face (section 12). On 42290 real VitaminC pairs from
-Hugging Face the same checking gave kappa -0.0044, interval -0.0079 to
--0.0010, accuracy 9448 of 42290 against 21102 of 42290 for the majority class,
-and a blind model auditor matched the labels in 80 of 90 cases, kappa 0.8333.
+tarball, not Hugging Face (section 12). On 42290 VitaminC pairs of revision
+type real, in 13645 case_id clusters, from Hugging Face at pinned revision
+be6febb761b0b2807687e61e0b5282e459df2fa0, the same checking gave kappa -0.0044, cluster-bootstrap interval
+-0.0079 to -0.0010, accuracy 9448 of 42290 against 21102 of 42290 for the
+majority class, and a blinded model auditor matched the labels in 80 of 90
+cases, kappa 0.8333, on a sample drawn from 42286 pairs after one case_id of
+4 rows was excluded.
 VitaminC is Schuster, Fisch and Barzilay 2021, CC BY-SA 3.0 on the Hugging Face
 card with the Wikipedia terms named in its licence file, and its pair labels
 follow from a contrastive construction, not independent adjudication of each
@@ -2860,11 +2900,14 @@ pair (section 12).
 
 #### The auditor limit
 
-That auditor came from the runners' model family, and no session record shows
-what it saw, so we claim no independence for it. The receipt meant to prove
-labels were withheld can be written after the fact, so it proves neither the
-order of work nor what the auditor saw. Ready labels from other datasets say
-nothing about our own answers or about the ordering.
+Six model auditors stand behind the numbers above: 2 on AVeriTeC, 2 on
+HaluEval, 1 on SciFact and 1 on VitaminC, on 4 datasets. All 6 came from the
+runners' model family, and no session record shows what any of them saw, so we
+claim no independence for any of them. The receipts meant to prove labels were
+withheld can be written after the fact, so they prove neither the order of
+work nor what the auditors saw. Where 2 auditors ran on one set, their
+agreement is agreement inside one model family. Ready labels from other
+datasets say nothing about our own answers or about the ordering.
 
 ### 3. Gate and registers
 
@@ -2913,8 +2956,9 @@ filled in.
 The old scorer now carries the name its measurement earned: a structure
 validator. It checks the form of an evidence record, not whether a claim is
 true. Its copy beside the package, in `q0-experiment/fix48/fix48-scorer/` in the
-repository, identical to `scorer-v2/` beside the package, with neither copy
-inside this package, passes 143 of 143 tests, 142 of them about behaviour and 1 about
+repository, with source files identical to `scorer-v2/` beside the package,
+`__pycache__` bytecode excluded and differing between the copies, and neither
+copy inside this package, passes 143 of 143 tests, 142 of them about behaviour and 1 about
 documentation, after 3 distinct test edits recorded beside the package, so
 the count is a post-repair result, not independent confirmation.
 
@@ -2996,8 +3040,10 @@ subset of a price list as if it were the market.
 Both READMEs open with the definition and the question, then the main results
 and their limits and the reading order, with the same numbers in English and
 Polish. This package holds no gate PASS for the current manuscript hashes and
-no recorded waiver by Paulina, so the public deposit stands outside the gate
-rule in sections 4, 8 and 16, not as evidence that rule was met. The package
+no recorded waiver by Paulina. This version stands publicly deposited on GitHub;
+cite the repository commit and the manifest hash that name these bytes, not
+a later repository head. Neither that deposit nor a later record deposit of
+these bytes would be evidence that the gate rule in sections 4, 8 and 16 was met. The package
 holds 59 files, and its manifest lists the other 58 with their hashes, excluding
 itself, so a citation can name the exact language version used. A clean manifest
 check proves only that files match the manifest, nothing about the claims
@@ -3346,8 +3392,9 @@ Works cited:
   authors' file.
 - Tal Schuster, Adam Fisch, Regina Barzilay. Get Your Vitamin C! Robust Fact
   Verification with Contrastive Evidence. NAACL 2021, pages 624-643,
-  DOI 10.18653/v1/2021.naacl-main.52, arXiv:2103.08541. VitaminC real pairs
-  taken from Hugging Face, tals/vitaminc at a pinned revision; the card
+  DOI 10.18653/v1/2021.naacl-main.52, arXiv:2103.08541. VitaminC pairs of
+  revision type real taken from Hugging Face, tals/vitaminc at pinned revision
+  be6febb761b0b2807687e61e0b5282e459df2fa0, dev.jsonl sha256 544934677f5d133873e6d38f4557f8966f4efa5d3d70874ffe6913f2091b86b5; the card
   declares CC BY-SA 3.0 and the licence file ties the annotations to the
   Wikipedia terms for the source articles, with CC BY-SA 3.0 where those terms
   are unavailable. No claim or evidence text is redistributed here. -
