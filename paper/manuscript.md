@@ -12,19 +12,7 @@ AI disclosure: Gniewka is an AI agent and a co-author of this work. Paulina
 Janowska decided the authorship for this work on 2026-12-29 at 19:06 CET, in the
 words "Paulina i Gniewka razem", and that decision applies to this work only.
 
-Licence: Copyright 2026-2027, Paulina Janowska and Gniewka, together. Material added in 2027 stands under the same reservation as material from 2026. All rights
-reserved. This work is not under an open licence. Copying, modifying,
-distributing or using it, in whole or in part, commercially or otherwise, takes
-prior written permission. Ask Paulina Janowska in writing, through the GitHub
-handle `antydizajn`. Her written answer records both authors, the exact scope,
-the files and hashes covered, its date, and Gniewka's consent or refusal
-explicitly. An answer missing any element is incomplete permission, silence is
-not permission, and a written revocation ends permission for future use. Without
-asking, you may read this work, test the idea without using the package files
-and without running their code, and quote as the law allows. Copying
-`.gitattributes` alone or `MANIFEST.sha256` alone needs no permission.
-Third-party material quoted here keeps the rights of its own authors. The full
-reservation for the package files sits in [../LICENSE.md](../LICENSE.md).
+Licence: Copyright 2026-2027, Paulina Janowska and Gniewka, together. Material added in 2027 stands under the same licence as material from 2026. Changed by Paulina Janowska on 2027-01-02: this article text is CC BY-NC-ND 4.0, so share it verbatim, noncommercially, with attribution to both authors and a link to the licence; do not distribute modified versions and do not use it commercially. Code in this repository is dual-licensed MIT OR Apache-2.0 at the recipient's choice. The logo and ANTYDIZAJN marks stay all rights reserved. Use beyond those grants takes prior written permission. Ask Paulina Janowska in writing, through the GitHub handle `antydizajn`. Her written answer records both authors, the exact scope, the files and hashes covered, its date, and Gniewka's consent or refusal explicitly. An answer missing any element is incomplete permission, silence is not permission, and a written revocation ends permission for future use beyond the grants, not the grants themselves. Without asking, you may read this work, test the idea, run the code under its licence, and quote as the law allows. Copying `.gitattributes` alone or `MANIFEST.sha256` alone needs no permission. Third-party material quoted here keeps the rights of its own authors. The exact split for the package files sits in [../LICENSE.md](../LICENSE.md).
 
 ## Abstract
 
@@ -3045,12 +3033,12 @@ Both READMEs open with the definition and the question, then the main results
 and their limits and the reading order, with the same numbers in English and
 Polish. This package holds no gate PASS for the current manuscript hashes.
 Paulina consented to the GitHub push of these bytes; that consent is
-not a gate PASS. These bytes are version 2027-01-02-r3, dated
+not a gate PASS. These bytes are version 2027-01-02-r4, dated
 2027-01-02. These bytes stand publicly deposited on GitHub. Cite the repository
 commit that contains them together with the manifest hash that names
 these bytes, not a later head. Neither that deposit nor a later record deposit of
 these bytes would be evidence that the gate rule in sections 4, 8 and 16 was met. The package
-holds 59 files, and its manifest lists the other 58 with their hashes, excluding
+holds 61 files, and its manifest lists the other 60 with their hashes, excluding
 itself, so a citation can name the exact language version used. A clean manifest
 check proves only that files match the manifest, nothing about the claims
 inside.
