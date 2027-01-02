@@ -1457,8 +1457,9 @@ onto the ledger; it is not a new claim, and no entry below raises C1 to C12.
   power repair is a simulation on a changed population, not a frozen run. None
   of it licenses an efficacy claim.
 - Section 10, human survey instrument, under C2 and C7: the blind survey
-  carries 128 records and collected 0 labels for our answers apart from marked
-  test ratings excluded from export and analysis. The instrument exists; the
+  carries 128 records and collected 0 labels for our answers apart from 28
+  marked test or invalid ratings excluded from export and analysis at the
+  2026-12-31 receipt. The instrument exists; the
   labels do not.
 - Section 11, ready public sets, under C2, C4 and C8: on 64 tasks under the same
   search limit, strict normalized
@@ -1754,9 +1755,9 @@ unblind the survey. Each record needs at least 2 independent raters by design,
 and the owner export reports coverage against that denominator, with pairwise
 Cohen kappa computable from the exported CSV and JSON.
 
-What this does not show: human labels collected so far are 0, apart from marked
-test ratings written in end-to-end and redteam checks and excluded from export
-and analysis. Blindness is partial and procedural, not cryptographic: after URL
+What this does not show: human labels collected so far are 0, apart from 28
+marked test or invalid ratings written in end-to-end and redteam checks,
+excluded from export and analysis, and counted at the 2026-12-31 receipt. Blindness is partial and procedural, not cryptographic: after URL
 stripping, abstention phrasing and answer length still differ by arm, so a rater
 can learn to guess arms better than chance, a determined rater could search this
 public repository by question text, and two rater codes cannot be proven to be
@@ -1802,8 +1803,10 @@ Against the frozen falsifier, research did not exceed the best comparators, pers
 percentage points, and it led in neither dataset, 28 against 30 on AVeriTeC and
 14 against 16 on FreshQA. The paired strict difference against persona and
 generic is minus 1 of 64 tasks. It trailed persona and generic by one strict
-answer. Under the same search limit on ready public sets, ordering added no
-measurable advantage in this sample. That is not proof that ordering never
+answer. Under the same search limit on ready public sets, the research arm showed
+no measurable advantage over persona and generic in this sample. The arms
+differed in instruction content, not in order alone, so this contrast
+isolates no ordering effect in either direction. That is not proof that ordering never
 matters: 64 tasks, public gold with possible training contamination, one model
 family running and auditing, dated FreshQA gold, self-reported tool calls and
 arm-session wall time. Human labels remain zero. A second survey, blind only
@@ -1811,9 +1814,10 @@ procedurally because style can leak the arm and the public repository can be
 searched by question text, carries 64 disjoint responses from this run, 16 per
 arm, at https://research-first-human-eval-v2-antydizajns-projects.vercel.app/ ,
 judgement locked before gold reveal, each record needing at least 2 independent
-raters by design.
+raters by design. It collected no labels apart from 3 marked test ratings
+recorded in its deployment receipt and excluded from export.
 
-## 12. Ready human labels: the containment component and the model auditors
+## 12. Ready human labels, one set by construction: the containment component and the model auditors
 
 Instead of waiting for raters, we used ready human labels from public datasets
 as a calibration layer, in three tranches with three dates. The boundary is
@@ -3039,10 +3043,12 @@ subset of a price list as if it were the market.
 
 Both READMEs open with the definition and the question, then the main results
 and their limits and the reading order, with the same numbers in English and
-Polish. This package holds no gate PASS for the current manuscript hashes and
-no recorded waiver by Paulina. This version stands publicly deposited on GitHub;
-cite the repository commit and the manifest hash that name these bytes, not
-a later repository head. Neither that deposit nor a later record deposit of
+Polish. This package holds no gate PASS for the current manuscript hashes.
+Paulina consented to the GitHub push of these bytes; that consent is
+not a gate PASS. These bytes are version 2027-01-02-r3, dated
+2027-01-02. These bytes stand publicly deposited on GitHub. Cite the repository
+commit that contains them together with the manifest hash that names
+these bytes, not a later head. Neither that deposit nor a later record deposit of
 these bytes would be evidence that the gate rule in sections 4, 8 and 16 was met. The package
 holds 59 files, and its manifest lists the other 58 with their hashes, excluding
 itself, so a citation can name the exact language version used. A clean manifest

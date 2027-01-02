@@ -315,7 +315,7 @@ strony z JSONL wygrywa JSONL. Historii JSONL nie przepisano.
 | 9 | koryguje (`corrects`) | round 7 werdykt bramki hash 178bbb46cb6bc96bca6a5bc327321fcd396f63dc9e74f143fe68b87fa7293605 nie zgadza się już z research/article-outline.md po dodaniu nagłówka z linkiem krzyżowym z polskiego do angielskiego w naprawie finalnej |
 | 9 | artefakt (`artifact`) | article-outline.md |
 | 9 | sha256 artefaktu (`artifact_sha256`) | e1c187a983c9a368a599afbf2a98a0162ca33615ffae985511db98bbd2774e5d |
-| 9 | cytowany dowód per atak (`per_attack_quoted_evidence`) | b2: cytat: Wersja angielska: `[article-outline-en.md](article-outline-en.md)`. Polski oryginał jest źródłem; przy rozjeździe wygrywa wersja polska. |
+| 9 | cytowany dowód per atak (`per_attack_quoted_evidence`) | b2: cytat: Wersja angielska: `[article-outline-en.md](../research/article-outline-en.md)`. Polski oryginał jest źródłem; przy rozjeździe wygrywa wersja polska. |
 | 9 | kompletność (`completeness`) | BLOCKED |
 | 9 | mianownik cytowanego dowodu (`quoted_evidence_denominator`) | 1/1 dla tej korekty, 0/9 dla werdyktu rundy 7 |
 | 9 | mianownik zapisanego werdyktu (`recorded_verdict_denominator`) | 9/9 historyczne, nieobejmujące obecnego hasha |
