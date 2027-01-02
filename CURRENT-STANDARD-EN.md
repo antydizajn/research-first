@@ -17,7 +17,7 @@ history about its own bytes and its own date.
    paper/manuscript-pl.md, with
    README.md and README.pl.md
    as the package surface. They are working manuscripts,
-   package version 2027-01-02-r9. The bytes sit publicly in
+   package version 2027-01-02-r10. The bytes sit publicly in
    the GitHub repository named in the package README. That
    is a code-host deposit only: no DOI-bearing record
    deposit has been made, so there is no DOI, and no
@@ -282,8 +282,14 @@ Paulina Janowska and Gniewka together, by the 2026-12-29 decision.
   Each points back to this map and creates no new result. The local
   deposit-package history snapshot is not in the repository and has
   no STATUS pointer there.
-- Package surface is 77 files; MANIFEST.sha256 lists the other 76
+- Package surface is 85 files; MANIFEST.sha256 lists the other 84
   and excludes itself. Relative links inside the package replace
+- r10 additions: short versions also in LaTeX and PDF (not a venue
+  template, not anonymized), data and code availability EN/PL
+  (`data-code-availability-en.md`: no code and no raw data in the
+  package, three JSONL ledgers, Tables 1 and 2), EN/PL parity audit
+  (`paper/parity-en-pl-r10.md`: key numbers both sides, structure and
+  bibliography still differ), venue checklists refilled against r7.
   links pinned to an earlier commit, so the package reads the same
   in the repository and in a copied folder. Cite the commit that
   contains these bytes together with the manifest hash.

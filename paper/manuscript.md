@@ -3038,12 +3038,12 @@ Both READMEs open with the definition and the question, then the main results
 and their limits and the reading order, with the same numbers in English and
 Polish. This package holds no passed review under the gate rule for the current manuscript hashes.
 Paulina consented to the GitHub push of these bytes; that consent is
-not a passed review. These bytes are version 2027-01-02-r9, dated
+not a passed review. These bytes are version 2027-01-02-r10, dated
 2027-01-02. These bytes stand publicly deposited on GitHub. Cite the repository
 commit that contains them together with the manifest hash that names
 these bytes, not a later head. Neither that deposit nor a later record deposit of
 these bytes would be evidence that the gate rule in sections 4, 8 and 16 was met. The package
-holds 77 files, and its manifest lists the other 76 with their hashes, excluding
+holds 85 files, and its manifest lists the other 84 with their hashes, excluding
 itself, so a citation can name the exact language version used. A clean manifest
 check proves only that files match the manifest, nothing about the claims
 inside.

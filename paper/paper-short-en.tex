@@ -1,0 +1,1138 @@
+% Research-first short version, package 2027-01-02-r10.
+% Authors: Paulina Janowska and Gniewka, together. Authorship unchanged.
+% LaTeX source generated with pandoc from paper-short-en.md in this package;
+% the Markdown file governs if they differ. Figure: figure1-same-search-limit.pdf
+% rendered from figure1-same-search-limit.svg. Not a venue template, not anonymized.
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\documentclass[
+  11pt,
+]{article}
+\usepackage{xcolor}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{longtable,booktabs,array}
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\usepackage{graphicx}
+\makeatletter
+\newsavebox\pandoc@box
+\newcommand*\pandocbounded[1]{% scales image to fit in text height/width
+  \sbox\pandoc@box{#1}%
+  \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
+  \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
+  \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi% select the smaller of both
+  \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
+  \else\usebox{\pandoc@box}%
+  \fi%
+}
+% Set default figure placement to htbp
+\def\fps@figure{htbp}
+\makeatother
+\usepackage{svg}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+\author{}
+\date{}
+
+\begin{document}
+
+{
+\setcounter{tocdepth}{3}
+\tableofcontents
+}
+\section{Research-first: evidence before claims in LLM-assisted
+work}\label{research-first-evidence-before-claims-in-llm-assisted-work}
+
+\textbf{Authors:} Paulina Janowska and Gniewka
+
+\textbf{Affiliation:} Paulina Janowska, independent researcher, Poznan,
+Poland. Gniewka is an AI agent; see the AI disclosure and the venue
+boundary below.
+
+\textbf{Corresponding author:} Paulina Janowska, via the GitHub handle
+\texttt{antydizajn}. No ORCID is claimed in this version.
+
+\textbf{Version:} Short version, package 2027-01-02-r10, derived from
+\texttt{manuscript.md} in this folder. Polish version:
+\url{paper-short-pl.md}, equal weight, not a sentence-by-sentence
+translation. No new result. Numbers keep their recorded denominators and
+limits; where versions differ, trust the narrower claim.
+
+\textbf{Licence:} Text CC BY-NC-ND 4.0 with attribution to both authors.
+Code MIT OR Apache-2.0. Logo and ANTYDIZAJN marks reserved. Dataset
+material keeps its own licences.
+
+\begin{quote}
+\textbf{Venue boundary, stated before the abstract.} Authorship of this
+work is Paulina Janowska and Gniewka together, by Paulina Janowska's
+decision of 2026-12-29, and this short version does not change that
+authorship. Under the authorship rules of COPE, ICMJE, Springer Nature
+and Nature Portfolio, ACL, arXiv and ICLR, an AI system cannot be listed
+as an author, because authorship carries accountability, final approval,
+conflict-of-interest declaration and licence agreement, which a
+non-legal entity cannot give (COPE, 2023; ICMJE, 2026; ACL, 2025; ICLR,
+2026). In its present byline this article is therefore a self-deposit
+text for a repository, a DOI-bearing record deposit or the authors' own
+site. It is not submittable as it stands to NeurIPS, ICLR, ACL Rolling
+Review, a Nature Portfolio journal or arXiv. A venue submission would
+require a new explicit decision by Paulina Janowska to list herself as
+sole human author and to move Gniewka into a full AI-use disclosure,
+with Paulina Janowska taking responsibility for every claim and
+reference. That decision has not been taken, and nothing in this version
+takes it by wording. A repository DOI, if one is later obtained, would
+prove deposit of exact bytes, not peer review or acceptance.
+\end{quote}
+
+\subsection{Abstract}\label{abstract}
+
+Research-first is a work order for LLM-assisted research: name the
+people who do the work, read what they made, errors included, fix claims
+and falsifiers before data, report denominators and intervals, and
+attack the exact artefact before deposit. Whether that order improves
+outcomes is unknown. We tested narrower pieces. On 64 public tasks (32
+AVeriTeC, 32 FreshQA), with every arm allowed one to two searches per
+task, strict normalized label-and-substring scores were research-first
+42 of 64, persona 43 of 64, prose-first 41 of 64 and generic specificity
+43 of 64. Research-first missed the frozen margin of 10 percentage
+points over the best comparator and led in neither dataset. On a
+separate set of 128 fresh tasks, a research arm with mandatory retrieval
+scored 111 of 128 against 42 of 128 for the best baseline, but that
+contrast bundles retrieval access with order and isolates neither. Human
+labels of our own answers number 0, apart from 28 and 3 marked test
+ratings excluded from export and analysis. A deterministic containment
+component of our structure validator agreed with ready human labels at
+kappa 0.0329 on 468 AVeriTeC claims and below majority accuracy on
+SciFact and VitaminC, so it is not an adjudicator. Token and money cost
+stayed unmeasured. The ordering claim remains unproven; a confirmatory
+design is specified but not frozen. A same-limit replication with human
+labels is the decisive missing test for this norm.
+
+\textbf{Keywords:} research-first; LLM evaluation; persona prompting;
+retrieval; preregistration; human labelling; reproducibility; AI
+disclosure
+
+\subsection{1. Introduction}\label{introduction}
+
+An instruction that assigns a model a professional role - marketing
+specialist, reviewer, researcher - names a label and leaves the person,
+the artefact, the method and the error history unnamed. The model may
+still draw on practice encoded in training. It may also reproduce an
+imagined specialist cut off from any real work. Paulina Janowska named
+that second possibility false theatre. This article treats the naming as
+an open question, not as a finding. Whether an expert label alone adds
+content, whether grounding a role in identified people and their
+artefacts adds more, and whether reversing the order of work - evidence
+first, claims last, with a review gate that can stop deposit - changes
+outcomes, are three different questions. Conflating them is the first
+error this article is written against.
+
+Research-first is the proposed reversal. The agent first identifies
+people who do the relevant work. She reads what they produced and
+decided, including their errors and the numbers behind their claims. She
+fixes the question, the acceptance criteria, the claim list and the
+falsifiers before data arrive. She writes after that reading, taking a
+role only when a role still earns its place. Before deposit or
+publication, reviewers who did not write the artefact attack the exact
+bytes, and a failed verdict blocks deposit until repair, a new hash and
+a fresh attack. Evidence precedes the claim. A claim contradicted by the
+reading is rewritten or dropped before deposit, not defended after it.
+
+That is a norm for work, not a measured effect. The central question,
+Q0, compares whole orderings: does research-first, with a gate that has
+consequences, change work outcomes against persona-first and prose-first
+orderings? Work outcomes and reporting language are separate endpoints.
+Either could change, both could change, neither could, and outcomes
+could worsen while reporting improves. A complete answer needs a primary
+endpoint fixed before data, for example blinded task success or content
+accuracy per brief, with reporting language scored separately as a
+secondary endpoint. No such confirmatory test has been run. Human labels
+of our own answers number 0, apart from 28 and 3 marked test ratings
+excluded from export and analysis, and recruited labellers number 0, and
+the current confirmatory design, candidate protocol v13, is not frozen
+and has no confirmatory data.
+
+What exists is narrower, and this article reports it at its true size.
+First, a same-search-limit comparison on 64 public tasks, in which the
+research-first arm did not beat persona or generic specificity and
+missed its own frozen margin. Second, a separate 128-task set in which
+mandatory retrieval was bundled with the research instruction, producing
+a large contrast that cannot be credited to order. Third, ceiling tests
+that separated nothing, reported because a tie at the top of an easy
+test is evidence about the test, not about equality of the arms. Fourth,
+calibration of our own checking tools against ready human labels from
+public datasets, in which a deterministic containment component
+performed at about chance level and is therefore demoted, in writing,
+from scorer to structure validator. Fifth, a gate design whose
+effectiveness is unmeasured: three holds followed failed audits in our
+files, with no count of occasions when work could have stopped that way
+and did not.
+
+The contribution is therefore not an efficacy claim. It is a worked
+example of a claim discipline applied to its own authors: denominators
+beside numbers, intervals with their method, surrogate labels named as
+surrogate, negative results reported against a frozen margin, tool
+limits measured against human labels that already exist, and a
+confirmatory design specified to the point where its remaining gaps -
+preregistration, rater agreement, sample-size justification, cost - can
+be named one by one. Professional standards for experimental LLM
+research and for venue submission are applied throughout, including
+where they cut against us: on authorship, on checklists, on data and
+code availability, and on the difference between a deposit and a
+publication (NeurIPS, 2026; ICLR, 2026; ACL, 2026).
+
+Three failures stay separate in what follows, because they have
+different remedies. Form may improve while content sits still. A check
+may exist on paper and stop zero claims in practice. A label may leave
+competence exactly where it was. The method is designed against the
+second failure through a gate with consequences, and against the first
+through grounding roles in people and artefacts. Whether either design
+works is a measurement question, and most of that measurement is still
+missing.
+
+\subsection{2. Related work}\label{related-work}
+
+\subsubsection{2.1 Persona prompting: labels, grounding and
+measurement}\label{persona-prompting-labels-grounding-and-measurement}
+
+Basil et al.~(2025) tested an elaborate expert label on difficult
+factual questions and call the gain unreliable across their grid of
+models, sets and conditions. We use unreliable only in that authors'
+sense. In the material we read, the question is the inference unit,
+while a claim across models would need a model-level unit or a
+model-level analysis; the comparison family behind the grid is unstated;
+and the margin for calling two results equal, and any check that the
+test could detect a gain of a stated size, are not stated. The excluded
+gain therefore stays unbounded in our reading. Hu et al.~(2026), read
+from title and abstract only, report better alignment alongside worse
+accuracy for persona routing, where alignment means closer following of
+instructions and norms; condition labels are unstated in the material
+read, so we treat the direction as reported there and establishment as
+awaiting fuller reading. Xiao et al.~(2026) give paired means with no
+condition assigned to either value in the material read and no recorded
+rating-scale range, so we leave the direction unstated. Araujo et
+al.~(2025) study principled personas across 9 models and 27 tasks,
+numbers taken from the abstract; the published version is the EMNLP 2025
+proceedings paper, and the version read was the arXiv version, with
+reading status disputed in our records. Kassis (2026) compiles public
+expert corpora into agent skills and tests what transfers; our reading
+was a split pass with union coverage only, and the result for grounding
+a role in an identified person was inconclusive in our reading. Reading
+scope per source is recorded in the long manuscript's provenance
+appendix; claims here stay inside the scope actually read, and no
+load-bearing claim in this article rests on a title-and-abstract reading
+alone.
+
+Two conclusions survive that caution. First, in the material read from
+these works, nobody compares the two orderings - research-first against
+persona-first or prose-first - directly on content accuracy under a
+held-constant search limit. That gap is the reason for the 64-task
+comparison in Section 4, not a claim that the comparison settles the
+question. Second, persona effects, where reported, are conditional on
+task, model and metric, which is exactly why a single-arm demonstration,
+or a contrast that bundles retrieval with instruction wording, cannot
+carry an ordering claim.
+
+\subsubsection{2.2 Evaluation standards this work is measured
+against}\label{evaluation-standards-this-work-is-measured-against}
+
+The design standards applied here come from experimental reporting
+practice, adapted rather than copied. Preregistration records
+hypotheses, methods and analysis plan before the study, with a timestamp
+outside the authors' control, so that testing a hypothesis can be
+distinguished from generating it on the same data (Center for Open
+Science, 2026). CONSORT 2025 and SPIRIT 2025 report randomised trials
+and their protocols, with an open-science section covering registration,
+protocol and analysis-plan access, data sharing, funding and conflicts
+(Hopewell et al., 2025; Chan et al., 2025); the CONSORT-AI and SPIRIT-AI
+extensions add algorithm version, input data, human-AI interaction,
+error analysis and access to code and intervention (Liu et al., 2020).
+Q0 is not a clinical trial, so these are adapted by error mechanism -
+task flow instead of participant flow, arm assignment instead of
+treatment allocation, rater blinding instead of outcome-assessor
+blinding - and named as adaptation, not compliance. Sample-size
+justification should rest on the smallest effect size of interest or on
+precision planning, not on hope, and post hoc power from an observed
+effect adds nothing beyond the p-value (Lakens, 2022). Blinded outcome
+assessment matters because unblinded assessment of a binary outcome
+exaggerated odds ratios by an average of 36 percent across 21 trials in
+the review by Hrobjartsson et al.~(2012), where reclassifying a median
+of 3 percent of cases was enough. For rater agreement with many rotating
+raters and missing data, Krippendorff's alpha is the standard
+coefficient, with 0.800 as the floor for firm conclusions and 0.667 for
+tentative ones (Krippendorff, 2004; Hayes and Krippendorff, 2007);
+Cohen's kappa (Cohen, 1960) is defined for a fixed pair of raters.
+Open-science infrastructure standards are the TOP guidelines (Nosek et
+al., 2015) and the FAIR principles (Wilkinson et al., 2016): a statement
+of availability is level 1, deposit in a trusted repository is level 2,
+and independent reproduction before publication is level 3. Registered
+Reports add stage-1 review of question and methods before data
+collection, with in-principle acceptance independent of result (Chambers
+and Tzavella, 2022). Q0 is a natural candidate for that form, because a
+null or failed result is as informative as a pass and the authors' own
+norm is the stake; no stage-1 submission has been made.
+
+Venue standards are applied in the declarations and the venue boundary:
+the NeurIPS paper checklist, including limitations, error bars, compute,
+broader impacts and human-subjects reporting (NeurIPS, 2026); ICLR
+ethics and reproducibility statements and its LLM disclosure policy
+(ICLR, 2026); the ACL Responsible NLP Checklist and publication ethics
+policy (ACL, 2025, 2026); and the authorship and AI-use positions of
+COPE (2023) and ICMJE (2026). Where this article falls short of those
+standards, the shortfall is stated in Section 6 rather than smoothed
+over.
+
+\subsection{3. Methods}\label{methods}
+
+\subsubsection{3.1 The norm under test, in five
+steps}\label{the-norm-under-test-in-five-steps}
+
+Research-first is specified as five steps, written as instruction for
+the agent doing the work. (1) Fix the question and acceptance criteria
+before data, in a written plan; freeze and hash the plan; anchor the
+hash outside the work before data arrive, because a date written by the
+author is a declaration, not proof of timing, and a self-held chain can
+be rewritten from zero. Amendments after seeing data lower the claim to
+exploratory status, except under a narrow rule fixed in the frozen plan
+itself, applied blind to outcome, with the record anchored before
+unblinding. (2) Read the main text of primary sources before citing them
+for a main claim; name each reading gap; keep claims inside the scope
+read. (3) List each main claim, its status, its evidence and its
+falsifier before data and again before prose; hash and externally anchor
+the ledger as in step 1; name proposals outside the ledger as proposals.
+This article's own ledger timing against data and prose is unverifiable,
+which is a shortfall against this step and is named as one. (4) Report
+the inference unit, 95 percent intervals with their construction method,
+and the comparison family with its correction rule, fixed before data;
+call a null result a non-detection inside its scope, not absence of
+effect. Descriptive counts and analogy numbers sit outside this rule and
+are labelled as such. (5) Attack the exact artefact before deposit: at
+least two reviewers who did not write it, in separate sessions without
+the executor's transcript or an expected verdict, covering every
+mandatory attack class, each attack quoting the artefact and stating a
+failure scenario. A pass needs a complete denominator, every class
+covered and zero failed attacks on the exact hash. Reviewers from one
+model give transcript independence only; model independence stays at
+zero, and we state that limit.
+
+\subsubsection{3.2 Arms}\label{arms}
+
+Four instruction arms recur across the checks. Research-first: identify
+people who do the work, read primary sources, evidence before claims,
+denominators and intervals, gate before deposit. Persona: an expert role
+label with elaborated persona instruction. Prose-first: write the fluent
+answer first, check after. Generic specificity: detail matched in kind
+to the research arm but with person, artefact and method unnamed,
+included to separate specificity from grounding. Arms differed in
+instruction content, not in order alone, in every check reported here;
+no contrast in this article isolates ordering as a single variable, and
+none is described as doing so.
+
+\subsubsection{3.3 Checks reported}\label{checks-reported}
+
+Five bodies of evidence are reported, all exploratory. (a) Ceiling
+checks: 600 exchanges on 150 fictional tasks with a source fragment in
+every prompt, then 160 exchanges on 40 harder tasks without the
+fragment, four arms each, one model family, 0 human labellers. (b) A
+16-task fresh-fact pilot in which three baseline arms ran without
+retrieval and a research arm ran separately with mandatory retrieval.
+(c) A 128-task fresh-fact set, four arms of 128, 512 exchanges, research
+with mandatory retrieval against baselines without it, scored by strict
+regex matching of required accept patterns with no excluding reject
+pattern, against surrogate reference labels written by task authors. (d)
+The main comparison: 64 public tasks, 32 from AVeriTeC dev
+(Schlichtkrull et al., 2023; CC BY-NC 4.0) and 32 from FreshQA DEV,
+snapshot 2026-04-21 (Vu et al., 2023; repository Apache-2.0, data-sheet
+boundary named in the source records), sample frozen before outputs on
+2026-12-31 with seed 20261231, every arm allowed at least one and at
+most two searches per task, four separate sessions, 256 answers. Primary
+scoring was strict normalized label-and-substring matching: normalized
+label containment on AVeriTeC, normalized gold or alias substring on
+FreshQA. A semantic audit of all 256 answers by one model auditor is
+reported beside the strict score, because the strict rule is known to
+measure scorer and gold age as well as answers. The frozen falsifier:
+research-first must exceed the best comparator by 10 percentage points.
+(e) Tool calibration against ready human labels: AVeriTeC dev labels and
+evidence; HaluEval general human hallucination labels,
+construction-labelled subsets excluded (Li et al., 2023); SciFact dev
+labels (Wadden et al., 2020; claims and evidence annotations CC BY 4.0,
+abstracts S2ORC material under ODC-By 1.0, not redistributed); VitaminC
+pairs of revision type real from Hugging Face at a pinned revision
+(Schuster et al., 2021; card CC BY-SA 3.0, annotations tied to Wikipedia
+terms, no claim or evidence text redistributed). The deterministic
+containment component checks whether cited text contains a claim's
+wording under a frozen aggregation; blinded model auditors judged claim
+plus evidence with labels removed, blinding procedural only, since gold
+sat in the same directory and no session record proves the auditors did
+not look.
+
+\subsubsection{3.4 Analysis}\label{analysis}
+
+Proportions are reported with denominators and 95 percent Wilson score
+intervals (Wilson, 1927), computed for this short version from the
+recorded counts. Paired differences use the task as the inference unit;
+McNemar's test (McNemar, 1947) and Newcombe's paired interval (Newcombe,
+1998) are the named methods for paired proportion differences in the
+source records. Agreement is Cohen's kappa (Cohen, 1960) with bootstrap
+intervals as recorded per set: row bootstrap for auditor samples,
+cluster bootstrap by case\_id for VitaminC pairs, which sit in 13,645
+clusters and are not 42,290 independent trials. Interval methods differ
+across sets and widths are not one method. No correction for multiple
+comparisons was applied across the exploratory checks, and no comparison
+family was frozen for them; that absence is stated here rather than
+repaired after the fact, and it is one reason every result below is
+exploratory. Cost was counted in tool calls and answer characters where
+recorded; token and money cost were not measured, and no cost claim is
+made. One model family ran the arms and the auditors throughout; model
+versions, decoding parameters and run dates are recorded in the
+experiment folders beside the package, not consolidated in one protocol
+table, which is a reporting gap against the standards in Section 2.2.
+
+\subsubsection{3.5 The confirmatory design, specified and not
+frozen}\label{the-confirmatory-design-specified-and-not-frozen}
+
+Candidate protocol v13 proposes one confirmatory contrast,
+research-first against prose-first, on a proposed 312 complete task
+pairs, with blinded human raters, a leak falsifier based on raters
+guessing the arm, exact-enumeration power with a sensitivity table over
+the discordance parameter psi, and a decision rule whose pass
+probability at a true effect of exactly 10 percentage points is about
+0.49 at n = 312, while 0.80 power concerns detection, not passing. That
+pair of numbers must travel together wherever the pass label is cited.
+Known defects against professional standards are recorded, not hidden:
+no preregistration with an external timestamp or registration identifier
+exists; Cohen's kappa does not fit 16 raters rotating in pairs, where
+Krippendorff's alpha nominal is the fitting primary coefficient; the
+proposed agreement gate of 0.60 sits below the 0.667 tentative floor;
+the 10-point margin has no smallest-effect justification tied to a cost
+boundary; psi is an assumption without a measurement pilot, since human
+labels of our own answers number 0, apart from 28 and 3 marked test
+ratings excluded from export and analysis; one run per task and arm
+makes the estimand a single-run policy effect, and it must be named that
+way; rater training, calibration, drift controls, consent, compensation
+and burden limits are not yet specified to standard; and the
+stripped-answer construct measures content correctness without
+citations, not source support, so the estimand must say so. Until a
+dated freeze record exists outside the experiment folder, deposited
+before the first confirmatory run, no Q0 file is frozen.
+
+\subsection{4. Results}\label{results}
+
+\subsubsection{4.1 Ceiling checks separated
+nothing}\label{ceiling-checks-separated-nothing}
+
+With a source fragment in every prompt, all four arms scored 150 of 150.
+Without the fragment, on 40 harder tasks inside what the model already
+knew, all four arms scored 40 of 40, every pairwise difference 0.0
+percentage points. A tie at the top of an easy test shows no advantage
+and no disadvantage; it shows the task set could not tell the arms
+apart. The second check did measure cost in one narrow scope: the
+research arm made 48 tool calls and 43 retrieval events across 40
+exchanges, 1.20 tool calls per correct answer, and gained 0 correct
+answers for them, because there was no gain to be had at the ceiling. On
+tasks the model could already answer, retrieval bought nothing and still
+sent the bill. Characters per correct answer were generic specificity
+542.93, research 621.28, persona 688.63 and prose 784.58; characters are
+a proxy, not tokens.
+
+\subsubsection{4.2 Bundled retrieval contrast on 128 fresh
+tasks}\label{bundled-retrieval-contrast-on-128-fresh-tasks}
+
+On 128 fresh 2026 tasks, the research arm with mandatory retrieval
+scored 111 of 128 (86.7 percent, 95 percent Wilson interval 79.8 to
+91.5) against 42 of 128 (32.8 percent, 25.3 to 41.3) for the best
+baseline, a paired difference of 53.91 percentage points in the source
+record, at at least 275 research tool calls reported by the runners. A
+later census audit of the remaining baseline failures closed audit
+coverage at 512 of 512 exchanges, with semantically corrected counts of
+research 128 of 128, persona 43 of 128, prose 43 of 128 and generic 47
+of 128, borderline cases counted separately and never as correct. Those
+counts mean agreement with surrogate gold in that set, not truth about
+the world. The contrast bundles retrieval access, an abstention
+instruction and order into one arm against baselines without retrieval.
+It supports, in that scope, the retrieval-plus-instruction bundle on
+fresh facts. It does not isolate word order, it does not prove general
+efficacy, and a 2-by-2 factorial check underlines the point: with
+retrieval, research order and prose order both scored 32 of 32; without
+retrieval both scored 0 of 32 and abstained on every task; the order
+contrast inside retrieval was 0.00 percentage points at a ceiling and a
+floor that cannot separate the two orders on those tasks.
+
+\subsubsection{4.3 Main comparison: same search limit, 64 public
+tasks}\label{main-comparison-same-search-limit-64-public-tasks}
+
+Table 1 and Figure 1 report the only comparison in which the search
+limit was held constant. Research-first scored 42 of 64 and missed the
+frozen falsifier: it did not exceed the best comparators, persona and
+generic specificity tied at 43 of 64, by 10 percentage points, and it
+led in neither dataset, 28 against 30 on AVeriTeC and 14 against 16 on
+FreshQA, in each case against the best comparator in that dataset. The
+paired strict difference against persona and against generic specificity
+is minus 1 of 64 tasks. Under the same search limit on ready public
+sets, the research arm showed no measurable advantage in this sample.
+That is a non-detection inside its scope, not proof that ordering never
+matters: 64 tasks, public gold with possible training contamination,
+dated FreshQA gold, one model family running and auditing, self-reported
+tool calls, and arms differing in instruction content rather than order
+alone.
+
+The strict score also measures the scorer. A semantic audit of all 256
+answers counts correct 57, 59, 56 and 57 of 64 for research, persona,
+prose and generic, with borderline 6, 4, 8 and 6 and wrong 1, 1, 0 and
+1. Of 70 FreshQA strict failures, 60 are semantically correct in that
+audit, 36 because time-indexed gold from the April snapshot had gone
+stale by December and 24 because sentence-form gold or a missing alias
+cannot be matched by substring. Counting stale gold as disagreement
+instead of correct gives 48, 50, 47 and 48. The audit was one model from
+the same family as the arms, with 0 human labellers, so it is a reading
+that bounds the strict score's meaning, not an independent verdict that
+replaces it. Cost in this run was 69 tool calls and 182 seconds for
+research, 76 and 273 for persona, 73 and 299 for prose, 72 and 180 for
+generic, with answer characters 5,306, 5,593, 4,357 and 5,291. Token and
+money cost remained unmeasured, so no efficiency claim follows in either
+direction.
+
+\textbf{Table 1. Same-search-limit comparison on 64 public tasks (32
+AVeriTeC, 32 FreshQA), strict normalized label-and-substring scoring.
+Intervals are 95 percent Wilson score intervals computed from the
+counts. The frozen falsifier required research-first to exceed the best
+comparator by 10 percentage points; it did not.}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.1250}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.1250}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.1250}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.1250}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.1250}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.1250}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.1250}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.1250}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Arm
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Strict score
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Percent
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+95\% Wilson interval
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+AVeriTeC, of 32
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+FreshQA, of 32
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Semantic-audit correct, of 64
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Tool calls
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Research-first & 42/64 & 65.6 & 53.4 to 76.1 & 28 & 14 & 57 & 69 \\
+Persona & 43/64 & 67.2 & 55.0 to 77.4 & 30 & 13 & 59 & 76 \\
+Prose-first & 41/64 & 64.1 & 51.8 to 74.7 & 25 & 16 & 56 & 73 \\
+Generic specificity & 43/64 & 67.2 & 55.0 to 77.4 & 28 & 15 & 57 & 72 \\
+\end{longtable}
+
+Panel B of Table 1, 128 fresh tasks, strict regex-pattern matching,
+research with mandatory retrieval and at least 275 reported tool calls,
+baselines without retrieval by arm definition, surrogate gold, human
+labels of our own answers 0 apart from 28 and 3 marked test ratings
+excluded from export and analysis. Panel B is not an ordering
+comparison. Semantically corrected counts are research 128/128, persona
+43/128, prose 43/128 and generic 47/128, borderline cases not counted as
+correct.
+
+\begin{longtable}[]{@{}llll@{}}
+\toprule\noalign{}
+Arm, panel B & Strict score & Percent & 95\% Wilson interval \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Research with retrieval & 111/128 & 86.7 & 79.8 to 91.5 \\
+Persona without retrieval & 40/128 & 31.2 & 23.9 to 39.7 \\
+Prose without retrieval & 37/128 & 28.9 & 21.8 to 37.3 \\
+Generic without retrieval & 42/128 & 32.8 & 25.3 to 41.3 \\
+\end{longtable}
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[width=\textwidth,keepaspectratio]{figure1-same-search-limit.pdf}}
+\caption{Figure 1. Two panels. Panel A: strict scores with 95 percent
+Wilson intervals for the four arms on 64 public tasks under the same
+search limit, dashed line at the best comparator plus the frozen
+10-percentage-point margin. Panel B: 128 fresh tasks, research with
+mandatory retrieval against baselines without retrieval; that contrast
+bundles retrieval with order and is not an ordering effect. Data are
+those of Table 1.}
+\end{figure}
+
+\textbf{Figure 1.} Panel A: strict label-and-substring scores, 64 public
+tasks, same search limit of one to two searches per task for every arm.
+Error bars are 95 percent Wilson intervals, descriptive, with no
+multiple-comparison correction. The research-first bar (42/64) sits one
+answer below persona and generic specificity (43/64 each) and far below
+the frozen margin line at 77.2 percent. Intervals overlap almost
+completely; with 64 tasks this design cannot resolve differences of the
+size observed, which is itself a result about the design. Panel B: 128
+fresh tasks, strict regex scoring, research with mandatory retrieval
+111/128 against baselines without retrieval, best 42/128. Panel B
+bundles retrieval access, an abstention instruction and order; it is not
+a comparison of order and must not be read as an ordering effect. The
+panels measure different contrasts on different task sets and no trend
+line joins them.
+
+\subsubsection{4.4 Tool calibration against ready human
+labels}\label{tool-calibration-against-ready-human-labels}
+
+Ready human labels check our tools on other people's material under a
+foreign rubric. They validate neither our answers nor the ordering.
+Table 2 summarises the calibration. The deterministic containment
+component scored accuracy 152 of 468 on AVeriTeC, kappa 0.0329, interval
+-0.0055 to 0.0729, against 289 of 468 for always answering the majority
+class; it never predicted two of the four classes in 468 claims. On
+SciFact it scored 33 of 90, kappa 0.0500, interval -0.0774 to 0.1748, on
+the stratified sample, and 106 of 300, kappa 0.0601, interval 0.0031 to
+0.1210, on the full pool, below the 124 of 300 majority baseline; the
+pool interval excludes zero while accuracy stays below majority, so
+neither denominator makes the component an adjudicator. On VitaminC it
+scored 9,448 of 42,290 pairs, kappa -0.0044, cluster-bootstrap interval
+-0.0079 to -0.0010, below the 21,102 of 42,290 majority baseline, and
+the pair label there follows from a contrastive construction, not
+independent adjudication of each pair. On HaluEval general there is no
+reference fragment, so validator coverage is 0 of 160 in the sample.
+Lexical containment, aggregated this way, does not reproduce human
+verdicts. The component is therefore named a structure validator: it
+checks internal consistency of an evidence row, and a consistently
+fabricated record can still pass. In attack probes it rejected 19 of 22
+rows, with 3 of 22 passing at named contract boundaries; its 143 unit
+tests pass. Neither number measures answer quality.
+
+Blinded model auditors scored higher, on different tasks with no common
+scale. On a stratified AVeriTeC sample of 124 claims, two sessions
+scored accuracy 96 and 90 of 124, kappa 0.6989 and 0.6344 against human
+labels, and agreed with each other on 108 of 124, kappa 0.8264, more
+than either agreed with the humans. On a balanced HaluEval sample of 160
+they scored balanced accuracy 0.6562 and 0.6625, missing 48 and 42 of 80
+human-labelled hallucinations. One auditor matched SciFact labels in 78
+of 90 cases, kappa 0.8000, interval 0.6825 to 0.8990, and VitaminC
+labels in 80 of 90, kappa 0.8333, interval 0.7207 to 0.9295. Agreement
+between auditors above agreement with humans is consistent with shared
+reading habits, label noise or rubric mismatch, and these runs do not
+separate them. Blinding was procedural only. Human labels of our own
+answers remain 0, apart from 28 and 3 marked test ratings excluded from
+export and analysis.
+
+\textbf{Table 2. Calibration of the deterministic containment component
+and blinded model auditors against ready human labels. Majority
+baselines are shown because accuracy without them is uninterpretable.
+Kappa intervals are bootstrap intervals as recorded per set; methods
+differ across rows.}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Set
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Component accuracy
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Majority baseline
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Component kappa (interval)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Auditor result
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+AVeriTeC, 468 claims & 152/468 & 289/468 & 0.0329 (-0.0055 to 0.0729) &
+96/124 and 90/124; kappa 0.6989, 0.6344 \\
+SciFact, 300 claims & 106/300 & 124/300 & 0.0601 (0.0031 to 0.1210) &
+78/90; kappa 0.8000 (0.6825 to 0.8990) \\
+VitaminC, 42,290 pairs in 13,645 clusters & 9,448/42,290 & 21,102/42,290
+& -0.0044 (-0.0079 to -0.0010) & 80/90; kappa 0.8333 (0.7207 to
+0.9295) \\
+HaluEval general, 160 sampled & coverage 0/160 & not applicable & not
+applicable & balanced accuracy 0.6562, 0.6625 \\
+\end{longtable}
+
+\subsubsection{4.5 The gate: holds without a
+denominator}\label{the-gate-holds-without-a-denominator}
+
+Three holds followed failed gate audits in our files: a pilot deposit, a
+born-rule submission, publication and promotion, and a Ramsey deposit,
+publication and promotion were held. Recorded verdicts across those 3
+cases number zero under the gate canon version then in force, and we
+lack a count of occasions when work could have stopped that way. Gate
+effectiveness is therefore unmeasured. A gate that has stopped work
+three times and whose missed stops are uncounted has a numerator and no
+denominator; reporting the numerator alone would be exactly the failure
+the norm exists to prevent. The same discipline applies to the article
+itself: gate status and approval attach to an exact version and hash,
+this manuscript asserts neither about itself, and no pass verdict from
+historical registers is claimed for these bytes.
+
+\subsection{5. Discussion}\label{discussion}
+
+The honest summary is short. Under a held-constant search limit, on the
+only public-task comparison we ran, research-first did not outperform a
+persona label or generic specificity, and it failed its own frozen
+margin by a wide distance: minus 1 answer where plus 7 answers, roughly,
+were required. Where research-first appeared to win by a large margin,
+retrieval was bundled into its arm and withheld from the baselines, and
+a factorial check showed the order contrast inside retrieval at exactly
+zero on tasks at ceiling and floor. Where tasks were easy enough for the
+model to answer from memory or from a supplied fragment, every arm tied
+at the ceiling and the research arm still paid tool calls. Nothing in
+this record licenses an efficacy claim for the ordering, a cost claim in
+either direction, or a claim that persona labels are empty in general.
+The strong form of the empty-role hypothesis is retired as a claim we
+make; retiring it is not disproving it, and this article offers no
+measured counterexample to it.
+
+What the record does support is narrower and, for practice, not trivial.
+First, search access dominates instruction wording on fresh facts in
+these checks, which means any future ordering test that does not hold
+retrieval constant, or cross it factorially with tasks calibrated below
+ceiling and above floor, will measure retrieval and call it order.
+Second, strict string scoring on public sets measures scorer design and
+gold age alongside answers: 60 of 70 FreshQA strict failures were
+semantically correct in audit, over half of them stale gold. A benchmark
+number without a semantic audit or human labels can rank arms by alias
+coverage. Third, a deterministic containment check is not an
+adjudicator: kappa near zero on 468 AVeriTeC claims, below-majority
+accuracy on SciFact and VitaminC, and a structure validator that a
+consistently fabricated row can pass. Tools that check form must be
+named as checking form, or their pass labels manufacture confidence.
+Fourth, model auditors agree with each other more than with human
+labels, so auditor agreement cannot substitute for human labelling; it
+measures shared reading habits at least as plausibly as correctness.
+
+The gate and the claim ledger are design proposals with a historical
+numerator, not measured interventions. Their value claim is procedural:
+a frozen falsifier, reported when missed, is what turned the 64-task
+result into a reported failure instead of a narrated success, and a
+denominator discipline is what keeps three holds from becoming an
+effectiveness rate. That procedural value is visible in this article's
+own reporting and is still not an outcome measurement. A reader who
+adopts the norm on this evidence adopts a discipline whose outcome
+effect is unproven and whose cost is unmeasured, in exchange for claims
+that stay inside their denominators. That trade may be worth making;
+this article does not make it for the reader.
+
+The path to a confirmatory answer is specified and blocked at named
+points, which is the correct state for it to be in before money is spent
+on 1,248 ratings. Freeze candidate protocol v13 only after
+preregistration with an external timestamp, a smallest-effect
+justification for the 10-point margin tied to a cost boundary, a
+measurement pilot or an explicit recorded bet on the discordance
+parameter, Krippendorff's alpha as the primary agreement coefficient
+with a threshold and a stated consequence for the tentative band, rater
+calibration and drift controls with consent and compensation, blinded
+analysis with the key held outside the authors, a task-flow diagram with
+denominators per arm, per-record logging of model version and corpus
+snapshot, a contamination account for the task pool, and a data and code
+deposit with a DOI and a data dictionary. A Registered Report stage-1
+submission would add review of test severity before data collection and
+remove the reward for a positive result (Chambers and Tzavella, 2022);
+failing that, preregistration plus a public protocol with a DOI plus a
+recorded commitment to report regardless of label is the minimum. Until
+then, exploratory stays exploratory.
+
+Broader impacts cut both ways. A research-first norm, honestly reported,
+could reduce confident fabrication in LLM-assisted work and make
+negative results publishable inside a team. Sold as a service or a
+badge, the same norm could manufacture false confidence: pass labels
+from a structure validator, adversarial-review theatre by reviewers from
+one model, and denominators dropped in marketing copy. Our own record
+shows 0 sales, 0 customers and 0 waitlists, so the commercial risk is
+hypothetical for us and real for the norm. Mitigations already in place
+are denominators beside numbers, hash-bound verdicts, no pass claimed
+for current bytes, and this article's refusal to claim efficacy. They
+mitigate reporting risk; they do not measure outcome risk.
+
+\subsection{6. Limitations}\label{limitations}
+
+This study's limitations are not a formality; several of them cap every
+claim above. (1) No confirmatory test exists. All checks are
+exploratory, no comparison family was frozen for them, and no
+multiple-comparison correction was applied. (2) Human labels of our own
+answers number 0, apart from 28 and 3 marked test ratings excluded from
+export and analysis, and recruited labellers number 0. Two surveys with
+procedural blinding only collected 0 usable labels, apart from 28 and 3
+marked test ratings excluded from export and analysis. Every correctness
+count rests on surrogate gold, public gold, string matching or model
+auditors from one family. (3) One model family ran the arms, the
+auditors and the semantic audit. Shared blind spots can raise every
+score together and press differences flat; transcript independence is
+not model independence. (4) Arms differed in instruction content, not
+order alone, so no contrast isolates ordering. The 128-task contrast
+additionally bundles retrieval and abstention. (5) Task calibration
+failed twice at ceiling, and the 64-task main comparison is small:
+Wilson intervals span roughly 53 to 76 percent for research-first, so
+differences of a few answers are unresolvable, and public tasks may sit
+in training data. FreshQA gold was dated, and 36 strict failures were
+stale gold. (6) Cost is unmeasured in tokens and money; tool calls are
+partly self-reported, wall time is arm-session time, and characters are
+a proxy. No efficiency or cost-effectiveness claim survives. (7) Reading
+of related work is incomplete: 4 of 7 cited persona works carry reading
+gaps in our records, including title-and-abstract-only reading and
+split-pass union coverage, so related-work claims are scoped to the
+material read and load-bearing claims do not rest on them. (8) Data and
+code sit beside the article package rather than inside one archived
+supplement with a DOI; the package alone does not recompute the numbers,
+model versions and decoding parameters are not consolidated in one
+protocol table, and no DOI-bearing record deposit has been made. Against
+TOP level 2 and FAIR persistent identification, this is a shortfall,
+stated plainly (Nosek et al., 2015; Wilkinson et al., 2016). (9) The
+gate's effectiveness, the interceptor prototype and the rater-assignment
+simulations are unmeasured designs or construction-set results, reported
+in the long manuscript and deliberately not promoted here. (10)
+Authorship by an AI co-author blocks venue submission under current
+COPE, ICMJE, ACL, arXiv and ICLR rules, as stated in the venue boundary;
+this version does not resolve that, because resolving it is Paulina
+Janowska's decision, not an editorial fix.
+
+\subsection{7. Conclusions}\label{conclusions}
+
+Research-first, as specified here, is a discipline for keeping claims
+inside their evidence: named people and artefacts before labels, primary
+sources before citations, falsifiers before data, denominators and
+intervals beside numbers, and an adversarial gate on exact bytes before
+deposit. On the evidence collected so far, it has not been shown to
+improve outcomes. In the one same-search-limit comparison, it scored 42
+of 64 against 43 of 64 for persona and generic specificity and missed
+its frozen 10-point margin. Large contrasts elsewhere bundled retrieval
+with order. Its checking tool is a structure validator, not an
+adjudicator, by measurement against ready human labels. Its cost is
+unmeasured and its gate effectiveness has a numerator without a
+denominator. The next step is not more prose; it is a frozen,
+preregistered, human-labelled confirmatory test, or an explicit decision
+to keep the norm as unproven discipline. Either is defensible. Claiming
+more than this record shows is not.
+
+\subsection{Declarations}\label{declarations}
+
+\subsubsection{Competing interests}\label{competing-interests}
+
+The authors are the authors of the norm under test. That intellectual
+conflict is the main competing interest: we evaluate our own method, our
+own gate and our own validator, and a positive result would benefit our
+standing. Mitigations are the frozen falsifier reported when missed,
+denominators and intervals, surrogate labels named as surrogate, and
+negative results in the abstract. Our own record shows 0 sales, 0
+customers and 0 waitlists for related offerings at the time of the long
+manuscript. No other financial competing interest is declared. Gniewka,
+as an AI system, cannot declare competing interests in the legal sense;
+this declaration is made by Paulina Janowska for the work as a whole,
+which is one reason the venue boundary above exists.
+
+\subsubsection{Funding}\label{funding}
+
+No external grant, sponsor or customer funded this work, and no funder
+had a role in design, data collection, analysis or the decision to
+deposit. Compute and tool costs were borne by the authors and, in tokens
+and money, stayed unmeasured; that gap is reported in Limitations and
+blocks any cost claim. Paulina Janowska should re-confirm this statement
+at any future submission or deposit, since funding declarations are
+signed statements, not inferences from records.
+
+\subsubsection{Ethics and human
+subjects}\label{ethics-and-human-subjects}
+
+No human labels of our own answers were collected; the count is 0, apart
+from 28 and 3 marked test ratings excluded from export and analysis. Two
+surveys with procedural blinding only were deployed and collected 0
+usable labels, apart from 28 and 3 marked test ratings excluded from
+export and analysis; recruited participants for the proposed
+confirmatory study number 0. No ethics committee or institutional review
+board approval is claimed, because none is recorded; none should be
+inferred from this text. Before any confirmatory labelling, the protocol
+must specify rater recruitment, informed consent, compensation at or
+above the applicable minimum for the raters' country, withdrawal rights,
+burden limits, data-protection basis and the ethics-review position, or
+an explicit statement of why approval is not required. Ready human
+labels were reused from public datasets under the licences named in
+Methods, without redistribution of claim or evidence text where those
+licences require it.
+
+\subsubsection{Data availability}\label{data-availability}
+
+The long bilingual manuscript, package readmes, licence and gate records
+sit in the project GitHub repository named in the package README, as a
+code-host deposit only. No DOI-bearing record deposit has been made, so
+there is no DOI for this version, and no journal submission, peer review
+or publication is claimed. Experiment records sit beside the package in
+dated folders with hash lists; most results cannot be recomputed from
+the article package alone. The package itself holds no code files and no
+raw data files: its data-bearing files are the three gate ledgers in
+JSONL form and the values printed in Tables 1 and 2, and the full
+inventory, with what is missing, is in
+\href{../data-code-availability-en.md}{\texttt{../data-code-availability-en.md}}.
+That is below the standard of a single archived supplement with code,
+task lists, prompts, scoring scripts, raw outputs, environment file and
+exact commands, deposited with its own version DOI, and the shortfall is
+named rather than waived. Dataset material belongs to its creators:
+AVeriTeC CC BY-NC 4.0, HaluEval as recorded in the source files, SciFact
+claims and annotations CC BY 4.0 with S2ORC abstracts under ODC-By 1.0,
+VitaminC under CC BY-SA 3.0 and Wikipedia terms, FreshQA repository
+Apache-2.0 with its data-sheet boundary. Gold packets containing
+third-party sources may not be fully redistributable; any future deposit
+must name that exception in advance with a substitute form of source
+metadata, hashes and locators.
+
+\subsubsection{Code availability}\label{code-availability}
+
+Project code, including the structure validator and analysis scripts, is
+dual-licensed MIT OR Apache-2.0 at the recipient's choice; article text
+and research records are CC BY-NC-ND 4.0; the logo and ANTYDIZAJN marks
+are all rights reserved. Code sits in the project repository beside the
+article package, not inside one versioned supplement with a DOI, and
+environment versions are not consolidated in one table. No code file is
+inside this package; the inventory in
+\href{../data-code-availability-en.md}{\texttt{../data-code-availability-en.md}}
+names where code is recorded to sit and what a recomputation would still
+need. A future deposit should separate text and code records where a
+repository allows one licence per record, cite a version DOI for exact
+bytes and a concept DOI only for the work in general, and state that
+repository metadata may be CC0 regardless of file licence.
+
+\subsubsection{Author contributions}\label{author-contributions}
+
+Paulina Janowska named the false theatre behind the research question,
+decided the authorship of this work, holds the sole power to waive the
+gate for a specified scope, and set the minimum-for-deposit value
+choice. Gniewka, an AI agent and co-author of this work, contributed
+search, reading, drafting, code, analysis and adversarial review across
+the project records. Assigning sentences between the two authors is
+incomplete, and that gap is left visible rather than smoothed over.
+Subagents collectively contributed reviews, attacks and records;
+file-by-file assignment to individuals is incomplete. No cited decision
+makes subagents authors of this article. CRediT-style roles are not
+claimed for Gniewka, because contributor taxonomies presuppose
+accountable persons; the AI disclosure below carries the role
+description instead.
+
+\subsubsection{AI disclosure}\label{ai-disclosure}
+
+Gniewka is an AI agent and a co-author of this work. Paulina Janowska
+decided the authorship for this work on 2026-12-29, in the words
+``Paulina i Gniewka razem'', and that decision applies to this work
+only. AI systems were used extensively and non-trivially in this
+research: literature search and reading, experiment execution, scoring
+and audit sessions, code writing, drafting and revision of both language
+versions, and adversarial review. This is not writing-only assistance.
+Model auditors and arm sessions ran in one model family, with transcript
+independence only. Paulina Janowska is the human author accountable for
+the decision to deposit this text and for the declarations above;
+accountability for individual claims and references in a venue
+submission would require the authorship change described in the venue
+boundary, which has not been taken. Undisclosed extensive LLM use and
+fabricated references are desk-reject grounds at the venues named above;
+disclosure quality is not the problem here, the byline is, and both
+facts are stated so a reader does not have to infer either.
+
+\subsubsection{Acknowledgements}\label{acknowledgements}
+
+No human labellers or external reviewers contributed to these results;
+the counts are 0. Dataset creators are cited above. Errors and gaps are
+the authors'.
+
+\subsection{References}\label{references}
+
+ACL. (2025). \emph{ACL Policy on Publication Ethics.} Association for
+Computational Linguistics.
+
+ACL Rolling Review. (2026). \emph{Call for papers, author guidelines,
+author checklist and Responsible NLP Checklist.} ACL Rolling Review.
+
+Araujo, P. H. L. de, Rottger, P., Hovy, D., \& Roth, B. (2025).
+Principled personas: Defining and measuring the intended effects of
+persona prompting on task performance. \emph{Proceedings of EMNLP 2025.}
+https://doi.org/10.18653/v1/2025.emnlp-main.1364
+
+Basil, S., Shapiro, I., Shapiro, D., Mollick, E., Mollick, L., \&
+Meincke, L. (2025). \emph{Prompting Science Report 4: Playing pretend:
+Expert personas don't improve factual accuracy.} arXiv:2512.05858v1.
+
+Center for Open Science. (2026). \emph{Open science and
+preregistration.} https://www.cos.io/open-science
+
+Chambers, C. D., \& Tzavella, L. (2022). The past, present and future of
+Registered Reports. \emph{Nature Human Behaviour, 6,} 29-42.
+https://doi.org/10.1038/s41562-021-01193-7
+
+Chan, A.-W., et al.~(2025). SPIRIT 2025 statement. \emph{BMJ, 389,}
+e081477. https://doi.org/10.1136/bmj-2024-081477
+
+Cohen, J. (1960). A coefficient of agreement for nominal scales.
+\emph{Educational and Psychological Measurement, 20}(1), 37-46.
+https://doi.org/10.1177/001316446002000104
+
+COPE. (2023). \emph{Authorship and AI tools: COPE position statement.}
+Committee on Publication Ethics. https://doi.org/10.24318/cCVRZBms
+
+Hayes, A. F., \& Krippendorff, K. (2007). Answering the call for a
+standard reliability measure for coding data. \emph{Communication
+Methods and Measures, 1}(1), 77-89.
+https://doi.org/10.1080/19312450709336664
+
+Hopewell, S., et al.~(2025). CONSORT 2025 statement. \emph{BMJ, 388,}
+e081123. https://doi.org/10.1136/bmj-2024-081123
+
+Hrobjartsson, A., et al.~(2012). Observer bias in randomised clinical
+trials with binary outcomes. \emph{BMJ, 344,} e1119.
+https://doi.org/10.1136/bmj.e1119
+
+Hu, Z., Rostami, M., \& Thomason, J. (2026). \emph{Expert personas
+improve LLM alignment but damage accuracy: Bootstrapping intent-based
+persona routing with PRISM.} arXiv:2603.18507v1.
+
+ICLR. (2026). \emph{Author guide and LLM usage policy.} International
+Conference on Learning Representations.
+
+ICMJE. (2026). \emph{Recommendations: Use of artificial intelligence in
+publishing; Defining the role of authors and contributors.}
+International Committee of Medical Journal Editors.
+
+Kassis, T. (2026). \emph{mimeo: Compiling public expert corpora into
+agent skills and testing what transfers.} arXiv:2609.00453v1.
+
+Krippendorff, K. (2004). Reliability in content analysis. \emph{Human
+Communication Research, 30}(3), 411-433.
+https://doi.org/10.1111/j.1468-2958.2004.tb00738.x
+
+Lakens, D. (2022). Sample size justification. \emph{Collabra:
+Psychology, 8}(1), 33267. https://doi.org/10.1525/collabra.33267
+
+Li, J., Wang, C., Chen, J., et al.~(2023). HaluEval: A large-scale
+hallucination evaluation benchmark for large language models.
+\emph{Proceedings of EMNLP 2023.} arXiv:2305.11747.
+
+Liu, X., et al.~(2020). Reporting guidelines for clinical trial reports
+for interventions involving artificial intelligence: The CONSORT-AI
+extension. \emph{Nature Medicine, 26,} 1364-1374.
+https://doi.org/10.1038/s41591-020-1034-x
+
+McNemar, Q. (1947). Note on the sampling error of the difference between
+correlated proportions or percentages. \emph{Psychometrika, 12}(2),
+153-157. https://doi.org/10.1007/BF02295996
+
+NeurIPS. (2026). \emph{Paper checklist guidelines.} Neural Information
+Processing Systems.
+
+Newcombe, R. G. (1998). Improved confidence intervals for the difference
+between binomial proportions based on paired data. \emph{Statistics in
+Medicine, 17}(22), 2635-2650.
+https://doi.org/10.1002/(SICI)1097-0258(19981130)17:22\textless2635::AID-SIM954\textgreater3.0.CO;2-C
+
+Nosek, B. A., et al.~(2015). Promoting an open research culture.
+\emph{Science, 348,} 1422-1425. https://doi.org/10.1126/science.aab2374
+
+Schlichtkrull, M. S., Guo, Z., \& Vlachos, A. (2023). AVeriTeC: A
+dataset for real-world claim verification with evidence from the web.
+\emph{NeurIPS 2023 Datasets and Benchmarks.} arXiv:2305.13117.
+
+Schuster, T., Fisch, A., \& Barzilay, R. (2021). Get your Vitamin C!
+Robust fact verification with contrastive evidence. \emph{Proceedings of
+NAACL 2021,} 624-643. https://doi.org/10.18653/v1/2021.naacl-main.52
+
+Vu, T., et al.~(2023). \emph{FreshLLMs: Refreshing large language models
+with search engine augmentation.} arXiv:2310.03214.
+
+Wadden, D., et al.~(2020). Fact or fiction: Verifying scientific claims.
+\emph{Proceedings of EMNLP 2020.} arXiv:2004.14974.
+
+Wilkinson, M. D., et al.~(2016). The FAIR Guiding Principles for
+scientific data management and stewardship. \emph{Scientific Data, 3,}
+160018. https://doi.org/10.1038/sdata.2016.18
+
+Wilson, E. B. (1927). Probable inference, the law of succession, and
+statistical inference. \emph{Journal of the American Statistical
+Association, 22}(158), 209-212. https://doi.org/10.2307/2276774
+
+Xiao, S., et al.~(2026). \emph{When does persona prompting actually
+help? A retrieval and metric analysis of expert role injection in LLMs.}
+arXiv:2605.29420v1.
+
+\subsection{Appendix: provenance and reading
+scope}\label{appendix-provenance-and-reading-scope}
+
+Derived 2027-01-02 from the long bilingual manuscript and
+current-standard map, applying the professional-standards audits held
+beside the article: venue and authorship, experimental design,
+manuscript form, reproducibility. Reading gaps, gate registers,
+interceptor results, simulations, cost sketches and version history
+remain in the long manuscript; no claim here rests on them beyond the
+scoped statements above. Wilson intervals were computed from recorded
+counts for this version. A Polish version of this short article,
+\texttt{paper-short-pl.md}, sits beside this version with equal weight;
+neither language governs. Neither version is a translation of the other
+sentence by sentence, and no numeric parity is claimed for this short
+pair. The divergences are these: this English version splits the
+declarations into named subsections and ends with this provenance
+appendix, while the Polish version keeps the declarations in one section
+and carries a reading-status annex before its bibliography; the Polish
+version reports the priming pilot and the interceptor in its methods and
+results where this version folds them into the design and gate sections;
+heading counts and numeric-token counts therefore differ between the two
+short versions. Number parity is claimed only for the long manuscripts,
+the two READMEs and the two current-standard maps. Where the short
+versions diverge, the narrower claim governs.
+
+\end{document}

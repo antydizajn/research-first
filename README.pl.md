@@ -6,7 +6,7 @@ Research-first to tutaj kolejność pracy: nazywamy ludzi, którzy robią daną 
 
 ## Zacznij tutaj
 
-Najpierw status: manuskrypty robocze, pakiet 2027-01-02-r9, publicznie
+Najpierw status: manuskrypty robocze, pakiet 2027-01-02-r10, publicznie
 tylko na GitHubie. Bez czasopisma, bez DOI, bez recenzji, bez
 zgłoszenia. Mapa zapisu: [CURRENT-STANDARD-PL.md](CURRENT-STANDARD-PL.md)
 i [STATUS.md](STATUS.md). Wersja krótka, to samo autorstwo, bez nowego
@@ -16,7 +16,15 @@ wypełnione uczciwie, werdykt niegotowe do zgłoszenia:
 [pro-checklists-pl.md](pro-checklists-pl.md). Audyty standardów
 zawodowych: [pro-standards-a.md](pro-standards-a.md),
 [pro-standards-b.md](pro-standards-b.md),
-[pro-audit-c.md](pro-audit-c.md).
+[pro-audit-c.md](pro-audit-c.md). Wersja krótka także jako
+[paper/paper-short-pl.tex](paper/paper-short-pl.tex) i
+[paper/paper-short-pl.pdf](paper/paper-short-pl.pdf), angielska
+[paper/paper-short-en.tex](paper/paper-short-en.tex) i
+[paper/paper-short-en.pdf](paper/paper-short-en.pdf); żadna nie jest
+szablonem venue ani wersją zanonimizowaną. Dostępność danych i kodu,
+z wynikiem, że pakiet nie zawiera kodu ani danych surowych:
+[data-code-availability-pl.md](data-code-availability-pl.md).
+Audyt parytetu EN/PL: [paper/parity-en-pl-r10.md](paper/parity-en-pl-r10.md).
 
 Czy ta kolejność poprawia wyniki, jeszcze nie wiemy. Nasza własna dawna praktyka tej normy nie spełnia. Sekcja 19 porządkuje tę historię; jej nie zamyka.
 
@@ -45,8 +53,8 @@ Szczegółowych zapisów naprawy nie ma w tym pakiecie. Z samego pakietu da się
 
 ## Status, pakiet, licencja
 
-Manuskrypty robocze, wersja 2027-01-02-r9, z datą 2027-01-02. Te bajty są publicznie zdeponowane w repozytorium GitHub https://github.com/antydizajn/research-first . Cytuj commit repozytorium, który je zawiera, razem z odciskiem manifestu, który nazywa te bajty, nie późniejszą głowę. Bez czasopisma, bez identyfikatora DOI i bez publikacji recenzowanej; bez zgłoszenia do czasopisma ani promocji. Żaden przegląd według naszej reguły bramki nie zaliczył bieżących odcisków manuskryptów. Paulina wyraziła zgodę na umieszczenie tych bajtów na GitHubie; ta zgoda nie jest zaliczonym przeglądem. Ani ten depozyt, ani późniejszy depozyt tych bajtów w rekordzie nie byłby dowodem, że regułę bramki z sekcji 4, 8 i 16 spełniono. To README nie rozstrzyga o żadnym werdykcie przeglądu.
+Manuskrypty robocze, wersja 2027-01-02-r10, z datą 2027-01-02. Te bajty są publicznie zdeponowane w repozytorium GitHub https://github.com/antydizajn/research-first . Cytuj commit repozytorium, który je zawiera, razem z odciskiem manifestu, który nazywa te bajty, nie późniejszą głowę. Bez czasopisma, bez identyfikatora DOI i bez publikacji recenzowanej; bez zgłoszenia do czasopisma ani promocji. Żaden przegląd według naszej reguły bramki nie zaliczył bieżących odcisków manuskryptów. Paulina wyraziła zgodę na umieszczenie tych bajtów na GitHubie; ta zgoda nie jest zaliczonym przeglądem. Ani ten depozyt, ani późniejszy depozyt tych bajtów w rekordzie nie byłby dowodem, że regułę bramki z sekcji 4, 8 i 16 spełniono. To README nie rozstrzyga o żadnym werdykcie przeglądu.
 
-Pakiet ma razem 77 plików; plik [MANIFEST.sha256](MANIFEST.sha256) wymienia pozostałe 76 z odciskami i wyklucza sam siebie. Artykuł jest w `paper/`, zapisy badań w `research/`, zapisy bramki w `gate/`, metadane cytowania w pliku [CITATION.cff](CITATION.cff). Aby zweryfikować, najpierw policz pliki: pakiet ma razem 77 plików, a kopia o innej liczbie nie jest tym pakietem. Skopiuj 76 ścieżek z manifestu i manifest do pustego folderu, przy zachowanych ścieżkach względnych. Policz pliki jeszcze raz w tym folderze: ma ich być 77. Na Linuksie i macOS uruchom w tym folderze `find . -type f | wc -l`; komenda liczy też pliki ukryte, w tym `.gitattributes`, i ma wypisać 77. Na Windows, w PowerShellu w tym folderze, uruchom `(Get-ChildItem -Recurse -File -Force).Count`; przełącznik `-Force` obejmuje pliki ukryte, a wynik ma wynieść 77. Potem uruchom `sha256sum -c MANIFEST.sha256` z korzenia tego folderu, bo ścieżki manifestu są względne wobec korzenia pakietu. Na macOS bez `sha256sum` uruchom zamiast tego `shasum -a 256 -c MANIFEST.sha256` z tego samego korzenia. Przebieg bez błędów dowodzi tylko zgodności plików z manifestem. Komenda ignoruje dodatkowe pliki, dlatego liczenie 77 plików idzie najpierw. Nie dowodzi też, kto napisał manifest, więc kotwica zewnętrzna, commit live albo dowód zapisu z odciskiem manifestu, jest tym, co wiąże te bajty z depozytem.
+Pakiet ma razem 85 plików; plik [MANIFEST.sha256](MANIFEST.sha256) wymienia pozostałe 84 z odciskami i wyklucza sam siebie. Artykuł jest w `paper/`, zapisy badań w `research/`, zapisy bramki w `gate/`, metadane cytowania w pliku [CITATION.cff](CITATION.cff). Aby zweryfikować, najpierw policz pliki: pakiet ma razem 85 plików, a kopia o innej liczbie nie jest tym pakietem. Skopiuj 84 ścieżki z manifestu i manifest do pustego folderu, przy zachowanych ścieżkach względnych. Policz pliki jeszcze raz w tym folderze: ma ich być 85. Na Linuksie i macOS uruchom w tym folderze `find . -type f | wc -l`; liczy też pliki ukryte, w tym `.gitattributes`, i musi wypisać 85. Na Windows, w PowerShell w tym folderze, uruchom `(Get-ChildItem -Recurse -File -Force).Count`; `-Force` obejmuje pliki ukryte i wynik musi być 85. Potem uruchom `sha256sum -c MANIFEST.sha256` z korzenia tego folderu, bo ścieżki manifestu są względne wobec korzenia pakietu. Na macOS bez `sha256sum` uruchom zamiast tego `shasum -a 256 -c MANIFEST.sha256` z tego samego korzenia. Przebieg bez błędów dowodzi tylko zgodności plików z manifestem. Komenda ignoruje dodatkowe pliki, dlatego liczenie 85 plików idzie najpierw. Nie dowodzi też, kto napisał manifest, więc kotwica zewnętrzna, commit live albo dowód zapisu z odciskiem manifestu, jest tym, co wiąże te bajty z depozytem.
 
 Paulina Janowska ustaliła autorstwo 2026-12-29 o 19:06 CET: „Paulina i Gniewka razem”, tylko dla samego artykułu, nie dla każdego pliku pakietu. Pojedynczym plikom może brakować ujawnienia AI w pliku, więc cisza w jednym zapisie nie jest autorstwem wyłącznie ludzkim. Licencja, zmieniona przez Paulinę Janowską 2027-01-02: kod w tym repozytorium jest na licencji podwójnej MIT OR Apache-2.0 do wyboru odbiorcy, teksty w [LICENSE-MIT](https://github.com/antydizajn/research-first/blob/426bb8e2a1b7fcc6044aa1d5f3a8f5a869c6397c/LICENSE-MIT) i [LICENSE-APACHE](https://github.com/antydizajn/research-first/blob/426bb8e2a1b7fcc6044aa1d5f3a8f5a869c6397c/LICENSE-APACHE); tekst artykułu i zapisy są na CC BY-NC-ND 4.0, udostępnianie dosłowne niekomercyjne z podaniem autorstwa, bez utworów zależnych; logo i znaki ANTYDIZAJN zostają przy wszystkich prawach zastrzeżonych. Skopiowanie samego `.gitattributes` albo samego `MANIFEST.sha256` zgody nie wymaga, cytowanie w zakresie dozwolonym prawem też nie. Użycie poza tymi udzieleniami wymaga uprzedniej pisemnej zgody Pauliny Janowskiej przez nazwę `antydizajn` na GitHubie; milczenie zgodą nie jest. Dokładny zakres podaje [LICENSE.md](LICENSE.md) i przy różnicy z tym streszczeniem rozstrzyga plik licencji.

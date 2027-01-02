@@ -18,7 +18,7 @@ historią o własnych bajtach i własnej dacie.
    paper/manuscript-pl.md, a powierzchnią
    pakietu są README.md
    i README.pl.md. To są manuskrypty
-   robocze, wersja pakietu 2027-01-02-r9. Bajty leżą
+   robocze, wersja pakietu 2027-01-02-r10. Bajty leżą
    publicznie w repozytorium GitHub nazwanym w README
    pakietu. To tylko depozyt u hosta kodu: depozytu
    zapisowego z DOI nie wykonano, więc DOI nie ma, i nie
@@ -294,8 +294,15 @@ Paulina Janowska i Gniewka razem, decyzją z 2026-12-29.
   demonstrator i human-eval-v2. Każdy wskazuje tę mapę i nie tworzy
   nowego wyniku. Lokalna migawka historii deposit-package nie ma
   odpowiednika w repozytorium i nie ma tam wskaźnika STATUS.
-- Powierzchnia pakietu to 77 plików; MANIFEST.sha256 wymienia
-  pozostałe 76 i wyklucza sam siebie. Linki względne wewnątrz
+- Powierzchnia pakietu to 85 plików; MANIFEST.sha256 wymienia
+  pozostałe 84 i wyklucza sam siebie. Linki względne wewnątrz
+- Dodatki r10: wersje krótkie także w LaTeX i PDF (nie szablon venue,
+  nie wersja zanonimizowana), dostępność danych i kodu EN/PL
+  (`data-code-availability-pl.md`: brak kodu i danych surowych
+  w pakiecie, trzy rejestry JSONL, Tabele 1 i 2), audyt parytetu
+  EN/PL (`paper/parity-en-pl-r10.md`: liczby kluczowe po obu stronach,
+  struktura i bibliografia nadal różne), checklisty venue wypełnione
+  ponownie wobec r7.
   pakietu zastępują linki przypięte do wcześniejszego commita, więc
   pakiet czyta się tak samo w repozytorium i w skopiowanym folderze.
   Cytuj commit zawierający te bajty razem z odciskiem manifestu.
