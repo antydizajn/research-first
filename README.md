@@ -6,7 +6,7 @@ Research-first here is a work order: name the people who do the work, read what 
 
 ## Start here
 
-Status first: working manuscripts, package 2027-01-02-r16, public on
+Status first: working manuscripts, package 2027-01-02-r17, public on
 GitHub only. No journal, no DOI, no peer review, no submission claimed.
 Map of record: [CURRENT-STANDARD-EN.md](CURRENT-STANDARD-EN.md) and
 [STATUS.md](STATUS.md). Short version, same authorship, no new result:
@@ -53,7 +53,7 @@ Detailed repair records sit beside this package, not inside it. From this packag
 
 ## Status, package, licence
 
-Working manuscripts, version 2027-01-02-r16, dated 2027-01-02. These bytes are publicly deposited in the GitHub repository https://github.com/antydizajn/research-first . Cite the repository commit that contains them together with the manifest hash that names these bytes, not a later head. No journal, no DOI and no peer-reviewed publication; no journal submission or promotion claimed. No review under our own gate rule has passed the current manuscript fingerprints. Paulina consented to putting these bytes on GitHub; that consent is not a passed review. Neither that deposit nor a later record deposit of these bytes would be evidence that the gate rule in sections 4, 8 and 16 was met. This README does not settle any review verdict.
+Working manuscripts, version 2027-01-02-r17, dated 2027-01-02. These bytes are publicly deposited in the GitHub repository https://github.com/antydizajn/research-first . Cite the repository commit that contains them together with the manifest hash that names these bytes, not a later head. No journal, no DOI and no peer-reviewed publication; no journal submission or promotion claimed. No review under our own gate rule has passed the current manuscript fingerprints. Paulina consented to putting these bytes on GitHub; that consent is not a passed review. Neither that deposit nor a later record deposit of these bytes would be evidence that the gate rule in sections 4, 8 and 16 was met. This README does not settle any review verdict.
 
 The package holds 85 files; [MANIFEST.sha256](MANIFEST.sha256) lists the other 84 with hashes and excludes itself. Article in `paper/`, research records in `research/`, gate records in `gate/`, citation metadata in [CITATION.cff](CITATION.cff). To verify, first count the files: the package holds 85 files in total, and a copy with any other count is not this package. Copy the 84 listed paths plus the manifest into an empty folder, keeping relative paths. Count again inside that folder: 85 files. On Linux and macOS, run `find . -type f | wc -l` inside that folder; it counts hidden files too, including `.gitattributes`, and must print 85. On Windows, in PowerShell inside that folder, run `(Get-ChildItem -Recurse -File -Force).Count`; `-Force` includes hidden files, and it must print 85. Then run `sha256sum -c MANIFEST.sha256` from the root of that folder, because the manifest paths are relative to the package root. On macOS without `sha256sum`, run `shasum -a 256 -c MANIFEST.sha256` from the same root instead. No errors proves only file-manifest match. The command ignores extra files, which is why the count of 85 comes first; it also proves nothing about who wrote the manifest, so an external anchor, a live commit or a dated record naming the manifest fingerprint, is what ties these bytes to a deposit.
 

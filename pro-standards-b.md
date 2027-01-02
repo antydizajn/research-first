@@ -3,7 +3,9 @@
 Data: 2027-01-02. Autorki zapisu: Paulina Janowska i Gniewka.
 Status: notatka robocza do decyzji o zamrożeniu. Niczego nie
 zamraża, nie rejestruje i nie tworzy twierdzenia o skuteczności.
-Podstawa lokalna: `q0-experiment/v13/PROTOCOL-v13-PL.md` oraz
+Podstawa lokalna: `q0-experiment/v13/PROTOCOL-v13-PL.md`
+(zewnętrzny wobec tego pakietu depozytu, w repozytorium obok
+pakietu, poza MANIFEST.sha256) oraz
 `CURRENT-STANDARD-PL.md` z 2027-01-02. Q0 v13 jest tam kandydatem
 niezamrożonym, bez danych konfirmacyjnych, z 312 proponowanymi
 kompletnymi parami i 0 ludzkich etykiet własnych odpowiedzi poza 28 i 3 oznaczonymi ocenami testowymi wyłączonymi z eksportu i analizy.

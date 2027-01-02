@@ -4,7 +4,9 @@ Data: 2027-01-02. Autorki: Paulina Janowska i Gniewka.
 Bliźniak angielski: `osf-preregistration-plan-en.md`.
 Podstawa: `pro-standards-b.md` sekcja 1; kandydat Q0
 `q0-experiment/v13/PROTOCOL-v13-PL.md` z
-`q0-experiment/v13/KRIPPENDORFF-AMENDMENT-PL.md`;
+`q0-experiment/v13/KRIPPENDORFF-AMENDMENT-PL.md` (oba zewnętrzne
+wobec tego pakietu depozytu, w repozytorium obok pakietu,
+poza MANIFEST.sha256);
 `CURRENT-STANDARD-PL.md` z 2027-01-02.
 
 ## Status, wprost
@@ -29,7 +31,9 @@ danych.
 ## Kolejność operacji, najpierw zależności
 
 1. Scalić amendament Krippendorffa z protokołem v13, ponownie
-   zahaszować, zaktualizować `SHA256SUMS` i oba README. Rejestracja
+   zahaszować, zaktualizować `SHA256SUMS` i oba README. Zrobione
+   w repozytorium 2027-01-02, zewnętrzne wobec tego pakietu;
+   przed złożeniem hashe zweryfikować ponownie. Rejestracja
    wskazująca protokół, którego bramkę zgodności autorki już
    odrzuciły, jest gorsza niż brak rejestracji.
 2. Zamknąć każdą DECYZJĘ ZAMROŻENIA poniżej w jednym datowanym
@@ -131,7 +135,8 @@ co najwyżej 0,40, ceną przegranej jest NIEROZSTRZYGNIĘTE), albo
 najpierw pilotaż pomiarowy na osobnych zadaniach i rejestracja
 liczebności po nim. Wartości planistyczne p2 i psi, moc enumeracją
 dokładną z kontrolą Monte Carlo, tabela wrażliwości: z
-`q0-experiment/v13/power-results-v13.json`, cytowane w rejestracji
+`q0-experiment/v13/power-results-v13.json` (zewnętrzne wobec
+tego pakietu, w repozytorium), cytowane w rejestracji
 z mianownikami. Reguła zatrzymania: stała liczebność, brak
 opcjonalnego zatrzymywania, brak ponownego przebiegu przy większym
 n pod tym samym zamrożeniem po NIEROZSTRZYGNIĘTE. Braki DECYZJA

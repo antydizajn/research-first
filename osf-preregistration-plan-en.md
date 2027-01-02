@@ -4,7 +4,9 @@ Date: 2027-01-02. Authors: Paulina Janowska and Gniewka.
 Polish twin: `osf-preregistration-plan-pl.md`.
 Basis: `pro-standards-b.md` section 1; Q0 candidate
 `q0-experiment/v13/PROTOCOL-v13-EN.md` with
-`q0-experiment/v13/KRIPPENDORFF-AMENDMENT-EN.md`;
+`q0-experiment/v13/KRIPPENDORFF-AMENDMENT-EN.md` (both external
+to this deposit package, in the repository beside the package,
+not in MANIFEST.sha256);
 `CURRENT-STANDARD-EN.md` of 2027-01-02.
 
 ## Status, plainly
@@ -27,9 +29,11 @@ identifiers. Do not plan an OSF project as the data home.
 ## Order of operations, dependencies first
 
 1. Merge the Krippendorff amendment into protocol v13, rehash,
-   update `SHA256SUMS` and both READMEs. A registration pointing at
-   a protocol whose agreement gate the authors already disown is
-   worse than no registration.
+   update `SHA256SUMS` and both READMEs. Done in the repository
+   on 2027-01-02, external to this package; verify the hashes
+   again before filing. A registration pointing at a protocol
+   whose agreement gate the authors already disown is worse
+   than no registration.
 2. Close every FREEZE DECISION below in one dated freeze record.
    A preregistration with open numbers registers intent, not a plan.
 3. Deposit the frozen protocol, analysis code and power code in a
@@ -121,7 +125,8 @@ assumption stated as a bet (psi at most 0.40, price of losing is
 INCONCLUSIVE), or run a measurement pilot on separate tasks first
 and register the size after it. Planning values p2 and psi,
 power by exact enumeration with Monte Carlo check, sensitivity
-table: from `q0-experiment/v13/power-results-v13.json`, cited in
+table: from `q0-experiment/v13/power-results-v13.json` (external
+to this package, in the repository), cited in
 the registration with denominators. Stopping rule: fixed size,
 no optional stopping, no re-run at larger n under the same freeze
 after INCONCLUSIVE. Missingness FREEZE DECISION (candidate:

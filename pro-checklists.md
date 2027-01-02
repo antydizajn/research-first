@@ -58,7 +58,7 @@ the target cycle before any real submission.
 |---|---|---|---|
 | 1 | Claims match contributions and scope | Yes | Abstract states the ordering effect is unknown, gives denominators (42/64, 41/64, 43/64; 111/128 vs 42/128), names the retrieval bundle confound and 0 human labels, apart from 28 and 3 marked test ratings excluded from export and analysis. Limit: 19 sections bury the claim; a venue cut must re-earn this Yes. |
 | 2 | Limitations discussed | Yes | Section 8 (limitations, claim ledger), section 19 (repair after external review), limits repeated beside each number in `CURRENT-STANDARD-EN.md`. |
-| 3 | Theory: assumptions and proofs | N/A | No theorems. Power numbers are exact enumeration plus Monte Carlo in `q0-experiment/v13/`, not proofs. |
+| 3 | Theory: assumptions and proofs | N/A | No theorems. Power numbers are exact enumeration plus Monte Carlo in `q0-experiment/v13/` (external to this package), not proofs. |
 | 4 | Experimental reproducibility | No | Code and records are public on GitHub with manifests, but there is no DOI-bearing deposit, model version and session records are incomplete for the night runs, and surrogate gold cannot be rerun into human gold. Partial, therefore No. |
 | 5 | Open access to data and code | No | Package is public, not anonymized; gold source packets contain third-party material whose redistribution is not cleared; no anonymized supplement exists. |
 | 6 | Experimental setting and details | No | Task counts, arms, seeds where frozen, and scoring rules are reported (sections 3, 11, 12, 13). Exact model versions, decoding parameters and per-call records are missing for exploratory runs, so an exact rerun is impossible. No training, so no hyperparameters to report. |
@@ -127,7 +127,8 @@ statements. Filled against the 2027 author guidelines.
 5. Deposit a versioned package with DOI; separate the label-data
    licence from the text licence (NeurIPS 4, 5, 13).
 6. Q0 freeze path: Krippendorff amendment merged
-   (`q0-experiment/v13/KRIPPENDORFF-AMENDMENT-EN.md`), OSF
+   (`q0-experiment/v13/KRIPPENDORFF-AMENDMENT-EN.md`, external to
+   this package, in the repository, not in MANIFEST.sha256), OSF
    preregistration filed before the first confirmatory run
    (`osf-preregistration-plan-en.md`), rater instructions, pay,
    consent and ethics determination in place (NeurIPS 14, 15;

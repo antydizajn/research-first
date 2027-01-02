@@ -17,7 +17,7 @@ history about its own bytes and its own date.
    paper/manuscript-pl.md, with
    README.md and README.pl.md
    as the package surface. They are working manuscripts,
-   package version 2027-01-02-r16. The bytes sit publicly in
+   package version 2027-01-02-r17. The bytes sit publicly in
    the GitHub repository named in the package README. That
    is a code-host deposit only: no DOI-bearing record
    deposit has been made, so there is no DOI, and no
@@ -85,7 +85,10 @@ history about its own bytes and its own date.
    q0-experiment/v13/PROTOCOL-v13-EN.md,
    q0-experiment/v13/PROTOCOL-v13-PL.md and
    q0-experiment/v13/README.md with
-   q0-experiment/v13/README.pl.md. Status: candidate
+   q0-experiment/v13/README.pl.md. Those four files are
+   external to this deposit package, in the repository beside the package, not in MANIFEST.sha256;
+   the paths above are repository paths, not package paths.
+   Status: candidate
    only, NOT frozen; every open numeric limit is an
    unfrozen proposal, the proposed size of 312 complete
    pairs included. No confirmatory data exist under v13.
@@ -249,13 +252,16 @@ documentation added for its own sake.
   there is no registration number and no DOI, and filing needs
   Paulina's explicit go on the exact final text.
 - Krippendorff amendment: q0-experiment/v13/KRIPPENDORFF-AMENDMENT-EN.md
-  and the Polish twin. The protocol bytes still say Cohen kappa
-  0.60; the amendment replaces that gate in intent with nominal
-  Krippendorff alpha 0.800 for the primary claim, 0.667 to below
-  0.800 demoting to tentative, below 0.667 a failed measurement.
-  Freeze is blocked until the amendment is merged and rehashed.
-  Q0 stays a candidate, not frozen, with 0 confirmatory data and
-  0 human labellers.
+  and the Polish twin, both external to this deposit package, in
+  the repository beside the package, not in MANIFEST.sha256.
+  Superseded in r17: the amendment was merged into the protocol
+  on 2027-01-02, so the protocol gate is now nominal Krippendorff
+  alpha 0.800 for the primary claim, 0.667 to below 0.800 demoting
+  to tentative, below 0.667 a failed measurement, and Cohen kappa
+  0.60 is descriptive only, no longer the gate. The merge no
+  longer blocks the freeze; the open freeze decisions and the
+  missing preregistration do. Q0 stays a candidate, not frozen,
+  with 0 confirmatory data and 0 human labellers.
 
 ## Update 2027-01-02, r7 integration: short paper, standards, STATUS
 
@@ -295,5 +301,7 @@ Paulina Janowska and Gniewka together, by the 2026-12-29 decision.
   contains these bytes together with the manifest hash.
 - OSF plan and the Krippendorff amendment are in the repository at
   osf-preregistration-plan-en.md, osf-preregistration-plan-pl.md and
-  q0-experiment/v13/KRIPPENDORFF-AMENDMENT-EN.md with its Polish twin.
-  Plan only: nothing filed, no registration number, no DOI.
+  q0-experiment/v13/KRIPPENDORFF-AMENDMENT-EN.md with its Polish twin,
+  the amendment external to this deposit package, not in
+  MANIFEST.sha256. Plan only: nothing filed, no registration
+  number, no DOI.

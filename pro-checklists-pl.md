@@ -53,7 +53,7 @@ przed prawdziwym zgłoszeniem sprawdzić cykl docelowy.
 |---|---|---|---|
 | 1 | Twierdzenia zgodne z wkładem i zakresem | Tak | Abstrakt mówi, że efekt kolejności jest nieznany, daje mianowniki (42/64, 41/64, 43/64; 111/128 wobec 42/128), nazywa konfund pakietu retrieval i 0 etykiet ludzkich poza 28 i 3 oznaczonymi ocenami testowymi wyłączonymi z eksportu i analizy. Granica: 19 sekcji grzebie twierdzenie; cięcie venue musi to Tak zarobić od nowa. |
 | 2 | Ograniczenia omówione | Tak | Sekcja 8 (ograniczenia, rejestr twierdzeń), sekcja 19 (naprawa po recenzji zewnętrznej), granice powtórzone przy każdej liczbie w `CURRENT-STANDARD-PL.md`. |
-| 3 | Teoria: założenia i dowody | N/A | Brak twierdzeń formalnych. Liczby mocy to enumeracja dokładna plus Monte Carlo w `q0-experiment/v13/`, nie dowody. |
+| 3 | Teoria: założenia i dowody | N/A | Brak twierdzeń formalnych. Liczby mocy to enumeracja dokładna plus Monte Carlo w `q0-experiment/v13/` (zewnętrzne wobec tego pakietu), nie dowody. |
 | 4 | Odtwarzalność wyników eksperymentalnych | Nie | Kod i zapisy publiczne na GitHub z manifestami, ale brak depozytu zapisowego z DOI, wersje modelu i pokwitowania sesji niepełne dla przebiegów nocnych, a surrogate gold nie da się przeliczyć w ludzkie gold. Częściowo, więc Nie. |
 | 5 | Otwarty dostęp do danych i kodu | Nie | Pakiet publiczny, nie zanonimizowany; pakiety gold zawierają cudzy materiał, którego redystrybucja nie jest wyjaśniona; zanonimizowany suplement nie istnieje. |
 | 6 | Ustawienia i detale eksperymentu | Nie | Liczby zadań, ramiona, ziarna tam, gdzie zamrożone, i reguły oceniania raportowane (sekcje 3, 11, 12, 13). Dokładnych wersji modelu, parametrów dekodowania i pokwitowań per wywołanie brak dla przebiegów eksploracyjnych, więc dokładny rerun niemożliwy. Brak treningu, więc brak hiperparametrów do raportu. |
@@ -122,7 +122,8 @@ Wypełnione wobec wytycznych autorskich 2027.
 5. Złożyć wersjonowany pakiet z DOI; oddzielić licencję danych
    etykiet od licencji tekstu (NeurIPS 4, 5, 13).
 6. Ścieżka zamrożenia Q0: amendament Krippendorffa scalony
-   (`q0-experiment/v13/KRIPPENDORFF-AMENDMENT-PL.md`),
+   (`q0-experiment/v13/KRIPPENDORFF-AMENDMENT-PL.md`, zewnętrzny
+   wobec tego pakietu, w repozytorium, poza MANIFEST.sha256),
    prerejestracja OSF złożona przed pierwszym przebiegiem
    konfirmacyjnym (`osf-preregistration-plan-pl.md`), instrukcje
    oceniających, płaca, zgoda i orzeczenie etyczne na miejscu

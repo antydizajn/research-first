@@ -18,7 +18,7 @@ historią o własnych bajtach i własnej dacie.
    paper/manuscript-pl.md, a powierzchnią
    pakietu są README.md
    i README.pl.md. To są manuskrypty
-   robocze, wersja pakietu 2027-01-02-r16. Bajty leżą
+   robocze, wersja pakietu 2027-01-02-r17. Bajty leżą
    publicznie w repozytorium GitHub nazwanym w README
    pakietu. To tylko depozyt u hosta kodu: depozytu
    zapisowego z DOI nie wykonano, więc DOI nie ma, i nie
@@ -88,7 +88,10 @@ historią o własnych bajtach i własnej dacie.
    q0-experiment/v13/PROTOCOL-v13-EN.md,
    q0-experiment/v13/PROTOCOL-v13-PL.md oraz
    q0-experiment/v13/README.md
-   z q0-experiment/v13/README.pl.md. Status: tylko
+   z q0-experiment/v13/README.pl.md. Te cztery pliki są
+   zewnętrzne wobec tego pakietu depozytu, w repozytorium obok pakietu, poza MANIFEST.sha256;
+   ścieżki powyżej to ścieżki repozytorium, nie pakietu.
+   Status: tylko
    kandydat, NIE zamrożony; każda otwarta granica
    liczbowa jest propozycją niezamrożoną, proponowana
    wielkość 312 kompletnych par też. Pod v13 nie
@@ -261,13 +264,17 @@ dokumentacji.
   złożone, brak numeru rejestracji i brak DOI, a złożenie wymaga
   wyraźnego tak Pauliny na dokładny finalny tekst.
 - Amendament Krippendorffa: q0-experiment/v13/KRIPPENDORFF-AMENDMENT-PL.md
-  i angielski bliźniak. Bajty protokołu nadal mówią kappa Cohena
-  0,60; amendament zastępuje tę bramkę w intencji nominalną alfą
-  Krippendorffa 0,800 dla twierdzenia głównego, 0,667 do poniżej
-  0,800 degradującą do wstępnego, poniżej 0,667 nieudany pomiar.
-  Zamrożenie zablokowane do scalenia amendamentu i ponownego
-  haszowania. Q0 zostaje kandydatem, niezamrożonym, z 0 danymi
-  konfirmacyjnymi i 0 ludzkich etykietujących.
+  i angielski bliźniak, oba zewnętrzne wobec tego pakietu depozytu,
+  w repozytorium obok pakietu, poza MANIFEST.sha256.
+  Zastąpione w r17: amendament scalono z protokołem 2027-01-02,
+  więc bramką protokołu jest teraz nominalna alfa Krippendorffa
+  0,800 dla twierdzenia głównego, 0,667 do poniżej 0,800
+  degradująca do wstępnego, poniżej 0,667 nieudany pomiar,
+  a kappa Cohena 0,60 jest już tylko opisowa, nie bramką.
+  Scalenie nie blokuje już zamrożenia; blokują je otwarte
+  decyzje zamrożenia i brak prerejestracji. Q0 zostaje
+  kandydatem, niezamrożonym, z 0 danymi konfirmacyjnymi
+  i 0 ludzkich etykietujących.
 
 ## Aktualizacja 2027-01-02, integracja r7: wersja krótka, standardy, STATUS
 
@@ -309,5 +316,6 @@ Paulina Janowska i Gniewka razem, decyzją z 2026-12-29.
 - Plan OSF i amendament Krippendorffa są w repozytorium:
   osf-preregistration-plan-pl.md, osf-preregistration-plan-en.md
   oraz q0-experiment/v13/KRIPPENDORFF-AMENDMENT-PL.md z angielskim
-  bliźniakiem. Tylko plan: nic niezłożone, brak numeru rejestracji,
-  brak DOI.
+  bliźniakiem, amendament zewnętrzny wobec tego pakietu depozytu,
+  poza MANIFEST.sha256. Tylko plan: nic niezłożone, brak numeru
+  rejestracji, brak DOI.
