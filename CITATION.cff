@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-version: "2027-01-02-r14"
+version: "2027-01-02-r15"
 type: unpublished
 date-released: "2027-01-02"
 license:
@@ -38,7 +38,7 @@ abstract: >-
   and reporting language as separate measures, and adversarial
   review, reviewers attacking on purpose to find evidenced flaws,
   of exactly this version of the files. These bytes, version
-  2027-01-02-r14 dated 2027-01-02, are publicly deposited in the
+  2027-01-02-r15 dated 2027-01-02, are publicly deposited in the
   GitHub repository https://github.com/antydizajn/research-first .
   Cite the repository commit that contains them together with the
   manifest hash that names these bytes, not a later head. No journal, DOI or peer-reviewed publication. Authors named
@@ -50,7 +50,7 @@ abstract: >-
   i język raportowania jako osobne miary oraz przegląd
   adwersarialny, czyli celowe ataki recenzentek szukających
   wad z dowodem, dokładnie tej wersji plików. Te bajty, wersja
-  2027-01-02-r14 z datą 2027-01-02, są publicznie zdeponowane
+  2027-01-02-r15 z datą 2027-01-02, są publicznie zdeponowane
   w repozytorium GitHub https://github.com/antydizajn/research-first .
   Cytuj commit repozytorium, który je zawiera, razem z odciskiem
   manifestu, który nazywa te bajty, nie późniejszą głowę. Bez czasopisma, DOI ani publikacji recenzowanej. Autorki
@@ -92,7 +92,7 @@ preferred-citation:
     "Paulina i Gniewka razem", for the article alone. This
     version of the working manuscripts is publicly deposited at
     https://github.com/antydizajn/research-first . These bytes,
-    version 2027-01-02-r14 dated 2027-01-02, stand with no
+    version 2027-01-02-r15 dated 2027-01-02, stand with no
     journal, DOI or peer-reviewed publication in these files.
     The version and date name these working bytes, not a journal
     date. The repository commit and manifest hash name the
@@ -104,7 +104,7 @@ preferred-citation:
     i Gniewka razem”, dla samego artykułu. Ta wersja
     manuskryptów roboczych jest publicznie zdeponowana pod adresem
     https://github.com/antydizajn/research-first . Te bajty,
-    wersja 2027-01-02-r14 z datą 2027-01-02, stoją bez czasopisma,
+    wersja 2027-01-02-r15 z datą 2027-01-02, stoją bez czasopisma,
     DOI, czyli trwałego identyfikatora publikacji, ani publikacji
     recenzowanej w tych plikach. Wersja i data nazywają tę wersję
     roboczą plików, nie datę publikacji w czasopiśmie. Commit
@@ -124,7 +124,7 @@ preferred-citation:
 # deposited at https://github.com/antydizajn/research-first , with no journal, DOI or
 # peer-reviewed publication in these files. A later step would be a new record with new bytes,
 # never a retroactive status for these bytes.
-# Version 2027-01-02-r14, dated 2027-01-02 in the version string,
+# Version 2027-01-02-r15, dated 2027-01-02 in the version string,
 # names these working bytes and separates them from the earlier
 # deposited version 2027-01-02 and from intermediate bytes that
 # carried that same version. The date-released field names the GitHub working
@@ -163,7 +163,7 @@ preferred-citation:
 # bez czasopisma, DOI, czyli trwałego identyfikatora publikacji,
 # ani publikacji recenzowanej w tych plikach.
 # Późniejszy krok byłby nowym zapisem o nowej wersji plików, nigdy
-# statusem wstecznym dla tej wersji. Wersja 2027-01-02-r14
+# statusem wstecznym dla tej wersji. Wersja 2027-01-02-r15
 # z datą 2027-01-02 w nazwie wersji nazywa tę wersję roboczą
 # plików i oddziela ją od wcześniejszej zdeponowanej wersji
 # 2027-01-02 oraz od bajtów pośrednich o tej samej wersji. Pole date-released nazywa datę roboczego
@@ -175,10 +175,9 @@ preferred-citation:
 # i notes, a wraz z nimi ujawnienie AI, niosąc tytuł, autorki, typ,
 # języki i rok praw. Ujawnienie czytaj w
 # README.pl.md i dodaj dokładny hash manuskryptu z pliku
-# MANIFEST.sha256. Typu na poziomie głównym nie ustawiamy. Wartość
-# domyślna schematu, software, czyli oprogramowanie, jest wartością
-# schematu, nie twierdzeniem, że pakiet jest oprogramowaniem albo
-# datasetem, czyli zbiorem danych. Pole license wymienia wszystkie
+# MANIFEST.sha256. Typ na poziomie głównym to unpublished, ten sam
+# typ co w cytowaniu właściwym: manuskrypt roboczy, nie
+# oprogramowanie i nie dataset, czyli zbiór danych. Pole license wymienia wszystkie
 # trzy udzielenia: CC-BY-NC-ND-4.0 dla tekstu artykułu i zapisów,
 # zmienioną przez Paulinę Janowską 2027-01-02, oraz MIT i Apache-2.0
 # dla kodu do wyboru odbiorcy; które udzielenie obejmuje które

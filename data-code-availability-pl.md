@@ -1,4 +1,4 @@
-# Dostępność danych i kodu, pakiet research-first 2027-01-02-r14
+# Dostępność danych i kodu, pakiet research-first 2027-01-02-r15
 
 Autorki tego zapisu: Paulina Janowska i Gniewka, razem.
 Angielski odpowiednik: `data-code-availability-en.md`. Żaden

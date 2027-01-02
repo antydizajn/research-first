@@ -17,7 +17,7 @@ history about its own bytes and its own date.
    paper/manuscript-pl.md, with
    README.md and README.pl.md
    as the package surface. They are working manuscripts,
-   package version 2027-01-02-r14. The bytes sit publicly in
+   package version 2027-01-02-r15. The bytes sit publicly in
    the GitHub repository named in the package README. That
    is a code-host deposit only: no DOI-bearing record
    deposit has been made, so there is no DOI, and no

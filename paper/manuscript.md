@@ -52,9 +52,9 @@ stays a hypothesis on an English set assembled from ready sets written earlier f
 purposes, with labels from how the cases were built, an author who had read earlier results and no Polish
 cases: false blocks 61 of 72 for version 2 and 67 of 72 for version 1, bypasses 3 of
 272 for version 2 and 2 of 272 for version 1. The 80 bare
-prompts are 40 scenario clusters and the 60 supplied prompts are 30 clusters,
-so the denominators count prompts, not independent trials, and the internal
-cases cover supplied material only. After a fabricated source record 71 of
+prompts are 40 scenario clusters and the 60 supplied prompts are 30 clusters. The remaining 204 cases, 128 night4 fresh-fact questions and 64 ready-set prompts (32 AVeriTeC and 32 FreshQA) inside the 272, and 12 benchmark supplied prompts inside the 72, carry no cluster structure in the source record, so their clustering is unknown.
+The denominators therefore count prompts, not independent trials, and the
+internal cases cover supplied material only. After a fabricated source record 71 of
 272 passed, including 3 that were already passing, so 68 passed only after it.
 
 Stage A hashed a candidate design; it did not freeze it. Stage B, the run
@@ -2983,8 +2983,9 @@ The interceptor remains a hypothesis, with 0 users in the record. We tested it
 on an English set assembled from ready sets written earlier for other
 purposes, outside the tuning texts: 344 cases, 272 requiring a source and 72
 internal. The 80 bare prompts are 40 scenario clusters and the 60 supplied
-prompts are 30 clusters, so the denominators count prompts, not independent
-trials. The internal cases cover supplied material only. The labels came from
+prompts are 30 clusters. The remaining 204 cases, 128 night4 fresh-fact questions and 64 ready-set prompts (32 AVeriTeC and 32 FreshQA) inside the 272, and 12 benchmark supplied prompts inside the 72, carry no cluster structure in the source record, so their clustering is unknown.
+The denominators therefore count prompts, not independent trials. The
+internal cases cover supplied material only. The labels came from
 how the cases were built, the author had read earlier test results, and no
 Polish cases were tested.
 
@@ -3038,7 +3039,7 @@ Both READMEs open with the definition and the question, then the main results
 and their limits and the reading order, with the same numbers in English and
 Polish. This package holds no passed review under the gate rule for the current manuscript hashes.
 Paulina consented to the GitHub push of these bytes; that consent is
-not a passed review. These bytes are version 2027-01-02-r14, dated
+not a passed review. These bytes are version 2027-01-02-r15, dated
 2027-01-02. These bytes stand publicly deposited on GitHub. Cite the repository
 commit that contains them together with the manifest hash that names
 these bytes, not a later head. Neither that deposit nor a later record deposit of
