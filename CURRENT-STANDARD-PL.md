@@ -14,11 +14,11 @@ historią o własnych bajtach i własnej dacie.
 ## Co jest aktualne
 
 1. Artykuł. Robocze manuskrypty to
-   github-package/paper/manuscript.md i
-   github-package/paper/manuscript-pl.md, a powierzchnią
-   pakietu są github-package/README.md
-   i github-package/README.pl.md. To są manuskrypty
-   robocze, wersja pakietu 2027-01-02-r5. Bajty leżą
+   paper/manuscript.md i
+   paper/manuscript-pl.md, a powierzchnią
+   pakietu są README.md
+   i README.pl.md. To są manuskrypty
+   robocze, wersja pakietu 2027-01-02-r7. Bajty leżą
    publicznie w repozytorium GitHub nazwanym w README
    pakietu. To tylko depozyt u hosta kodu: depozytu
    zapisowego z DOI nie wykonano, więc DOI nie ma, i nie
@@ -34,7 +34,7 @@ historią o własnych bajtach i własnej dacie.
    i niekomercyjne z podaniem autorstwa obu autorek,
    bez utworów zależnych; logo i znaki ANTYDIZAJN
    wszystkie prawa zastrzeżone. Dokładny zakres
-   rozstrzyga github-package/LICENSE.md.
+   rozstrzyga LICENSE.md.
    Twierdzenie cytuj z artykułu. Zapisy historyczne
    zostaw historii.
 2. Norma pod testem. Research-first to norma kolejności:
@@ -181,7 +181,7 @@ Q0 pod v13.
   fix-all-package, redteam20-frozen
   i status-removal-package. To zamrożone kopie
   wcześniejszych stanów dla odtwarzalności. Aktualną
-  powierzchnią pakietu jest github-package, a nawet on
+  powierzchnią pakietu jest powierzchnia r7 o 77 plikach nazwana w aktualizacji r7 poniżej, a nawet ona
   nie twierdzi dla swoich bajtów DOI, depozytu z DOI
   ani publikacji.
 
@@ -238,3 +238,69 @@ zapisu zmieniającego status - zamrożenia, depozytu z DOI,
 ludzkich etykiet naszych odpowiedzi albo decyzji Pauliny -
 nazwanego obok nowego statusu, w obu wersjach językowych
 w tej samej zmianie.
+
+## Aktualizacja 2027-01-02, druga synchronizacja: checklisty, STATUS, plan OSF, amendament Krippendorffa
+
+Tylko synchronizacja wskaźników; żaden status powyżej się nie
+zmienia. Ta runda została zlecona jako praca, a stop dokumentacji
+powyżej nadal stoi dla dokumentacji dodawanej dla samej
+dokumentacji.
+
+- Checklisty venue wypełnione uczciwie wobec bieżącego manuskryptu:
+  pro-checklists.md i pro-checklists-pl.md. NeurIPS 3 Tak, 9 Nie,
+  4 N/A z 16; ARR 6 Tak, 8 Nie, 5 N/A z 19; ICLR 1 z 8 wymogów
+  spełniony w substancji. Werdykt: niegotowe do zgłoszenia;
+  anonimizacja, długość, 0 etykiet ludzkich, niemierzony koszt
+  i 2 z 5 licencji zbiorów zweryfikowane to blokady.
+- Wskaźniki STATUS.md powstały dla 12 folderów lokalnych;
+  integracja repozytoryjna r7 poniżej nazywa 11 folderów
+  repozytorium, które go niosą. Każdy wskazuje z powrotem na tę
+  mapę i nie tworzy nowego wyniku.
+- Plan prerejestracji OSF: osf-preregistration-plan-en.md
+  i osf-preregistration-plan-pl.md. Tylko plan. Nic nie jest
+  złożone, brak numeru rejestracji i brak DOI, a złożenie wymaga
+  wyraźnego tak Pauliny na dokładny finalny tekst.
+- Amendament Krippendorffa: q0-experiment/v13/KRIPPENDORFF-AMENDMENT-PL.md
+  i angielski bliźniak. Bajty protokołu nadal mówią kappa Cohena
+  0,60; amendament zastępuje tę bramkę w intencji nominalną alfą
+  Krippendorffa 0,800 dla twierdzenia głównego, 0,667 do poniżej
+  0,800 degradującą do wstępnego, poniżej 0,667 nieudany pomiar.
+  Zamrożenie zablokowane do scalenia amendamentu i ponownego
+  haszowania. Q0 zostaje kandydatem, niezamrożonym, z 0 danymi
+  konfirmacyjnymi i 0 ludzkich etykietujących.
+
+## Aktualizacja 2027-01-02, integracja r7: wersja krótka, standardy, STATUS
+
+Tylko integracja; żaden wynik się nie zmienia, a autorstwo bez zmian:
+Paulina Janowska i Gniewka razem, decyzją z 2026-12-29.
+
+- Wersje krótkie paper/paper-short-pl.md i paper/paper-short-en.md
+  stoją obok długich manuskryptów, z nich wyprowadzone, bez nowego
+  wyniku, przy rozjeździe rządzi węższe twierdzenie. Rycina 1 to
+  dwupanelowy paper/figure1-same-search-limit.svg; panel B miesza
+  wyszukiwanie z kolejnością i jest tak oznaczony na rycinie oraz
+  w obu podpisach: to nie efekt kolejności.
+- Audyty standardów zawodowych pro-standards-a.md (angielski),
+  pro-standards-b.md i pro-audit-c.md (polskie) oraz wypełnione
+  checklisty venue pro-checklists-pl.md i pro-checklists.md stoją
+  w korzeniu repozytorium. Checklisty wypełniono wobec manuskryptu
+  r5; listę blokad sprawdzono ponownie wobec r7 2027-01-02 i jest
+  bez zmian: anonimowość i objętość, 0 ludzkich etykiet własnych
+  odpowiedzi, niezmierzony koszt tokenów i pieniędzy, zweryfikowane
+  licencje 2 z 5 zbiorów. Werdykt nadal: niegotowe do zgłoszenia.
+- STATUS.md stoi w 11 folderach repozytorium: korzeń, paper,
+  research, gate, q0-experiment, q0-experiment/v13,
+  q0-experiment/interceptor, q0-experiment/fix48, scorer-v2,
+  demonstrator i human-eval-v2. Każdy wskazuje tę mapę i nie tworzy
+  nowego wyniku. Lokalna migawka historii deposit-package nie ma
+  odpowiednika w repozytorium i nie ma tam wskaźnika STATUS.
+- Powierzchnia pakietu to 77 plików; MANIFEST.sha256 wymienia
+  pozostałe 76 i wyklucza sam siebie. Linki względne wewnątrz
+  pakietu zastępują linki przypięte do wcześniejszego commita, więc
+  pakiet czyta się tak samo w repozytorium i w skopiowanym folderze.
+  Cytuj commit zawierający te bajty razem z odciskiem manifestu.
+- Plan OSF i amendament Krippendorffa są w repozytorium:
+  osf-preregistration-plan-pl.md, osf-preregistration-plan-en.md
+  oraz q0-experiment/v13/KRIPPENDORFF-AMENDMENT-PL.md z angielskim
+  bliźniakiem. Tylko plan: nic niezłożone, brak numeru rejestracji,
+  brak DOI.

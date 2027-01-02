@@ -13,11 +13,11 @@ history about its own bytes and its own date.
 ## What is current
 
 1. The article. The working manuscripts are
-   github-package/paper/manuscript.md and
-   github-package/paper/manuscript-pl.md, with
-   github-package/README.md and github-package/README.pl.md
+   paper/manuscript.md and
+   paper/manuscript-pl.md, with
+   README.md and README.pl.md
    as the package surface. They are working manuscripts,
-   package version 2027-01-02-r5. The bytes sit publicly in
+   package version 2027-01-02-r7. The bytes sit publicly in
    the GitHub repository named in the package README. That
    is a code-host deposit only: no DOI-bearing record
    deposit has been made, so there is no DOI, and no
@@ -32,7 +32,7 @@ history about its own bytes and its own date.
    records are CC BY-NC-ND 4.0, verbatim noncommercial
    sharing with attribution to both authors, no
    derivatives; the logo and ANTYDIZAJN marks stay all
-   rights reserved. github-package/LICENSE.md governs
+   rights reserved. LICENSE.md governs
    the exact scope.
    Cite the article for a claim. Leave historical records
    for history.
@@ -174,7 +174,7 @@ must be cited as confirming or refuting Q0 under v13.
   fix-all-package, redteam20-frozen and
   status-removal-package. They are frozen copies of
   earlier states for reproducibility. The current
-  package surface is github-package, and even that
+  package surface is the 77-file r7 surface named in the r7 update below, and even that
   claims no DOI, no DOI-bearing deposit and no
   publication for its bytes.
 
@@ -227,3 +227,67 @@ own sake; the next change to this map needs a receipt or record
 that changes status - a freeze, a deposit with DOI, human
 labels of our answers, or a decision by Paulina - named beside
 the new status, in both language versions in the same change.
+
+## Update 2027-01-02, second sync: checklists, STATUS, OSF plan, Krippendorff amendment
+
+Pointer sync only; no status above changes. This round was ordered
+as work, and the documentation stop above still stands for
+documentation added for its own sake.
+
+- Venue checklists filled honestly against the current manuscript:
+  pro-checklists.md and pro-checklists-pl.md. NeurIPS 3 Yes, 9 No,
+  4 N/A of 16; ARR 6 Yes, 8 No, 5 N/A of 19; ICLR 1 of 8
+  requirements met in substance. Verdict: not submission-ready;
+  anonymity, length, 0 human labels, unmeasured cost and 2 of 5
+  dataset licences verified are the blockers.
+- STATUS.md pointers were drafted for 12 local folders; the
+  repository integration in r7 below names the 11 repository
+  folders that carry one. Each points back to this map
+  and creates no new result.
+- OSF preregistration plan: osf-preregistration-plan-en.md and
+  osf-preregistration-plan-pl.md. Plan only. Nothing is filed,
+  there is no registration number and no DOI, and filing needs
+  Paulina's explicit go on the exact final text.
+- Krippendorff amendment: q0-experiment/v13/KRIPPENDORFF-AMENDMENT-EN.md
+  and the Polish twin. The protocol bytes still say Cohen kappa
+  0.60; the amendment replaces that gate in intent with nominal
+  Krippendorff alpha 0.800 for the primary claim, 0.667 to below
+  0.800 demoting to tentative, below 0.667 a failed measurement.
+  Freeze is blocked until the amendment is merged and rehashed.
+  Q0 stays a candidate, not frozen, with 0 confirmatory data and
+  0 human labellers.
+
+## Update 2027-01-02, r7 integration: short paper, standards, STATUS
+
+Integration only; no result changes and authorship is unchanged:
+Paulina Janowska and Gniewka together, by the 2026-12-29 decision.
+
+- Short versions paper/paper-short-en.md and paper/paper-short-pl.md
+  sit beside the long manuscripts, derived from them, no new result,
+  narrower claim governs on divergence. Figure 1 is the two-panel
+  paper/figure1-same-search-limit.svg; panel B bundles retrieval
+  with order and is labelled as not an ordering effect in the figure
+  and in both captions.
+- Professional standards audits pro-standards-a.md (English),
+  pro-standards-b.md and pro-audit-c.md (Polish) and the filled venue
+  checklists pro-checklists.md and pro-checklists-pl.md sit at the
+  repository root. The checklists were filled against the r5
+  manuscript; the blocker list was rechecked against r7 on
+  2027-01-02 and is unchanged: anonymity and length, 0 human labels
+  of our own answers, unmeasured token and money cost, 2 of 5 dataset
+  licences verified. Verdict stays not submission-ready.
+- STATUS.md sits in 11 repository folders: the root, paper, research,
+  gate, q0-experiment, q0-experiment/v13, q0-experiment/interceptor,
+  q0-experiment/fix48, scorer-v2, demonstrator and human-eval-v2.
+  Each points back to this map and creates no new result. The local
+  deposit-package history snapshot is not in the repository and has
+  no STATUS pointer there.
+- Package surface is 77 files; MANIFEST.sha256 lists the other 76
+  and excludes itself. Relative links inside the package replace
+  links pinned to an earlier commit, so the package reads the same
+  in the repository and in a copied folder. Cite the commit that
+  contains these bytes together with the manifest hash.
+- OSF plan and the Krippendorff amendment are in the repository at
+  osf-preregistration-plan-en.md, osf-preregistration-plan-pl.md and
+  q0-experiment/v13/KRIPPENDORFF-AMENDMENT-EN.md with its Polish twin.
+  Plan only: nothing filed, no registration number, no DOI.

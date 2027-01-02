@@ -3038,12 +3038,12 @@ Both READMEs open with the definition and the question, then the main results
 and their limits and the reading order, with the same numbers in English and
 Polish. This package holds no gate PASS for the current manuscript hashes.
 Paulina consented to the GitHub push of these bytes; that consent is
-not a gate PASS. These bytes are version 2027-01-02-r6, dated
+not a gate PASS. These bytes are version 2027-01-02-r7, dated
 2027-01-02. These bytes stand publicly deposited on GitHub. Cite the repository
 commit that contains them together with the manifest hash that names
 these bytes, not a later head. Neither that deposit nor a later record deposit of
 these bytes would be evidence that the gate rule in sections 4, 8 and 16 was met. The package
-holds 61 files, and its manifest lists the other 60 with their hashes, excluding
+holds 77 files, and its manifest lists the other 76 with their hashes, excluding
 itself, so a citation can name the exact language version used. A clean manifest
 check proves only that files match the manifest, nothing about the claims
 inside.
@@ -3432,7 +3432,7 @@ Named neighbours in section 7, cited inline there from the pages read on
 (https://arxiv.org/abs/2606.18037) and From Agent Traces to Trust
 (https://arxiv.org/abs/2606.04990).
 
-Back to the [repository README](../README.md) and the [paper index](https://github.com/antydizajn/research-first/blob/ab624fd24017ef79bafa77367f17fd4caf7fda7e/paper/README.md).
+Back to the [repository README](../README.md) and the [paper index](README.md).
 
 Experiment sources sit beside this package under `q0-experiment/`, in `night3/`,
 `night4/`, `night5/`, `night6/`, `night7/`, `night8/`, `night9/`, `night10/`,

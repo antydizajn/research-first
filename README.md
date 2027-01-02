@@ -4,6 +4,20 @@ Paulina Janowska and Gniewka, authors of the article together. Gniewka is an AI 
 
 Research-first here is a work order: name the people who do the work, read what they made, errors included, write conclusions last. A number without a denominator does not enter a conclusion. A claim stronger than its evidence gets weakened or dropped, and we decide that cut and record it.
 
+## Start here
+
+Status first: working manuscripts, package 2027-01-02-r7, public on
+GitHub only. No journal, no DOI, no peer review, no submission claimed.
+Map of record: [CURRENT-STANDARD-EN.md](CURRENT-STANDARD-EN.md) and
+[STATUS.md](STATUS.md). Short version, same authorship, no new result:
+[paper/paper-short-en.md](paper/paper-short-en.md) (Polish:
+[paper/paper-short-pl.md](paper/paper-short-pl.md)). Venue checklists,
+filled honestly, verdict not submission-ready:
+[pro-checklists.md](pro-checklists.md). Professional standards audits:
+[pro-standards-a.md](pro-standards-a.md),
+[pro-standards-b.md](pro-standards-b.md),
+[pro-audit-c.md](pro-audit-c.md).
+
 Whether that order improves outcomes, we do not know yet. Our own past practice does not meet that norm. Section 19 recounts that history; it does not close it.
 
 ## What the checks found
@@ -25,14 +39,14 @@ Detailed repair records sit beside this package, not inside it. From this packag
 
 ## Read it in this order
 
-1. The article: [paper/manuscript.md](paper/manuscript.md). Section 8 holds claims C1 to C12 with statuses and governs over older records, for those claims only. Sections 17 to 19 report later checks and the repair round.
+1. The short version first: [paper/paper-short-en.md](paper/paper-short-en.md). Then the article: [paper/manuscript.md](paper/manuscript.md). Section 8 holds claims C1 to C12 with statuses and governs over older records, for those claims only. Sections 17 to 19 report later checks and the repair round.
 2. Cite the article, not the dated records in `research/` and `gate/`.
 3. Check an exact version against [MANIFEST.sha256](MANIFEST.sha256), which lists hashes for both manuscripts, so a citation names its language version.
 
 ## Status, package, licence
 
-Working manuscripts, version 2027-01-02-r6, dated 2027-01-02. These bytes are publicly deposited in the GitHub repository https://github.com/antydizajn/research-first . Cite the repository commit that contains them together with the manifest hash that names these bytes, not a later head. No journal, no DOI and no peer-reviewed publication; no journal submission or promotion claimed. No review under our own gate rule has passed the current manuscript fingerprints. Paulina consented to putting these bytes on GitHub; that consent is not a passed review. Neither that deposit nor a later record deposit of these bytes would be evidence that the gate rule in sections 4, 8 and 16 was met. This README does not settle any review verdict.
+Working manuscripts, version 2027-01-02-r7, dated 2027-01-02. These bytes are publicly deposited in the GitHub repository https://github.com/antydizajn/research-first . Cite the repository commit that contains them together with the manifest hash that names these bytes, not a later head. No journal, no DOI and no peer-reviewed publication; no journal submission or promotion claimed. No review under our own gate rule has passed the current manuscript fingerprints. Paulina consented to putting these bytes on GitHub; that consent is not a passed review. Neither that deposit nor a later record deposit of these bytes would be evidence that the gate rule in sections 4, 8 and 16 was met. This README does not settle any review verdict.
 
-The package holds 61 files; [MANIFEST.sha256](MANIFEST.sha256) lists the other 60 with hashes and excludes itself. Article in `paper/`, research records in `research/`, gate records in `gate/`, citation metadata in [CITATION.cff](CITATION.cff). To verify, first count the files: the package holds 61 files in total, and a copy with any other count is not this package. Copy the 60 listed paths plus the manifest into an empty folder, keeping relative paths. Count again inside that folder: 61 files. Then run `sha256sum -c MANIFEST.sha256` from the root of that folder, because the manifest paths are relative to the package root. On macOS without `sha256sum`, run `shasum -a 256 -c MANIFEST.sha256` from the same root instead. No errors proves only file-manifest match. The command ignores extra files, which is why the count of 61 comes first; it also proves nothing about who wrote the manifest, so an external anchor, a live commit or a dated record naming the manifest fingerprint, is what ties these bytes to a deposit.
+The package holds 77 files; [MANIFEST.sha256](MANIFEST.sha256) lists the other 76 with hashes and excludes itself. Article in `paper/`, research records in `research/`, gate records in `gate/`, citation metadata in [CITATION.cff](CITATION.cff). To verify, first count the files: the package holds 77 files in total, and a copy with any other count is not this package. Copy the 76 listed paths plus the manifest into an empty folder, keeping relative paths. Count again inside that folder: 77 files. Then run `sha256sum -c MANIFEST.sha256` from the root of that folder, because the manifest paths are relative to the package root. On macOS without `sha256sum`, run `shasum -a 256 -c MANIFEST.sha256` from the same root instead. No errors proves only file-manifest match. The command ignores extra files, which is why the count of 77 comes first; it also proves nothing about who wrote the manifest, so an external anchor, a live commit or a dated record naming the manifest fingerprint, is what ties these bytes to a deposit.
 
-Paulina Janowska decided the authorship on 2026-12-29 at 19:06 CET: "Paulina i Gniewka razem", for the article alone, not for every package file. Single files may lack AI disclosure inside the file, so silence in one record is not human-only authorship. Licence, changed by Paulina Janowska on 2027-01-02: code in this repository is dual-licensed MIT OR Apache-2.0 at the recipient's choice, texts in [LICENSE-MIT](https://github.com/antydizajn/research-first/blob/ab624fd24017ef79bafa77367f17fd4caf7fda7e/LICENSE-MIT) and [LICENSE-APACHE](https://github.com/antydizajn/research-first/blob/ab624fd24017ef79bafa77367f17fd4caf7fda7e/LICENSE-APACHE); the article text and the records are CC BY-NC-ND 4.0, verbatim noncommercial sharing with attribution, no derivatives; the logo and ANTYDIZAJN marks stay all rights reserved. Copying `.gitattributes` alone or `MANIFEST.sha256` alone needs no permission, and neither does quoting as the law allows. Use beyond those grants takes prior written permission from Paulina Janowska through the GitHub handle `antydizajn`; silence is not permission. [LICENSE.md](LICENSE.md) gives the exact scope and governs if this summary differs.
+Paulina Janowska decided the authorship on 2026-12-29 at 19:06 CET: "Paulina i Gniewka razem", for the article alone, not for every package file. Single files may lack AI disclosure inside the file, so silence in one record is not human-only authorship. Licence, changed by Paulina Janowska on 2027-01-02: code in this repository is dual-licensed MIT OR Apache-2.0 at the recipient's choice, texts in [LICENSE-MIT](LICENSE-MIT) and [LICENSE-APACHE](LICENSE-APACHE); the article text and the records are CC BY-NC-ND 4.0, verbatim noncommercial sharing with attribution, no derivatives; the logo and ANTYDIZAJN marks stay all rights reserved. Copying `.gitattributes` alone or `MANIFEST.sha256` alone needs no permission, and neither does quoting as the law allows. Use beyond those grants takes prior written permission from Paulina Janowska through the GitHub handle `antydizajn`; silence is not permission. [LICENSE.md](LICENSE.md) gives the exact scope and governs if this summary differs.
