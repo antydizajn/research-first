@@ -6,7 +6,7 @@ Research-first to tutaj kolejność pracy: nazywamy ludzi, którzy robią daną 
 
 ## Zacznij tutaj
 
-Najpierw status: manuskrypty robocze, pakiet 2027-01-02-r15, publicznie
+Najpierw status: manuskrypty robocze, pakiet 2027-01-02-r16, publicznie
 tylko na GitHubie. Bez czasopisma, bez DOI, bez recenzji, bez
 zgłoszenia. Mapa zapisu: [CURRENT-STANDARD-PL.md](CURRENT-STANDARD-PL.md)
 i [STATUS.md](STATUS.md). Wersja krótka, to samo autorstwo, bez nowego
@@ -53,7 +53,7 @@ Szczegółowych zapisów naprawy nie ma w tym pakiecie. Z samego pakietu da się
 
 ## Status, pakiet, licencja
 
-Manuskrypty robocze, wersja 2027-01-02-r15, z datą 2027-01-02. Te bajty są publicznie zdeponowane w repozytorium GitHub https://github.com/antydizajn/research-first . Cytuj commit repozytorium, który je zawiera, razem z odciskiem manifestu, który nazywa te bajty, nie późniejszą głowę. Bez czasopisma, bez identyfikatora DOI i bez publikacji recenzowanej; bez zgłoszenia do czasopisma ani promocji. Żaden przegląd według naszej reguły bramki nie zaliczył bieżących odcisków manuskryptów. Paulina wyraziła zgodę na umieszczenie tych bajtów na GitHubie; ta zgoda nie jest zaliczonym przeglądem. Ani ten depozyt, ani późniejszy depozyt tych bajtów w rekordzie nie byłby dowodem, że regułę bramki z sekcji 4, 8 i 16 spełniono. To README nie rozstrzyga o żadnym werdykcie przeglądu.
+Manuskrypty robocze, wersja 2027-01-02-r16, z datą 2027-01-02. Te bajty są publicznie zdeponowane w repozytorium GitHub https://github.com/antydizajn/research-first . Cytuj commit repozytorium, który je zawiera, razem z odciskiem manifestu, który nazywa te bajty, nie późniejszą głowę. Bez czasopisma, bez identyfikatora DOI i bez publikacji recenzowanej; bez zgłoszenia do czasopisma ani promocji. Żaden przegląd według naszej reguły bramki nie zaliczył bieżących odcisków manuskryptów. Paulina wyraziła zgodę na umieszczenie tych bajtów na GitHubie; ta zgoda nie jest zaliczonym przeglądem. Ani ten depozyt, ani późniejszy depozyt tych bajtów w rekordzie nie byłby dowodem, że regułę bramki z sekcji 4, 8 i 16 spełniono. To README nie rozstrzyga o żadnym werdykcie przeglądu.
 
 Pakiet ma razem 85 plików; plik [MANIFEST.sha256](MANIFEST.sha256) wymienia pozostałe 84 z odciskami i wyklucza sam siebie. Artykuł jest w `paper/`, zapisy badań w `research/`, zapisy bramki w `gate/`, metadane cytowania w pliku [CITATION.cff](CITATION.cff). Aby zweryfikować, najpierw policz pliki: pakiet ma razem 85 plików, a kopia o innej liczbie nie jest tym pakietem. Skopiuj 84 ścieżki z manifestu i manifest do pustego folderu, przy zachowanych ścieżkach względnych. Policz pliki jeszcze raz w tym folderze: ma ich być 85. Na Linuksie i macOS uruchom w tym folderze `find . -type f | wc -l`; liczy też pliki ukryte, w tym `.gitattributes`, i musi wypisać 85. Na Windows, w PowerShell w tym folderze, uruchom `(Get-ChildItem -Recurse -File -Force).Count`; `-Force` obejmuje pliki ukryte i wynik musi być 85. Potem uruchom `sha256sum -c MANIFEST.sha256` z korzenia tego folderu, bo ścieżki manifestu są względne wobec korzenia pakietu. Na macOS bez `sha256sum` uruchom zamiast tego `shasum -a 256 -c MANIFEST.sha256` z tego samego korzenia. Przebieg bez błędów dowodzi tylko zgodności plików z manifestem. Komenda ignoruje dodatkowe pliki, dlatego liczenie 85 plików idzie najpierw. Nie dowodzi też, kto napisał manifest, więc kotwica zewnętrzna, commit live albo dowód zapisu z odciskiem manifestu, jest tym, co wiąże te bajty z depozytem.
 
