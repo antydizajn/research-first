@@ -25,7 +25,7 @@ blockers are structural, not cosmetic:
    LaTeX and PDF, but no anonymized, page-limited venue version
 exists: 0 of 1. The short version names both authors and is
    not a venue template cut.
-2. **No confirmatory evidence and no human labels.** Human labels of
+2. **No confirmatory evidence; human labels only as marked test ratings.** Human labels of
    our own answers: 0, apart from 28 and 3 marked test ratings
    excluded from export and analysis. Q0 v13 is a candidate, not frozen, with no
    preregistration filed and no confirmatory data. Any venue version
@@ -56,7 +56,7 @@ the target cycle before any real submission.
 
 | # | Item | Answer | Justification, pointer, gap |
 |---|---|---|---|
-| 1 | Claims match contributions and scope | Yes | Abstract states the ordering effect is unknown, gives denominators (42/64, 41/64, 43/64; 111/128 vs 42/128), names the retrieval bundle confound and 0 human labels. Limit: 19 sections bury the claim; a venue cut must re-earn this Yes. |
+| 1 | Claims match contributions and scope | Yes | Abstract states the ordering effect is unknown, gives denominators (42/64, 41/64, 43/64; 111/128 vs 42/128), names the retrieval bundle confound and 0 human labels, apart from 28 and 3 marked test ratings excluded from export and analysis. Limit: 19 sections bury the claim; a venue cut must re-earn this Yes. |
 | 2 | Limitations discussed | Yes | Section 8 (limitations, claim ledger), section 19 (repair after external review), limits repeated beside each number in `CURRENT-STANDARD-EN.md`. |
 | 3 | Theory: assumptions and proofs | N/A | No theorems. Power numbers are exact enumeration plus Monte Carlo in `q0-experiment/v13/`, not proofs. |
 | 4 | Experimental reproducibility | No | Code and records are public on GitHub with manifests, but there is no DOI-bearing deposit, model version and session records are incomplete for the night runs, and surrogate gold cannot be rerun into human gold. Partial, therefore No. |
@@ -69,7 +69,7 @@ the target cycle before any real submission.
 | 11 | Safeguards for high-risk model release | N/A | No model is released. The interceptor is a gate hypothesis with false blocks 61/72 (v2); it must not be sold as a safeguard. |
 | 12 | Licences of existing assets respected and cited | No | Refilled against r7: AVeriTeC CC BY-NC 4.0, FreshQA Apache-2.0, SciFact CC BY 4.0 with S2ORC ODC-By 1.0 and VitaminC CC BY-SA 3.0 named in the short versions and availability record. HaluEval MIT recorded with source licences unverified. 4 of 5 verified, therefore No. |
 | 13 | New assets documented | No | README, LICENSE.md and MANIFEST.sha256 document the package; there is no structured datasheet, no DOI, and the label data licence is not separated from the text licence (CC BY-NC-ND 4.0 restricts reuse). |
-| 14 | Crowdsourcing / human subjects: instructions and compensation | N/A | No human annotators used yet: 0 recruited, 0 labels. Blocker for Q0: final rater instructions, compensation at or above local minimum wage, and consent text do not exist yet. |
+| 14 | Crowdsourcing / human subjects: instructions and compensation | N/A | No human annotators used yet: 0 recruited, 0 labels, apart from 28 and 3 marked test ratings excluded from export and analysis. Blocker for Q0: final rater instructions, compensation at or above local minimum wage, and consent text do not exist yet. |
 | 15 | IRB approval or equivalent | N/A | No human-subjects research done. Blocker for Q0: no ethics review or exemption determination exists for the planned 16 raters and 4 adjudicators. |
 | 16 | LLM usage declaration | Yes | AI disclosure on page 1: Gniewka is an AI agent and co-author, decision dated 2026-12-29. LLM use is the core method under test, and it is declared as such. Venue authorship rules for AI co-authors must be checked per venue; several venues do not accept AI authors, which is a submission-format problem, not a disclosure problem. |
 
@@ -90,7 +90,7 @@ the target cycle before any real submission.
 | C2 | Experimental setup, hyperparameter search | No | Setup reported; no hyperparameter search exists to report, and decoding parameters are incompletely recorded. Partial, therefore No. |
 | C3 | Descriptive statistics, error bars, single run vs aggregate | No | Single run per task and arm, stated in the design; Wilson intervals for headline contrasts since r7, no paired-difference interval. Partial, therefore No. |
 | C4 | Existing packages cited with versions | No | Solver and library use is recorded in working files; versions are not consolidated in the manuscript. |
-| D | Human annotators or human subjects used | No, so D1-D5 N/A today | 0 annotators, 0 labels. Every D item becomes a blocker at Q0 freeze: D1 full instructions, D2 recruitment and pay adequacy, D3 consent, D4 ethics approval or exemption, D5 rater demographics and independence record. |
+| D | Human annotators or human subjects used | No, so D1-D5 N/A today | 0 annotators, 0 labels, apart from 28 and 3 marked test ratings excluded from export and analysis. Every D item becomes a blocker at Q0 freeze: D1 full instructions, D2 recruitment and pay adequacy, D3 consent, D4 ethics approval or exemption, D5 rater demographics and independence record. |
 | E1 | AI assistants used, and disclosed | Yes | Disclosed as co-authorship, stronger than the checklist minimum. ARR and ACL policy on AI authorship must be checked before submission; disclosure does not settle authorship eligibility. |
 
 ## 3. ICLR requirements, filled

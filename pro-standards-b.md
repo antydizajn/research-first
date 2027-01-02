@@ -6,7 +6,7 @@ zamraża, nie rejestruje i nie tworzy twierdzenia o skuteczności.
 Podstawa lokalna: `q0-experiment/v13/PROTOCOL-v13-PL.md` oraz
 `CURRENT-STANDARD-PL.md` z 2027-01-02. Q0 v13 jest tam kandydatem
 niezamrożonym, bez danych konfirmacyjnych, z 312 proponowanymi
-kompletnymi parami i 0 ludzkich etykiet własnych odpowiedzi.
+kompletnymi parami i 0 ludzkich etykiet własnych odpowiedzi poza 28 i 3 oznaczonymi ocenami testowymi wyłączonymi z eksportu i analizy.
 Źródła zewnętrzne poniżej są pierwotne tam, gdzie oznaczono;
 liczby z protokołu v13 są cytowane z jego mianownikami i granicami.
 
@@ -182,7 +182,7 @@ zakładem o psi co najwyżej 0,30. Trzy luki:
    połączenia 10 jest liczbą okrągłą, nie decyzją.
 2. **Psi jest założeniem bez kotwicy.** Dyskordancja par zależy
    od zadań, modelu i rubryki; ludzkich etykiet własnych
-   odpowiedzi jest 0, więc żaden przebieg eksploracyjny nie
+   odpowiedzi jest 0 poza 28 i 3 oznaczonymi ocenami testowymi wyłączonymi z eksportu i analizy, więc żaden przebieg eksploracyjny nie
    szacuje psi dla tego pomiaru. Tabela wrażliwości ratuje
    uczciwość, ale zamrożenie 312 par jest zakładem, że psi nie
    przekroczy 0,40. Zawodowa alternatywa to pilotaż pomiarowy

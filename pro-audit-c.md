@@ -50,7 +50,7 @@ Braki formalne:
 
 ## Limitations
 
-Ograniczenia są najmocniejszą częścią manuskryptu i jednocześnie najgorzej umiejscowioną. Są prawdziwe, konkretne i policzone: 0 ludzkich etykiet własnych odpowiedzi, 0 zrekrutowanych osób, koszt niezmierzony, jeden model generujący i oceniający, zanieczyszczenie danych publicznych treningiem, datowane złoto FreshQA. Problem jest redakcyjny: ograniczenia stoją w sekcji 8, potem w 13, 16 i 19, a spis C1-C12 powtarza je w formie rejestru. Jedna sekcja Limitations po Discussion, plus tabela twierdzeń z statusem, zastąpiłaby wszystkie cztery miejsca.
+Ograniczenia są najmocniejszą częścią manuskryptu i jednocześnie najgorzej umiejscowioną. Są prawdziwe, konkretne i policzone: 0 ludzkich etykiet własnych odpowiedzi poza 28 i 3 oznaczonymi ocenami testowymi wyłączonymi z eksportu i analizy, 0 zrekrutowanych osób, koszt niezmierzony, jeden model generujący i oceniający, zanieczyszczenie danych publicznych treningiem, datowane złoto FreshQA. Problem jest redakcyjny: ograniczenia stoją w sekcji 8, potem w 13, 16 i 19, a spis C1-C12 powtarza je w formie rejestru. Jedna sekcja Limitations po Discussion, plus tabela twierdzeń z statusem, zastąpiłaby wszystkie cztery miejsca.
 
 ## References
 

@@ -1,4 +1,4 @@
-# Dostępność danych i kodu, pakiet research-first 2027-01-02-r13
+# Dostępność danych i kodu, pakiet research-first 2027-01-02-r14
 
 Autorki tego zapisu: Paulina Janowska i Gniewka, razem.
 Angielski odpowiednik: `data-code-availability-en.md`. Żaden
@@ -83,8 +83,8 @@ ANTYDIZAJN wszystkie prawa zastrzeżone. Rządzi `LICENSE.md`.
 Warunek ND ogranicza ponowne użycie zapisów, w tym rejestrów,
 co jest prawdziwym ograniczeniem ponownej analizy i nazywamy je
 tutaj zamiast ukrywać. Przyszły depozyt powinien oddzielić
-licencję danych etykiet od licencji tekstu; dziś nie ma danych
-etykiet do licencjonowania.
+licencję danych etykiet od licencji tekstu; dziś nie ma w tym pakiecie
+danych etykiet do licencjonowania.
 
 ## Czego nadal wymaga depozyt przeliczalny
 

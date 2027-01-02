@@ -22,7 +22,7 @@ blokady są strukturalne, nie kosmetyczne:
    i 19 sekcji. ICLR pozwala 9 stron tekstu głównego przy zgłoszeniu
    i odrzuca z biurka za ujawnienie tożsamości; NeurIPS i ARR też
    wymagają zanonimizowanych kopii zgłoszeniowych. Wersja krótka istnieje teraz w formatach Markdown, LaTeX i PDF, ale zanonimizowana wersja venue w limicie stron nie istnieje: 0 z 1. Wersja krótka nazywa obie autorki i nie jest cięciem pod szablon venue.
-2. **Brak dowodu konfirmacyjnego i etykiet ludzkich.** Ludzkich
+2. **Brak dowodu konfirmacyjnego; etykiety ludzkie tylko jako oznaczone oceny testowe.** Ludzkich
    etykiet naszych własnych odpowiedzi: 0 poza 28 i 3 oznaczonymi ocenami testowymi wyłączonymi z eksportu i analizy. Q0 v13 jest kandydatem,
    niezamrożonym, bez złożonej prerejestracji i bez danych
    konfirmacyjnych. Każda wersja venue musi sprzedawać artykuł jako
@@ -51,7 +51,7 @@ przed prawdziwym zgłoszeniem sprawdzić cykl docelowy.
 
 | # | Pozycja | Odpowiedź | Uzasadnienie, wskazanie, luka |
 |---|---|---|---|
-| 1 | Twierdzenia zgodne z wkładem i zakresem | Tak | Abstrakt mówi, że efekt kolejności jest nieznany, daje mianowniki (42/64, 41/64, 43/64; 111/128 wobec 42/128), nazywa konfund pakietu retrieval i 0 etykiet ludzkich. Granica: 19 sekcji grzebie twierdzenie; cięcie venue musi to Tak zarobić od nowa. |
+| 1 | Twierdzenia zgodne z wkładem i zakresem | Tak | Abstrakt mówi, że efekt kolejności jest nieznany, daje mianowniki (42/64, 41/64, 43/64; 111/128 wobec 42/128), nazywa konfund pakietu retrieval i 0 etykiet ludzkich poza 28 i 3 oznaczonymi ocenami testowymi wyłączonymi z eksportu i analizy. Granica: 19 sekcji grzebie twierdzenie; cięcie venue musi to Tak zarobić od nowa. |
 | 2 | Ograniczenia omówione | Tak | Sekcja 8 (ograniczenia, rejestr twierdzeń), sekcja 19 (naprawa po recenzji zewnętrznej), granice powtórzone przy każdej liczbie w `CURRENT-STANDARD-PL.md`. |
 | 3 | Teoria: założenia i dowody | N/A | Brak twierdzeń formalnych. Liczby mocy to enumeracja dokładna plus Monte Carlo w `q0-experiment/v13/`, nie dowody. |
 | 4 | Odtwarzalność wyników eksperymentalnych | Nie | Kod i zapisy publiczne na GitHub z manifestami, ale brak depozytu zapisowego z DOI, wersje modelu i pokwitowania sesji niepełne dla przebiegów nocnych, a surrogate gold nie da się przeliczyć w ludzkie gold. Częściowo, więc Nie. |
@@ -64,7 +64,7 @@ przed prawdziwym zgłoszeniem sprawdzić cykl docelowy.
 | 11 | Zabezpieczenia przy wydaniu modelu wysokiego ryzyka | N/A | Żaden model nie jest wydawany. Interceptor to hipoteza bramki z fałszywymi blokadami 61/72 (v2); nie wolno sprzedawać go jako zabezpieczenia. |
 | 12 | Licencje istniejących artefaktów szanowane i cytowane | Nie | Wypełnione ponownie wobec r7: AVeriTeC CC BY-NC 4.0, FreshQA Apache-2.0, SciFact CC BY 4.0 przy S2ORC ODC-By 1.0 i VitaminC CC BY-SA 3.0 nazwane w wersjach krótkich i zapisie dostępności. HaluEval MIT zapisany przy licencjach źródłowych niezweryfikowanych. Zweryfikowane 4 z 5, więc Nie. |
 | 13 | Nowe artefakty udokumentowane | Nie | README, LICENSE.md i MANIFEST.sha256 dokumentują pakiet; brak ustrukturyzowanej karty danych, brak DOI, a licencja danych etykiet nie jest oddzielona od licencji tekstu (CC BY-NC-ND 4.0 ogranicza ponowne użycie). |
-| 14 | Crowdsourcing / badania z ludźmi: instrukcje i wynagrodzenie | N/A | Żadnych ludzkich oceniających jeszcze nie użyto: 0 zrekrutowanych, 0 etykiet. Blokada dla Q0: finalne instrukcje oceniających, wynagrodzenie co najmniej na poziomie lokalnej płacy minimalnej i tekst zgody jeszcze nie istnieją. |
+| 14 | Crowdsourcing / badania z ludźmi: instrukcje i wynagrodzenie | N/A | Żadnych ludzkich oceniających jeszcze nie użyto: 0 zrekrutowanych, 0 etykiet poza 28 i 3 oznaczonymi ocenami testowymi wyłączonymi z eksportu i analizy. Blokada dla Q0: finalne instrukcje oceniających, wynagrodzenie co najmniej na poziomie lokalnej płacy minimalnej i tekst zgody jeszcze nie istnieją. |
 | 15 | Zgoda IRB albo odpowiednik | N/A | Żadnych badań z udziałem ludzi nie wykonano. Blokada dla Q0: brak przeglądu etycznego albo orzeczenia o wyłączeniu dla planowanych 16 oceniających i 4 adjudykatorek. |
 | 16 | Deklaracja użycia LLM | Tak | Ujawnienie AI na stronie 1: Gniewka jest agentką AI i współautorką, decyzja datowana 2026-12-29. Użycie LLM jest rdzeniem metody pod testem i tak jest zadeklarowane. Zasady autorstwa AI trzeba sprawdzić per venue; kilka venue nie przyjmuje autorek AI, co jest problemem formatu zgłoszenia, nie ujawnienia. |
 
@@ -85,7 +85,7 @@ przed prawdziwym zgłoszeniem sprawdzić cykl docelowy.
 | C2 | Ustawienia eksperymentu, przeszukiwanie hiperparametrów | Nie | Ustawienia raportowane; przeszukiwanie hiperparametrów nie istnieje, a parametry dekodowania zapisane niepełnie. Częściowo, więc Nie. |
 | C3 | Statystyki opisowe, słupki błędów, jeden przebieg czy agregat | Nie | Jeden przebieg per zadanie i ramię, nazwany w projekcie; przedziały Wilsona dla kontrastów nagłówkowych od r7, brak przedziału różnicy sparowanej. Częściowe, więc Nie. |
 | C4 | Istniejące pakiety cytowane z wersjami | Nie | Użycie solvera i bibliotek zapisane w plikach roboczych; wersje nieskonsolidowane w manuskrypcie. |
-| D | Ludzkie oceniające albo badania z ludźmi użyte | Nie, więc D1-D5 dziś N/A | 0 oceniających, 0 etykiet. Każda pozycja D staje się blokadą przy zamrożeniu Q0: D1 pełne instrukcje, D2 rekrutacja i adekwatność płacy, D3 zgoda, D4 zgoda etyczna albo wyłączenie, D5 demografia i zapis niezależności oceniających. |
+| D | Ludzkie oceniające albo badania z ludźmi użyte | Nie, więc D1-D5 dziś N/A | 0 oceniających, 0 etykiet poza 28 i 3 oznaczonymi ocenami testowymi wyłączonymi z eksportu i analizy. Każda pozycja D staje się blokadą przy zamrożeniu Q0: D1 pełne instrukcje, D2 rekrutacja i adekwatność płacy, D3 zgoda, D4 zgoda etyczna albo wyłączenie, D5 demografia i zapis niezależności oceniających. |
 | E1 | Asystentki AI użyte i ujawnione | Tak | Ujawnione jako współautorstwo, mocniej niż minimum checklisty. Politykę ARR i ACL o autorstwie AI trzeba sprawdzić przed zgłoszeniem; ujawnienie nie rozstrzyga kwalifikowalności autorstwa. |
 
 ## 3. Wymogi ICLR, wypełnione

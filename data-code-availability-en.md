@@ -1,4 +1,4 @@
-# Data and code availability, research-first package 2027-01-02-r13
+# Data and code availability, research-first package 2027-01-02-r14
 
 Authors of this record: Paulina Janowska and Gniewka, together.
 Polish twin: `data-code-availability-pl.md`. Neither language
@@ -77,7 +77,7 @@ ANTYDIZAJN marks all rights reserved. `LICENSE.md` governs. The
 ND term restricts reuse of the records, including the ledgers,
 which is a real limit on reanalysis and is named here rather than
 hidden. A future deposit should separate a label-data licence
-from the text licence; today there is no label data to license.
+from the text licence; today there is no label data in this package to license.
 
 ## What a recomputable deposit still needs
 
