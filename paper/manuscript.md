@@ -1550,7 +1550,7 @@ onto the ledger; it is not a new claim, and no entry below raises C1 to C12.
   spread 1 character, where the best feasible randomised greedy alone gives 80
   and greedy plus local search reached 3 in both sensitivity scenarios, on
   simulated lengths, with arm counts per rater from 31 to 45 of 78 reported and
-  not enforced, and human labels still 0, apart from 28 and 3 marked test ratings excluded from export and analysis. Section 17 updates two inputs to the
+  not enforced, and human labels of our own answers still 0, apart from 28 and 3 marked test ratings excluded from export and analysis. Section 17 updates two inputs to the
   section 16 decisions and takes none of them.
 - Section 18, cost and schedule,
   under C9: on synthetic availability windows with a dedicated onboarding
@@ -1565,7 +1565,7 @@ onto the ledger; it is not a new claim, and no entry below raises C1 to C12.
   and 2, 4 and 6 minutes per label gives 15 OPTIMAL and 3 INFEASIBLE, the only
   infeasible corner being 120 minutes with 1 coordinator, and a second
   coordinator changes the makespan by 0.00 hours where 1 coordinator is already
-  feasible. Human labels remain 0, apart from 28 and 3 marked test ratings excluded from export and analysis, cost records remain 0, and section 18
+  feasible. Human labels of our own answers remain 0, apart from 28 and 3 marked test ratings excluded from export and analysis, cost records remain 0, and section 18
   updates one input to the section 16 decisions and takes none of them.
 - Section 19, repair round, under C5, C9 and C12: it raises none of them and
   adds no C13. Stage A hashed a candidate design without freezing it, stage B, the run
@@ -1725,7 +1725,7 @@ that makes Q0 decidable in principle. We may not claim proven efficacy. That
 claim waits for a frozen power-repair v13, fresh tasks, human labels, and a run
 reported in the zone it lands in, including negative and inconclusive.
 
-## 10. Human evaluation layer: a partly blind survey (procedural blinding only), live, no labels yet apart from 28 and 3 marked test ratings excluded from export and analysis
+## 10. Human evaluation layer: a partly blind survey (procedural blinding only), live, no human labels of our own answers yet apart from 28 and 3 marked test ratings excluded from export and analysis
 
 The audit's missing layer was human labels: 0 of 512 main-set exchanges had one, apart from 28 and 3 marked test ratings excluded from export and analysis, which sit outside this main set.
 On 2026-12-31 we built the instrument, not the labels. A partly blind survey, with procedural blinding only, is live at
@@ -1749,7 +1749,8 @@ unblind the survey. Each record needs at least 2 independent raters by design,
 and the owner export reports coverage against that denominator, with pairwise
 Cohen kappa computable from the exported CSV and JSON.
 
-What this does not show: human labels collected so far are 0, apart from 28
+What this does not show: human labels of our own answers collected so far
+are 0, apart from 28
 marked test or invalid ratings written in end-to-end and redteam checks,
 excluded from export and analysis, and counted in the record dated 2026-12-31. Blindness is partial and procedural, not cryptographic: after URL
 stripping, abstention phrasing and answer length still differ by arm, so a rater
@@ -1803,7 +1804,7 @@ differed in instruction content, not in order alone, so this contrast
 isolates no ordering effect in either direction. That is not proof that ordering never
 matters: 64 tasks, public gold with possible training contamination, one model
 family running and auditing, dated FreshQA gold, self-reported tool calls and
-arm-session wall time. Human labels remain zero, apart from 28 and 3 marked test ratings excluded from export and analysis. A second survey, blind only
+arm-session wall time. Human labels of our own answers remain zero, apart from 28 and 3 marked test ratings excluded from export and analysis. A second survey, blind only
 procedurally because style can leak the arm and the public repository can be
 searched by question text, carries 64 disjoint responses from this run, 16 per
 arm, at https://research-first-human-eval-v2-antydizajns-projects.vercel.app/ ,
@@ -2324,7 +2325,7 @@ abstention together, so they do not isolate ordering. Together these results
 show no demonstrated ordering advantage under the same search limit in the
 sample we ran. They do not show equivalence, and they do not show that ordering
 never matters: public gold may sit in training data, part of that gold was
-dated, one model family ran and audited, and human labels remain 0, apart from 28 and 3 marked test ratings excluded from export and analysis. A claim of a
+dated, one model family ran and audited, and human labels of our own answers remain 0, apart from 28 and 3 marked test ratings excluded from export and analysis. A claim of a
 10 point ordering advantage is not made. A claim that the question is settled is
 not made either.
 
@@ -2800,7 +2801,7 @@ Nothing here freezes a budget option. The freeze still has to pick the
 incremental option or replace it, say whether a labelling difference sits inside
 the numerator, and, if total spend is to be capped, name a separate total
 labelling envelope that includes adjudicators, coordination, recruitment and
-retraining. Until then, cost stays unmeasured, human labels stay at 0, apart from 28 and 3 marked test ratings excluded from export and analysis, and the
+retraining. Until then, cost stays unmeasured, human labels of our own answers stay at 0, apart from 28 and 3 marked test ratings excluded from export and analysis, and the
 conclusions stand: ordering advantage is not demonstrated under the same search
 limit in the sample we ran, the interceptor stays a hypothesis, and the next
 honest step is still a freeze decision, or a recorded decision to shrink the
@@ -3026,8 +3027,9 @@ yet, because its numerator is not frozen.
 
 #### Demand sample
 
-On demand, our own record shows 0 sales, 0 customers and 0 waitlists for
-research-first, which is a declaration about our channel and nothing wider. We
+On demand, our own record, read on 2027-01-02, shows 0 sales, 0 customers
+and 0 waitlists for research-first in the period that record covers, which
+is a declaration about our channel and nothing wider. We
 opened 9 market pages, 7 of them seller pages, and found a displayed sales count
 on 0 of 7. Prices there show offers, not payment. The search queries went
 unrecorded, so the sample cannot be rerun from here, and we list no picked
@@ -3041,7 +3043,7 @@ Both READMEs open with the definition and the question, then the main results
 and their limits and the reading order, with the same numbers in English and
 Polish. This package holds no passed review under the gate rule for the current manuscript hashes.
 Paulina consented to the GitHub push of these bytes; that consent is
-not a passed review. These bytes are version 2027-01-02-r18, dated
+not a passed review. These bytes are version 2027-01-02-r19, dated
 2027-01-02. These bytes stand publicly deposited on GitHub. Cite the repository
 commit that contains them together with the manifest hash that names
 these bytes, not a later head. Neither that deposit nor a later record deposit of

@@ -11,8 +11,11 @@ authorship and licence lines below are a dated snapshot of
 this record. They do not govern now. Paulina Janowska decided
 the article authorship on 2026-12-29 at 19:06 CET, in the
 words "Paulina i Gniewka razem", for the article only. The
-package licence is all rights reserved, with no open licence
-granted, as ../LICENSE.md states.
+package licence was then all rights reserved, with no open licence
+granted, as ../LICENSE.md then stated. On 2027-01-02 the licence
+changed to the split in the current ../LICENSE.md: text and records
+CC BY-NC-ND 4.0, code MIT OR Apache-2.0, logo and ANTYDIZAJN marks
+reserved.
 
 Correction note 2026-12-30, round 21. Hu 2603.18507v1 is governed
 by the narrowest status, title and abstract only, including in the

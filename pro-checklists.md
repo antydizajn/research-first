@@ -56,7 +56,7 @@ the target cycle before any real submission.
 
 | # | Item | Answer | Justification, pointer, gap |
 |---|---|---|---|
-| 1 | Claims match contributions and scope | Yes | Abstract states the ordering effect is unknown, gives denominators (42/64, 41/64, 43/64; 111/128 vs 42/128), names the retrieval bundle confound and 0 human labels, apart from 28 and 3 marked test ratings excluded from export and analysis. Limit: 19 sections bury the claim; a venue cut must re-earn this Yes. |
+| 1 | Claims match contributions and scope | Yes | Abstract states the ordering effect is unknown, gives denominators (42/64, 41/64, 43/64; 111/128 vs 42/128), names the retrieval bundle confound and 0 human labels of our own answers, apart from 28 and 3 marked test ratings excluded from export and analysis. Limit: 19 sections bury the claim; a venue cut must re-earn this Yes. |
 | 2 | Limitations discussed | Yes | Section 8 (limitations, claim ledger), section 19 (repair after external review), limits repeated beside each number in `CURRENT-STANDARD-EN.md`. |
 | 3 | Theory: assumptions and proofs | N/A | No theorems. Power numbers are exact enumeration plus Monte Carlo in `q0-experiment/v13/` (external to this package), not proofs. |
 | 4 | Experimental reproducibility | No | Code and records are public on GitHub with manifests, but there is no DOI-bearing deposit, model version and session records are incomplete for the night runs, and surrogate gold cannot be rerun into human gold. Partial, therefore No. |

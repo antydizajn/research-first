@@ -10,9 +10,11 @@ Nota korekty 2026-12-30, runda 20. Linie placeholderów
 autorstwa i licencji poniżej są datowaną migawką tego zapisu.
 Nie rządzą teraz. Paulina Janowska ustaliła autorstwo
 artykułu 2026-12-29 o 19:06 CET, słowami „Paulina i Gniewka
-razem”, tylko dla artykułu. Licencja pakietu to wszystkie
+razem”, tylko dla artykułu. Licencja pakietu to były wtedy wszystkie
 prawa zastrzeżone, bez udzielonej otwartej licencji, jak
-podaje ../LICENSE.md.
+podawał wtedy ../LICENSE.md. Dnia 2027-01-02 licencja zmieniła się
+na podział z bieżącego ../LICENSE.md: tekst i zapisy CC BY-NC-ND 4.0,
+kod MIT OR Apache-2.0, logo i znaki ANTYDIZAJN zastrzeżone.
 
 Nota korekty 2026-12-30, runda 21. Hu 2603.18507v1 rządzi się
 statusem najwęższym, tylko tytuł i abstrakt, także w szerszym

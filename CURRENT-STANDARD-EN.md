@@ -17,7 +17,7 @@ history about its own bytes and its own date.
    paper/manuscript-pl.md, with
    README.md and README.pl.md
    as the package surface. They are working manuscripts,
-   package version 2027-01-02-r18. The bytes sit publicly in
+   package version 2027-01-02-r19. The bytes sit publicly in
    the GitHub repository named in the package README. That
    is a code-host deposit only: no DOI-bearing record
    deposit has been made, so there is no DOI, and no
@@ -241,7 +241,7 @@ documentation added for its own sake.
   pro-checklists.md and pro-checklists-pl.md. NeurIPS 3 Yes, 9 No,
   4 N/A of 16; ARR 6 Yes, 8 No, 5 N/A of 19; ICLR 1 of 8
   requirements met in substance. Verdict: not submission-ready;
-  anonymity, length, 0 human labels, apart from 28 and 3 marked test ratings excluded from export and analysis, unmeasured cost and 2 of 5
+  anonymity, length, 0 human labels of our own answers, apart from 28 and 3 marked test ratings excluded from export and analysis, unmeasured cost and 2 of 5
   dataset licences verified are the blockers.
 - STATUS.md pointers were drafted for 12 local folders; the
   repository integration in r7 below names the 11 repository

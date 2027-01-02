@@ -18,7 +18,7 @@ historią o własnych bajtach i własnej dacie.
    paper/manuscript-pl.md, a powierzchnią
    pakietu są README.md
    i README.pl.md. To są manuskrypty
-   robocze, wersja pakietu 2027-01-02-r18. Bajty leżą
+   robocze, wersja pakietu 2027-01-02-r19. Bajty leżą
    publicznie w repozytorium GitHub nazwanym w README
    pakietu. To tylko depozyt u hosta kodu: depozytu
    zapisowego z DOI nie wykonano, więc DOI nie ma, i nie
@@ -253,7 +253,7 @@ dokumentacji.
   pro-checklists.md i pro-checklists-pl.md. NeurIPS 3 Tak, 9 Nie,
   4 N/A z 16; ARR 6 Tak, 8 Nie, 5 N/A z 19; ICLR 1 z 8 wymogów
   spełniony w substancji. Werdykt: niegotowe do zgłoszenia;
-  anonimizacja, długość, 0 etykiet ludzkich poza 28 i 3 oznaczonymi ocenami testowymi wyłączonymi z eksportu i analizy, niemierzony koszt
+  anonimizacja, długość, 0 etykiet ludzkich naszych odpowiedzi poza 28 i 3 oznaczonymi ocenami testowymi wyłączonymi z eksportu i analizy, niemierzony koszt
   i 2 z 5 licencji zbiorów zweryfikowane to blokady.
 - Wskaźniki STATUS.md powstały dla 12 folderów lokalnych;
   integracja repozytoryjna r7 poniżej nazywa 11 folderów
