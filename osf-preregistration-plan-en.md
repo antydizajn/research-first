@@ -94,7 +94,7 @@ sessions, neither arm sees the other answer, the gold packet or
 the rubric. Primary analysis by randomised arm regardless of
 compliance; per-protocol secondary, labelled secondary wherever
 it appears. Compliance definitions FREEZE DECISION (candidate:
-research-first complies when a qualifying retrieval receipt
+research-first complies when a qualifying retrieval record
 precedes the first draft token; prose-first when a complete draft
 precedes the first retrieval call and a revision follows).
 Blinding: answers stripped of URLs, citations, source lists and

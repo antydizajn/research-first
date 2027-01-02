@@ -1,11 +1,14 @@
 cff-version: 1.2.0
-version: "2027-01-02-r11"
+version: "2027-01-02-r12"
 type: unpublished
 date-released: "2027-01-02"
-license: "CC-BY-NC-ND-4.0"
+license:
+  - "CC-BY-NC-ND-4.0"
+  - "MIT"
+  - "Apache-2.0"
 url: "https://github.com/antydizajn/research-first"
 message: >-
-  Licence split: article text and records CC BY-NC-ND 4.0;
+  Licence split, all three grants listed in the license field: article text and records CC BY-NC-ND 4.0;
   code MIT OR Apache-2.0; logo and ANTYDIZAJN marks reserved.
   LICENSE.md governs. Cite this article by its title and both authors, and add the exact
   manuscript hash from MANIFEST.sha256 when the version matters. An
@@ -35,7 +38,7 @@ abstract: >-
   and reporting language as separate measures, and adversarial
   review, reviewers attacking on purpose to find evidenced flaws,
   of exactly this version of the files. These bytes, version
-  2027-01-02-r11 dated 2027-01-02, are publicly deposited in the
+  2027-01-02-r12 dated 2027-01-02, are publicly deposited in the
   GitHub repository https://github.com/antydizajn/research-first .
   Cite the repository commit that contains them together with the
   manifest hash that names these bytes, not a later head. No journal, DOI or peer-reviewed publication. Authors named
@@ -47,7 +50,7 @@ abstract: >-
   i język raportowania jako osobne miary oraz przegląd
   adwersarialny, czyli celowe ataki recenzentek szukających
   wad z dowodem, dokładnie tej wersji plików. Te bajty, wersja
-  2027-01-02-r11 z datą 2027-01-02, są publicznie zdeponowane
+  2027-01-02-r12 z datą 2027-01-02, są publicznie zdeponowane
   w repozytorium GitHub https://github.com/antydizajn/research-first .
   Cytuj commit repozytorium, który je zawiera, razem z odciskiem
   manifestu, który nazywa te bajty, nie późniejszą głowę. Bez czasopisma, DOI ani publikacji recenzowanej. Autorki
@@ -89,7 +92,7 @@ preferred-citation:
     "Paulina i Gniewka razem", for the article alone. This
     version of the working manuscripts is publicly deposited at
     https://github.com/antydizajn/research-first . These bytes,
-    version 2027-01-02-r11 dated 2027-01-02, stand with no
+    version 2027-01-02-r12 dated 2027-01-02, stand with no
     journal, DOI or peer-reviewed publication in these files.
     The version and date name these working bytes, not a journal
     date. The repository commit and manifest hash name the
@@ -101,7 +104,7 @@ preferred-citation:
     i Gniewka razem”, dla samego artykułu. Ta wersja
     manuskryptów roboczych jest publicznie zdeponowana pod adresem
     https://github.com/antydizajn/research-first . Te bajty,
-    wersja 2027-01-02-r11 z datą 2027-01-02, stoją bez czasopisma,
+    wersja 2027-01-02-r12 z datą 2027-01-02, stoją bez czasopisma,
     DOI, czyli trwałego identyfikatora publikacji, ani publikacji
     recenzowanej w tych plikach. Wersja i data nazywają tę wersję
     roboczą plików, nie datę publikacji w czasopiśmie. Commit
@@ -121,7 +124,7 @@ preferred-citation:
 # deposited at https://github.com/antydizajn/research-first , with no journal, DOI or
 # peer-reviewed publication in these files. A later step would be a new record with new bytes,
 # never a retroactive status for these bytes.
-# Version 2027-01-02-r11, dated 2027-01-02 in the version string,
+# Version 2027-01-02-r12, dated 2027-01-02 in the version string,
 # names these working bytes and separates them from the earlier
 # deposited version 2027-01-02 and from intermediate bytes that
 # carried that same version. The date-released field names the GitHub working
@@ -137,10 +140,12 @@ preferred-citation:
 # disclosure and add the exact manuscript hash from MANIFEST.sha256.
 # The top-level type is unpublished, the same type as the
 # preferred citation: a working manuscript, not software and
-# not a dataset. The license field names the article text licence,
-# CC-BY-NC-ND-4.0, changed by Paulina Janowska on 2027-01-02. It
-# does not name the code licence, MIT OR Apache-2.0, or the reserved
-# logo and marks. See LICENSE.md for the exact split.
+# not a dataset. The license field lists all three grants,
+# CC-BY-NC-ND-4.0 for the article text and records, changed by
+# Paulina Janowska on 2027-01-02, and MIT and Apache-2.0 for code
+# at the recipient's choice; which grant covers which files, and
+# the reserved logo and marks, are named in LICENSE.md, which
+# governs the exact split.
 #
 # Uwagi po polsku. Blok preferred-citation powyżej, czyli blok
 # cytowania właściwego, to cytowanie, o które prosimy. Typ
@@ -158,7 +163,7 @@ preferred-citation:
 # bez czasopisma, DOI, czyli trwałego identyfikatora publikacji,
 # ani publikacji recenzowanej w tych plikach.
 # Późniejszy krok byłby nowym zapisem o nowej wersji plików, nigdy
-# statusem wstecznym dla tej wersji. Wersja 2027-01-02-r11
+# statusem wstecznym dla tej wersji. Wersja 2027-01-02-r12
 # z datą 2027-01-02 w nazwie wersji nazywa tę wersję roboczą
 # plików i oddziela ją od wcześniejszej zdeponowanej wersji
 # 2027-01-02 oraz od bajtów pośrednich o tej samej wersji. Pole date-released nazywa datę roboczego
@@ -173,8 +178,9 @@ preferred-citation:
 # MANIFEST.sha256. Typu na poziomie głównym nie ustawiamy. Wartość
 # domyślna schematu, software, czyli oprogramowanie, jest wartością
 # schematu, nie twierdzeniem, że pakiet jest oprogramowaniem albo
-# datasetem, czyli zbiorem danych. Pole license nazywa licencję
-# tekstu artykułu, CC-BY-NC-ND-4.0, zmienioną przez Paulinę
-# Janowską 2027-01-02. Nie nazywa licencji kodu, MIT OR Apache-2.0,
-# ani zastrzeżonego logo i znaków. Dokładny podział podaje
-# LICENSE.md.
+# datasetem, czyli zbiorem danych. Pole license wymienia wszystkie
+# trzy udzielenia: CC-BY-NC-ND-4.0 dla tekstu artykułu i zapisów,
+# zmienioną przez Paulinę Janowską 2027-01-02, oraz MIT i Apache-2.0
+# dla kodu do wyboru odbiorcy; które udzielenie obejmuje które
+# pliki oraz zastrzeżone logo i znaki nazywa LICENSE.md i ten plik
+# rządzi dokładnym podziałem.

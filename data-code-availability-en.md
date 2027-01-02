@@ -1,4 +1,4 @@
-# Data and code availability, research-first package 2027-01-02-r11
+# Data and code availability, research-first package 2027-01-02-r12
 
 Authors of this record: Paulina Janowska and Gniewka, together.
 Polish twin: `data-code-availability-pl.md`. Neither language
@@ -49,7 +49,7 @@ claims otherwise.
   its version against the numbers, and cannot recompute a single
   score from raw outputs, because raw outputs are also absent.
 - No raw data: no task lists, no prompts per arm, no model
-  answers, no per-call receipts, no gold packets. Human labels of
+  answers, no per-call records, no gold packets. Human labels of
   our own answers number 0, apart from 28 and 3 marked test
   ratings excluded from export and analysis, so there is no label
   dataset of our own to deposit.
@@ -84,7 +84,7 @@ from the text licence; today there is no label data to license.
 One archived supplement with its own version DOI holding: task
 lists and prompts per arm, raw model outputs, scoring and
 analysis code with an environment file and exact commands, model
-versions and decoding parameters per run, per-call receipts, the
+versions and decoding parameters per run, per-call records, the
 gold packets or their lawful substitute, and a data dictionary.
 Until that exists, reproducibility answers in
 `pro-checklists.md` stay No, correctly.

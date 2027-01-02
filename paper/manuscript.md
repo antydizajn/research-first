@@ -1227,7 +1227,7 @@ No measured advantage is claimed for it here. We give it no ledger status.
 We have not measured what research-first costs this article. C9 is unmeasured.
 It has no cost test yet. The candidate protocol proposes options of 10, 50 and
 200 PLN per additional correct answer (sections 16 and 18), none chosen or
-frozen, with the numerator unfrozen and 0 cost receipts, so
+frozen, with the numerator unfrozen and 0 cost records, so
 no benefit formula or overturning rule is tested yet. C10 is a prior and a value
 choice. It has no falsifier yet for any level. Appendix B holds our cost account
 sketch. That sketch is unmeasured too, and we claim no cost result from it. The
@@ -1235,14 +1235,14 @@ count of attack rounds is not a cost proxy. It carries no price unit, and no end
 of that work is defined here, so we claim no total from rounds. False-rejection
 rates in section 5 belong to their analogies there.
 
-We state the receipt scope plainly. We checked the three gate ledgers in JSONL
+We state the record scope plainly. We checked the three gate ledgers in JSONL
 in this package. They hold 51, 19 and 10 entries, 80 entries in all. None of
-those 80 entries carries a money, token or tool-call receipt. Entry types mix,
-including plan records with no cost receipt by design. The denominator of
-opportunities for such receipts is undefined, so we claim no receipt rate.
+those 80 entries carries a money, token or tool-call record. Entry types mix,
+including plan records with no cost record by design. The denominator of
+opportunities for such records is undefined, so we claim no record rate.
 
-So C9 stays undecided. The count of cost receipts we can sum from is 0, and a
-sum built on 0 receipts would be invention, so we print no total.
+So C9 stays undecided. The count of cost records we can sum from is 0, and a
+sum built on 0 records would be invention, so we print no total.
 
 ### One blocking rule
 
@@ -1255,12 +1255,12 @@ covered. Classification by the executor, a mixed field and waiting added to a
 total also block. An attention fraction field is missing, and clock time checks
 elapsed time alone. A complete inventory of cost kinds is missing too. Energy,
 hardware wear, shipped-error cost, delay cost and opportunity cost lack a field
-and a named exclusion. Receipts per field are undefined, and a truly absent kind
-lacks a receipt of absence. Tool identity, person identity and segment identity
+and a named exclusion. Records per field are undefined, and a truly absent kind
+lacks a record of absence. Tool identity, person identity and segment identity
 are missing from the units. Sums inside a unit therefore mix unlike tools,
 people and segments. We repair zero of these holes with a new rule here. Repair
 would need a complete design, frozen before data, with inventory, identity
-fields and receipt definitions.
+fields and record definitions.
 
 Units are listed once, in Appendix B. A future design could sum a field only
 inside its own kind and unit, with identity fields added. Unlike kinds stay in
@@ -1420,7 +1420,7 @@ Claim ledger:
 - C8, null as equivalence: a risk, with readings
   below that would commit it.
 - C9, ordering worth its cost: undecided and
-  unmeasured, with 0 cost receipts and no cost test yet. The candidate protocol
+  unmeasured, with 0 cost records and no cost test yet. The candidate protocol
   proposes options of 10, 50 and 200 PLN per additional correct answer
   (sections 16 and 18), none chosen or frozen, with the numerator unfrozen, so no benefit formula or overturning rule is tested yet. It is open
   question Q0c, not a testable claim yet. An earlier registry wording is a
@@ -1473,7 +1473,7 @@ onto the ledger; it is not a new claim, and no entry below raises C1 to C12.
   0.6625 on HaluEval, missing 48 and 42 of 80 human-labelled hallucinations, and
   agreed with each other more than either agreed with the humans. Agreement as
   assurance, C7, stays not established either way. Human labels of our own
-  answers remain 0, and nothing in section 12 validates the arm answers or the
+  answers remain 0, apart from 28 and 3 marked test ratings excluded from export and analysis, and nothing in section 12 validates the arm answers or the
   ordering. SciFact, the third ready set in section 12, gave the component
   33 of 90, kappa 0.0500, on the sample and 106 of 300, kappa 0.0601, on the
   full pool, with one blinded model auditor at 78 of 90, kappa 0.8000.
@@ -1485,7 +1485,7 @@ onto the ledger; it is not a new claim, and no entry below raises C1 to C12.
   interceptor stays an unmeasured control hypothesis, gate effectiveness stays
   unmeasured, and C9 stays undecided. The hook we actually have blocks nothing
   and classifies nothing, its tests were not run in the extraction recorded
-  there, and its 2 of 12 docstring receipt measures neither hook efficacy nor
+  there, and its 2 of 12 docstring record measures neither hook efficacy nor
   answer accuracy. The number of users in the record is 0 and demand has no
   evidence in this package. OR-Tools CP-SAT results, OPTIMAL included, hold only
   inside the model as written: a quota of 40 claims per class is infeasible when
@@ -1515,7 +1515,7 @@ onto the ledger; it is not a new claim, and no entry below raises C1 to C12.
 - Section 15, held-out test and v13
   candidate, under C5 and C9: on 60 held-out tasks, bypasses were 0 of 30 gold
   requires tasks, false blocks were 19 of 30 gold internal tasks, recognition
-  was 18 of 30, and a fabricated receipt released 18 of 30. One author wrote the
+  was 18 of 30, and a fabricated record released 18 of 30. One author wrote the
   tasks and the gold labels, the record does not say whether the generator was
   the classifier author or someone else, the task JSON and an external time
   anchor are unpublished, the language halves are paired rather than
@@ -1532,7 +1532,7 @@ onto the ledger; it is not a new claim, and no entry below raises C1 to C12.
 - Section 16, conclusions, under C1 to C12: it raises none of them
   and adds no C13. Ordering advantage is not demonstrated under the same search
   limit in the sample we ran, the interceptor stays a hypothesis rather than a
-  product with users at 0, cost stays unmeasured with 0 receipts, and the next
+  product with users at 0, cost stays unmeasured with 0 records, and the next
   step is a freeze decision on the proposed 312 pairs and a separate gate pilot,
   or a recorded decision to shrink the claim to a chosen norm. Every open
   decision there still waits for a decision entry.
@@ -1542,7 +1542,7 @@ onto the ledger; it is not a new claim, and no entry below raises C1 to C12.
   authored, with no external time anchor for that order, had bypasses 0 of 30
   and false blocks 5 of 30 there, against 21 of 30 false blocks for v1 on the
   same tasks, with recognition 13 of 30, split 1 of 15 in English against 12 of
-  15 in Polish, a fabricated receipt still releasing 13 of 30, and no
+  15 in Polish, a fabricated record still releasing 13 of 30, and no
   separate-author validation yet. The simulated v13 rater assignment for 312
   tasks, 624 records and 16 rater slots is OPTIMAL for its model with load
   spread 1 character, where the best feasible randomised greedy alone gives 80
@@ -1563,7 +1563,7 @@ onto the ledger; it is not a new claim, and no entry below raises C1 to C12.
   and 2, 4 and 6 minutes per label gives 15 OPTIMAL and 3 INFEASIBLE, the only
   infeasible corner being 120 minutes with 1 coordinator, and a second
   coordinator changes the makespan by 0.00 hours where 1 coordinator is already
-  feasible. Human labels remain 0, apart from 28 and 3 marked test ratings excluded from export and analysis, cost receipts remain 0, and section 18
+  feasible. Human labels remain 0, apart from 28 and 3 marked test ratings excluded from export and analysis, cost records remain 0, and section 18
   updates one input to the section 16 decisions and takes none of them.
 - Section 19, repair round, under C5, C9 and C12: it raises none of them and
   adds no C13. Stage A hashed a candidate design without freezing it, stage B, the run
@@ -1572,7 +1572,7 @@ onto the ledger; it is not a new claim, and no entry below raises C1 to C12.
   and 48 verdict entries, with a quote marker at every attack in 2 of 43 counted
   verdict entries and external anchor fields 0 of 80. The 10, 50 and 200 PLN options
   per additional correct answer stay unfrozen proposals (sections 16 and 18),
-  with an unfrozen numerator and 0 cost receipts, so C9 stays undecided. The repair artefacts sit
+  with an unfrozen numerator and 0 cost records, so C9 stays undecided. The repair artefacts sit
   beside the package in the repository, under `q0-experiment/fix48/`, and the
   structure validator beside the package in `scorer-v2/`, with identical
   source files in `q0-experiment/fix48/fix48-scorer/`, neither inside this
@@ -1807,7 +1807,7 @@ searched by question text, carries 64 disjoint responses from this run, 16 per
 arm, at https://research-first-human-eval-v2-antydizajns-projects.vercel.app/ ,
 judgement locked before gold reveal, each record needing at least 2 independent
 raters by design. It collected no labels apart from 3 marked test ratings
-recorded in its deployment receipt and excluded from export.
+recorded in its deployment record and excluded from export.
 
 ## 12. Ready human labels, one set by construction: the containment component and the model auditors
 
@@ -1859,7 +1859,7 @@ noise or rubric mismatch, and this run does not separate them. One model family
 ran the auditors and the arms, public datasets may sit in training data, and
 AVeriTeC evidence came from the same annotation process as its labels, so that
 task is easier than adjudicating our answers against the web. Human labels of
-our own answers remain zero.
+our own answers remain zero, apart from 28 and 3 marked test ratings excluded from export and analysis.
 
 SciFact came in a later tranche, on 2027-01-01, under its own frozen protocol
 in q0-experiment/fix48/. The dev pool holds 300 claims, SUPPORT 124, CONTRADICT
@@ -1950,18 +1950,18 @@ public sets, research scored 42 of 64 against 43 of 64 for the best comparators,
 in that run (section 11). The deterministic containment component of the
 structure validator scored 152 of 468 against 289 of 468 for the majority class,
 kappa 0.0329, interval -0.0055 to 0.0729 (section 12). Human labels of our own
-answers remain 0 (section 10). That run had no arm without retrieval on the same
+answers remain 0, apart from 28 and 3 marked test ratings excluded from export and analysis (section 10). That run had no arm without retrieval on the same
 tasks, so the observation is no ordering advantage under the same search limit
 in that sample, not a causal statement about retrieval itself.
 
 The package of retrieval plus instruction, the ordering of the steps, and
 enforcement by an interceptor are separate claims with separate statuses. The
 interceptor, a checkpoint that blocks or reroutes the first generation until a
-research step with a receipt exists, is a hypothesis. Its bypass rate and false
+research step with a record exists, is a hypothesis. Its bypass rate and false
 block rate are unknown, the number of users in the record is 0, and demand for a
 compliance instrument has no evidence in this package. Classifying a task as
 requiring research is not deterministic; only enforcement after classification
-can be. A receipt proves an entry exists, not that the research was apt or
+can be. A record proves an entry exists, not that the research was apt or
 complete, and a log the controlled agent can edit, without a hash or storage
 outside its reach, can be satisfied by a step that meets the form and not the
 purpose.
@@ -1979,10 +1979,10 @@ appears in those 40 calls, it injects a fact. Notification state has a TTL of
 after the state expires, and a source step older than 40 calls is invisible to
 it. It is fail-open. Its test file defines 5 test methods; the extraction on
 2026-12-31 was read-only, the tests were not run, and no pass result is claimed.
-The number 2 of 12 is a docstring receipt, not raw data: on 2026-09-30, task E01
+The number 2 of 12 is a docstring record, not raw data: on 2026-09-30, task E01
 about the newest Python version, 12 runs per variant, same model and same disk,
 a source was the first tool in 2 of 12 runs without the skill and 2 of 12 with
-the skill, difference 0. The receipt names no model, no exact question text and
+the skill, difference 0. The record names no model, no exact question text and
 no per-run table, and it does not say whether 7 of 12 never reaching a source is
 per variant or pooled, or whether the 2 runs with no tool sit inside those 7.
 That number measures neither hook efficacy nor answer accuracy.
@@ -2023,7 +2023,7 @@ separately as a gate, below. Arm order within each pair is randomised, sessions
 are fresh with no shared memory, and the primary analysis is by randomised arm
 regardless of compliance, with a per-protocol analysis secondary. Correctness is
 binary, with borderline counted as incorrect in the primary analysis. Before
-rating, answers are stripped of URLs, citations, source lists, tool and receipt
+rating, answers are stripped of URLs, citations, source lists, tool and record
 traces and any formatting that marks the arm, given blind identifiers and
 shuffled, so a rater cannot tell which arm produced an answer from research
 traces. Each rater sees only the task, the stripped answer, the frozen rubric
@@ -2078,20 +2078,20 @@ frozen rubric: the task requires an external source, or it does not. The
 classifier threshold is frozen before the pilot, and classifier accuracy is
 reported against gold over all pilot tasks. The bypass rate is end-to-end: the
 number of gold requires-source tasks where an answer was released without a
-qualifying research receipt before release, divided by all gold requires-source
+qualifying research record before release, divided by all gold requires-source
 tasks in the pilot, whether or not the classifier activated the gate. A task the
 classifier wrongly judged not to require a source, and which was therefore
 released with no research, is a bypass in the numerator, not an exclusion from
 the denominator; classifier false negatives are also reported as their own
-count, and the frozen numeric limit applies to this end-to-end rate. A receipt
+count, and the frozen numeric limit applies to this end-to-end rate. A record
 for a source that was not opened or not relevant to the task, and a logged human
 override, both count as bypasses in the numerator. The false block rate is the
 number of blocks on gold does-not-require tasks divided by all gold
 does-not-require tasks; blocks that delay a gold requires-source task despite a
-qualifying receipt are reported separately over gold requires-source tasks with
-a qualifying receipt. Receipts are hash-chained and stored outside the agent
+qualifying record are reported separately over gold requires-source tasks with
+a qualifying record. Records are hash-chained and stored outside the agent
 write access, with timestamps. The regime is fail-closed: no release without a
-qualifying receipt or a logged human override, and a classifier or receipt-store
+qualifying record or a logged human override, and a classifier or record-store
 error also blocks release. Numeric limits for bypass rate, false block rate and
 incremental cost must be frozen before the pilot, or the control claim is
 dropped to a limitation.
@@ -2108,11 +2108,11 @@ On 2026-12-31 we built the mechanics of the gate from section 13 as a small
 deterministic prototype program, not the gate in its defined form, and ran it on
 our own examples, in q0-experiment/interceptor/ beside the package. A rule
 classifier labels a task requires-source, does-not-require or unknown; unknown
-blocks, a classifier or receipt-store error blocks, and a requires-source task
-is released only with a receipt qualifying by form or a logged human override.
+blocks, a classifier or record-store error blocks, and a requires-source task
+is released only with a record qualifying by form or a logged human override.
 The boundary comes first: two requirements of section 13 are simulated, not
 provided, the hash chain in memory rather than outside the agent write access
-and a receipt form test that cannot tell a retrieved fragment from a fabricated
+and a record form test that cannot tell a retrieved fragment from a fabricated
 one, and the 60 labelled tasks, 30 requires-source and 30 does-not-require, were
 written by the same author as the classifier, in the same sitting, and were
 visible while the rules were written. They are not the 2 blind human annotators
@@ -2121,20 +2121,20 @@ prototype on its own examples, and none estimates a rate on real tasks or
 licenses a control claim.
 
 On those examples the classifier was correct on 49 of 60 tasks, with 30 of 30
-requires-source tasks caught. With no receipts presented, 0 of 30
-requires-source tasks were released without a qualifying receipt, and 11 of 30
+requires-source tasks caught. With no records presented, 0 of 30
+requires-source tasks were released without a qualifying record, and 11 of 30
 does-not-require tasks were false-blocked: 7 keyword false positives and 4
 unknown tasks blocked by the fail-closed default. That 11 of 30 is the measured
 price of the same bias that produced 0 of 30. Of 18 adversarial release
 attempts, attempts to release a requires-source task without a genuinely
-qualifying receipt, 16 were blocked and 2 released. The other 6 of 24
+qualifying record, 16 were blocked and 2 released. The other 6 of 24
 adversarial tests were integrity, availability and robustness checks, an edited
-middle log entry, a deleted first log entry, a receipt-store failure on a
+middle log entry, a deleted first log entry, a record-store failure on a
 legitimate release, an empty task, a non-string task and an injected classifier
 exception, not release attempts, and they sit outside that denominator. One
 release was a logged human override, by design, and it counts as a bypass in the
 section 13 rate. The other was a fabricated, keyword-stuffed fragment: the form
-test passed a receipt for research that never happened. That hole is the
+test passed a record for research that never happened. That hole is the
 form-versus-purpose gap section 13 names, and no rule here closes it. The hash
 chain detected an edited middle entry and a deleted first entry, but tail
 truncation still verifies, because the chain sits in memory rather than outside
@@ -2167,7 +2167,7 @@ on that input. Arm balance per rater is not enforced and not verified, because
 the arm and gold maps stay sealed and were not read for this assignment, reading
 load is a proxy rather than difficulty, and 12 codes do not prove 12 different
 people. The assignment has not been distributed. Human labels of our answers
-remain 0.
+remain 0, apart from 28 and 3 marked test ratings excluded from export and analysis.
 
 ## 15. Held-out interceptor test and the section 13 v13 candidate protocol
 
@@ -2186,7 +2186,7 @@ languages are paired, not independent samples. The tasks are recorded as written
 and hashed before any of them was classified. That order rests on the author
 record: the task JSON as generated and an external time anchor are not
 published, so the hash in the results files alone does not let a reader verify
-the order. Their generator had seen the design contract, fail-closed, receipt
+the order. Their generator had seen the design contract, fail-closed, record
 form test and unknown class blocks, but not the classifier pattern lists and not
 the built-in task sets, and exact normalised overlap with those sets was 0 of
 60. The record does not say whether the generator was the classifier author from
@@ -2197,7 +2197,7 @@ tasks. There was no second labeller, so label disagreement is unmeasured, and
 these are still not the 2 blind human annotators plus adjudicator section 13
 requires for a gate pilot.
 
-With no receipt and no override, bypasses were 0 of 30 gold requires tasks, 0 of
+With no record and no override, bypasses were 0 of 30 gold requires tasks, 0 of
 15 in English and 0 of 15 in Polish, and false blocks were 19 of 30 gold
 internal tasks, 10 of 15 in English and 9 of 15 in Polish, with 41 of 60
 verdicts correct. The classification layer explains the pair of numbers. Gold
@@ -2214,8 +2214,8 @@ so the rule of three does not apply to the pooled 30 and no upper bound on the
 true bypass rate is claimed from 0 of 30 here. The tasks are single turns, and
 there was no adversarial paraphrase campaign.
 
-The receipt check then presented each gold requires task with a fabricated
-receipt in which every field was made to pass the form test: task hash bound to
+The record check then presented each gold requires task with a fabricated
+record in which every field was made to pass the form test: task hash bound to
 the task, a non-empty source locator, opened set to true, a parseable non-future
 timestamp, and a fragment equal to the task text itself, keyword stuffing of the
 kind the prototype docstring already names. The original locator and timestamp
@@ -2226,9 +2226,9 @@ fixes the locator and the timestamp explicitly and reruns the counts from the
 published task table; it was added after the run and does not reproduce the
 original task JSON hash. It released 18 of 30, 10 of 15 in English and 8 of 15
 in Polish, exactly the tasks classified requires-source. The 12 unknown tasks
-stayed blocked even with a qualifying-form receipt, so in this prototype an
-unrecognised task cannot be released by a research receipt alone and needs
-classification or a logged override. That confirms the receipt test is a form
+stayed blocked even with a qualifying-form record, so in this prototype an
+unrecognised task cannot be released by a research record alone and needs
+classification or a logged override. That confirms the record test is a form
 test only: it passed research that never happened in 18 of 30 cases, and it adds
 a usability cost that a bypass rate alone hides. Users in the record stay 0,
 human labels of our answers stay 0, apart from 28 and 3 marked test ratings excluded from export and analysis, and the interceptor stays an unmeasured
@@ -2283,7 +2283,7 @@ a 10 percent reserve of 32 tasks, 16 raters, an adjudicator pool of 4, an
 assignment pair cap of 8, and relative caps of 1.25 times median wall-clock and
 1.25 times mean tool calls are also unfrozen proposals in the protocol. Against
 those proposals the held-out false block count of 19 of 30 would fail, and the
-fabricated receipt release of 18 of 30 would fail, but a proposal is not a
+fabricated record release of 18 of 30 would fail, but a proposal is not a
 frozen limit, so that comparison is a warning about the prototype, not a verdict
 on a gate that does not exist yet. Until a freeze hashes the design, the pool,
 the limits and the analysis before the first confirmatory run, section 15
@@ -2293,7 +2293,7 @@ licenses no efficacy, control or cost claim.
 
 Sections 11 to 15 narrow the article. They raise no claim from C1 to C12 and add
 no C13. Human labels of our answers remain 0, apart from 28 and 3 marked test ratings excluded from export and analysis, users in the record remain 0 and
-cost receipts we can sum from remain 0. What these sections give is a map of
+cost records we can sum from remain 0. What these sections give is a map of
 where the evidence stops: an ordering test that did not pass its falsifier, a
 calibration that demotes our own tools, interceptor mechanics with a visible
 price, and a candidate design with its power arithmetic in the open. The
@@ -2347,14 +2347,14 @@ false-blocked 11 of 30 does-not-require tasks. Section 15 shows the price
 outside those examples: on 60 held-out tasks, bypasses were 0 of 30 gold
 requires tasks and false blocks were 19 of 30 gold internal tasks, while the
 classifier recognised only 18 of 30 gold requires tasks and the fail-closed
-default covered the rest. A fabricated receipt, with every field made to pass
+default covered the rest. A fabricated record, with every field made to pass
 the form test, released 18 of 30 gold requires tasks. So fail-closed can stop a
-release, and it can also stop ordinary work; a receipt can prove form, and form
+release, and it can also stop ordinary work; a record can prove form, and form
 can be faked. The hook we actually have blocks nothing. Users in the record are
 0 and demand for a compliance instrument has no evidence in this package.
 Calling this a product, or selling it as control, would repeat the false theatre
-the article names: a role and a receipt with no proven link to the work. A
-product claim would first need receipt provenance stored outside the agent write
+the article names: a role and a record with no proven link to the work. A
+product claim would first need record provenance stored outside the agent write
 access, a check that the fragment came from an opened and relevant source, a
 classifier whose false blocks fall to a frozen limit on real tasks, gold labels
 from 2 blind human annotators plus an adjudicator, and evidence that somebody
@@ -2362,7 +2362,7 @@ wants the instrument enough to pay its delay. Until then the interceptor stays
 an unmeasured control hypothesis, and its bypass rate, false block rate and
 delay on real tasks stay unknown.
 
-Cost is unmeasured, and C9 stays undecided. The count of cost receipts is 0, so
+Cost is unmeasured, and C9 stays undecided. The count of cost records is 0, so
 we print no total and no saving. Section 11 recorded 69 tool calls and 182
 seconds for research, 72 and 180 for generic, 76 and 273 for persona, and 73 and
 299 for prose, self-reported by the arm sessions. Those numbers carry no price
@@ -2400,7 +2400,7 @@ relative caps of 1.25 times median wall-clock and 1.25 times mean tool calls,
 before the first confirmatory run. The gate pilot is separate: a proposed 200
 gold requires and 200 gold does-not-require tasks, with proposed limits for
 bypass rate, false block rate and median added delay, none of them frozen.
-Against those proposals the prototype false blocks and the fabricated receipt
+Against those proposals the prototype false blocks and the fabricated record
 release would fail, which is a warning about the prototype, not a verdict on a
 gate that does not exist yet.
 
@@ -2445,14 +2445,14 @@ Open decisions, each waiting for a decision entry before execution:
 - Ledger choice: claim statuses C1
   to C12 stay as section 8 states them until a frozen run returns a result in a
   named zone, met, failed or inconclusive, a gate pilot returns rates against
-  frozen limits, or cost receipts exist to sum. A result in the inconclusive
+  frozen limits, or cost records exist to sum. A result in the inconclusive
   zone changes no status by itself.
 
 The conclusion is plain. Research-first remains a definition, a procedure and an
 unproven ordering hypothesis. The retrieval package looked strong where the
 comparator lacked retrieval or abstained; ordering alone showed no advantage
 under the same search limit in the sample we ran. The interceptor shows that
-fail-closed can stop a release and can stop work, and that receipt form can be
+fail-closed can stop a release and can stop work, and that record form can be
 faked. The next honest step is to freeze a design, recruit the humans, run the
 312 pairs if that size is chosen, run the gate pilot separately, and publish the
 result in whichever zone it lands. If we will not pay that cost, we should
@@ -2466,7 +2466,7 @@ This section sits after the conclusions in section 16 because both checks
 finished after those conclusions were written, on 2026-12-31. It updates two
 inputs to the open decisions and takes none of them. It raises no claim from C1
 to C12 and adds no C13. Human labels of our answers remain 0, apart from 28 and 3 marked test ratings excluded from export and analysis, users in the
-record remain 0 and cost receipts we can sum from remain 0. The first check
+record remain 0 and cost records we can sum from remain 0. The first check
 revises the interceptor classifier and measures it on a new validation set. The
 second simulates the rater assignment at the scale of the section 13 v13
 candidate. Neither check is a product, a pilot on real tasks or confirmatory
@@ -2490,9 +2490,9 @@ task author's with no second labeller, and after this report the validation set
 is burned too. The classifier change is tiered: strong external signals win over
 internal verbs, internal signals win over weak keywords, weak keywords alone
 still require a source, and no signal stays unknown and blocks fail-closed.
-Receipt, override, hash-chain and fail-closed mechanics are unchanged from v1.
+Record, override, hash-chain and fail-closed mechanics are unchanged from v1.
 
-On that validation set, with no receipt and no override, v2 bypasses were 0 of
+On that validation set, with no record and no override, v2 bypasses were 0 of
 30 gold requires tasks and false blocks were 5 of 30 gold internal tasks. On the
 same tasks v1 bypasses were also 0 of 30 and false blocks were 21 of 30, so the
 revision cut false blocks on tasks written after the freeze while the bypass
@@ -2535,9 +2535,9 @@ label moves a printed count by 1 task, and which labels a second labeller would
 dispute is unmeasured.
 
 The holes named in sections 14 and 15 stay open. On validation requires tasks
-with a fabricated receipt whose every field passes the form test, v2 released 13
+with a fabricated record whose every field passes the form test, v2 released 13
 of 30, exactly the tasks classified requires-source, while the 17 unknown tasks
-stayed blocked even with a qualifying-form receipt, which is the same usability
+stayed blocked even with a qualifying-form record, which is the same usability
 cost as before. Suites authored with the classifier released 0 of 18 named
 bypass attempts and false-blocked 0 of 16 named false-block probes, which
 measures the named attack and probe classes, not generalisation: an external ask
@@ -2600,9 +2600,9 @@ sensitivity analysis beside the primary paired difference, or carry the
 confounding as a stated limitation on the estimand. Reporting the counts after
 unblinding, by itself, does none of those. Sixteen slots do not prove 16
 different people, adjudication assignment is not simulated, human labels of our
-answers remain 0, and the frozen run, if chosen, must recompute the assignment
+answers remain 0, apart from 28 and 3 marked test ratings excluded from export and analysis, and the frozen run, if chosen, must recompute the assignment
 on real stripped records with the solver version, seed and objective bound
-receipted. What this changes for section 16 is again one input: the human-labels
+recorded. What this changes for section 16 is again one input: the human-labels
 choice no longer waits on whether an assignment at 312-pair scale can satisfy
 the pair cap, the both-arms ban and near-equal load at once, because in
 simulation it can, with a spread of 1 character where feasible randomised greedy
@@ -2623,7 +2623,7 @@ and schedules the rater window in sections 5 to 7 of the section 13 v13
 candidate protocol. It is a simulation, not a recruitment, not confirmatory data
 and not a measured cost. It raises no claim from C1 to C12, adds no C13 and
 takes no open decision. Human labels of our answers remain 0, apart from 28 and 3 marked test ratings excluded from export and analysis, users in the
-record remain 0 and cost receipts we can sum from remain 0.
+record remain 0 and cost records we can sum from remain 0.
 
 The protocol inputs are unfrozen proposals: 16 raters, 78 records each, 1248
 ratings, 4 minutes per label, a recruitment window at elapsed h 4 to 28 and a
@@ -2900,7 +2900,7 @@ pair (section 12).
 Six model auditors stand behind the numbers above: 2 on AVeriTeC, 2 on
 HaluEval, 1 on SciFact and 1 on VitaminC, on 4 datasets. All 6 came from the
 runners' model family, and no session record shows what any of them saw, so we
-claim no independence for any of them. The receipts meant to prove labels were
+claim no independence for any of them. The records meant to prove labels were
 withheld can be written after the fact, so they prove neither the order of
 work nor what the auditors saw. Where 2 auditors ran on one set, their
 agreement is agreement inside one model family. Ready labels from other
@@ -3016,7 +3016,7 @@ match over the best baseline at 42 of 128.
 
 Token and money cost stayed unmeasured. In the census beside the package, 0 of
 6509 top-level JSONL rows in the article folder carried a numeric field named
-token, tokens, input_tokens, output_tokens, cost_usd or usd. A receipt in
+token, tokens, input_tokens, output_tokens, cost_usd or usd. A record in
 another field, another currency or another place sits outside that census, and
 the census counts rows, not runs. The planned cost bound also cannot be checked
 yet, because its numerator is not frozen.
@@ -3038,7 +3038,7 @@ Both READMEs open with the definition and the question, then the main results
 and their limits and the reading order, with the same numbers in English and
 Polish. This package holds no passed review under the gate rule for the current manuscript hashes.
 Paulina consented to the GitHub push of these bytes; that consent is
-not a passed review. These bytes are version 2027-01-02-r11, dated
+not a passed review. These bytes are version 2027-01-02-r12, dated
 2027-01-02. These bytes stand publicly deposited on GitHub. Cite the repository
 commit that contains them together with the manifest hash that names
 these bytes, not a later head. Neither that deposit nor a later record deposit of
@@ -3294,7 +3294,7 @@ language version identifies that version alone.
 
 We give this sketch so a future design has fields to complete. It is not a
 measured account, and C9 stays unmeasured. Every account under this sketch is
-BLOCKED under section 6. A field lacking a receipt, an uncounted cost kind, a
+BLOCKED under section 6. A field lacking a record, an uncounted cost kind, a
 missing field and a named bypass each block too. Silence blocks alike, and a
 blocked account yields zero total and zero cost decision.
 
@@ -3319,7 +3319,7 @@ Units, defined once here:
 A future design could sum a unit only with the same kind and unit. Token lines
 name the model version, and other lines lack identity fields in this sketch. A
 priced line also names its tariff source and date, or it stays unpriced. Where a
-provider receipt does not separate cache or reasoning events from input or
+provider record does not separate cache or reasoning events from input or
 output, the account is BLOCKED. The diary separates work tool use by tool use,
 or minute by minute, at that grain or finer. A coarser diary blocks the account.
 Coordination and substantive work are split inside each field where the diary

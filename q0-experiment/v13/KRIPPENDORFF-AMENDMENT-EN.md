@@ -12,7 +12,7 @@ Krippendorff 2004, doi:10.1111/j.1468-2958.2004.tb00738.x.
 kappa at least 0.60, raw agreement beside it. That text is wrong for
 this design and this amendment replaces it in intent. The protocol
 bytes are not edited by this file, because `SHA256SUMS` in this
-folder hashes them and a silent edit would break the receipt chain.
+folder hashes them and a silent edit would break the record chain.
 Until the amendment is merged into the protocol, rehashed, and the
 freeze checklist is completed, Q0 v13 is not frozen and the kappa
 0.60 gate must not be used. Freeze is blocked on this merge.

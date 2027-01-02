@@ -17,7 +17,7 @@ history about its own bytes and its own date.
    paper/manuscript-pl.md, with
    README.md and README.pl.md
    as the package surface. They are working manuscripts,
-   package version 2027-01-02-r11. The bytes sit publicly in
+   package version 2027-01-02-r12. The bytes sit publicly in
    the GitHub repository named in the package README. That
    is a code-host deposit only: no DOI-bearing record
    deposit has been made, so there is no DOI, and no
@@ -238,7 +238,7 @@ documentation added for its own sake.
   pro-checklists.md and pro-checklists-pl.md. NeurIPS 3 Yes, 9 No,
   4 N/A of 16; ARR 6 Yes, 8 No, 5 N/A of 19; ICLR 1 of 8
   requirements met in substance. Verdict: not submission-ready;
-  anonymity, length, 0 human labels, unmeasured cost and 2 of 5
+  anonymity, length, 0 human labels, apart from 28 and 3 marked test ratings excluded from export and analysis, unmeasured cost and 2 of 5
   dataset licences verified are the blockers.
 - STATUS.md pointers were drafted for 12 local folders; the
   repository integration in r7 below names the 11 repository
@@ -274,7 +274,7 @@ Paulina Janowska and Gniewka together, by the 2026-12-29 decision.
   repository root. The checklists were filled against the r5
   manuscript; the blocker list was rechecked against r7 on
   2027-01-02 and is unchanged: anonymity and length, 0 human labels
-  of our own answers, unmeasured token and money cost, 2 of 5 dataset
+  of our own answers, apart from 28 and 3 marked test ratings excluded from export and analysis, unmeasured token and money cost, 2 of 5 dataset
   licences verified. Verdict stays not submission-ready.
 - STATUS.md sits in 11 repository folders: the root, paper, research,
   gate, q0-experiment, q0-experiment/v13, q0-experiment/interceptor,
