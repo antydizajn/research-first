@@ -6,7 +6,7 @@
 
 **Corresponding author:** Paulina Janowska, via the GitHub handle `antydizajn`. No ORCID is claimed in this version.
 
-**Version:** Short version, package 2027-01-02-r10, derived from `manuscript.md` in this folder. Polish version: [paper-short-pl.md](paper-short-pl.md), equal weight, not a sentence-by-sentence translation. No new result. Numbers keep their recorded denominators and limits; where versions differ, trust the narrower claim.
+**Version:** Short version, package 2027-01-02-r11, derived from `manuscript.md` in this folder. Polish version: [paper-short-pl.md](paper-short-pl.md), equal weight, not a sentence-by-sentence translation. No new result. Numbers keep their recorded denominators and limits; where versions differ, trust the narrower claim.
 
 **Licence:** Text CC BY-NC-ND 4.0 with attribution to both authors. Code MIT OR Apache-2.0. Logo and ANTYDIZAJN marks reserved. Dataset material keeps its own licences.
 

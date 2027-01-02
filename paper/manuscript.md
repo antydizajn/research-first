@@ -1461,7 +1461,7 @@ onto the ledger; it is not a new claim, and no entry below raises C1 to C12.
   measurable advantage in this sample, not equivalence and not proof that
   ordering never matters, for the limits named in section 11: 64 tasks, public
   gold with possible training contamination, dated FreshQA gold, one model
-  family running and auditing, and human labels of our answers at 0.
+  family running and auditing, and human labels of our answers at 0, apart from 28 and 3 marked test ratings excluded from export and analysis.
 - Section
   12, ready human labels, under C3 and C7: calibration on foreign material only.
   The deterministic containment component of the structure validator scored 152
@@ -1509,7 +1509,7 @@ onto the ledger; it is not a new claim, and no entry below raises C1 to C12.
   spread 1 character, while its input, items.json, sits in
   q0-experiment/human-eval-v2/ beside the package and not in the ortools folder,
   so the assignment is not reproducible from the ortools folder alone, it has
-  not been distributed, and human labels of our answers remain 0. Users in the
+  not been distributed, and human labels of our answers remain 0, apart from 28 and 3 marked test ratings excluded from export and analysis. Users in the
   record remain 0, numeric limits stay unfrozen, and no efficacy, control or
   cost claim is made from section 14.
 - Section 15, held-out test and v13
@@ -1548,7 +1548,7 @@ onto the ledger; it is not a new claim, and no entry below raises C1 to C12.
   spread 1 character, where the best feasible randomised greedy alone gives 80
   and greedy plus local search reached 3 in both sensitivity scenarios, on
   simulated lengths, with arm counts per rater from 31 to 45 of 78 reported and
-  not enforced, and human labels still 0. Section 17 updates two inputs to the
+  not enforced, and human labels still 0, apart from 28 and 3 marked test ratings excluded from export and analysis. Section 17 updates two inputs to the
   section 16 decisions and takes none of them.
 - Section 18, cost and schedule,
   under C9: on synthetic availability windows with a dedicated onboarding
@@ -1563,7 +1563,7 @@ onto the ledger; it is not a new claim, and no entry below raises C1 to C12.
   and 2, 4 and 6 minutes per label gives 15 OPTIMAL and 3 INFEASIBLE, the only
   infeasible corner being 120 minutes with 1 coordinator, and a second
   coordinator changes the makespan by 0.00 hours where 1 coordinator is already
-  feasible. Human labels remain 0, cost receipts remain 0, and section 18
+  feasible. Human labels remain 0, apart from 28 and 3 marked test ratings excluded from export and analysis, cost receipts remain 0, and section 18
   updates one input to the section 16 decisions and takes none of them.
 - Section 19, repair round, under C5, C9 and C12: it raises none of them and
   adds no C13. Stage A hashed a candidate design without freezing it, stage B, the run
@@ -1723,9 +1723,9 @@ that makes Q0 decidable in principle. We may not claim proven efficacy. That
 claim waits for a frozen power-repair v13, fresh tasks, human labels, and a run
 reported in the zone it lands in, including negative and inconclusive.
 
-## 10. Human evaluation layer: a partly blind survey (procedural blinding only), live, no labels yet
+## 10. Human evaluation layer: a partly blind survey (procedural blinding only), live, no labels yet apart from 28 and 3 marked test ratings excluded from export and analysis
 
-The audit's missing layer was human labels: 0 of 512 main-set exchanges had one.
+The audit's missing layer was human labels: 0 of 512 main-set exchanges had one, apart from 28 and 3 marked test ratings excluded from export and analysis, which sit outside this main set.
 On 2026-12-31 we built the instrument, not the labels. A partly blind survey, with procedural blinding only, is live at
 https://research-first-human-eval-antydizajns-projects.vercel.app/ with 128
 records, 32 per arm, stratified by layer at 12 identity, 12 number, 4 negation
@@ -1801,7 +1801,7 @@ differed in instruction content, not in order alone, so this contrast
 isolates no ordering effect in either direction. That is not proof that ordering never
 matters: 64 tasks, public gold with possible training contamination, one model
 family running and auditing, dated FreshQA gold, self-reported tool calls and
-arm-session wall time. Human labels remain zero. A second survey, blind only
+arm-session wall time. Human labels remain zero, apart from 28 and 3 marked test ratings excluded from export and analysis. A second survey, blind only
 procedurally because style can leak the arm and the public repository can be
 searched by question text, carries 64 disjoint responses from this run, 16 per
 arm, at https://research-first-human-eval-v2-antydizajns-projects.vercel.app/ ,
@@ -2231,7 +2231,7 @@ unrecognised task cannot be released by a research receipt alone and needs
 classification or a logged override. That confirms the receipt test is a form
 test only: it passed research that never happened in 18 of 30 cases, and it adds
 a usability cost that a bypass rate alone hides. Users in the record stay 0,
-human labels of our answers stay 0, and the interceptor stays an unmeasured
+human labels of our answers stay 0, apart from 28 and 3 marked test ratings excluded from export and analysis, and the interceptor stays an unmeasured
 control hypothesis on real tasks.
 
 The same day we wrote a candidate v13 protocol for the confirmatory ordering run
@@ -2292,7 +2292,7 @@ licenses no efficacy, control or cost claim.
 ## 16. Conclusions and open decisions after sections 11 to 15
 
 Sections 11 to 15 narrow the article. They raise no claim from C1 to C12 and add
-no C13. Human labels of our answers remain 0, users in the record remain 0 and
+no C13. Human labels of our answers remain 0, apart from 28 and 3 marked test ratings excluded from export and analysis, users in the record remain 0 and
 cost receipts we can sum from remain 0. What these sections give is a map of
 where the evidence stops: an ordering test that did not pass its falsifier, a
 calibration that demotes our own tools, interceptor mechanics with a visible
@@ -2322,7 +2322,7 @@ abstention together, so they do not isolate ordering. Together these results
 show no demonstrated ordering advantage under the same search limit in the
 sample we ran. They do not show equivalence, and they do not show that ordering
 never matters: public gold may sit in training data, part of that gold was
-dated, one model family ran and audited, and human labels remain 0. A claim of a
+dated, one model family ran and audited, and human labels remain 0, apart from 28 and 3 marked test ratings excluded from export and analysis. A claim of a
 10 point ordering advantage is not made. A claim that the question is settled is
 not made either.
 
@@ -2435,7 +2435,7 @@ Open decisions, each waiting for a decision entry before execution:
   4 and a load spread of 1 character; its input, items.json, sits in
   q0-experiment/human-eval-v2/ beside the package, not in the ortools folder, so
   the assignment is not reproducible from the ortools folder alone, it has not
-  been distributed, and human labels of our answers remain 0.
+  been distributed, and human labels of our answers remain 0, apart from 28 and 3 marked test ratings excluded from export and analysis.
 - Publication
   choice: deposit, submission, publication and promotion each wait for a passed review under the gate rule
   on the exact hash and for Paulina approval of the exact text and scope,
@@ -2465,7 +2465,7 @@ the others.
 This section sits after the conclusions in section 16 because both checks
 finished after those conclusions were written, on 2026-12-31. It updates two
 inputs to the open decisions and takes none of them. It raises no claim from C1
-to C12 and adds no C13. Human labels of our answers remain 0, users in the
+to C12 and adds no C13. Human labels of our answers remain 0, apart from 28 and 3 marked test ratings excluded from export and analysis, users in the
 record remain 0 and cost receipts we can sum from remain 0. The first check
 revises the interceptor classifier and measures it on a new validation set. The
 second simulates the rater assignment at the scale of the section 13 v13
@@ -2622,7 +2622,7 @@ section 17 because the simulation finished after both, on 2026-12-31. It prices
 and schedules the rater window in sections 5 to 7 of the section 13 v13
 candidate protocol. It is a simulation, not a recruitment, not confirmatory data
 and not a measured cost. It raises no claim from C1 to C12, adds no C13 and
-takes no open decision. Human labels of our answers remain 0, users in the
+takes no open decision. Human labels of our answers remain 0, apart from 28 and 3 marked test ratings excluded from export and analysis, users in the
 record remain 0 and cost receipts we can sum from remain 0.
 
 The protocol inputs are unfrozen proposals: 16 raters, 78 records each, 1248
@@ -2798,7 +2798,7 @@ Nothing here freezes a budget option. The freeze still has to pick the
 incremental option or replace it, say whether a labelling difference sits inside
 the numerator, and, if total spend is to be capped, name a separate total
 labelling envelope that includes adjudicators, coordination, recruitment and
-retraining. Until then, cost stays unmeasured, human labels stay at 0, and the
+retraining. Until then, cost stays unmeasured, human labels stay at 0, apart from 28 and 3 marked test ratings excluded from export and analysis, and the
 conclusions stand: ordering advantage is not demonstrated under the same search
 limit in the sample we ran, the interceptor stays a hypothesis, and the next
 honest step is still a freeze decision, or a recorded decision to shrink the
@@ -2865,7 +2865,7 @@ adjudicators) depend on the unfrozen size above.
 
 #### Our own answers
 
-Human labels of our own answers still number 0, and that gap stays open. Without
+Human labels of our own answers still number 0, apart from 28 and 3 marked test ratings excluded from export and analysis, and that gap stays open. Without
 recruiting anyone, we could test our tools against ready human labels from other
 datasets.
 
@@ -3038,7 +3038,7 @@ Both READMEs open with the definition and the question, then the main results
 and their limits and the reading order, with the same numbers in English and
 Polish. This package holds no passed review under the gate rule for the current manuscript hashes.
 Paulina consented to the GitHub push of these bytes; that consent is
-not a passed review. These bytes are version 2027-01-02-r10, dated
+not a passed review. These bytes are version 2027-01-02-r11, dated
 2027-01-02. These bytes stand publicly deposited on GitHub. Cite the repository
 commit that contains them together with the manifest hash that names
 these bytes, not a later head. Neither that deposit nor a later record deposit of
@@ -3075,7 +3075,7 @@ On the separate 128-task set, research reached 111 of 128 against 42 of 128 for
 the best baseline under a different rule, strict regex matching of required
 accept patterns with no excluding reject pattern, but that contrast bundles
 retrieval together with order and rests on surrogate reference labels, with
-human labels of our answers at 0. It does not isolate an ordering effect.
+human labels of our answers at 0, apart from 28 and 3 marked test ratings excluded from export and analysis. It does not isolate an ordering effect.
 
 #### What remains
 

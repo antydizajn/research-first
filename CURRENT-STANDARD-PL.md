@@ -18,7 +18,7 @@ historią o własnych bajtach i własnej dacie.
    paper/manuscript-pl.md, a powierzchnią
    pakietu są README.md
    i README.pl.md. To są manuskrypty
-   robocze, wersja pakietu 2027-01-02-r10. Bajty leżą
+   robocze, wersja pakietu 2027-01-02-r11. Bajty leżą
    publicznie w repozytorium GitHub nazwanym w README
    pakietu. To tylko depozyt u hosta kodu: depozytu
    zapisowego z DOI nie wykonano, więc DOI nie ma, i nie
